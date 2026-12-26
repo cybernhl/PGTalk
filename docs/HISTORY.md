@@ -66,3 +66,8 @@
 - dependency 照 parent BladeX-Tool 繼承的五件翻譯，版本由
   spring-boot-dependencies platform 與 blade-bom 的 lombok 版本鎖定，不幻想新依賴。
 - Actions workflow：JDK 8 + Gradle 7.6.4，跑 :modules:blade-core-auto:build。
+- 結果：Actions 第一次紅燈，原因是 spring-boot-configuration-processor 不在
+  spring-boot-dependencies BOM 管理範圍、版本為空；以原 spring.boot.version
+  2.3.12.RELEASE 明確鎖定後轉綠。第一拆完成：1/122 module 編譯驗證通過。
+  失敗 log 取得方式：workflow 失敗時把 log 推到 ci-diagnostics branch，
+  不必登入 GitHub 看 log（公開 repo 的 log 頁要登入）。
