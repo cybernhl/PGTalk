@@ -5,6 +5,9 @@ on:
     branches: [master]
   workflow_dispatch:
 
+permissions:
+  contents: write
+
 jobs:
   shadow-modules:
     runs-on: ubuntu-latest
@@ -18,4 +21,18 @@ jobs:
         with:
           gradle-version: "7.6.4"
       - name: Build shadow modules (one stage at a time)
-        run: gradle :modules:blade-core-auto:build --console=plain
+        id: build
+        run: |
+          set -o pipefail
+          gradle :modules:blade-core-auto:build --console=plain --stacktrace 2>&1 | tee build.log
+      - name: Publish failure log to ci-diagnostics branch
+        if: failure()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git checkout --orphan ci-diagnostics
+          git rm -rf . >/dev/null 2>&1 || true
+          mv build.log ci-build.log 2>/dev/null || echo "no build.log" > ci-build.log
+          git add ci-build.log
+          git commit -m "ci failure log ${{ github.sha }}"
+          git push -f origin ci-diagnostics
