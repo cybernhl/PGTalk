@@ -4,4 +4,4 @@
 
 專案歷史沿革與每個決策背後的思考邏輯，記錄在 [docs/HISTORY.md](docs/HISTORY.md)。
 
-狀態：等待原始 code 交付，尚未開始遷移。
+狀態：Phase 0 盤點完成（docs/phase0-inventory.md），第一拆 blade-core-auto 影子投影已建立，編譯驗證走 GitHub Actions。分階段拆，一個成功再下一個。

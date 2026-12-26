@@ -1,0 +1,31 @@
+{
+ "phase": 0,
+ "current_focus": {
+  "stage": "first-module",
+  "target": "blade-core-auto",
+  "status": "shadow-created-awaiting-actions"
+ },
+ "stats": {
+  "modules_total": 122,
+  "modules_projected": 1,
+  "modules_compile_verified": 0
+ },
+ "rules": [
+  "1 Maven module = 1 Gradle subproject",
+  "source/ read-only original, modules/ shadow projection via sourceSets",
+  "one module at a time, bottom-up",
+  "versions verbatim from POM/BOM, no invented dependencies",
+  "compile verification on GitHub Actions (JDK 8, Gradle 7.6.4), not local",
+  "scan each module for secrets before its source enters the public repo"
+ ],
+ "detailed_status": [
+  {
+   "id": "blade-core-auto",
+   "path": "pgtalk-tool-service/blade-core-auto",
+   "status": "projected",
+   "logs": [
+    "2026-12-27 Phase 0 inventory done; first拆 target chosen (zero internal deps, 15 java files)"
+   ]
+  }
+ ]
+}

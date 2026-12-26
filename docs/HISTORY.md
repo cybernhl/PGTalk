@@ -37,3 +37,32 @@
 ### 狀態
 
 - 2026-12-25：repo `cybernhl/PGTalk` 建立連接（deploy key 認證通過），本檔案為第一筆紀錄；等待 Sit 交付 code。
+
+## 2026-12-27 — code 交付，Phase 0 盤點完成，第一拆 blade-core-auto
+
+### 發生什麼
+
+- Sit 交付壓縮檔（PGTalk_Shadow，102 MB）：原始專案 pgtalk-030117 四個 service
+  （admin／app／im／tool），附之前與其他 AI 討論、評估、嘗試的 docs；
+  Sit 說做了好幾遍都沒有成功，配置以壓縮檔內那套為準、可以再調整。
+- 主 branch 定名 master（不叫 main）；先前誤推的 README＋HISTORY commit 併入 master，
+  之後以 rebase 方式處理 history（Sit 更正：rebase，不是 replace）。
+- repo 暫時維持 public，Gradle 編譯驗證走 GitHub Actions（本機 Gradle 有問題）；
+  分階段拆：一個拆成功再拆下一個。
+
+### 盤點結論（詳見 docs/phase0-inventory.md）
+
+- 122 個 Maven module、4,170 個 Java 檔；Java 1.8、Spring Boot 2.3.12、BladeX 2.9.0。
+- org.springblade 依賴全部能在樹內找到源碼，不必依賴已失聯的私有 Nexus 撈 jar。
+- 之前嘗試沒落地的原因之一：shadow 根目錄的 build.gradle／settings 是 Android/KMP
+  模板殘留，一個 module 都沒 include；文件完整、投影未執行。
+- 安全：56 個設定檔疑似含明文 secret，原始 source 不整包上公開 repo；
+  只逐 module 掃過後把該 module 的 source 放進 source/（唯讀原碼），
+  Gradle subproject 在 modules/ 用 sourceSets 投影。
+
+### 第一拆
+
+- 目標：blade-core-auto（零內部依賴、15 個 Java、外部依賴全在 Maven Central）。
+- dependency 照 parent BladeX-Tool 繼承的五件翻譯，版本由
+  spring-boot-dependencies platform 與 blade-bom 的 lombok 版本鎖定，不幻想新依賴。
+- Actions workflow：JDK 8 + Gradle 7.6.4，跑 :modules:blade-core-auto:build。
