@@ -31,8 +31,8 @@ dependencies {
     implementation("org.springframework.retry:spring-retry")
 
     // Parent: spring-boot-configuration-processor (compile, optional).
-    compileOnly("org.springframework.boot:spring-boot-configuration-processor")
-    annotationProcessor("org.springframework.boot:spring-boot-configuration-processor")
+    compileOnly("org.springframework.boot:spring-boot-configuration-processor:2.3.12.RELEASE")
+    annotationProcessor("org.springframework.boot:spring-boot-configuration-processor:2.3.12.RELEASE")
 
     // Parent: lombok (provided), version from blade-bom.
     compileOnly("org.projectlombok:lombok:1.18.22")
