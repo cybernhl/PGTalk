@@ -1,0 +1,2 @@
+module=blade-log http_probe_ok=1
+SMOKE OK
