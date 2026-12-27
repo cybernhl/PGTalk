@@ -25,7 +25,8 @@
   "port": 18080,
   "extraArgs": [
    "--spring.security.user.name=dummy",
-   "--spring.security.user.password=dummy"
+   "--spring.security.user.password=dummy",
+   "--spring.main.web-application-type=reactive"
   ]
  },
  {

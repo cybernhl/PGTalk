@@ -24,7 +24,7 @@ jobs:
             extra: "--spring.main.web-application-type=reactive"
           - module: blade-admin
             port: 18080
-            extra: "--spring.security.user.name=dummy --spring.security.user.password=dummy"
+            extra: "--spring.security.user.name=dummy --spring.security.user.password=dummy --spring.main.web-application-type=reactive"
           - module: blade-develop
             port: 18080
             extra: ""
