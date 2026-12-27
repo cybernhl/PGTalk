@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="org.springblade.im.mapper.MovieWatchRecordsMapper">
+
+    <!-- 通用查询映射结果 -->
+    <resultMap id="movieWatchRecordsResultMap" type="org.springblade.im.movie.entity.MovieWatchRecords">
+        <id column="id" property="id"/>
+        <result column="user_id" property="userId"/>
+        <result column="movie_set_id" property="movieSetId"/>
+        <result column="create_time" property="createTime"/>
+        <result column="update_time" property="updateTime"/>
+        <result column="watch_time" property="watchTime"/>
+    </resultMap>
+
+
+    <select id="selectMovieWatchRecordsPage" resultMap="movieWatchRecordsResultMap">
+        select *
+        from im_movie_watch_records
+    </select>
+
+
+    <select id="exportMovieWatchRecords" resultType="org.springblade.im.excel.MovieWatchRecordsExcelVo">
+        select *
+        from im_movie_watch_records ${ew.customSqlSegment}
+    </select>
+    <select id="selectMovieWatchRecords" resultType="org.springblade.im.movie.vo.MovieWatchRecordsVO">
+        select r.*,
+               s.movie_id,
+               s.movie_set_title,
+               s.movie_set_cover,
+               s.duration,
+               s.movie_set_price,
+               s.movie_set_url,
+               m.movie_name,
+               m.movie_cover,
+               m.movie_introduce
+        from im_movie_watch_records r
+                 inner join im_movie_set s on r.movie_set_id = s.id
+                 inner join im_movie m on s.movie_id = m.id
+        where r.user_id = #{userId}
+          and m.status = 1
+        order by r.update_time desc
+    </select>
+</mapper>

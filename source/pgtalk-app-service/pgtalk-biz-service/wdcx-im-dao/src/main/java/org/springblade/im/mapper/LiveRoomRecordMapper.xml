@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="org.springblade.im.mapper.LiveRoomRecordMapper">
+
+    <!-- 通用查询映射结果 -->
+    <resultMap id="liveRoomRecordResultMap" type="org.springblade.im.live.entity.LiveRoomRecord">
+        <id column="id" property="id"/>
+        <result column="room_id" property="roomId"/>
+        <result column="user_id" property="userId"/>
+        <result column="user_name" property="userName"/>
+        <result column="total_viewer" property="totalViewer"/>
+        <result column="live_classify_id" property="liveClassifyId"/>
+        <result column="room_type" property="roomType"/>
+        <result column="create_time" property="createTime"/>
+        <result column="bg_img" property="bgImg"/>
+        <result column="title" property="title"/>
+        <result column="finish_time" property="finishTime"/>
+        <result column="pay_money" property="payMoney"/>
+        <result column="consumption_money" property="consumptionMoney"/>
+        <result column="consumption_diamond" property="consumptionDiamond"/>
+        <result column="consumption_user_count" property="consumptionUserCount"/>
+        <result column="is_finish" property="isFinish"/>
+        <result column="recording_url" property="recordingUrl"/>
+        <result column="share_live_url" property="shareLiveUrl"/>
+        <result column="recording_size" property="recordingSize"/>
+        <result column="is_obtain_history_message" property="isObtainHistoryMessage"/>
+        <result column="concert_id" property="concertId"/>
+    </resultMap>
+
+
+    <select id="selectLiveRoomRecordPage" resultType="org.springblade.im.live.vo.LiveRoomRecordVO">
+        SELECT record.id,
+               user.nickName AS user_name,
+               room_id,
+               user_id,
+               total_viewer,
+               audience_count,
+               live_classify_id,
+               room_type,
+               create_time,
+               bg_img,
+               title,
+               finish_time,
+               pay_money,
+               consumption_money,
+               consumption_diamond,
+               consumption_user_count,
+               TIMESTAMPDIFF( MINUTE, create_time, finish_time ) AS open_minute
+        FROM im_live_room_record record
+        JOIN im_user user ON user.id = record.user_id
+        ${ew.customSqlSegment}
+    </select>
+
+    <select id="selectLiveRoomRecordGroup" resultType="java.util.Map">
+        select DATE_FORMAT(create_time, '%Y-%m') as liveTime,
+        SUM(consumption_money) as totalIncome,
+        SUM(consumption_diamond) as totalDiamond,
+        SUM( TIMESTAMPDIFF( MINUTE, create_time, finish_time )) AS openMinute
+        from im_live_room_record
+        where user_id = #{userId}
+        and is_finish = 1
+        group by liveTime
+        <if test="type == 0">
+            Having SUM(consumption_money + consumption_diamond) > 0
+        </if>
+        order by liveTime desc
+    </select>
+    <select id="selectLiveRoomRecordList" resultType="org.springblade.im.live.vo.LiveRoomRecordVO">
+        select *,
+        SUM( TIMESTAMPDIFF( MINUTE, create_time, finish_time )) AS openMinute
+        from im_live_room_record
+        where
+        create_time >= #{begTime}
+        and #{endTime} > create_time
+        <if test="userId != null">
+            and user_id = #{userId}
+        </if>
+        GROUP BY id
+        <if test="type == 0">
+            HAVING SUM(consumption_money + consumption_diamond) > 0
+        </if>
+    </select>
+    <select id="getLiveRoomRoomRecord" resultType="java.lang.Long">
+        select max(id)
+        from im_live_room_record
+        where user_id in
+        <foreach item="userId" collection="userIdList" separator="," open="(" close=")" index="">
+            #{userId}
+        </foreach>
+        GROUP BY user_id
+        ORDER BY id desc
+    </select>
+    <select id="selectLiveRoomRecord" resultType="org.springblade.im.live.vo.LiveRoomRecordVO">
+        SELECT record.id,
+               user.nickName AS user_name,
+               room_id,
+               user_id,
+               total_viewer,
+               audience_count,
+               live_classify_id,
+               room_type,
+               create_time,
+               bg_img,
+               title,
+               finish_time,
+               pay_money,
+               consumption_money,
+               consumption_diamond,
+               consumption_user_count,
+               IFNULL(TIMESTAMPDIFF( MINUTE, create_time, finish_time ), 0) AS open_minute
+        FROM im_live_room_record record
+                 JOIN im_user user ON user.id = record.user_id
+            ${ew.customSqlSegment}
+    </select>
+    <select id="getAnchorAchievementValueList" resultType="org.springblade.im.live.vo.LiveCustomizeContentVO">
+        SELECT
+            record.user_id as anchor_id,
+            u.sign,
+            u.nickName as name,
+            CASE WHEN LENGTH(trim(room.cover_thumbnail)) &gt; 1 THEN
+                room.cover_thumbnail
+            WHEN LENGTH(trim(room.bg_img)) &gt; 1 THEN
+                room.bg_img
+            ELSE
+                u.headUrl
+            END as avatar,
+            u.is_official_star,
+            IF(record.user_id = #{userId}, 1, record.user_id in (select live_user_id from im_live_fans where fans_user_id = #{userId} and is_subscribe = 1)) AS isSubscribe,
+            room.room_status,
+            room.live_status,
+            room.room_type,
+            sum(record.total_viewer) as total
+        FROM
+        im_live_room_record record
+        INNER JOIN im_user u ON u.id = record.user_id
+        INNER JOIN im_live_room room ON room.user_id = record.user_id
+        WHERE record.create_time BETWEEN #{startTime} AND #{endTime}
+        <if test="liveClassifyId != null and liveClassifyId > 0">
+            and room.live_classify_id = #{liveClassifyId}
+        </if>
+		<choose>
+			<when test="isOpenLivePriority">
+				GROUP BY anchor_id, room.live_status
+				ORDER BY room.live_status desc, total desc
+			</when>
+			<otherwise>
+				GROUP BY anchor_id, room.live_status HAVING total > 0
+				ORDER BY total desc
+			</otherwise>
+		</choose>
+        LIMIT #{pageSize}
+    </select>
+    <select id="getLivePlaybackRecord" resultType="org.springblade.im.live.vo.LivePlaybackRecordVO">
+        SELECT record.id,
+               user.nickName AS user_name,
+               user_id,
+               bg_img,
+               title,
+               create_time,
+               recording_url,
+               recording_size
+        FROM im_live_room_record record
+        JOIN im_user user ON user.id = record.user_id
+        ${ew.customSqlSegment}
+    </select>
+</mapper>

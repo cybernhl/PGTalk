@@ -66,7 +66,19 @@
   "wdcx-im-operation-api",
   "wdcx-im-push-api",
   "wdcx-im-third-api",
-  "wdcx-im-user-api"
+  "wdcx-im-user-api",
+  "blade-auth",
+  "blade-desk",
+  "blade-develop",
+  "blade-flow",
+  "blade-log",
+  "blade-report",
+  "blade-resource",
+  "blade-system",
+  "blade-user",
+  "blade-xxljob",
+  "wdcx-im-cache",
+  "wdcx-im-dao"
  ],
  "blocked": {},
  "excluded_files": {
@@ -88,6 +100,19 @@
   "blade-xxljob-admin": [
    "doc/nacos/blade-xxljob-admin-dev.yaml",
    "src/main/resources/i18n/message_en.properties"
+  ],
+  "blade-auth": [
+   "src/main/resources/application.yml"
+  ],
+  "blade-develop": [
+   "src/main/resources/templates/code.properties",
+   "src/test/resources/templates/code.properties"
+  ],
+  "blade-flow": [
+   "doc/nacos/blade-flow-dev.yaml"
+  ],
+  "blade-resource": [
+   "src/main/resources/application.yml"
   ]
  }
 }

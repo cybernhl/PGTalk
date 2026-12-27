@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="org.springblade.im.mapper.CallTaxiRecordMapper">
+
+    <!-- 通用查询映射结果 -->
+    <resultMap id="callTaxiRecordResultMap" type="org.springblade.im.third.entity.CallTaxiRecord">
+        <id column="id" property="id"/>
+        <result column="user_id" property="userId"/>
+        <result column="order_id" property="orderId"/>
+        <result column="job_id" property="jobId"/>
+        <result column="cust_name" property="custName"/>
+        <result column="cust_phone" property="custPhone"/>
+        <result column="cust_title" property="custTitle"/>
+        <result column="srv_type" property="srvType"/>
+        <result column="amount" property="amount"/>
+        <result column="book_time" property="bookTime"/>
+        <result column="address" property="address"/>
+        <result column="target_address" property="targetAddress"/>
+        <result column="memo" property="memo"/>
+        <result column="paid_type" property="paidType"/>
+        <result column="spec_order" property="specOrder"/>
+        <result column="car_type" property="carType"/>
+        <result column="rate" property="rate"/>
+        <result column="tra_state" property="traState"/>
+        <result column="driver_info" property="driverInfo"/>
+        <result column="car_no" property="carNo"/>
+        <result column="arrive_time" property="arriveTime"/>
+        <result column="create_time" property="createTime"/>
+        <result column="update_time" property="updateTime"/>
+    </resultMap>
+
+
+    <select id="selectCallTaxiRecordPage" resultMap="callTaxiRecordResultMap">
+        select * from im_call_taxi_record where is_deleted = 0
+    </select>
+
+
+    <select id="exportCallTaxiRecord" resultType="org.springblade.im.excel.CallTaxiRecordExcelVo">
+        select * from im_call_taxi_record
+        ${ew.customSqlSegment}
+    </select>
+
+
+</mapper>

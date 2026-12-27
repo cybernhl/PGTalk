@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="org.springblade.im.mapper.FeedPraiseMapper">
+
+    <!-- 通用查询映射结果 -->
+    <resultMap id="feedPraiseResultMap" type="org.springblade.im.feed.entity.FeedPraise">
+        <id column="id" property="id"/>
+        <result column="feed_id" property="feedId"/>
+        <result column="user_id" property="userId"/>
+        <result column="user_name" property="userName"/>
+        <result column="user_head_url" property="userHeadUrl"/>
+        <result column="create_time" property="createTime"/>
+    </resultMap>
+
+
+    <select id="selectFeedPraisePage" resultMap="feedPraiseResultMap">
+        select * from im_feed_praise where is_deleted = 0
+    </select>
+
+</mapper>

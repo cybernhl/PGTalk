@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="org.springblade.im.mapper.ActivityRecordMapper">
+
+    <!-- 通用查询映射结果 -->
+    <resultMap id="activityRecordResultMap" type="org.springblade.im.activity.entity.ActivityRecord">
+        <id column="id" property="id"/>
+        <result column="user_id" property="userId"/>
+        <result column="activity_id" property="activityId"/>
+        <result column="draw_result" property="drawResult"/>
+        <result column="create_time" property="createTime"/>
+        <result column="update_time" property="updateTime"/>
+    </resultMap>
+
+
+    <select id="selectActivityRecordPage" resultType="org.springblade.im.activity.vo.ActivityRecordVO">
+        SELECT ar.id,
+               ar.activity_id,
+               a.title,
+               ar.user_id,
+               u.nickName,
+               u.mobile,
+               ar.draw_result,
+               ar.amount,
+               ar.create_time,
+               ar.update_time
+        FROM im_activity_record ar
+                 LEFT JOIN im_user u ON
+            u.id = ar.user_id
+        LEFT JOIN im_activity a ON
+        a.id = ar.activity_id
+        ${ew.customSqlSegment}
+    </select>
+    <select id="exportActivityRecord" resultType="org.springblade.im.excel.ActivityRecordExcelVo">
+        SELECT ar.id,
+               ar.activity_id,
+               a.title,
+               ar.user_id,
+               u.nickName,
+               u.mobile,
+               ar.draw_result,
+               ar.amount,
+               ar.create_time,
+               ar.update_time
+        FROM im_activity_record ar
+                 LEFT JOIN im_user u ON
+            u.id = ar.user_id
+                 LEFT JOIN im_activity a ON
+            a.id = ar.activity_id
+        ${ew.customSqlSegment}
+    </select>
+    <select id="selectActivityWinningRecord" resultType="org.springblade.im.activity.vo.ActivityRecordVO">
+        select nickName, draw_result, amount
+        from im_activity_record ar
+                 left join im_user u on ar.user_id = u.id
+        where ar.activity_id = #{activityId}
+          and ar.draw_result != -2
+        ORDER BY create_time desc
+        limit 20
+    </select>
+
+    <select id="selectByUserId" resultMap="activityRecordResultMap">
+        select *
+        from im_activity_record
+        WHERE user_id = #{userId}
+    </select>
+    <select id="selectNumberByActivityId" resultType="java.lang.Long">
+        select count(distinct user_id) as num
+        from im_activity_record
+        where activity_id = #{activityId}
+    </select>
+    <select id="selectBuyCountRecord" resultType="java.lang.Long">
+        select count(1)
+        from im_activity_buy_count_record
+        WHERE create_time between DATE_FORMAT(#{startTime},'%Y-%m-%d %H:%i:%s') and DATE_FORMAT(#{endTime},'%Y-%m-%d %H:%i:%s')
+          and activity_id = #{activityId}
+          and user_id = #{userId}
+    </select>
+    <select id="selectImActivityRecord" resultType="java.lang.Long">
+        select count(1)
+        from im_activity_record
+        WHERE create_time between DATE_FORMAT(#{startTime},'%Y-%m-%d %H:%i:%s') and DATE_FORMAT(#{endTime},'%Y-%m-%d %H:%i:%s')
+          and activity_id = #{activityId}
+          and user_id = #{userId}
+    </select>
+    <select id="selectActivityRecordList" resultType="java.util.Map">
+        select nickName, draw_result, amount
+        from im_activity_record ar
+                 left join im_user u on ar.user_id = u.id
+        where ar.activity_id = #{activityId}
+          and ar.draw_result != -2
+        ORDER BY create_time desc
+        limit 20
+    </select>
+</mapper>

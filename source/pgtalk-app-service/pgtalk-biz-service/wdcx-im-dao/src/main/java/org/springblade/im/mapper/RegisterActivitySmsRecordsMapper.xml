@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="org.springblade.im.mapper.RegisterActivitySmsRecordsMapper">
+
+    <!-- 通用查询映射结果 -->
+    <resultMap id="registerActivitySmsRecordsResultMap"
+               type="org.springblade.im.activity.entity.RegisterActivitySmsRecords">
+        <id column="id" property="id"/>
+        <result column="name" property="name"/>
+        <result column="create_time" property="createTime"/>
+        <result column="content" property="content"/>
+        <result column="send_count" property="sendCount"/>
+        <result column="operator" property="operator"/>
+    </resultMap>
+
+
+    <select id="selectRegisterActivitySmsRecordsPage" resultMap="registerActivitySmsRecordsResultMap">
+        select *
+        from im_register_activity_sms_records
+    </select>
+
+    <select id="exportRegisterActivitySmsRecordsPage"
+            resultType="org.springblade.im.excel.RegisterActivitySmsRecordsExcelVO">
+        select *
+        from im_register_activity_sms_records ${ew.customSqlSegment}
+    </select>
+
+</mapper>

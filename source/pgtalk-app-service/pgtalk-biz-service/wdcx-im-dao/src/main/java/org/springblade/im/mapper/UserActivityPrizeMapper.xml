@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="org.springblade.im.mapper.UserActivityPrizeMapper">
+
+    <!-- 通用查询映射结果 -->
+    <resultMap id="userActivityPrizeResultMap" type="org.springblade.im.activity.entity.UserActivityPrize">
+        <id column="id" property="id"/>
+        <result column="user_id" property="userId"/>
+        <result column="prize" property="prize"/>
+        <result column="amount" property="amount"/>
+        <result column="create_time" property="createTime"/>
+        <result column="update_time" property="updateTime"/>
+    </resultMap>
+
+
+    <select id="selectUserActivityPrizePage" resultType="org.springblade.im.activity.vo.UserActivityPrizeVO">
+        SELECT user_id,
+               group_concat((
+                                CASE
+                                    prize
+                                    WHEN '1' THEN
+                                        '鼠'
+                                    WHEN '2' THEN
+                                        '牛'
+                                    WHEN '3' THEN
+                                        '虎'
+                                    WHEN '4' THEN
+                                        '兔'
+                                    WHEN '5' THEN
+                                        '龍'
+                                    WHEN '6' THEN
+                                        '蛇'
+                                    WHEN '7' THEN
+                                        '馬'
+                                    WHEN '8' THEN
+                                        '羊'
+                                    WHEN '9' THEN
+                                        '猴'
+                                    WHEN '10' THEN
+                                        '雞'
+                                    WHEN '11' THEN
+                                        '狗'
+                                    WHEN '12' THEN
+                                        '猪'
+                                    WHEN '13' THEN
+                                        'HKT'
+                                    ELSE prize
+                                    END
+                                ),
+                            'x',
+                            amount SEPARATOR ','
+                   ) AS prize_statistics
+        FROM im_user_activity_prize ${ew.customSqlSegment}
+    </select>
+
+    <select id="selectByUserId" resultMap="userActivityPrizeResultMap">
+        select *
+        from im_user_activity_prize
+        WHERE user_id = #{userId}
+    </select>
+    <select id="selectListByUserId" resultMap="userActivityPrizeResultMap">
+        select *
+        from im_user_activity_prize
+        where user_id = #{userId}
+          and amount > 0
+    </select>
+    <select id="selectByUserIdAndPrize" resultMap="userActivityPrizeResultMap">
+        select * from im_user_activity_prize where user_id = #{userId} and prize = #{prize}
+    </select>
+
+</mapper>

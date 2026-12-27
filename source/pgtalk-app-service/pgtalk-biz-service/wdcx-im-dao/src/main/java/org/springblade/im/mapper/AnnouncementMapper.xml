@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="org.springblade.im.mapper.AnnouncementMapper">
+
+    <!-- 通用查询映射结果 -->
+    <resultMap id="announcementResultMap" type="org.springblade.im.operation.entity.Announcement">
+        <id column="id" property="id"/>
+        <result column="title" property="title"/>
+        <result column="sub_title" property="subTitle"/>
+        <result column="cover" property="cover"/>
+        <result column="content" property="content"/>
+        <result column="pop_ups" property="popUps"/>
+        <result column="is_url" property="isUrl"/>
+        <result column="publish_flag" property="publishFlag"/>
+        <result column="outer_link" property="outerLink"/>
+        <result column="create_time" property="createTime"/>
+        <result column="update_time" property="updateTime"/>
+        <result column="publish_time" property="publishTime"/>
+        <result column="operator" property="operator"/>
+    </resultMap>
+
+
+    <select id="selectAnnouncementPage" resultMap="announcementResultMap">
+        select * from im_announcement where is_deleted = 0
+    </select>
+
+    <select id="selectAnnouncementList" resultType="java.util.Map">
+        SELECT id,
+               title,
+               sub_title                                                                                                      AS subTitle,
+               cover,
+               content,
+               pop_ups                                                                                                        AS popUps,
+               type,
+               is_url                                                                                                         AS isUrl,
+               outer_link                                                                                                     AS outerLink,
+               create_time                                                                                                    AS createTime,
+               update_time                                                                                                    AS updateTime,
+               publish_time                                                                                                   AS publishTime,
+               pop_image                                                                                                      as popImage,
+               send_time                                                                                                      as sendTime,
+               IF(send_time &lt;= #{registerTime}, 1, id IN (SELECT notice_id FROM im_notice_user WHERE user_id = #{userId})) AS readFlag
+        FROM im_announcement
+        where publish_flag = 1
+          and type = #{type}
+          and status = 1
+          and is_official = 0
+        order by send_time desc
+    </select>
+    <select id="selectAnnouncementNum" resultType="java.util.Map">
+        SELECT a.type, COUNT(*) AS num
+        FROM (SELECT n.id,
+                     n.type,
+                     IF(send_time &lt;= #{registerTime}, 1, n.id IN (SELECT `notice_id` FROM `im_notice_user` WHERE `user_id` = #{userId})) AS read_flag
+              FROM `im_announcement` n
+              WHERE n.publish_flag = 1
+                and n.is_official = 0
+                and n.status = 1) a
+        WHERE a.read_flag = 0
+          and a.type is not null
+        GROUP BY a.type
+        HAVING num > 0
+    </select>
+    <select id="selectAnnouncementPopUps" resultType="java.util.Map">
+        SELECT id,
+               title,
+               sub_title    AS subTitle,
+               cover,
+               content,
+               pop_ups      AS popUps,
+               is_url       AS isUrl,
+               outer_link   AS outerLink,
+               create_time  AS createTime,
+               update_time  AS updateTime,
+               publish_time AS publishTime,
+               pop_image    AS popImage,
+               send_time    as sendTime
+        FROM im_announcement
+        where publish_flag = 1
+          and pop_ups = 1
+          and is_official = 0
+          and status = 1
+        order by send_time desc
+        LIMIT 3
+    </select>
+    <select id="selectUnreadAnnouncement" resultMap="announcementResultMap">
+        SELECT n.id
+        FROM `im_announcement` n
+        WHERE not exists(SELECT `notice_id` FROM `im_notice_user` WHERE `user_id` = #{userId} and notice_id = n.id)
+        and publish_flag = 1 and is_official = 0 and status = 1
+        <if test="type != null">
+            and n.type = #{type}
+        </if>
+    </select>
+</mapper>

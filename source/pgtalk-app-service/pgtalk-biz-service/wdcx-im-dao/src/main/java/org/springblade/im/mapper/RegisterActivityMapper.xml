@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="org.springblade.im.mapper.RegisterActivityMapper">
+
+    <!-- 通用查询映射结果 -->
+    <resultMap id="registerActivityResultMap" type="org.springblade.im.activity.entity.RegisterActivity">
+        <id column="id" property="id"/>
+        <result column="name" property="name"/>
+        <result column="start_time" property="startTime"/>
+        <result column="end_time" property="endTime"/>
+        <result column="amount" property="amount"/>
+        <result column="status" property="status"/>
+        <result column="specific_conditions" property="specificConditions"/>
+        <result column="specific_conditions_desc" property="specificConditionsDesc"/>
+        <result column="activity_type" property="activityType"/>
+        <result column="update_time" property="updateTime"/>
+        <result column="create_time" property="createTime"/>
+        <result column="max_amount" property="maxAmount"/>
+        <result column="min_user_recharge" property="minUserRecharge"/>
+        <result column="min_recommend_recharge" property="minRecommendRecharge"/>
+        <result column="operator" property="operator"/>
+        <result column="gift_type" property="giftType"/>
+    </resultMap>
+
+
+    <select id="selectRegisterActivityPage" resultMap="registerActivityResultMap">
+        select * from im_register_activity where is_deleted = 0
+    </select>
+
+    <select id="selectRegisterActivity" resultMap="registerActivityResultMap">
+        select *
+        from im_register_activity
+        WHERE NOW() >= start_time
+        AND end_time >= NOW()
+        AND status = 1
+        <if test="activityType != null and activityType > 0">
+            and activity_type = #{activityType}
+        </if>
+		<if test="specificConditions != null">
+            and specific_conditions = #{specificConditions}
+        </if>
+        <choose>
+            <when test="recommendId != null and recommendId > 0">
+                and ((specific_conditions = 1 and specific_conditions_desc like '%${recommendId}%') or specific_conditions = 0)
+            </when>
+            <otherwise>
+                and specific_conditions = 0
+            </otherwise>
+        </choose>
+    </select>
+
+</mapper>

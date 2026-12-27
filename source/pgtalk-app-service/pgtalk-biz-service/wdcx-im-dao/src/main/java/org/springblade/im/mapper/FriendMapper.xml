@@ -1,0 +1,266 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="org.springblade.im.mapper.FriendMapper">
+
+    <!-- 通用查询映射结果 -->
+    <resultMap id="friendResultMap" type="org.springblade.im.friend.entity.Friend">
+        <result column="id" property="id"/>
+        <result column="userId" property="userId"/>
+        <result column="friendId" property="friendId"/>
+        <result column="remark" property="remark"/>
+        <result column="createrId" property="createrId"/>
+        <result column="createTime" property="createTime"/>
+        <result column="isBlack" property="isBlack"/>
+        <result column="isFriend" property="isFriend"/>
+        <result column="receiveTip" property="receiveTip"/>
+        <result column="bgurl" property="bgurl"/>
+        <result column="feedPriv" property="feedPriv"/>
+        <result column="ufeedPriv" property="ufeedPriv"/>
+        <result column="groupid" property="groupid"/>
+        <result column="isStarFriend" property="isStarFriend"/>
+        <result column="snapchat" property="snapchat"/>
+        <result column="screen" property="screen"/>
+    </resultMap>
+
+
+    <select id="selectFriendPage" resultType="org.springblade.im.friend.vo.FriendVO">
+        SELECT a.*,
+               b.name,
+               b.nickName,
+               b.mobile,
+               b.headUrl
+        FROM im_friend a
+                 LEFT JOIN im_user b ON
+            a.friendId = b.id
+            ${ew.customSqlSegment}
+    </select>
+    <select id="exportFriend" resultType="org.springblade.im.excel.FriendExcelVo">
+		SELECT a.*,
+			   b.name,
+			   b.nickName,
+			   b.mobile,
+			   b.headUrl
+		FROM im_friend a
+				 LEFT JOIN im_user b ON
+			a.friendId = b.id
+			${ew.customSqlSegment}
+    </select>
+
+    <update id="updateFriendGroup">
+        update im_friend set groupid=#{updateGroupId}
+        where userId=#{whereUserId}
+        <if test="whereGroupId != null">
+            and groupid = #{whereGroupId}
+        </if>
+    </update>
+    <update id="updateFriendReceiveTip">
+        update im_friend
+        set receiveTip= #{receiveTip}
+        where userId = #{userId}
+          and friendId = #{friendId}
+    </update>
+    <select id="selectBlackListWithMe" resultType="java.lang.Long">
+        select friendId
+        from im_friend
+        where userId = #{userId}
+          and isFriend = 1
+          and isBlack = 1
+    </select>
+    <select id="selectBlackListByFriend" resultType="java.lang.Long">
+        select userId
+        from im_friend
+        where friendId = #{userId}
+          and isFriend = 1
+          and isBlack = 1
+    </select>
+    <select id="selectUfeedPrivList" resultType="java.lang.Long">
+        select friendId
+        from im_friend
+        where userId = #{userId}
+          and isFriend = 1
+          and ufeedPriv = 0
+    </select>
+    <select id="selectFeedPrivList" resultType="java.lang.Long">
+        select userId
+        from im_friend
+        where friendId = #{userId}
+          and isFriend = 1
+          and feedPriv = 0
+    </select>
+    <select id="selectMyFeedPrivList" resultType="java.lang.Long">
+        select friendId
+        from im_friend
+        where userId = #{userId}
+          and isFriend = 1
+          and feedPriv = 0
+    </select>
+    <select id="selectFriendFeedPrivList" resultType="java.lang.Long">
+        select userId
+        from im_friend
+        where friendId = #{userId}
+          and isFriend = 1
+          and ufeedPriv = 0
+    </select>
+    <select id="selectFriendList" resultType="org.springblade.im.friend.entity.Friend">
+        select *
+        from im_friend
+        where isFriend = 1
+          and userId = #{userId}
+    </select>
+    <select id="selectFriend" resultType="org.springblade.im.friend.entity.Friend">
+        select *
+        FROM im_friend
+        WHERE userId = #{userId}
+          AND friendId = #{friendId}
+    </select>
+    <select id="selectFeedAuth" resultType="java.util.Map">
+        select ufeedPriv as                                                                                  feedPrivUser,
+               feedPriv  as                                                                                  feedPrivFriend,
+               isBlack,
+               remark,
+               snapchat,
+               screen,
+               0 as fscreen
+        from im_friend
+        where userId = #{userId}
+          and friendId = #{friendId}
+    </select>
+    <select id="selectFriendInfo" resultType="java.util.Map">
+        select a.remark,
+               a.isBlack,
+               a.receiveTip,
+               b.id,
+               b.is_official_star AS isOfficialStar,
+               name,
+               nickName,
+               mobile,
+               mail,
+               sex,
+               birthday,
+               sign,
+               province,
+               isOnline,
+               city,
+               district,
+               b.createTime,
+               status,
+               detail,
+               headUrl,
+               a.bgurl,
+               b.imNumber as IMNo
+        from im_friend a
+                 left join im_user b on (a.friendId = b.id)
+        where a.userId = #{userId}
+          and a.isFriend = 1
+          and a.groupid = #{groupId}
+    </select>
+    <select id="selectFriendInfoList" resultType="java.util.Map">
+        select a.remark,
+        a.isBlack,
+        a.receiveTip,
+        a.snapchat,
+        a.screen,
+        IFNULL((select screen from im_friend f where f.friendId = a.userId and f.userId = a.friendId),
+        0)                                                                        fscreen,
+        b.id,
+        b.is_official_star AS isOfficialStar,
+        name,
+        nickName,
+        mobile,
+        mail,
+        sex,
+        birthday,
+        sign,
+        province,
+        isOnline,
+        city,
+        district,
+        b.createTime,
+        status,
+        detail,
+        headUrl,
+        a.bgurl,
+        b.imNumber as                                                                    IMNo,
+        IFNULL((SELECT GROUP_CONCAT(um.mark_name)
+        from im_friend_mark fm
+        LEFT JOIN im_user_mark um on um.mark_id = fm.markId
+        where fm.userId = #{userId}
+        and fm.friendId = a.friendId), '')                                     marks,
+        IFNULL(a.isStarFriend, 0)                                                        isStar,
+        IFNULL((select isvip from im_user_setting us where us.userId = a.friendId), '0') isvip
+        from im_friend a
+        inner join im_user b on (a.friendId = b.id)
+        where a.userId = #{userId}
+        and a.isFriend = 1
+        AND b.isdelete = 0
+        <if test="userList != null">
+            and a.friendId in
+            <foreach item="userId" collection="userList" separator="," open="(" close=")" index="">
+                #{userId}
+            </foreach>
+        </if>
+        order by a.isStarFriend desc
+    </select>
+    <select id="selectBlackList" resultType="java.util.Map">
+        select a.remark,
+               a.isBlack,
+               a.receiveTip,
+               b.id,
+			   b.is_official_star as isOfficialStar,
+               name,
+               nickName,
+               mobile,
+               mail,
+               sex,
+               birthday,
+               sign,
+               province,
+               isOnline,
+               city,
+               district,
+               b.createTime,
+               status,
+               detail,
+               headUrl
+        from im_friend a
+                 left join im_user b on (a.friendId = b.id)
+        where a.userId = #{userId}
+          and a.isFriend = 1
+          and a.isBlack = 1
+    </select>
+    <select id="selectFriendListByTime" resultType="java.util.Map">
+        select f.friendId as userId,u.nickName as name,u.headUrl,u.isOnline,u.is_official_star as isOfficialStar from im_friend f left join im_user u on f.friendId = u.id
+        where isFriend = 1 and f.userId = #{userId} and f.createTime >= #{begTime}
+    </select>
+    <select id="selectFriendIdList" resultType="java.lang.Long">
+        select friendId from im_friend where userId = #{userId}
+    </select>
+    <select id="selectFriendCountList" resultType="java.lang.Long">
+        SELECT
+        IF(count(userId) > 2000,userId,0) AS userId
+        FROM
+        `im_friend`
+        GROUP BY
+        userId
+        HAVING
+        count(userId) > 2000
+    </select>
+
+    <select id="selectAllUserFriend" resultType="org.springblade.im.friend.vo.FriendVO">
+        SELECT
+        f.userId,
+        f.friendId,
+        f.isBlack,
+        f.isFriend
+        FROM
+        `im_friend` f
+        WHERE
+        f.isBlack = 0
+        AND
+        f.isFriend = 1
+        AND
+        f.userId != f.friendId
+        AND not exists ( SELECT a.feed_user_id ,a.fans_user_id  FROM im_feed_fans a  WHERE a.feed_user_id = f.userId AND a.fans_user_id = f.friendId  )
+        AND not exists ( SELECT a.feed_user_id ,a.fans_user_id  FROM im_feed_fans a  WHERE a.feed_user_id = f.friendId AND a.fans_user_id = f.userId  )
+    </select>
+</mapper>

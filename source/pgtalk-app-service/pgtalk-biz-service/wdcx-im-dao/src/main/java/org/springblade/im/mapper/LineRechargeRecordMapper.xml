@@ -1,0 +1,213 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="org.springblade.im.mapper.LineRechargeRecordMapper">
+
+    <!-- 通用查询映射结果 -->
+    <resultMap id="lineRechargeRecordResultMap" type="org.springblade.im.finance.entity.LineRechargeRecord">
+        <id column="id" property="id"/>
+        <result column="user_id" property="userId"/>
+        <result column="receive_account" property="receiveAccount" jdbcType="VARCHAR" javaType="org.springblade.im.finance.entity.ExtendData" typeHandler="com.baomidou.mybatisplus.extension.handlers.FastjsonTypeHandler"/>
+        <result column="real_money" property="realMoney"/>
+        <result column="bank_name" property="bankName"/>
+        <result column="payee" property="payee"/>
+        <result column="status" property="status"/>
+        <result column="money" property="money"/>
+        <result column="amount" property="amount"/>
+        <result column="give_amount" property="giveAmount"/>
+        <result column="total_amount" property="totalAmount"/>
+        <result column="audit_id" property="auditId"/>
+        <result column="audit_name" property="auditName"/>
+        <result column="create_time" property="createTime"/>
+        <result column="update_time" property="updateTime"/>
+        <result column="give_flag" property="giveFlag"/>
+        <result column="give_model" property="giveModel"/>
+        <result column="give_num" property="giveNum"/>
+        <result column="remark" property="remark"/>
+        <result column="currency" property="currency"/>
+        <result column="flow_no" property="flowNo"/>
+        <result column="remittance_account" property="remittanceAccount"/>
+        <result column="remittance_time" property="remittanceTime"/>
+        <result column="pay_status" property="payStatus"/>
+        <result column="remittance_type" property="remittanceType"/>
+        <result column="bill" property="bill"/>
+        <result column="refund_transaction_id" property="refundTransactionId"/>
+        <result column="refund_transaction_time" property="refundTransactionTime"/>
+    </resultMap>
+
+    <sql id="lineRechargeRecordBase">
+        select * from (
+        SELECT
+        `u`.`nickName` AS `nickName`,
+        `u`.`mobile` AS `mobile`,
+        `b`.`id` AS `id`,
+        `b`.`user_id` AS `user_id`,
+        `b`.`receive_account` AS `receiveAccount`,
+        `b`.`status` AS `status`,
+        `b`.`real_money` AS `realMoney`,
+        `b`.`bank_name` AS `bankName`,
+        `b`.`account` AS `account`,
+        `b`.`payee` AS `payee`,
+        `b`.`give_flag` AS `giveFlag`,
+        `b`.`give_model` AS `giveModel`,
+        `b`.`remark` AS `remark`,
+        `b`.`give_num` AS `giveNum`,
+        `b`.`currency` AS `currency`,
+        `b`.`money` AS `money`,
+        `b`.`amount` AS `amount`,
+        `b`.`give_amount` AS `giveAmount`,
+        `b`.`total_amount` AS `totalAmount`,
+        `b`.`audit_name` AS `auditName`,
+        `b`.`create_time` AS `create_time`,
+        `b`.`update_time` AS `update_time`,
+        `b`.`flow_no` AS `flow_no`,
+        `b`.`pay_status` AS `pay_status`,
+        `b`.`remittance_account` AS `remittance_account`,
+        `b`.`remittance_type` AS `remittance_type`,
+        `b`.`bill` AS `bill`,
+        `b`.`refund_transaction_id` AS `refund_transaction_id`,
+        `b`.`refund_transaction_time` AS `refund_transaction_time`,
+        i.id invoiceId,
+        i.invoice_no invoiceNo,
+        i.invoice_date invoiceDate,
+        CASE
+        WHEN i.type IS NULL THEN
+        0 ELSE i.type
+        END invoiceType
+        FROM
+        ( im_line_recharge_record b INNER JOIN im_user u ON u.id = b.user_id )
+        LEFT JOIN im_electron_invoice i ON b.id = i.recharge_id and b.user_id = i.user_id
+        ) tab where 1=1
+
+        <if test="param2.id != null">
+            and tab.id = #{param2.id}
+        </if>
+        <if test="param2.userId != null">
+            and tab.user_id = #{param2.userId}
+        </if>
+        <if test="param2.nickName != null and param2.nickName != ''">
+            and tab.nickName like concat(concat('%', #{param2.nickName}), '%')
+        </if>
+        <if test="param2.payee != null and param2.payee != ''">
+            and tab.payee like concat(concat('%', #{param2.payee}), '%')
+        </if>
+        <if test="param2.account != null and param2.account != ''">
+            and tab.`account` like concat(concat('%', #{param2.account}), '%')
+        </if>
+        <if test="param2.flowNo != null and param2.flowNo != ''">
+            and tab.flow_no like concat(concat('%', #{param2.flowNo}), '%')
+        </if>
+        <if test="param2.remittanceAccount != null and param2.remittanceAccount != ''">
+            and tab.remittance_account like concat(concat('%', #{param2.remittanceAccount}), '%')
+        </if>
+        <if test="param2.mobile != null and param2.mobile != ''">
+            and tab.mobile like concat(concat('%', #{param2.mobile}), '%')
+        </if>
+        <if test="param2.auditName != null and param2.auditName != ''">
+            and tab.auditName like concat(concat('%', #{param2.auditName}), '%')
+        </if>
+        <if test="param2.payStatus != null">
+            and tab.pay_status = #{param2.payStatus}
+        </if>
+        <if test="param2.status != null">
+            and tab.status = #{param2.status}
+        </if>
+        <if test="param2.beginMoney != null">
+            and tab.money >= #{param2.beginMoney}
+        </if>
+        <if test="param2.endMoney != null">
+            <![CDATA[ and tab.money <= #{param2.endMoney} ]]>
+        </if>
+        <if test="param2.startTime != null">
+            and tab.create_time >= #{param2.startTime}
+        </if>
+        <if test="param2.remittanceType != null and param2.remittanceType != ''">
+            and tab.remittance_type = #{param2.remittanceType}
+        </if>
+        <if test="param2.endTime != null">
+            <![CDATA[ and tab.create_time <= #{param2.endTime} ]]>
+        </if>
+        <if test="param2.auditStartTime != null">
+            and tab.update_time >= #{param2.auditStartTime}
+        </if>
+        <if test="param2.auditStartTime != null">
+            <![CDATA[ and tab.update_time <= #{param2.auditEndTime} ]]>
+        </if>
+
+        <if test="param2.invoiceNo != null and param2.invoiceNo != ''">
+            and tab.invoiceNo like concat(concat('%', #{param2.invoiceNo}), '%')
+        </if>
+
+        <if test="param2.invoiceType != null and param2.invoiceType != ''">
+            and tab.invoiceType = #{param2.invoiceType}
+        </if>
+
+        <if test="param2.invoiceStartTime != null">
+            and tab.invoiceDate >= #{param2.invoiceStartTime}
+        </if>
+        <if test="param2.invoiceEndTime != null">
+            <![CDATA[ and tab.invoiceDate <= #{param2.invoiceEndTime} ]]>
+        </if>
+
+        order by tab.create_time desc
+    </sql>
+
+
+    <select id="selectLineRechargeRecordPage" parameterType="org.springblade.im.finance.dto.LineRechargeRecordDTO" resultType="org.springblade.im.finance.vo.LineRechargeRecordVO">
+        <include refid="lineRechargeRecordBase" />
+    </select>
+
+
+    <select id="selectLineRechargeRecordList" parameterType="org.springblade.im.finance.dto.LineRechargeRecordDTO" resultType="org.springblade.im.finance.vo.LineRechargeRecordVO">
+        <include refid="lineRechargeRecordBase" />
+    </select>
+
+    <select id="getMobilePaymentUsedLimit" resultType="java.math.BigDecimal">
+        SELECT SUM(total) AS total
+        FROM (
+                 SELECT IFNULL(sum(money), 0) AS total
+                 FROM `im_line_recharge_record`
+                 WHERE remittance_type = #{type}
+                   AND create_time / 1000 BETWEEN UNIX_TIMESTAMP(#{startTime}) AND UNIX_TIMESTAMP(#{endTime})
+                   AND (pay_status = 1 OR `status` = 1)
+                 UNION ALL
+                 SELECT IFNULL(sum(pay_pgp), 0) AS total
+                 FROM im_diamond_purchase_record
+                 WHERE pay_model = 3
+                   AND STATUS = 1
+                   AND dest_type = 0
+                   AND create_time BETWEEN #{startTime} AND #{endTime}
+             ) a
+    </select>
+
+    <select id="selectListByTime" resultMap="lineRechargeRecordResultMap">
+        SELECT
+        *
+        FROM
+        im_line_recharge_record r
+        LEFT JOIN im_electron_invoice i ON r.id = i.recharge_id
+        AND i.biz_type = 2
+        WHERE
+        r.create_time &lt; #{endTime}
+        AND r.create_time >= #{begTime}
+        AND r.`status` = 1
+        AND (
+        i.type = 2
+        OR i.type IS NULL
+        )
+    </select>
+
+    <select id="selectListByUserId" resultType="java.math.BigDecimal">
+        SELECT
+            SUM(real_money)
+        FROM
+            im_line_recharge_record
+        WHERE
+            create_time &lt;= #{endTime}
+
+        AND create_time >= #{startTime}
+        AND `status` = 1
+        and user_id = #{userId}
+        and id != #{rechargeId}
+    </select>
+
+</mapper>

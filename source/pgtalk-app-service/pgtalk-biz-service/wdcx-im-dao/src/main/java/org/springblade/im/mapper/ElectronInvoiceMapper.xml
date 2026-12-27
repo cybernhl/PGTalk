@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="org.springblade.im.mapper.ElectronInvoiceMapper">
+
+    <!-- 通用查询映射结果 -->
+    <resultMap id="electronInvoiceResultMap" type="org.springblade.im.finance.entity.ElectronInvoice">
+        <id column="id" property="id"/>
+        <result column="user_id" property="userId"/>
+        <result column="recharge_id" property="rechargeId"/>
+        <result column="money" property="money"/>
+        <result column="merchant_id" property="merchantId"/>
+        <result column="relate_number" property="relateNumber"/>
+        <result column="invoice_no" property="invoiceNo"/>
+        <result column="invoice_date" property="invoiceDate"/>
+        <result column="random_number" property="randomNumber"/>
+        <result column="carrier_num" property="carrierNum"/>
+        <result column="audit_id" property="auditId"/>
+        <result column="audit_name" property="auditName"/>
+        <result column="create_time" property="createTime"/>
+        <result column="update_time" property="updateTime"/>
+        <result column="type" property="type"/>
+        <result column="remark" property="remark"/>
+        <result column="biz_type" property="bizType"/>
+    </resultMap>
+
+</mapper>

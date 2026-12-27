@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="org.springblade.im.mapper.AdvertMapper">
+
+    <!-- 通用查询映射结果 -->
+    <resultMap id="advertResultMap" type="org.springblade.im.operation.entity.Advert">
+        <id column="id" property="id"/>
+        <result column="title" property="title"/>
+        <result column="title" property="title"/>
+        <result column="sub_title" property="subTitle"/>
+        <result column="type" property="type"/>
+        <result column="content" property="content"/>
+        <result column="publish_flag" property="publishFlag"/>
+        <result column="outer_link" property="outerLink"/>
+        <result column="create_time" property="createTime"/>
+        <result column="update_time" property="updateTime"/>
+        <result column="publish_time" property="publishTime"/>
+        <result column="sort" property="sort"/>
+        <result column="recommend" property="recommend"/>
+        <result column="operator" property="operator"/>
+        <result column="open_type" property="openType"/>
+        <result column="carry_token" property="carryToken"/>
+        <result column="app_type" property="appType"/>
+        <result column="is_set_take_down_time" property="isSetTakeDownTime"/>
+        <result column="take_down_time" property="takeDownTime"/>
+    </resultMap>
+
+
+    <select id="selectAdvertPage" resultMap="advertResultMap">
+        select * from im_advert where is_deleted = 0
+    </select>
+
+    <select id="selectExpiredAdvertList" resultMap="advertResultMap">
+        SELECT
+        *
+        FROM
+        `im_advert`
+        WHERE
+        publish_flag = 1
+        and
+        is_set_take_down_time = 1
+        AND take_down_time &lt; #{nowTime}
+    </select>
+
+</mapper>

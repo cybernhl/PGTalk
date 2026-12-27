@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="org.springblade.im.mapper.FeedMapper">
+
+    <!-- 通用查询映射结果 -->
+    <resultMap id="feedResultMap" type="org.springblade.im.feed.entity.Feed">
+        <id column="id" property="id"/>
+        <result column="feed_text" property="feedText"/>
+        <result column="feed_imgs" property="feedImgs"/>
+        <result column="feed_thumbnail" property="feedThumbnail"/>
+        <result column="feed_video" property="feedVideo"/>
+        <result column="user_id" property="userId"/>
+        <result column="user_name" property="userName"/>
+        <result column="user_head_url" property="userHeadUrl"/>
+        <result column="create_time" property="createTime"/>
+        <result column="status" property="status"/>
+        <result column="lat" property="lat"/>
+        <result column="lng" property="lng"/>
+        <result column="address" property="address"/>
+        <result column="priv" property="priv"/>
+        <result column="at" property="at"/>
+        <result column="uids" property="uids"/>
+        <result column="ext" property="ext"/>
+        <result column="operator" property="operator"/>
+        <result column="update_time" property="updateTime"/>
+    </resultMap>
+
+
+    <select id="selectFeedPage" resultType="org.springblade.im.feed.vo.FeedVO">
+        select
+        id, user_id,feed_text,feed_imgs,feed_video,user_name,user_head_url,create_time,
+        (select count(user_id) from im_feed_praise where im_feed.id = feed_id ) as praiseTotal
+        from im_feed
+        ${ew.customSqlSegment}
+    </select>
+    <select id="getFeedAlbum" resultType="java.util.Map">
+        select GROUP_CONCAT(feed_imgs) album
+        from (select feed_imgs
+              from im_feed
+              where user_id = #{userId}
+                and feed_imgs != ''
+                and status > 0
+              ORDER BY create_time desc
+              LIMIT 3) a
+    </select>
+    <select id="getFriendFeed" resultType="org.springblade.im.feed.vo.FeedDetailVO">
+        SELECT *,
+               id AS feedId
+        FROM im_feed
+        WHERE user_id = #{friendId}
+          AND STATUS = 1
+          AND (priv = 0 OR priv = 4)
+          AND not exists (select associate_id from im_feed_black where associate_type = 0 and user_id = #{userId} and associate_id = im_feed.id)
+        UNION ALL
+        SELECT *,
+               id AS feedId
+        FROM im_feed
+        WHERE (
+                STATUS = 1 AND
+                user_id = #{friendId} AND
+                priv = 3 AND
+                ! FIND_IN_SET(#{userId}, uids))
+           OR (
+                STATUS = 1 AND
+                user_id = #{friendId} AND
+                priv = 2 AND
+                FIND_IN_SET(#{userId}, uids))
+        AND not exists (select associate_id from im_feed_black where associate_type = 0 and user_id = #{userId} and associate_id = im_feed.id)
+        ORDER BY create_time DESC
+    </select>
+    <select id="getPublicFeed" resultType="org.springblade.im.feed.vo.FeedDetailVO">
+        SELECT *,
+               id AS feedId
+        FROM im_feed
+        WHERE user_id = #{friendId}
+          AND STATUS = 1
+          AND priv = 4
+          AND not exists (select associate_id from im_feed_black where associate_type = 0 and user_id =  #{userId} and associate_id = im_feed.id)
+        ORDER BY create_time DESC
+    </select>
+
+    <select id="selectOneFeed" resultMap="feedResultMap">
+        SELECT
+        *,
+        id AS feedId
+        FROM
+        im_feed
+        WHERE
+        user_id = #{userId}
+        AND
+        id = #{feeId}
+    </select>
+
+    <select id="selectYesterdayPraiseMostList" resultType="org.springblade.im.feed.vo.FeedVO">
+        select
+        id, user_id,feed_text,feed_imgs,feed_video,
+        (select count(user_id) from im_feed_praise where im_feed.id = feed_id ) as praiseTotal
+        from im_feed
+        where status = 1 and priv = 4 and (feed_imgs !='' or feed_video !='')
+        AND NOT EXISTS (select associate_id from im_feed_black where user_id = #{userId} and associate_type = 0 and im_feed.id = associate_id)
+        AND NOT EXISTS (select associate_id from im_feed_black where user_id = #{userId} and associate_type = 1 and im_feed.user_id = associate_id)
+        ORDER BY praiseTotal desc
+        LIMIT 20
+    </select>
+
+    <select id="selectPraisMostList" resultType="java.util.Map">
+        SELECT
+        id,
+        feed_text,
+        feed_imgs,
+        feed_thumbnail as feedThumbnail,
+        feed_video,
+        user_id,
+        status,
+        priv,
+        (select count(user_id) from im_feed_praise where im_feed.id = feed_id ) as praiseTotal
+        FROM
+        `im_feed`
+        where
+        <if test="list != null and list.size()!=0 ">
+             id in
+            <foreach collection="list" item="item" index="index" open="(" close=")" separator=",">
+                #{item}
+            </foreach>
+        </if>
+        ORDER BY
+        praiseTotal DESC
+        LIMIT 10
+    </select>
+
+    <select id="selectNotContainBlacklist" resultType="org.springblade.im.feed.vo.FeedVO">
+        select
+        id, user_id,feed_text,feed_imgs,feed_video,
+        (select count(user_id) from im_feed_praise where im_feed.id = feed_id ) as praiseTotal
+        from im_feed
+        where status = 1 and priv = 4 and (feed_imgs !='' or feed_video !='')
+        AND NOT EXISTS (select associate_id from im_feed_black where user_id = #{userId} and associate_type = 0 and im_feed.id = associate_id)
+        AND NOT EXISTS (select associate_id from im_feed_black where user_id = #{userId} and associate_type = 1 and im_feed.user_id = associate_id)
+        AND create_time >= #{startTime}
+        AND create_time &lt;= #{endTime}
+        ORDER BY praiseTotal desc, create_time desc
+        LIMIT #{limit}
+    </select>
+
+    <select id="selectAllIndexLife" resultType="org.springblade.im.feed.vo.FeedVO">
+        SELECT
+        f.*,
+        f.feed_thumbnail as feedThumbnail,
+        count(fp.feed_id) as praiseTotal
+        FROM
+        `im_feed` f
+        LEFT JOIN im_feed_praise fp ON fp.feed_id = f.id
+        where
+        f.`status` = 1
+        AND f.priv = 4
+        <if test="list != null and list.size()!=0 ">
+            and f.id in
+            <foreach collection="list" item="item" index="index" open="(" close=")" separator=",">
+                #{item}
+            </foreach>
+        </if>
+        GROUP BY
+        fp.feed_id
+        ORDER BY
+        praiseTotal DESC
+    </select>
+
+</mapper>

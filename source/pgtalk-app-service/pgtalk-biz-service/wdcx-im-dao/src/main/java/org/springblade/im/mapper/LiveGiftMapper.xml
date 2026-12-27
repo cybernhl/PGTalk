@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="org.springblade.im.mapper.LiveGiftMapper">
+
+    <!-- 通用查询映射结果 -->
+    <resultMap id="liveGiftResultMap" type="org.springblade.im.live.entity.LiveGift">
+        <id column="id" property="id"/>
+        <result column="name" property="name"/>
+        <result column="price" property="price"/>
+        <result column="icon" property="icon"/>
+        <result column="status" property="status"/>
+        <result column="sort" property="sort"/>
+        <result column="create_time" property="createTime"/>
+        <result column="update_time" property="updateTime"/>
+        <result column="operator" property="operator"/>
+        <result column="gift_type" property="giftType" />
+        <result column="animation_type" property="animationType" />
+        <result column="animation" property="animation" />
+    </resultMap>
+
+
+    <select id="selectLiveGiftPage" resultMap="liveGiftResultMap">
+        select * from im_live_gift where is_deleted = 0
+    </select>
+
+</mapper>

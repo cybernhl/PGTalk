@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="org.springblade.im.mapper.ConcertActivityMapper">
+
+    <!-- 通用查询映射结果 -->
+    <resultMap id="schoolConcertActivityResultMap" type="org.springblade.im.activity.entity.ConcertActivity">
+        <id column="id" property="id"/>
+        <result column="name" property="name"/>
+        <result column="business_id" property="businessId"/>
+        <result column="anchor_id" property="anchorId"/>
+        <result column="cover" property="cover"/>
+        <result column="banner" property="banner"/>
+        <result column="institution" property="institution"/>
+        <result column="mail_template" property="mailTemplate"/>
+        <result column="address" property="address"/>
+        <result column="introduce" property="introduce"/>
+        <result column="attention_desc" property="attentionDesc"/>
+        <result column="activity_date" property="activityDate"/>
+        <result column="begin_time" property="beginTime"/>
+        <result column="end_time" property="endTime"/>
+        <result column="wicket_user" property="wicketUser"/>
+        <result column="status" property="status"/>
+        <result column="sort" property="sort"/>
+        <result column="create_time" property="createTime"/>
+        <result column="update_time" property="updateTime"/>
+    </resultMap>
+
+
+    <select id="selectConcertActivityPage" resultMap="schoolConcertActivityResultMap">
+        select * from im_concert_activity
+    </select>
+
+
+    <select id="exportConcertActivity" resultType="org.springblade.im.excel.ConcertActivityExcelVo">
+        select * from im_concert_activity
+        ${ew.customSqlSegment}
+    </select>
+
+    <select id="selectConcertActivityById" resultMap="schoolConcertActivityResultMap">
+        select * from im_concert_activity where id = #{activityId}
+    </select>
+</mapper>

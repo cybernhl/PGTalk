@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="org.springblade.im.mapper.VoiceChatPayTemplateMapper">
+
+    <!-- 通用查询映射结果 -->
+    <resultMap id="voiceChatPayTemplateResultMap" type="org.springblade.im.live.entity.VoiceChatPayTemplate">
+        <id column="id" property="id"/>
+        <result column="pay_money" property="payMoney"/>
+        <result column="pay_type" property="payType"/>
+        <result column="is_recommend" property="isRecommend"/>
+        <result column="create_time" property="createTime"/>
+        <result column="update_time" property="updateTime"/>
+    </resultMap>
+
+
+    <select id="selectVoiceChatPayTemplatePage" resultMap="voiceChatPayTemplateResultMap">
+        select * from im_voice_chat_pay_template where is_deleted = 0
+    </select>
+
+    <select id="selectPayOne" resultType="java.util.Map">
+        select pay_type as payType, min(pay_money) as payMoney
+        from im_voice_chat_pay_template
+        <where>
+            <if test="isRecommend != null">
+                is_recommend = #{isRecommend}
+            </if>
+        </where>
+        GROUP BY pay_type
+    </select>
+
+</mapper>

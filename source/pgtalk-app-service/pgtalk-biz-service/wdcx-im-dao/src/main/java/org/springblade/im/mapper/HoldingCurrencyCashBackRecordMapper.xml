@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="org.springblade.im.mapper.HoldingCurrencyCashBackRecordMapper">
+
+    <!-- 通用查询映射结果 -->
+    <resultMap id="holdingCurrencyCashBackRecordResultMap" type="org.springblade.im.activity.entity.HoldingCurrencyCashBackRecord">
+        <id column="id" property="id"/>
+        <result column="user_id" property="userId"/>
+        <result column="holding_amount" property="holdingAmount"/>
+        <result column="cash_back_amount" property="cashBackAmount"/>
+        <result column="cash_back_scale" property="cashBackScale"/>
+        <result column="status" property="status"/>
+        <result column="associate_id" property="associateId"/>
+        <result column="complete_time" property="completeTime"/>
+        <result column="update_time" property="updateTime"/>
+        <result column="create_time" property="createTime"/>
+    </resultMap>
+
+
+    <select id="selectHoldingCurrencyCashBackRecordPage" resultMap="holdingCurrencyCashBackRecordResultMap">
+        select * from im_holding_currency_cash_back_record where is_deleted = 0
+    </select>
+    <select id="exportHoldingCurrencyCashBackRecord" resultType="org.springblade.im.excel.HoldingCurrencyCashBackRecordExcelVo">
+        select * from im_holding_currency_cash_back_record
+        ${ew.customSqlSegment}
+    </select>
+
+</mapper>

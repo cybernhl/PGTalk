@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="org.springblade.im.mapper.TalkMoneyActivityRandomAwardMapper">
+
+    <!-- 通用查询映射结果 -->
+    <resultMap id="talkMoneyActivityRandomAwardResultMap" type="org.springblade.im.activity.entity.TalkMoneyActivityRandomAward">
+        <id column="id" property="id"/>
+        <result column="activity_type" property="activityType"/>
+        <result column="amount" property="amount"/>
+        <result column="remain_amount" property="remainAmount"/>
+        <result column="award_amount" property="awardAmount"/>
+    </resultMap>
+
+
+    <select id="selectTalkMoneyActivityRandomAwardPage" resultMap="talkMoneyActivityRandomAwardResultMap">
+        select * from im_talk_money_activity_random_award where is_deleted = 0
+    </select>
+
+</mapper>

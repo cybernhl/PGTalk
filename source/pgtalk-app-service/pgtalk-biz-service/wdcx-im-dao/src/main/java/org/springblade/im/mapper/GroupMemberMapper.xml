@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="org.springblade.im.mapper.GroupMemberMapper">
+
+    <!-- 通用查询映射结果 -->
+    <resultMap id="groupMemberResultMap" type="org.springblade.im.group.entity.GroupMember">
+        <id column="id" property="id"/>
+        <result column="groupId" property="groupId"/>
+        <result column="userId" property="userId"/>
+        <result column="markName" property="markName"/>
+        <result column="role" property="role"/>
+        <result column="creatorId" property="creatorId"/>
+        <result column="createTime" property="createTime"/>
+        <result column="receiveTip" property="receiveTip"/>
+        <result column="isAccept" property="isAccept"/>
+        <result column="bgurl" property="bgurl"/>
+        <result column="silence" property="silence"/>
+        <result column="ext" property="ext"/>
+        <result column="joinType" property="joinType"/>
+        <result column="fuserId" property="fuserId"/>
+        <result column="isSign" property="isSign"/>
+    </resultMap>
+
+
+    <select id="selectGroupMemberPage" resultType="org.springblade.im.group.vo.GroupMemberVO">
+        SELECT
+        g.*,
+        u.`name` as userName
+        FROM
+        im_group_member  g
+        LEFT JOIN im_user  u ON u.id = g.userId
+        ${ew.customSqlSegment}
+    </select>
+
+    <update id="updateGroupMemberReceiveTip">
+        update im_group_member
+        set receiveTip=#{receiveTip}
+        where userId = #{userId}
+          and groupId = #{groupId}
+    </update>
+    <update id="updateGroupMemberField">
+        update im_group_member
+        set ${field} = #{value}
+        where groupId = #{groupId}
+          and userId = #{userId}
+    </update>
+    <select id="selectGroupMember" resultType="java.util.Map">
+        select a.userId,
+        a.role,
+        a.silence,
+        a.receiveTip,
+        ext,
+        joinType,
+        IFNULL(a.markName, b.name) name,
+        b.id,
+        b.headUrl,
+        b.province,
+        b.city,
+        b.district,
+        b.sign
+        from im_group_member a
+        LEFT JOIN im_user b on (a.userId = b.id)
+        where groupId = #{groupId}
+        and userId = #{userId}
+        <if test="isAccept != null">
+            and isAccept = 1
+        </if>
+    </select>
+
+    <select id="selectGroupMemberInfo" resultType="java.util.Map">
+        select a.userId,
+               a.receiveTip,
+               a.role,
+               a.silence,
+               ext,
+               joinType,
+               IFNULL(a.markName, b.name) name,
+               b.id,
+               b.headUrl,
+               b.province,
+               b.city,
+               b.district,
+               b.sign
+        from im_group_member a
+                 INNER JOIN im_group g on g.id = a.groupId
+                 INNER JOIN im_user b on (a.userId = b.id)
+        where groupId = #{groupId}
+          and a.userId = #{userId}
+          and isAccept = 1
+        group by userId
+        ORDER BY rand()
+    </select>
+    <select id="selectGroupMemberInfoList" resultType="java.util.Map">
+        select a.userId,
+               a.role,
+               a.silence,
+               ext,
+               joinType,
+               IFNULL(a.markName, b.name)
+                   name,
+               b.id,
+               b.headUrl,
+               b.province,
+               b.city,
+               b.district,
+               b.sign
+        from im_group_member a
+                 LEFT JOIN im_user b
+                           on (a.userId = b.id)
+        where groupId = #{groupId}
+          and isAccept = 1
+          and userId != #{robotId}
+        ORDER BY a.createTime asc
+    </select>
+    <select id="selectQuiteGroupLog" resultType="java.util.Map">
+        select gml.*, u.headUrl, u.nickName
+        from im_group_member_log gml
+                 INNER JOIN im_user u on u.id = gml.userId
+        where gml.groupId = #{groupId}
+          and gml.opeType = 1
+        ORDER BY gml.id DESC
+    </select>
+
+    <select id="getGroupInfo" resultType="java.util.Map">
+        select b.*, a.receiveTip, a.markName, a.bgurl, a.role, a.silence, (select count(userId) from im_group_member where b.id = groupId) AS groupMemberCount
+        from (select markName,
+                     groupId,
+                     userId,
+                     receiveTip,
+                     bgurl,
+                     role,
+                     silence,
+                     ext,
+                     joinType
+              from im_group_member
+              where userId = #{userId}
+                and isAccept = 1
+              group by groupId, userId, receiveTip) a
+                 INNER JOIN im_group b on (a.groupId = b.id)
+    </select>
+
+    <select id="selectGroupId" resultType="org.springblade.im.group.entity.GroupMember">
+        SELECT
+        *
+        FROM
+        im_group_member
+        WHERE
+        userId = #{userId}
+    </select>
+    <select id="getGroupMemberListByUserId" resultType="org.springblade.im.group.vo.GroupMemberVO">
+        SELECT
+            *,
+            ( SELECT NAME FROM im_group WHERE id = groupId ) AS group_name,
+            ( SELECT count(*) FROM im_group_member m WHERE m.groupId = im_group_member.groupId ) AS group_num
+        FROM
+            im_group_member
+        WHERE
+            userId = #{userId}
+    </select>
+    <select id="queryTransferGroupMembers" resultType="org.springblade.im.group.vo.GroupMemberVO">
+        select *, ( SELECT NAME FROM im_group WHERE id = groupId ) AS group_name from im_group_member where id in (
+        SELECT substring_index(GROUP_CONCAT(id ORDER BY role ASC,id ASC),',',1) as id FROM im_group_member
+        where userId != #{userId} and role != 1 and isAccept = 1
+        <if test="groupIds != null">
+            and groupId in
+            <foreach item="groupId" collection="groupIds" separator="," open="(" close=")" index="">
+                #{groupId}
+            </foreach>
+        </if>
+        GROUP BY `groupId`) and userId != #{userId} and role != 1 and isAccept = 1
+        <if test="groupIds != null">
+            and groupId in
+            <foreach item="groupId" collection="groupIds" separator="," open="(" close=")" index="">
+                #{groupId}
+            </foreach>
+        </if>
+    </select>
+</mapper>

@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="org.springblade.im.mapper.CreditCardConsumerRecordMapper">
+
+    <!-- 通用查询映射结果 -->
+    <resultMap id="creditCardConsumerRecordResultMap" type="org.springblade.creditcard.entity.CreditCardConsumerRecord">
+        <id column="id" property="id"/>
+        <result column="user_id" property="userId"/>
+        <result column="dest_id" property="destId"/>
+        <result column="amount" property="amount"/>
+        <result column="card_number" property="cardNumber"/>
+        <result column="auth_code" property="authCode"/>
+        <result column="transaction_id" property="transactionId"/>
+        <result column="transaction_desc" property="transactionDesc"/>
+        <result column="order_type" property="orderType"/>
+        <result column="pay_status" property="payStatus"/>
+        <result column="order_status" property="orderStatus"/>
+        <result column="clear_status" property="clearStatus"/>
+        <result column="pay_status_desc" property="payStatusDesc"/>
+        <result column="callback_message" property="callbackMessage"/>
+        <result column="order_no" property="orderNo"/>
+        <result column="associate_id" property="associateId"/>
+        <result column="credit_card_type" property="creditCardType"/>
+        <result column="extend_data" property="extendData"/>
+        <result column="pay_time" property="payTime"/>
+        <result column="create_time" property="createTime"/>
+        <result column="update_time" property="updateTime"/>
+    </resultMap>
+
+    <sql id="selectCreditCardConsumerRecord">
+        SELECT id,
+               user_id,
+               dest_id,
+               amount,
+               card_number,
+               auth_code,
+               order_no,
+               transaction_id,
+               transaction_desc,
+               order_type,
+               pay_status,
+               pay_time,
+               create_time,
+               update_time,
+               credit_card_type,
+               pay_status_desc,
+               callback_message,
+               associate_id,
+               order_status,
+               clear_status,
+               extend_data,
+               CASE
+                   WHEN pay_status = 1 and order_status = 0 and order_type != 5 THEN
+                       IFNULL((SELECT type FROM im_electron_invoice WHERE recharge_id = associate_id and biz_type = order_type and biz_scene = 0), 2)
+                   WHEN order_type = 4 and pay_status = 1 and order_status = 0 THEN
+                       IFNULL((SELECT type FROM im_electron_invoice WHERE biz_type = order_type and biz_scene = 0 and recharge_id = (SELECT id FROM im_delivery_order WHERE platform_order_no = associate_id AND pay_status = 1 ORDER BY id DESC LIMIT 1)), 2)
+                   ELSE 0
+                   END invoiceType
+        FROM im_credit_card_consumer_record
+                 ${ew.customSqlSegment}
+    </sql>
+
+    <select id="selectCreditCardConsumerRecordPage" resultType="org.springblade.creditcard.vo.CreditCardConsumerRecordVO">
+        <include refid="selectCreditCardConsumerRecord" />
+    </select>
+
+    <select id="exportCreditCardConsumerRecord" resultType="org.springblade.im.excel.CreditCardConsumerRecordExcelVo">
+        <include refid="selectCreditCardConsumerRecord" />
+    </select>
+
+</mapper>

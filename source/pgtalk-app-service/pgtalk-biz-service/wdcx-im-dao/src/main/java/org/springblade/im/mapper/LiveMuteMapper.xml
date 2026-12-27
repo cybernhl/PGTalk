@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="org.springblade.im.mapper.LiveMuteMapper">
+
+    <!-- 通用查询映射结果 -->
+    <resultMap id="liveMuteResultMap" type="org.springblade.im.live.entity.LiveMute">
+        <id column="id" property="id"/>
+        <result column="user_id" property="userId"/>
+        <result column="anchor_id" property="anchorId"/>
+        <result column="operator_id" property="operatorId"/>
+        <result column="create_time" property="createTime"/>
+    </resultMap>
+
+
+    <select id="selectLiveMutePage" resultType="org.springblade.im.live.vo.LiveMuteVO">
+        SELECT
+            id,
+            user_id,
+            ( SELECT NAME FROM im_user WHERE id = im_live_mute.user_id ) AS user_name,
+            anchor_id,
+            ( SELECT NAME FROM im_user WHERE id = im_live_mute.anchor_id ) AS anchor_name,
+            operator_id,
+            ( SELECT NAME FROM im_user WHERE id = im_live_mute.operator_id ) AS operator_name,
+            create_time
+        FROM
+            im_live_mute
+        ${ew.customSqlSegment} order by id desc
+    </select>
+
+    <select id="selectLiveMute" resultType="java.lang.Long">
+        select user_id from im_live_mute where anchor_id = #{anchorId} and user_id in
+        <foreach item="userId" collection="userIdList" separator="," open="(" close=")" index="">
+            #{userId}
+        </foreach>
+    </select>
+
+
+</mapper>

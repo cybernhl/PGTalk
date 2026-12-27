@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="org.springblade.im.mapper.DiamondPurchaseRecordMapper">
+
+    <!-- 通用查询映射结果 -->
+    <resultMap id="diamondPurchaseRecordResultMap" type="org.springblade.im.finance.entity.DiamondPurchaseRecord">
+        <id column="id" property="id"/>
+        <result column="flow_id" property="flowId"/>
+        <result column="user_id" property="userId"/>
+        <result column="product_id" property="productId"/>
+        <result column="pay_model" property="payModel"/>
+        <result column="pay_pgp" property="payPgp"/>
+        <result column="pay_money" property="payMoney"/>
+        <result column="pay_pt" property="payPt"/>
+        <result column="transaction_id" property="transactionId"/>
+        <result column="app_type" property="appType"/>
+        <result column="status" property="status"/>
+        <result column="remark" property="remark"/>
+        <result column="create_time" property="createTime"/>
+        <result column="update_time" property="updateTime"/>
+        <result column="buy_count" property="buyCount"/>
+        <result column="send_count" property="sendCount"/>
+    </resultMap>
+
+
+    <select id="selectDiamondPurchaseRecordPage" resultType="org.springblade.im.finance.vo.DiamondPurchaseRecordVO">
+        select
+        d.*,
+		IFNULL( e.type, 0 ) AS invoiceStatus,
+		e.invoice_no AS invoiceNo
+        from im_diamond_purchase_record d
+		LEFT JOIN im_electron_invoice e ON e.recharge_id = CONCAT(d.id,'') AND e.user_id = d.user_id AND e.biz_type = 3 AND e.biz_scene = 0
+        ${ew.customSqlSegment}
+    </select>
+
+    <select id="selectDiamondPurchaseRecordList" resultType="org.springblade.im.excel.DiamondPurchaseRecordExcelVo">
+        select * from im_diamond_purchase_record d ${ew.customSqlSegment}
+    </select>
+
+</mapper>

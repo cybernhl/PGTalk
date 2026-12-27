@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="org.springblade.im.mapper.MovieMapper">
+
+    <!-- 通用查询映射结果 -->
+    <resultMap id="movieResultMap" type="org.springblade.im.movie.entity.Movie">
+        <id column="id" property="id"/>
+        <result column="movie_name" property="movieName"/>
+        <result column="movie_cover" property="movieCover"/>
+        <result column="set_size" property="setSize"/>
+        <result column="duration" property="duration"/>
+        <result column="is_pay" property="isPay"/>
+        <result column="movie_introduce" property="movieIntroduce"/>
+        <result column="status" property="status"/>
+        <result column="create_time" property="createTime"/>
+        <result column="update_time" property="updateTime"/>
+        <result column="operator" property="operator"/>
+        <result column="movie_type" property="movieType"/>
+        <result column="movie_desc" property="movieDesc"/>
+        <result column="sort" property="sort"/>
+    </resultMap>
+
+
+    <select id="selectMoviePage" resultMap="movieResultMap">
+        select * from im_movie
+    </select>
+
+
+    <select id="exportMovie" resultType="org.springblade.im.excel.MovieExcelVo">
+        select * from im_movie
+        ${ew.customSqlSegment}
+    </select>
+
+    <select id="getMovieList" resultType="org.springblade.im.movie.vo.MovieDetailVO">
+        SELECT
+            *
+        FROM
+            (
+                SELECT
+                    *,
+                    IFNULL(( SELECT sum( movie_set_price ) FROM im_movie_set WHERE movie_id = im_movie.id ), 0 ) AS price,
+                    IFNULL(( SELECT cate_name FROM im_movie_category WHERE id = im_movie.movie_category ), '' ) AS movie_category_name,
+                    IFNULL(( SELECT GROUP_CONCAT( cate_name ) FROM im_movie_category WHERE FIND_IN_SET( id, im_movie.movie_type )), '' ) AS movie_type_name
+                FROM
+                    im_movie
+            ) a
+        ${ew.customSqlSegment}
+    </select>
+</mapper>

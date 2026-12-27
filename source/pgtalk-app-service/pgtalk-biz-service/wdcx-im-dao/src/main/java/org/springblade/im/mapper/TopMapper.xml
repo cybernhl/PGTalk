@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="org.springblade.im.mapper.TopMapper">
+
+    <!-- 通用查询映射结果 -->
+    <resultMap id="BaseResultMap" type="org.springblade.im.user.entity.Top">
+        <id column="id" property="id" />
+        <result column="userId" property="userId" />
+        <result column="destType" property="destType" />
+        <result column="destId" property="destId" />
+    </resultMap>
+
+</mapper>

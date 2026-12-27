@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="org.springblade.im.mapper.ActivityBuyCountRecordMapper">
+
+    <!-- 通用查询映射结果 -->
+    <resultMap id="activityBuyCountRecordResultMap" type="org.springblade.im.activity.entity.ActivityBuyCountRecord">
+        <id column="id" property="id"/>
+        <result column="user_id" property="userId"/>
+        <result column="activity_id" property="activityId"/>
+        <result column="price" property="price"/>
+        <result column="relation_id" property="relationId"/>
+        <result column="create_time" property="createTime"/>
+        <result column="update_time" property="updateTime"/>
+        <result column="amount" property="amount"/>
+    </resultMap>
+
+
+    <select id="selectActivityBuyCountRecordPage" resultMap="activityBuyCountRecordResultMap">
+        select * from im_activity_buy_count_record where is_deleted = 0
+    </select>
+    <select id="exportActivityBuyCountRecord" resultType="org.springblade.im.excel.ActivityBuyCountRecordExcelVo">
+        select * from im_activity_buy_count_record
+        ${ew.customSqlSegment}
+    </select>
+    <select id="selectActivityBuyCountRecordCount" resultType="java.lang.Long">
+        select count(1)
+        from im_activity_buy_count_record
+        WHERE create_time between #{startTime} and #{endTime}
+          and activity_id = #{activityId}
+          and user_id = #{userId}
+    </select>
+
+</mapper>

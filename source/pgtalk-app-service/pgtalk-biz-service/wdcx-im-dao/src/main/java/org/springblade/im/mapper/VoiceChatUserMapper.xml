@@ -1,0 +1,229 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="org.springblade.im.mapper.VoiceChatUserMapper">
+
+    <!-- 通用查询映射结果 -->
+    <resultMap id="voiceChatUserResultMap" type="org.springblade.im.live.entity.VoiceChatUser">
+        <id column="id" property="id"/>
+        <result column="user_id" property="userId"/>
+        <result column="open_voice_chat" property="openVoiceChat"/>
+        <result column="user_status" property="userStatus"/>
+        <result column="create_time" property="createTime"/>
+        <result column="platform_commission" property="platformCommission"/>
+        <result column="is_recommend" property="isRecommend"/>
+        <result column="cover" property="cover"/>
+        <result column="open_text" property="openText"/>
+        <result column="text_price" property="textPrice"/>
+        <result column="open_video" property="openVideo"/>
+        <result column="video_url" property="videoUrl"/>
+        <result column="video_cover" property="videoCover"/>
+        <result column="video_price" property="videoPrice"/>
+        <result column="open_audio" property="openAudio"/>
+        <result column="audio_url" property="audioUrl"/>
+        <result column="audio_price" property="audioPrice"/>
+        <result column="fans_user_count" property="fansUserCount"/>
+        <result column="introduce" property="introduce"/>
+        <result column="welcome_msg" property="welcomeMsg"/>
+        <result column="finish_msg" property="finishMsg"/>
+        <result column="operator" property="operator"/>
+        <result column="update_time" property="updateTime"/>
+        <result column="yesterday_income" property="yesterdayIncome"/>
+        <result column="recommend_time" property="recommendTime"/>
+        <result column="failure_reason" property="failureReason"/>
+        <result column="agent_id" property="agentId"/>
+    </resultMap>
+
+
+    <select id="selectVoiceChatUserPage" resultType="org.springblade.im.live.vo.VoiceChatUserVO">
+        select c.*, u.nickName
+        from im_voice_chat_user c
+                 left join im_user u on c.user_id = u.id
+            ${ew.customSqlSegment}
+        order by c.id desc
+    </select>
+
+    <update id="addFansUserCount">
+        update im_voice_chat_user
+        set fans_user_count = fans_user_count + 1
+        where user_id = #{userId}
+    </update>
+
+    <update id="removeFansUserCount">
+        update im_voice_chat_user
+        set fans_user_count = fans_user_count - 1
+        where user_id = #{userId}
+    </update>
+
+    <select id="selectRecommendUser" resultType="org.springblade.im.live.vo.VoiceChatUserAppVO">
+        select v.user_id,
+               v.cover,
+               v.open_text,
+               v.open_video,
+               v.open_audio,
+               v.video_url,
+               v.audio_url,
+               v.introduce,
+               v.chat_status,
+               v.video_cover,
+               v.audio_time,
+               v.video_time,
+               v.yesterday_income,
+               v.sort,
+               u.nickName,
+               u.headUrl,
+               IFNULL(f.is_subscribe, 0) as subscribe_status,
+			   u.is_official_star
+        from im_voice_chat_user v
+                inner join im_user u on v.user_id = u.id
+                left join im_voice_chat_fans f on v.user_id = f.voice_chat_user_id and f.is_subscribe = 1 and f.fans_user_id = #{userId}
+                left join im_voice_chat_black b on v.user_id = b.voice_user_id and b.user_id = #{userId}
+        where v.user_status = 1 and v.open_voice_chat = 1
+          and v.is_recommend = 1 and v.chat_status > 0
+          and v.user_id != #{userId} and b.id IS NULL
+        <if test="nickName != null and nickName != ''">
+            and u.nickName like CONCAT(CONCAT('%', #{nickName}), '%')
+        </if>
+        <if test="type == 1">
+            order by v.sort,
+            v.yesterday_income desc
+        </if>
+        <if test="type == 2">
+            order by v.recommend_time desc
+        </if>
+    </select>
+
+    <select id="selectDiscoveryUser" resultType="org.springblade.im.live.vo.VoiceChatUserAppVO">
+        select v.user_id,
+               v.cover,
+               v.open_text,
+               v.open_video,
+               v.open_audio,
+               v.video_url,
+               v.audio_url,
+               v.introduce,
+               v.chat_status,
+               v.video_cover,
+               v.audio_time,
+               v.video_time,
+               v.yesterday_income,
+               v.sort,
+               u.nickName,
+               u.headUrl,
+               IFNULL(f.is_subscribe, 0) as subscribe_status,
+			   u.is_official_star
+        from im_voice_chat_user v
+                inner join im_user u on v.user_id = u.id
+                left join im_voice_chat_fans f on v.user_id = f.voice_chat_user_id and f.is_subscribe = 1 and f.fans_user_id = #{userId}
+                left join im_voice_chat_black b on v.user_id = b.voice_user_id and b.user_id = #{userId}
+        where v.user_status = 1 and v.open_voice_chat = 1 and v.chat_status > 0
+          and v.user_id != #{userId} and b.id IS NULL
+        <if test="nickName != null and nickName != ''">
+            and u.nickName like CONCAT(CONCAT('%', #{nickName}), '%')
+        </if>
+        <if test="type == 3">
+            order by v.sort,
+            v.yesterday_income desc
+        </if>
+        <if test="type == 4">
+            order by v.create_time desc
+        </if>
+    </select>
+
+    <select id="selectSubscribeUser" resultType="org.springblade.im.live.vo.VoiceChatUserAppVO">
+        select v.user_id,
+               v.cover,
+               v.open_text,
+               v.open_video,
+               v.open_audio,
+               v.video_url,
+               v.audio_url,
+               v.introduce,
+               v.chat_status,
+               v.video_cover,
+               v.audio_time,
+               v.video_time,
+        <if test="type == 6">
+            IFNULL(f2.is_subscribe, 0) as subscribe_status,
+        </if>
+        <if test="type == 5">
+            1 as subscribe_status,
+        </if>
+        u.nickName,
+        u.headUrl,
+		u.is_official_star
+        from im_voice_chat_user v
+            inner join im_user u on v.user_id = u.id
+        <if test="type == 5">
+            inner join im_voice_chat_fans f on v.user_id = f.voice_chat_user_id
+        </if>
+        <if test="type == 6">
+            inner join im_voice_chat_fans f on v.user_id = f.fans_user_id
+            left join im_voice_chat_fans f2 on f.fans_user_id = f2.voice_chat_user_id and f2.fans_user_id = #{userId}
+        </if>
+        left join im_voice_chat_black b on v.user_id = b.voice_user_id and b.user_id = #{userId}
+        where v.user_status = 1 and v.open_voice_chat = 1
+          and f.is_subscribe = 1  and b.id IS NULL
+          <if test="nickName != null and nickName != ''">
+              and u.nickName like CONCAT(CONCAT('%', #{nickName}), '%')
+          </if>
+          <if test="type == 5">
+              and f.fans_user_id = #{userId}
+          </if>
+          <if test="type == 6">
+            and f.voice_chat_user_id = #{userId}
+          </if>
+        order by f.subscribe_time desc
+    </select>
+
+    <select id="selectVoiceUser" resultType="org.springblade.im.live.vo.VoiceChatUserAppVO">
+        select v.user_id,
+               v.cover,
+               v.open_text,
+               v.open_video,
+               v.open_audio,
+               v.video_url,
+               v.audio_url,
+               v.introduce,
+               v.chat_status,
+               v.video_cover,
+               v.audio_time,
+               v.video_time,
+               u.nickName,
+               u.headUrl,
+               IFNULL(f.is_subscribe, 0) as subscribe_status,
+			   u.is_official_star
+        from im_voice_chat_user v
+                 inner join im_user u on v.user_id = u.id
+                 left join im_voice_chat_fans f
+                           on v.user_id = f.voice_chat_user_id and f.is_subscribe = 1 and f.fans_user_id = #{userId}
+        where v.user_id = #{voiceUserId}
+    </select>
+
+    <select id="exportVoiceChatUser" resultType="org.springblade.im.live.vo.VoiceChatUserVO">
+        select c.*, u.nickName
+        from im_voice_chat_user c
+        left join im_user u on c.user_id = u.id
+        ${ew.customSqlSegment}
+        order by c.id desc
+    </select>
+
+    <select id="selectAgentVoiceChatUserList" resultType="org.springblade.im.live.vo.VoiceChatUserVO">
+        select u.nickName,c.user_id
+        from im_voice_chat_user c
+        left join im_user u on c.user_id = u.id
+        where agent_id = #{agentId}
+        <if test="userId != null != ''">
+            and c.user_id = #{userId}
+        </if>
+        <if test="nickName != null and nickName != ''">
+            and u.nickName = #{nickName}
+        </if>
+    </select>
+    <select id="selectVoiceChatUserList" resultType="org.springblade.im.excel.VoiceChatUserExcelVo">
+        select c.*, u.nickName
+        from im_voice_chat_user c
+                 left join im_user u on c.user_id = u.id
+            ${ew.customSqlSegment}
+        order by c.id desc
+    </select>
+</mapper>

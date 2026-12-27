@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="org.springblade.im.mapper.LiveFansMapper">
+
+    <!-- 通用查询映射结果 -->
+    <resultMap id="liveFansResultMap" type="org.springblade.im.live.entity.LiveFans">
+        <id column="id" property="id"/>
+        <result column="live_user_id" property="liveUserId"/>
+        <result column="fans_user_id" property="fansUserId"/>
+        <result column="subscribe_time" property="subscribeTime"/>
+        <result column="is_subscribe" property="isSubscribe"/>
+        <result column="is_receive_msg" property="isReceiveMsg"/>
+    </resultMap>
+
+
+    <select id="selectLiveFansPage" resultMap="liveFansResultMap">
+        select *
+        from im_live_fans
+        where is_deleted = 0
+    </select>
+    <select id="selectUserLiveFansCount" resultType="java.util.Map">
+        select live_user_id as userId, count(1) as fansCount
+        from im_live_fans
+        where is_subscribe = 1
+        GROUP BY live_user_id
+    </select>
+
+    <select id="selectFansList" resultType="java.util.Map">
+        select fans.fans_user_id as fansUserId, user.nickName as fansNickName, user.headUrl as fansHeadUrl,
+               fans.is_receive_msg AS isReceiveMsg, user.is_official_star as isOfficialStar
+        from im_live_fans fans
+                 left join im_user user on fans.fans_user_id = user.id
+        where fans.live_user_id = #{liveUserId}
+          and fans.is_subscribe = 1
+    </select>
+    <select id="selectFansCount" resultType="java.lang.Integer">
+        select count(1)
+        from im_live_fans
+        where live_user_id = #{userId}
+        and is_subscribe = 1
+        <if test="begTime != null">
+            and subscribe_time >= #{begTime}
+        </if>
+        <if test="endTime != null">
+            and #{endTime} > subscribe_time
+        </if>
+    </select>
+    <select id="selectSubscribeList" resultType="org.springblade.im.live.entity.LiveFans">
+        select live_user_id,is_subscribe from im_live_fans where live_user_id in
+        <foreach item="userId" collection="userIdList" separator="," open="(" close=")" index="">
+            #{userId}
+        </foreach>
+        and fans_user_id = #{fansUserId} and is_subscribe = 1
+    </select>
+</mapper>

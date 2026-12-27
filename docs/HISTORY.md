@@ -112,3 +112,4 @@
 - layer 3（14 個，含 blade-gateway-admin/app 區分、core-db 排除 ojdbc7 deviation）初紅：test 編譯缺 lombok（Maven provided 在 test classpath 也在），產生器補 testCompileOnly 後綠，29/105 jar。
 - layer 4（7 個）Actions 綠，36/105 jar。
 - layer 5（10 個）Actions 綠，46/105 jar。
+- layer 6（21 個 api module + core-boot/oss）Actions 綠，67/105 jar。

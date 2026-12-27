@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="org.springblade.im.mapper.UserMarkMapper">
+
+    <!-- 通用查询映射结果 -->
+    <resultMap id="userMarkResultMap" type="org.springblade.im.friend.entity.UserMark">
+        <id column="mark_id" property="markId"/>
+        <result column="userId" property="userId"/>
+        <result column="mark_name" property="markName"/>
+        <result column="sort" property="sort"/>
+        <result column="createTime" property="createTime"/>
+        <result column="is_delete" property="isDelete"/>
+    </resultMap>
+
+
+    <select id="selectUserMarkPage" resultMap="userMarkResultMap">
+        select * from im_user_mark where is_deleted = 0
+    </select>
+
+    <select id="selectUserMarkList" resultType="java.util.Map">
+        select mark_id as markId, mark_name as markName, sort
+        from im_user_mark
+        where userId = #{userId}
+          and is_delete = 0
+        order by sort, mark_id
+    </select>
+    <select id="selectMarkUser" resultType="java.util.Map">
+        SELECT u.name,
+               u.mobile,
+               u.headUrl,
+               u.nickName,
+			   u.id as userId,
+               u.is_official_star as isOfficialStar,
+               IFNULL((SELECT f.remark
+                       FROM im_friend f
+                       WHERE f.userId = fm.userId
+                         AND f.friendId = fm.friendId
+                       LIMIT 1), '')  remark,
+               IFNULL((SELECT f.isStarFriend
+                       FROM im_friend f
+                       WHERE f.userId = fm.userId
+                         AND f.friendId = fm.friendId
+                       LIMIT 1), '0') isStar
+        FROM im_friend_mark fm
+                 LEFT join im_user u on u.id = fm.friendId
+        WHERE fm.userId = #{userId}
+          and fm.markId = #{markId}
+    </select>
+</mapper>

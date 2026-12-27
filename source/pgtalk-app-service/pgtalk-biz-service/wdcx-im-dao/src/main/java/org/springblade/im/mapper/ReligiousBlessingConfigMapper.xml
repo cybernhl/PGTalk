@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="org.springblade.im.mapper.ReligiousBlessingConfigMapper">
+
+    <!-- 通用查询映射结果 -->
+    <resultMap id="religiousBlessingConfigResultMap" type="org.springblade.im.activity.entity.ReligiousBlessingConfig">
+        <id column="id" property="id"/>
+        <result column="business_id" property="businessId"/>
+        <result column="temple_name" property="templeName"/>
+        <result column="light_name" property="lightName"/>
+        <result column="front_banner" property="frontBanner"/>
+        <result column="front_main_img" property="frontMainImg"/>
+        <result column="front_light_up_img" property="frontLightUpImg"/>
+        <result column="light_up_back_ground_img" property="lightUpBackGroundImg"/>
+        <result column="light_up_finish_img" property="lightUpFinishImg"/>
+        <result column="processing_img" property="processingImg"/>
+        <result column="protocol" property="protocol"/>
+        <result column="price" property="price"/>
+        <result column="reminder_desc" property="reminderDesc"/>
+        <result column="status" property="status"/>
+        <result column="operator" property="operator"/>
+        <result column="create_time" property="createTime"/>
+        <result column="update_time" property="updateTime"/>
+    </resultMap>
+
+
+    <select id="selectReligiousBlessingConfigPage" resultMap="religiousBlessingConfigResultMap">
+        select * from im_religious_blessing_config where is_deleted = 0
+    </select>
+
+
+    <select id="exportReligiousBlessingConfig" resultType="org.springblade.im.excel.ReligiousBlessingConfigExcelVo">
+        select * from im_religious_blessing_config
+        ${ew.customSqlSegment}
+    </select>
+
+
+</mapper>

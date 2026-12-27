@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="org.springblade.im.mapper.RegisterActivityRecordMapper">
+
+    <!-- 通用查询映射结果 -->
+    <resultMap id="registerActivityRecordResultMap" type="org.springblade.im.activity.entity.RegisterActivityRecord">
+        <id column="id" property="id"/>
+        <result column="activity_id" property="activityId"/>
+        <result column="user_id" property="userId"/>
+        <result column="recommend_id" property="recommendId"/>
+        <result column="amount" property="amount"/>
+        <result column="associate_id" property="associateId"/>
+        <result column="create_time" property="createTime"/>
+        <result column="update_time" property="updateTime"/>
+        <result column="gift_type" property="giftType"/>
+    </resultMap>
+
+
+    <select id="selectRegisterActivityRecordPage" resultType="org.springblade.im.activity.vo.RegisterActivityRecordVO">
+        select rar.*, u.nickName, u.createTime as register_time, ra.`name` as activity_name from im_register_activity_record rar
+        INNER JOIN im_user u on u.id = rar.user_id
+        INNER JOIN im_register_activity ra on ra.id = rar.activity_id
+        ${ew.customSqlSegment}
+    </select>
+
+    <select id="selectCountRecommend" resultType="java.lang.Integer">
+        select count(1) as total
+        from im_register_activity_record
+        where user_id = #{userId}
+          and recommend_id = #{recommendId}
+          and activity_id = #{activityId}
+    </select>
+    <select id="selectTotalBackAmount" resultType="java.math.BigDecimal">
+        select sum(amount)
+        from im_register_activity_record
+        where activity_id = #{activityId}
+          and recommend_id = #{recommendId}
+    </select>
+</mapper>

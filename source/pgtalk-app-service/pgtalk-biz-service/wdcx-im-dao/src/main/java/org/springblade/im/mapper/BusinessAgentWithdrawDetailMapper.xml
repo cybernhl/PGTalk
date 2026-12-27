@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="org.springblade.im.mapper.BusinessAgentWithdrawDetailMapper">
+
+    <!-- 通用查询映射结果 -->
+    <resultMap id="businessAgentWithdrawDetailResultMap"
+               type="org.springblade.im.finance.entity.BusinessAgentWithdrawDetail">
+        <id column="id" property="id"/>
+        <result column="user_id" property="userId"/>
+        <result column="amount" property="amount"/>
+        <result column="refund" property="refund"/>
+        <result column="real_money" property="realMoney"/>
+        <result column="withdraw_id" property="withdrawId"/>
+        <result column="withdraw_scope" property="withdrawScope"/>
+    </resultMap>
+
+    <sql id="BusinessAgentWithdrawDetail">
+        select d.*, b.nick_name
+        from im_business_agent_withdraw_detail d
+                 left join im_business b on d.user_id = b.user_id
+            ${ew.customSqlSegment}
+    </sql>
+
+    <select id="selectBusinessAgentWithdrawDetailPage"
+            resultType="org.springblade.im.finance.vo.BusinessAgentWithdrawDetailVO">
+        <include refid="BusinessAgentWithdrawDetail"/>
+    </select>
+
+
+    <select id="exportBusinessAgentWithdrawDetail"
+            resultType="org.springblade.im.excel.BusinessAgentWithdrawDetailExcelVo">
+        <include refid="BusinessAgentWithdrawDetail"/>
+    </select>
+
+    <sql id="BusinessWithdrawDetailList">
+        select w.id,
+               w.pay_type,
+               w.checkout_period,
+               d.user_id,
+               b.nick_name,
+               w.complete_time,
+               d.amount,
+               w.status,
+               w.create_time,
+               w.update_time
+        from im_business_agent_withdraw_detail d
+                 left join im_business_agent_withdraw w on d.withdraw_id = w.id
+                 left join im_business b on d.user_id = b.user_id
+            ${ew.customSqlSegment}
+    </sql>
+
+    <select id="selectBusinessWithdrawDetailList" resultType="org.springblade.im.user.vo.UnitBusinessAgentWithdrawVO">
+        <include refid="BusinessWithdrawDetailList" />
+    </select>
+
+    <select id="exportBusinessWithdrawDetailList" resultType="org.springblade.im.excel.UnitBusinessAgentWithdrawExcelVo">
+        <include refid="BusinessWithdrawDetailList" />
+    </select>
+
+
+
+</mapper>

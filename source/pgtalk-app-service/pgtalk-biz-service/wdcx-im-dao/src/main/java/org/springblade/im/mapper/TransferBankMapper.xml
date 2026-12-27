@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="org.springblade.im.mapper.TransferBankMapper">
+
+    <!-- 通用查询映射结果 -->
+    <resultMap id="transferBankResultMap" type="org.springblade.im.finance.entity.TransferBank">
+        <id column="id" property="id"/>
+        <result column="card_no" property="cardNo"/>
+        <result column="bank_name" property="bankName"/>
+        <result column="account" property="account"/>
+        <result column="bank_branch_name" property="bankBranchName"/>
+        <result column="bank_url" property="bankUrl"/>
+        <result column="remark" property="remark"/>
+        <result column="status" property="status"/>
+        <result column="sort" property="sort"/>
+        <result column="account_type" property="accountType"/>
+        <result column="create_time" property="createTime"/>
+        <result column="update_time" property="updateTime"/>
+        <result column="operator" property="operator"/>
+        <result column="real_auth" property="realAuth"/>
+        <result column="enterprise_code" property="enterpriseCode"/>
+        <result column="remittance_limit" property="remittanceLimit"/>
+        <result column="remittance_desc" property="remittanceDesc"/>
+        <result column="remind_desc" property="remindDesc"/>
+        <result column="month_remittance_limit" property="monthRemittanceLimit"/>
+    </resultMap>
+
+
+    <select id="selectTransferBankPage" resultMap="transferBankResultMap">
+        select * from im_transfer_bank where is_deleted = 0
+    </select>
+
+    <select id="getTransferBankList" resultType="org.springblade.im.finance.vo.TransferBankVO">
+        SELECT
+            id,
+            card_no,
+            bank_name,
+            account,
+            bank_branch_name,
+            bank_url,
+            account_type,
+            real_auth,
+            enterprise_code,
+            remittance_limit,
+            remittance_desc,
+            remind_desc,
+            month_remittance_limit,
+            sort,
+            IFNULL(
+                CASE WHEN account_type = 1 THEN
+                         (
+                             SELECT
+                                 sum( money ) AS total
+                             FROM
+                                 `im_line_recharge_record`
+                             WHERE
+                                 remittance_type = card_no
+                               AND create_time / 1000 BETWEEN UNIX_TIMESTAMP( #{startTime} ) AND UNIX_TIMESTAMP( #{endTime} )
+                               AND ( pay_status = 1 OR `status` = 1 ))
+                     WHEN account_type = 0 THEN
+                         (
+                             SELECT
+                                 sum( money ) AS total
+                             FROM
+                                 `im_line_recharge_record`
+                             WHERE
+                                 flow_no = card_no
+                               AND create_time / 1000 BETWEEN UNIX_TIMESTAMP( #{startTime} ) AND UNIX_TIMESTAMP( #{endTime} )
+                               AND ( pay_status = 1 OR `status` = 1 )
+                         )
+                    ELSE (
+                    SELECT
+                        SUM( total ) AS total
+                    FROM
+                        (
+                            SELECT
+                                IFNULL( sum( money ), 0 ) AS total
+                            FROM
+                                `im_line_recharge_record`
+                            WHERE
+                                remittance_type = 'linePay'
+                              AND create_time / 1000 BETWEEN UNIX_TIMESTAMP( #{startTime} ) AND UNIX_TIMESTAMP( #{endTime} )
+                              AND ( pay_status = 1 OR `status` = 1 ) UNION ALL
+                            SELECT
+                                IFNULL( sum( pay_pgp ), 0 ) AS total
+                            FROM
+                                im_diamond_purchase_record
+                            WHERE
+                                pay_model = 3
+                              AND STATUS = 1
+                              AND dest_type = 0
+                              AND create_time BETWEEN #{startTime} AND #{endTime}
+                        ) a
+                )
+                    END,
+                0
+                ) AS used_limit
+        FROM
+            im_transfer_bank
+        ${ew.customSqlSegment}
+
+    </select>
+
+</mapper>

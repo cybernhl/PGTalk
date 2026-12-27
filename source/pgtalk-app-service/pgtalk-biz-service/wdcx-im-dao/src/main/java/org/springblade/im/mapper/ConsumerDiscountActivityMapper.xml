@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="org.springblade.im.mapper.ConsumerDiscountActivityMapper">
+
+    <!-- 通用查询映射结果 -->
+    <resultMap id="consumerDiscountActivityResultMap" type="org.springblade.im.finance.entity.ConsumerDiscountActivity">
+        <id column="id" property="id"/>
+        <result column="activity_name" property="activityName"/>
+        <result column="activity_desc" property="activityDesc"/>
+        <result column="start_time" property="startTime"/>
+        <result column="end_time" property="endTime"/>
+        <result column="recommend_discount_type" property="recommendDiscountType"/>
+        <result column="no_recommend_discount_type" property="noRecommendDiscountType"/>
+        <result column="recommend_discount_condition" property="recommendDiscountCondition"/>
+        <result column="no_recommend_discount_condition" property="noRecommendDiscountCondition"/>
+        <result column="participant" property="participant"/>
+        <result column="status" property="status"/>
+        <result column="create_time" property="createTime"/>
+        <result column="update_time" property="updateTime"/>
+        <result column="operator" property="operator"/>
+        <result column="recommend_discount_bear_limit" property="recommendDiscountBearLimit"/>
+        <result column="no_recommend_discount_bear_limit" property="noRecommendDiscountBearLimit"/>
+    </resultMap>
+
+
+    <select id="selectConsumerDiscountActivityPage" resultMap="consumerDiscountActivityResultMap">
+        select * from im_consumer_discount_activity where is_deleted = 0
+    </select>
+
+    <select id="selectConsumerActivityEnable" resultType="java.util.Map">
+        select param_key as _key , param_value as _value from blade_param
+        where param_key = 'IsEnableDiscountActivity' or param_key = 'DiscountActivityLogo'
+    </select>
+
+    <update id="updateConsumerActivityEnable">
+        update blade_param set param_value = #{value} where param_key = #{key}
+    </update>
+
+    <select id="selectConsumerDiscountActivity" resultMap="consumerDiscountActivityResultMap">
+        select *
+        from im_consumer_discount_activity
+        where NOW() >= start_time
+        AND end_time >= NOW()
+        AND status = 1
+        <if test="merchantStr != null and merchantStr != ''">
+            AND FIND_IN_SET(#{merchantStr}, participant)
+        </if>
+        order by create_time desc
+    </select>
+
+    <select id="getAllParticipant" resultType="java.lang.String">
+		SELECT
+		GROUP_CONCAT( participant ) as participant
+		FROM
+		( SELECT participant FROM im_consumer_discount_activity WHERE NOW() >= start_time AND end_time >= NOW() AND STATUS = 1
+		<if test="ids != null and ids.size() != 0">
+			and id in
+			<foreach item="id" collection="ids" separator="," open="(" close=")" index="">
+				#{id}
+			</foreach>
+		</if>
+		) a
+    </select>
+</mapper>

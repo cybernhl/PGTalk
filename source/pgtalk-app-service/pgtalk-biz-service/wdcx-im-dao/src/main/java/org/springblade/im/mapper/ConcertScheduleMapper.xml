@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="org.springblade.im.mapper.ConcertScheduleMapper">
+
+    <!-- 通用查询映射结果 -->
+    <resultMap id="concertScheduleResultMap" type="org.springblade.im.activity.entity.ConcertSchedule">
+        <id column="id" property="id"/>
+        <result column="schedule" property="schedule"/>
+        <result column="activity_date" property="activityDate"/>
+        <result column="begin_time" property="beginTime"/>
+        <result column="end_time" property="endTime"/>
+        <result column="address" property="address"/>
+        <result column="seat_imgs" property="seatImgs"/>
+        <result column="is_deleted" property="isDeleted"/>
+        <result column="create_time" property="createTime"/>
+        <result column="update_time" property="updateTime"/>
+    </resultMap>
+
+
+    <select id="selectConcertSchedulePage" resultMap="concertScheduleResultMap">
+        select * from im_concert_schedule where is_deleted = 0
+    </select>
+
+
+    <select id="exportConcertSchedule" resultType="org.springblade.im.excel.ConcertScheduleExcelVo">
+        select * from im_concert_schedule
+        ${ew.customSqlSegment}
+    </select>
+    <select id="getConcertScheduleList" resultType="org.springblade.im.activity.vo.ConcertScheduleInfoVO">
+        SELECT  *, id as schedule_id,
+        IFNULL((SELECT CASE WHEN audit_status = 1 AND pay_status = 1 THEN 1
+            WHEN pay_status = 0 AND (audit_status = 0 OR audit_status = 1) THEN 0
+            ELSE - 1 END AS pay_status FROM im_concert_order WHERE schedule_id = im_concert_schedule.id AND user_id = #{userId} ORDER BY create_time desc Limit 1), - 1) AS pay_status
+        FROM `im_concert_schedule`
+        ${ew.customSqlSegment}
+    </select>
+
+
+</mapper>

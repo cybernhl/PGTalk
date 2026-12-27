@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="org.springblade.im.mapper.ComplaintRecordMapper">
+
+    <!-- 通用查询映射结果 -->
+    <resultMap id="complaintRecordResultMap" type="org.springblade.im.operation.entity.ComplaintRecord">
+        <id column="id" property="id"/>
+        <result column="user_id" property="userId"/>
+        <result column="dest_id" property="destId"/>
+        <result column="dest_type" property="destType"/>
+        <result column="image" property="image"/>
+        <result column="description" property="description"/>
+        <result column="type" property="type"/>
+        <result column="status" property="status"/>
+        <result column="remark" property="remark"/>
+        <result column="create_time" property="createTime"/>
+        <result column="update_time" property="updateTime"/>
+    </resultMap>
+
+
+    <select id="selectComplaintRecordPage" resultMap="complaintRecordResultMap">
+        select *
+        from im_complaint_record
+        where is_deleted = 0
+    </select>
+    <select id="selectComplaintRecordCount" resultType="java.util.Map">
+        select count(1) as count, dest_type as destType
+        from im_complaint_record
+        where status = 0
+        group by dest_type
+    </select>
+
+    <select id="getComplaintType" resultType="java.util.Map">
+        SELECT dict_key,
+               dict_value
+        FROM blade_dict
+        WHERE code = 'complaint_type'
+          AND dict_key != '-1'
+          AND is_deleted != 1
+        ORDER BY sort ASC
+    </select>
+</mapper>

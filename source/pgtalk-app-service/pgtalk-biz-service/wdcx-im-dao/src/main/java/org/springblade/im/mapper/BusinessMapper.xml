@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="org.springblade.im.mapper.BusinessMapper">
+
+    <!-- 通用查询映射结果 -->
+    <resultMap id="businessResultMap" type="org.springblade.im.user.entity.Business">
+        <id column="id" property="id"/>
+        <result column="user_id" property="userId"/>
+        <result column="address" property="address"/>
+        <result column="nick_name" property="nickName"/>
+        <result column="contact" property="contact"/>
+        <result column="avatar" property="avatar"/>
+        <result column="introduce" property="introduce"/>
+        <result column="images" property="images"/>
+        <result column="longitude" property="longitude"/>
+        <result column="latitude" property="latitude"/>
+        <result column="handling_fee" property="handlingFee"/>
+        <result column="extend_data" property="extendData" jdbcType="VARCHAR"
+                javaType="org.springblade.im.user.entity.BusinessExtendData"
+                typeHandler="com.baomidou.mybatisplus.extension.handlers.FastjsonTypeHandler"/>
+        <result column="type" property="type"/>
+        <result column="status" property="status"/>
+        <result column="create_time" property="createTime"/>
+        <result column="update_time" property="updateTime"/>
+        <result column="checkout_period" property="checkoutPeriod"/>
+        <result column="country" property="country"/>
+        <result column="country_name" property="countryName"/>
+        <result column="province" property="province"/>
+        <result column="province_name" property="provinceName"/>
+        <result column="city" property="city"/>
+        <result column="city_name" property="cityName"/>
+        <result column="district" property="district"/>
+        <result column="district_name" property="districtName"/>
+        <result column="operator" property="operator"/>
+        <result column="agent_id" property="agentId"/>
+        <result column="checkout_type" property="checkoutType"/>
+        <result column="is_app_show" property="isAppShow"/>
+    </resultMap>
+
+
+    <select id="selectBusinessPage" resultType="org.springblade.im.user.vo.BusinessVO">
+        SELECT u.mobile,
+               u.mail,
+               b.*
+        FROM im_business b
+                 LEFT JOIN im_user u ON u.id = b.user_id
+            ${ew.customSqlSegment}
+    </select>
+
+    <select id="selectBusinessByUserId" resultType="org.springblade.im.user.vo.BusinessVO">
+        SELECT u.mobile,
+               u.mail,
+               b.*
+        FROM im_business b
+                 LEFT JOIN im_user u ON u.id = b.user_id
+        where user_id = #{userId}
+    </select>
+
+    <select id="exportBusiness" resultType="org.springblade.im.excel.BusinessExcelVo">
+        SELECT u.mobile,
+               u.mail,
+               b.*
+        FROM im_business b
+                 LEFT JOIN im_user u ON u.id = b.user_id
+            ${ew.customSqlSegment}
+    </select>
+    <select id="businessDetail" resultType="java.util.Map">
+        SELECT b.id            AS businessId,
+               b.user_id       AS userId,
+               b.nick_name     AS nickName,
+               b.avatar,
+               b.contact,
+               b.address,
+               b.longitude,
+               b.latitude,
+               b.introduce,
+               b.images,
+               b.country_name  as countryName,
+               b.province_name as provinceName,
+               b.district_name as districtName,
+               b.type,
+               b.checkout_type
+        FROM im_business b
+        WHERE b.user_id = #{userId}
+    </select>
+
+    <select id="findNearbyBusinesses" resultType="java.util.Map">
+        select nick_name,avatar,user_id,longitude,latitude,type,address, country_name as countryName, province_name as
+        provinceName, district_name as districtName
+        <if test="latitude > 0 and longitude > 0">
+            ,ROUND(6378.138*2*ASIN(SQRT(POW(SIN((#{latitude}*PI()/180-latitude*PI()/180)/2),2)+COS(#{latitude}*PI()/180)*COS(latitude*PI()/180)*POW(SIN((#{longitude}*PI()/180-longitude*PI()/180)/2),2)))*1000)
+            AS distance
+        </if>
+        from im_business b
+        ${ew.customSqlSegment}
+    </select>
+
+    <select id="selectBusinessList" resultType="java.util.Map">
+        select nick_name as merchantName, avatar, longitude, latitude, type, address, province_name as province, district_name as district, contact, introduce
+        from im_business b
+        ${ew.customSqlSegment}
+    </select>
+
+    <select id="selectBusiness" resultType="java.util.Map">
+        select nick_name,avatar,user_id,longitude,latitude,type,address, country_name as countryName, province_name as
+        provinceName, district_name as districtName from im_business where status=1
+        <if test="name != null and name != ''">
+            and nick_name like '%${name}%'
+        </if>
+        <if test="memberIds != null">
+            and user_id in
+            <foreach item="userId" collection="memberIds" separator="," open="(" close=")" index="">
+                #{userId}
+            </foreach>
+        </if>
+    </select>
+    <select id="selectAgentBusinessUserList" resultType="org.springblade.im.user.entity.Business">
+        select *
+        from im_business
+        where (agent_id = #{agentId} or user_id = #{agentId})
+        <if test="userId != null and userId != ''">
+            and user_id = #{userId}
+        </if>
+        <if test="nickName != null and nickName != ''">
+            and nick_name = #{nickName}
+        </if>
+    </select>
+    <sql id="BusinessAgentUserList">
+        select l.*, ifnull(sum(r.amount),0) as total_income,u.mobile
+        from im_business l
+                 LEFT JOIN im_consumer_transfer_record r on
+            l.user_id = r.dest_id
+            left join im_user u on l.user_id = u.id
+            ${ew.customSqlSegment}
+        GROUP BY l.user_id
+    </sql>
+    <select id="selectBusinessAgentUserList" resultType="org.springblade.im.user.vo.BusinessAgentVO">
+        <include refid="BusinessAgentUserList" />
+    </select>
+    <select id="exportAgentBusinessList" resultType="org.springblade.im.excel.BusinessAgentExcelVO">
+        <include refid="BusinessAgentUserList" />
+    </select>
+	<select id="getIndexBusinessList" resultType="org.springblade.im.user.vo.BusinessDetailVO">
+		select nick_name,avatar,user_id,longitude,latitude,type,address, country_name as countryName, province_name as
+		provinceName, district_name as districtName
+		<if test="latitude > 0 and longitude > 0">
+			,ROUND(6378.138*2*ASIN(SQRT(POW(SIN((#{latitude}*PI()/180-latitude*PI()/180)/2),2)+COS(#{latitude}*PI()/180)*COS(latitude*PI()/180)*POW(SIN((#{longitude}*PI()/180-longitude*PI()/180)/2),2)))*1000)
+			AS distance
+		</if>
+        <if test="participant != null and participant != ''">
+            ,IF ( FIND_IN_SET( user_id, #{participant}), 1, 0 ) as is_discount
+        </if>
+		from im_business b
+		${ew.customSqlSegment}
+	</select>
+</mapper>

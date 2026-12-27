@@ -1,0 +1,10 @@
+server:
+  port: 7008
+
+logging:
+  config: classpath:logback.xml
+
+spring:
+  cloud:
+    inetutils:
+      preferred-networks: 'xxx.xxx.xxx.'

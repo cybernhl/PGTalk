@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="org.springblade.im.mapper.TaxiTransactionRecordMapper">
+
+    <!-- 通用查询映射结果 -->
+    <resultMap id="taxiTransactionRecordResultMap" type="org.springblade.im.finance.entity.TaxiTransactionRecord">
+        <id column="id" property="id"/>
+        <result column="user_id" property="userId"/>
+        <result column="business_id" property="businessId"/>
+        <result column="mch_id" property="mchId"/>
+        <result column="company_id" property="companyId"/>
+        <result column="order_no" property="orderNo"/>
+        <result column="transaction_id" property="transactionId"/>
+        <result column="payment" property="payment"/>
+        <result column="discount" property="discount"/>
+        <result column="real_money" property="realMoney"/>
+        <result column="mission" property="mission"/>
+        <result column="team_number" property="teamNumber"/>
+        <result column="pay_status" property="payStatus"/>
+        <result column="pay_time" property="payTime"/>
+        <result column="create_time" property="createTime"/>
+        <result column="update_time" property="updateTime"/>
+        <result column="callback_status" property="callbackStatus"/>
+        <result column="callback_time" property="callbackTime"/>
+    </resultMap>
+
+
+    <select id="selectTaxiTransactionRecordPage" resultMap="taxiTransactionRecordResultMap">
+        select * from im_taxi_transaction_record where is_deleted = 0
+    </select>
+
+</mapper>

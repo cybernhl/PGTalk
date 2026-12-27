@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="org.springblade.im.mapper.ConsumerPresentationRecordMapper">
+    <!-- 通用查询映射结果 -->
+    <resultMap id="consumerPresentationRecordResultMap" type="org.springblade.im.activity.entity.ConsumerPresentationRecord">
+        <id column="id" property="id"/>
+        <result column="user_id" property="userId"/>
+        <result column="dest_id" property="destId"/>
+        <result column="activity_id" property="activityId"/>
+        <result column="activity_type" property="activityType"/>
+        <result column="gift_type" property="giftType"/>
+        <result column="consumer_amount" property="consumerAmount"/>
+        <result column="gift_amount" property="giftAmount"/>
+        <result column="grade_type" property="gradeType"/>
+        <result column="create_time" property="createTime"/>
+        <result column="update_time" property="updateTime"/>
+        <result column="company_bear_money" property="companyBearMoney"/>
+        <result column="merchant_bear_money" property="merchantBearMoney"/>
+        <result column="count" property="count"/>
+    </resultMap>
+
+    <select id="selectConsumerPresentationRecordPage" resultMap="consumerPresentationRecordResultMap">
+        select *
+        from im_consumer_presentation_record
+    </select>
+
+    <select id="selectConsumerPresentationRecordList" resultMap="consumerPresentationRecordResultMap">
+        select count(*)
+        from im_consumer_presentation_record
+        where
+        user_id = #{userId}
+        and
+        activity_id = #{activityId}
+        <if test="merchantStr != null and merchantStr != ''">
+            AND dest_id like #{merchantStr}
+        </if>
+    </select>
+
+    <select id="selectPresentationRecordList" resultType="java.lang.Integer">
+        SELECT
+        count(*)
+        FROM
+        im_consumer_presentation_record
+        WHERE
+        user_id = #{userId}
+        AND dest_id = #{destId}
+        AND create_time >= #{startTime}
+        and  #{endTime} >= create_time
+        and  activity_id = #{activityId}
+    </select>
+</mapper>
