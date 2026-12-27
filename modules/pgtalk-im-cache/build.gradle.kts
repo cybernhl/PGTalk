@@ -38,3 +38,12 @@ dependencies {
     annotationProcessor("org.projectlombok:lombok:1.18.22")
     testAnnotationProcessor("org.projectlombok:lombok:1.18.22")
 }
+
+// IM line Hoxton.SR11: force cloud commons/context to BOM version (transitive
+// downgrade broke Boot 2.3 ConfigurationBeanFactoryMetadata removal).
+configurations.all {
+    resolutionStrategy {
+        force("org.springframework.cloud:spring-cloud-commons:2.2.8.RELEASE")
+        force("org.springframework.cloud:spring-cloud-context:2.2.8.RELEASE")
+    }
+}

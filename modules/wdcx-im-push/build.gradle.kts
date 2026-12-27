@@ -69,3 +69,12 @@ tasks.register<JavaExec>("runApp") {
     mainClass.set("org.springblade.im.push.PushApplication")
     classpath = sourceSets.main.get().runtimeClasspath
 }
+
+// IM line Hoxton.SR11: force cloud commons/context to BOM version (transitive
+// downgrade broke Boot 2.3 ConfigurationBeanFactoryMetadata removal).
+configurations.all {
+    resolutionStrategy {
+        force("org.springframework.cloud:spring-cloud-commons:2.2.8.RELEASE")
+        force("org.springframework.cloud:spring-cloud-context:2.2.8.RELEASE")
+    }
+}
