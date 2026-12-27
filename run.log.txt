@@ -1,0 +1,178 @@
+Starting a Gradle Daemon (subsequent builds will be faster)
+> Task :modules:blade-core-boot:processResources
+> Task :modules:blade-common:processResources
+> Task :modules:blade-core-cloud:processResources
+> Task :modules:blade-core-db:processResources
+> Task :modules:blade-core-context:processResources
+> Task :modules:blade-core-launch:processResources
+> Task :modules:blade-core-secure:processResources
+> Task :modules:blade-report:processResources
+> Task :modules:blade-starter-auth:processResources
+> Task :modules:blade-starter-cache:processResources
+> Task :modules:blade-core-tool:processResources
+> Task :modules:blade-starter-jwt:processResources
+> Task :modules:blade-starter-metrics:processResources
+> Task :modules:blade-starter-mybatis:processResources
+> Task :modules:blade-starter-report:processResources
+> Task :modules:blade-starter-log:processResources
+> Task :modules:blade-starter-redis:processResources
+> Task :modules:blade-starter-ribbon:processResources
+> Task :modules:blade-starter-tenant:processResources
+> Task :modules:blade-core-auto:compileJava FROM-CACHE
+> Task :modules:blade-core-auto:processResources
+> Task :modules:blade-core-auto:classes
+> Task :modules:blade-core-auto:jar
+> Task :modules:blade-core-launch:compileJava FROM-CACHE
+> Task :modules:blade-starter-jwt:compileJava FROM-CACHE
+> Task :modules:blade-core-launch:classes
+> Task :modules:blade-starter-metrics:compileJava FROM-CACHE
+> Task :modules:blade-starter-jwt:classes
+> Task :modules:blade-starter-ribbon:compileJava FROM-CACHE
+> Task :modules:blade-starter-jwt:jar
+> Task :modules:blade-starter-metrics:classes
+> Task :modules:blade-core-launch:jar
+> Task :modules:blade-starter-metrics:jar
+> Task :modules:blade-starter-ribbon:classes
+> Task :modules:blade-starter-ribbon:jar
+> Task :modules:blade-common:compileJava FROM-CACHE
+> Task :modules:blade-common:classes
+> Task :modules:blade-common:jar
+> Task :modules:blade-core-tool:compileJava FROM-CACHE
+> Task :modules:blade-starter-auth:compileJava FROM-CACHE
+> Task :modules:blade-core-db:compileJava FROM-CACHE
+> Task :modules:blade-core-context:compileJava FROM-CACHE
+> Task :modules:blade-starter-redis:compileJava FROM-CACHE
+> Task :modules:blade-core-context:classes
+> Task :modules:blade-core-context:jar
+> Task :modules:blade-core-db:classes
+> Task :modules:blade-core-db:jar
+> Task :modules:blade-core-tool:classes
+> Task :modules:blade-starter-cache:compileJava FROM-CACHE
+> Task :modules:blade-starter-mybatis:compileJava FROM-CACHE
+> Task :modules:blade-core-tool:jar
+> Task :modules:blade-core-secure:compileJava FROM-CACHE
+> Task :modules:blade-core-secure:classes
+> Task :modules:blade-core-secure:jar
+> Task :modules:blade-starter-auth:classes
+> Task :modules:blade-starter-auth:jar
+> Task :modules:blade-starter-cache:classes
+> Task :modules:blade-starter-cache:jar
+> Task :modules:blade-starter-mybatis:classes
+> Task :modules:blade-starter-mybatis:jar
+> Task :modules:blade-starter-redis:classes
+> Task :modules:blade-starter-report:compileJava FROM-CACHE
+> Task :modules:blade-core-cloud:compileJava FROM-CACHE
+> Task :modules:blade-starter-tenant:compileJava FROM-CACHE
+> Task :modules:blade-starter-report:classes
+> Task :modules:blade-core-cloud:classes
+> Task :modules:blade-starter-report:jar
+> Task :modules:blade-starter-tenant:classes
+> Task :modules:blade-starter-redis:jar
+> Task :modules:blade-core-cloud:jar
+> Task :modules:blade-starter-tenant:jar
+> Task :modules:blade-starter-log:compileJava FROM-CACHE
+> Task :modules:blade-starter-log:classes
+> Task :modules:blade-starter-log:jar
+> Task :modules:blade-core-boot:compileJava FROM-CACHE
+> Task :modules:blade-core-boot:classes
+> Task :modules:blade-core-boot:jar
+> Task :modules:blade-report:compileJava FROM-CACHE
+> Task :modules:blade-report:classes
+
+> Task :modules:blade-report:runApp
+----启动中，读取到的环境变量:[dev]，jar地址:[/home/runner/work/PGTalk/PGTalk/modules/blade-report/build/classes/java/main/]----
+2026-12-27 18:51:34.065  INFO 5559 --- [kground-preinit] o.h.validator.internal.util.Version      : HV000001: Hibernate Validator 6.1.7.Final
+2026-12-27 18:51:34.584  WARN 5559 --- [kground-preinit] o.s.h.c.j.Jackson2ObjectMapperBuilder    : For Jackson Kotlin classes support please add "com.fasterxml.jackson.module:jackson-module-kotlin" to the classpath
+                   ______  _             _       ___   ___
+                   | ___ \| |           | |      \  \ /  /
+                   | |_/ /| |  __ _   __| |  ___  \  V  /
+                   | ___ \| | / _` | / _` | / _ \   > <
+                   | |_/ /| || (_| || (_| ||  __/ /  .  \
+                   \____/ |_| \__,_| \__,_| \___|/__/ \__\
+
+:: BladeX 2.9.0.RELEASE :: blade-report:dev :: Running SpringBoot 2.3.12.RELEASE :: 
+
+2026-12-27 18:51:34.875  INFO 5559 --- [           main] org.reflections.Reflections              : Reflections took 61 ms to scan 1 urls, producing 3 keys and 6 values 
+2026-12-27 18:51:34.927  INFO 5559 --- [           main] org.reflections.Reflections              : Reflections took 27 ms to scan 1 urls, producing 4 keys and 9 values 
+2026-12-27 18:51:34.951  INFO 5559 --- [           main] org.reflections.Reflections              : Reflections took 20 ms to scan 1 urls, producing 3 keys and 10 values 
+2026-12-27 18:51:35.099  INFO 5559 --- [           main] org.reflections.Reflections              : Reflections took 145 ms to scan 277 urls, producing 0 keys and 0 values 
+2026-12-27 18:51:35.108  INFO 5559 --- [           main] org.reflections.Reflections              : Reflections took 8 ms to scan 1 urls, producing 1 keys and 5 values 
+2026-12-27 18:51:35.121  INFO 5559 --- [           main] org.reflections.Reflections              : Reflections took 10 ms to scan 1 urls, producing 1 keys and 7 values 
+2026-12-27 18:51:35.132  INFO 5559 --- [           main] org.reflections.Reflections              : Reflections took 9 ms to scan 1 urls, producing 2 keys and 8 values 
+2026-12-27 18:51:35.239  INFO 5559 --- [           main] org.reflections.Reflections              : Reflections took 105 ms to scan 277 urls, producing 0 keys and 0 values 
+2026-12-27 18:51:35.949  WARN 5559 --- [           main] c.a.c.n.c.NacosPropertySourceBuilder     : Ignore the empty nacos configuration and get it based on dataId[blade.yaml] & group[DEFAULT_GROUP]
+2026-12-27 18:51:35.965  WARN 5559 --- [           main] c.a.c.n.c.NacosPropertySourceBuilder     : Ignore the empty nacos configuration and get it based on dataId[blade-dev.yaml] & group[DEFAULT_GROUP]
+2026-12-27 18:51:35.981  WARN 5559 --- [           main] c.a.c.n.c.NacosPropertySourceBuilder     : Ignore the empty nacos configuration and get it based on dataId[blade-report] & group[DEFAULT_GROUP]
+2026-12-27 18:51:35.991  WARN 5559 --- [           main] c.a.c.n.c.NacosPropertySourceBuilder     : Ignore the empty nacos configuration and get it based on dataId[blade-report.yaml] & group[DEFAULT_GROUP]
+2026-12-27 18:51:36.001  WARN 5559 --- [           main] c.a.c.n.c.NacosPropertySourceBuilder     : Ignore the empty nacos configuration and get it based on dataId[blade-report-dev.yaml] & group[DEFAULT_GROUP]
+2026-12-27 18:51:36.002  INFO 5559 --- [           main] b.c.PropertySourceBootstrapConfiguration : Located property source: [BootstrapPropertySource {name='bootstrapProperties-blade-report-dev.yaml,DEFAULT_GROUP'}, BootstrapPropertySource {name='bootstrapProperties-blade-report.yaml,DEFAULT_GROUP'}, BootstrapPropertySource {name='bootstrapProperties-blade-report,DEFAULT_GROUP'}, BootstrapPropertySource {name='bootstrapProperties-blade-dev.yaml,DEFAULT_GROUP'}, BootstrapPropertySource {name='bootstrapProperties-blade.yaml,DEFAULT_GROUP'}]
+2026-12-27 18:51:36.022  INFO 5559 --- [           main] o.springblade.report.ReportApplication   : The following profiles are active: dev
+2026-12-27 18:51:36.079  WARN 5559 --- [           main] o.s.c.c.u.SpringFactoryImportSelector    : More than one implementation of @EnableCircuitBreaker (now relying on @Conditionals to pick one): [com.alibaba.cloud.sentinel.custom.SentinelCircuitBreakerConfiguration, org.springframework.cloud.netflix.hystrix.HystrixCircuitBreakerConfiguration]
+2026-12-27 18:51:37.244  INFO 5559 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode!
+2026-12-27 18:51:37.247  INFO 5559 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-12-27 18:51:37.265  INFO 5559 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 5ms. Found 0 Redis repository interfaces.
+2026-12-27 18:51:37.322  WARN 5559 --- [           main] o.s.boot.actuate.endpoint.EndpointId     : Endpoint ID 'service-registry' contains invalid characters, please migrate to a valid format.
+2026-12-27 18:51:37.336  WARN 5559 --- [           main] o.s.boot.actuate.endpoint.EndpointId     : Endpoint ID 'hystrix.stream' contains invalid characters, please migrate to a valid format.
+2026-12-27 18:51:37.458  WARN 5559 --- [           main] o.m.s.mapper.ClassPathMapperScanner      : No MyBatis mapper was found in '[org.springblade.report]' package. Please check your configuration.
+2026-12-27 18:51:37.582  INFO 5559 --- [           main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=df453271-2bce-336b-a86c-a3ee7e052dc9
+2026-12-27 18:51:37.588  INFO 5559 --- [           main] s.c.l.p.BladePropertySourcePostProcessor : BladePropertySourcePostProcessor init.
+2026-12-27 18:51:37.589  INFO 5559 --- [           main] s.c.l.p.BladePropertySourcePostProcessor : BladePropertySourcePostProcessor process @BladePropertySource bean.
+2026-12-27 18:51:39.070  WARN 5559 --- [           main] io.undertow.websockets.jsr               : UT026010: Buffer pool was not set on WebSocketDeploymentInfo, the default pool will be used
+2026-12-27 18:51:39.098  INFO 5559 --- [           main] io.undertow.servlet                      : Initializing Spring embedded WebApplicationContext
+2026-12-27 18:51:39.098  INFO 5559 --- [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 3056 ms
+2026-12-27 18:51:39.343  WARN 5559 --- [           main] c.n.c.sources.URLConfigurationSource     : No URLs will be polled as dynamic configuration sources.
+2026-12-27 18:51:39.344  INFO 5559 --- [           main] c.n.c.sources.URLConfigurationSource     : To enable URLs as dynamic configuration sources, define System property archaius.configurationSource.additionalUrls or make config.properties available on classpath.
+2026-12-27 18:51:39.356  INFO 5559 --- [           main] c.netflix.config.DynamicPropertyFactory  : DynamicPropertyFactory is initialized with configuration sources: com.netflix.config.ConcurrentCompositeConfiguration@7c048b30
+2026-12-27 18:51:39.545  INFO 5559 --- [           main] c.a.d.s.b.a.DruidDataSourceAutoConfigure : Init DruidDataSource
+2026-12-27 18:51:39.957  INFO 5559 --- [           main] com.alibaba.druid.pool.DruidDataSource   : {dataSource-1} inited
+2026-12-27 18:51:40.102  WARN 5559 --- [           main] c.n.c.sources.URLConfigurationSource     : No URLs will be polled as dynamic configuration sources.
+2026-12-27 18:51:40.102  INFO 5559 --- [           main] c.n.c.sources.URLConfigurationSource     : To enable URLs as dynamic configuration sources, define System property archaius.configurationSource.additionalUrls or make config.properties available on classpath.
+2026-12-27 18:51:40.793  INFO 5559 --- [           main] o.s.s.concurrent.ThreadPoolTaskExecutor  : Initializing ExecutorService 'applicationTaskExecutor'
+2026-12-27 18:51:40.899  INFO 5559 --- [           main] c.a.c.s.SentinelWebAutoConfiguration     : [Sentinel Starter] register SentinelWebInterceptor with urlPatterns: [/**].
+2026-12-27 18:51:40.933  INFO 5559 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{ /error, produces [text/html]}" onto org.springblade.core.log.error.BladeErrorController#errorHtml(HttpServletRequest, HttpServletResponse)
+2026-12-27 18:51:40.934  INFO 5559 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{ /error}" onto org.springblade.core.log.error.BladeErrorController#error(HttpServletRequest)
+2026-12-27 18:51:40.934  INFO 5559 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{GET /blade-report/report/rest/detail}" onto org.springblade.core.report.endpoint.ReportBootEndpoint#detail(ReportFileEntity)
+2026-12-27 18:51:40.934  INFO 5559 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{POST /blade-report/report/rest/remove}" onto org.springblade.core.report.endpoint.ReportBootEndpoint#remove(String)
+2026-12-27 18:51:40.934  INFO 5559 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{GET /blade-report/report/rest/list}" onto org.springblade.core.report.endpoint.ReportBootEndpoint#list(Map, Query)
+2026-12-27 18:51:40.934  INFO 5559 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{GET /report/rest/detail}" onto org.springblade.core.report.endpoint.ReportEndpoint#detail(ReportFileEntity)
+2026-12-27 18:51:40.934  INFO 5559 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{POST /report/rest/remove}" onto org.springblade.core.report.endpoint.ReportEndpoint#remove(String)
+2026-12-27 18:51:40.934  INFO 5559 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{GET /report/rest/list}" onto org.springblade.core.report.endpoint.ReportEndpoint#list(Map, Query)
+2026-12-27 18:51:41.128  INFO 5559 --- [           main] o.s.s.c.ThreadPoolTaskScheduler          : Initializing ExecutorService 'Nacos-Watch-Task-Scheduler'
+2026-12-27 18:51:42.503  INFO 5559 --- [           main] o.s.c.b.config.BladeRetryConfiguration   : configServerRetryInterceptor: Changing backOffOptions to initial: 1000, multiplier: 1.2, maxInterval: 5000
+2026-12-27 18:51:42.747  INFO 5559 --- [           main] o.s.core.log.logger.BladeLogger          : blade-report: BladeLogger init success!
+
+_____  __________ __________________ _______ ________ ______________ 
+__   / / /___  __ \___  ____/___  __ \__  __ \___  __ \___  __/__|__ \
+_  / / / __  /_/ /__  __/   __  /_/ /_  / / /__  /_/ /__  /   ____/ /
+/ /_/ /  _  _, _/ _  /___   _  ____/ / /_/ / _  _, _/ _  /    _  __/ 
+\____/   /_/ |_|  /_____/   /_/      \____/  /_/ |_|  /_/     /____/ 
+........................................................................................................
+.  uReport, is a Chinese style report engine licensed under the Apache License 2.0,                    .
+.  which is opensource, easy to use,high-performance, with browser-based-designer.                     .
+........................................................................................................
+
+2026-12-27 18:51:44.782  INFO 5559 --- [           main] o.s.s.c.ThreadPoolTaskScheduler          : Initializing ExecutorService 'taskScheduler'
+2026-12-27 18:51:45.037  INFO 5559 --- [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 2 endpoint(s) beneath base path '/actuator'
+2026-12-27 18:51:45.169  INFO 5559 --- [           main] io.undertow                              : starting server: Undertow - 2.1.7.Final
+2026-12-27 18:51:45.182  INFO 5559 --- [           main] org.xnio                                 : XNIO version 3.8.0.Final
+2026-12-27 18:51:45.194  INFO 5559 --- [           main] org.xnio.nio                             : XNIO NIO Implementation Version 3.8.0.Final
+2026-12-27 18:51:45.234  INFO 5559 --- [           main] org.jboss.threads                        : JBoss Threads version 3.1.0.Final
+2026-12-27 18:51:45.313  INFO 5559 --- [           main] o.s.b.w.e.undertow.UndertowWebServer     : Undertow started on port(s) 18080 (http)
+2026-12-27 18:51:45.337  INFO 5559 --- [           main] c.a.c.n.registry.NacosServiceRegistry    : nacos registry, DEFAULT_GROUP blade-report 10.1.0.30:18080 register finished
+2026-12-27 18:51:45.357  INFO 5559 --- [   async-task-1] o.s.core.launch.StartEventListener       : ---[BLADE-REPORT]---启动完成，当前使用的端口:[18080]，环境变量:[dev]---
+2026-12-27 18:51:45.373  INFO 5559 --- [           main] o.springblade.report.ReportApplication   : Started ReportApplication in 11.999 seconds (JVM running for 12.503)
+2026-12-27 18:51:47.028  INFO 5559 --- [  XNIO-1 task-1] io.undertow.servlet                      : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-27 18:51:47.028  INFO 5559 --- [  XNIO-1 task-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-27 18:51:47.050  INFO 5559 --- [  XNIO-1 task-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 22 ms
+INFO: Sentinel log output type is: file
+INFO: Sentinel log charset is: utf-8
+INFO: Sentinel log base directory is: /home/runner/logs/csp/
+INFO: Sentinel log name use pid is: false
+2026-12-27 18:51:47.721  WARN 5559 --- [  XNIO-1 task-1] o.s.web.servlet.PageNotFound             : No mapping for GET /doc.html
+2026-12-27 18:51:47.724 ERROR 5559 --- [  XNIO-1 task-1] o.s.c.log.error.RestExceptionTranslator  : 404没找到请求:No handler found for GET /doc.html
+2026-12-27 18:51:47.742  WARN 5559 --- [  XNIO-1 task-1] o.s.web.servlet.PageNotFound             : No mapping for GET /swagger-resources
+2026-12-27 18:51:47.743 ERROR 5559 --- [  XNIO-1 task-1] o.s.c.log.error.RestExceptionTranslator  : 404没找到请求:No handler found for GET /swagger-resources
+2026-12-27 18:51:47.746  WARN 5559 --- [  XNIO-1 task-1] o.s.web.servlet.PageNotFound             : No mapping for GET /v2/api-docs
+2026-12-27 18:51:47.747 ERROR 5559 --- [  XNIO-1 task-1] o.s.c.log.error.RestExceptionTranslator  : 404没找到请求:No handler found for GET /v2/api-docs
+2026-12-27 18:51:47.750  WARN 5559 --- [  XNIO-1 task-1] o.s.web.servlet.PageNotFound             : No mapping for GET /
+2026-12-27 18:51:47.750 ERROR 5559 --- [  XNIO-1 task-1] o.s.c.log.error.RestExceptionTranslator  : 404没找到请求:No handler found for GET /
