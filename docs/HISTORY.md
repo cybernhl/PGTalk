@@ -71,3 +71,12 @@
   2.3.12.RELEASE 明確鎖定後轉綠。第一拆完成：1/122 module 編譯驗證通過。
   失敗 log 取得方式：workflow 失敗時把 log 推到 ci-diagnostics branch，
   不必登入 GitHub 看 log（公開 repo 的 log 頁要登入）。
+
+## 2026-12-27 — 第二拆 wdcx-im-mq，Actions 綠（2/122）
+
+- 目標：pgtalk-app-service/pgtalk-commom/wdcx-im-mq（零內部依賴、15 個 Java，
+  RabbitMQ consumer/producer 抽象＋protostuff 序列化）。
+- dependency 照原 pom：spring-boot-starter-amqp（BOM 管理）、
+  protostuff-core/runtime 原為 optional=true，譯為 compileOnly 1.6.0（blade-bom 版本），
+  保持不傳遞的語意；lombok 繼承自 BladeX-Biz root。
+- Actions 一次綠燈（master d5822f0），無需修版號。

@@ -1,19 +1,18 @@
 {
  "phase": 0,
  "current_focus": {
-  "stage": "first-module-done",
-  "target": "blade-core-auto",
+  "stage": "module-2-done",
+  "target": "wdcx-im-mq",
   "status": "compile-verified-actions-green",
   "next_candidates": [
-   "wdcx-im-mq",
    "blade-starter-ehcache",
    "blade-core-launch"
   ]
  },
  "stats": {
   "modules_total": 122,
-  "modules_projected": 1,
-  "modules_compile_verified": 1
+  "modules_projected": 2,
+  "modules_compile_verified": 2
  },
  "rules": [
   "1 Maven module = 1 Gradle subproject",
@@ -31,6 +30,14 @@
    "logs": [
     "2026-12-27 Phase 0 inventory done; first拆 target chosen (zero internal deps, 15 java files)",
     "2026-12-27 Actions build green after pinning spring-boot-configuration-processor 2.3.12.RELEASE (not BOM-managed); failure log retrieved via ci-diagnostics branch, no GitHub login needed"
+   ]
+  },
+  {
+   "id": "wdcx-im-mq",
+   "path": "pgtalk-app-service/pgtalk-commom/wdcx-im-mq",
+   "status": "compile-verified",
+   "logs": [
+    "2026-12-27 shadow projected; protostuff optional=true translated to compileOnly 1.6.0 (blade-bom); Actions green first try, master d5822f0"
    ]
   }
  ]
