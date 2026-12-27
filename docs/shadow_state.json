@@ -84,9 +84,17 @@
   "wdcx-im-connection",
   "wdcx-im-dispatcher-starter",
   "wdcx-im-push",
-  "wdcx-im-store"
+  "wdcx-im-store",
+  "pgtalk-common-starter",
+  "pgtalk-user-auth",
+  "wdcx-im-dispatcher-group",
+  "wdcx-im-dispatcher-p2p",
+  "wdcx-im-dispatcher-sys",
+  "wdcx-im-dispatcher-voice"
  ],
- "blocked": {},
+ "blocked": {
+  "pgtalk-creditcard-starter": "com.ctbc.bank posapi/newposapi + com.dxc.epos:client proprietary install-file jars, not in any public repo; jars exist in archive deploy folder but not publishable to public repo; code imports com.hyweb/com.dxc classes"
+ },
  "excluded_files": {
   "blade-flow-design": [
    "src/main/resources/application-dev.yml",
@@ -130,6 +138,17 @@
   ],
   "wdcx-im-store": [
    "src/main/resources/application-dev.yml"
+  ],
+  "pgtalk-common-starter": [
+   "src/main/resources/messages_en_JP.properties",
+   "src/main/resources/messages_en_TH.properties",
+   "src/main/resources/messages_en_US.properties",
+   "src/main/resources/messages_zh_CN.properties",
+   "src/main/resources/messages_zh_TW.properties"
+  ],
+  "pgtalk-user-auth": [
+   "src/main/resources/private.key",
+   "src/main/resources/publicKey.pem"
   ]
  }
 }

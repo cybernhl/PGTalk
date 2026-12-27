@@ -1,0 +1,23 @@
+spring:
+  datasource:
+    url: ${blade.datasource.sim.url}
+    username: ${blade.datasource.sim.username}
+    password: ${blade.datasource.sim.password}
+  rabbitmq:
+    listener:
+      simple:
+        acknowledge-mode: manual
+        prefetch: 5000
+        retry:
+          enabled: true
+          max-attempts: 5
+          multiplier: 2
+          initial-interval: 3000
+          max-interval: 36000
+        #重试次数超过上面的设置之后是否丢弃（false不丢弃时需要写相应代码将该消息加入死信队列）
+        default-requeue-rejected: false
+        # 消费者开启的线程数量
+        concurrency: 10
+        # 消费者开启的最大线程数量
+        max-concurrency: 100
+        batch-size: 1000
