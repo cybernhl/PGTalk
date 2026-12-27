@@ -21,6 +21,7 @@ on:
       - "tools/smoke_test.py"
       - "modules/**/build.gradle.kts"
       - "build.gradle.kts"
+      - "db/**"
   workflow_dispatch:
 
 permissions:
