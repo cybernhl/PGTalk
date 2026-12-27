@@ -1,0 +1,2 @@
+module=wdcx-im-dispatcher-p2p http_probe_ok=1
+SMOKE OK
