@@ -25,6 +25,10 @@ jobs:
         ports:
           - 8848:8848
           - 9848:9848
+      redis:
+        image: redis:6-alpine
+        ports:
+          - 6379:6379
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-java@v4

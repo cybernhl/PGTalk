@@ -153,3 +153,8 @@
   本機可重跑 `python3 tools/smoke_test.py http://127.0.0.1:18000 --nacos http://127.0.0.1:8848`），
   Actions 啟動後打 health/info/doc.html/swagger-resources/v2/api-docs/root
   並查 Nacos 註冊，結果推 ci-run-evidence branch 存證。
+- 第一次 run 結果：context 啟動成功（Undertow port 18000、Nacos register
+  finished、Started SwaggerApplication in 5.808s），但 /actuator/health 503——
+  傳遞依賴帶入 spring-data-redis（reactive）health indicator，連不上
+  localhost:6379。發現：blade-swagger 表面無 Redis 需求，實際 classpath 有。
+  修法：workflow 加 redis:6-alpine service container（真實服務，非 mock）。
