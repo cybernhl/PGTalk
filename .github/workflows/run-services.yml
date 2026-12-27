@@ -24,7 +24,7 @@ jobs:
         include:
           - module: blade-flow
             port: 18080
-            extra: "--flowable.database-schema-update=false --flowable.idm.database-schema-update=true --flowable.identity.database-schema-update=true --flowable.app.database-schema-update=true --flowable.dmn.database-schema-update=true --flowable.cmmn.database-schema-update=true --flowable.eventregistry.database-schema-update=true"
+            extra: "--flowable.database-schema-update=true"
     services:
       nacos:
         image: nacos/nacos-server:v2.0.3
