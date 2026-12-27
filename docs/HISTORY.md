@@ -108,3 +108,4 @@
   以記錄式 deviation 排除（不替代版本），run 階段若真用 Oracle 再補 driver。
 - workflow 改為 `gradle assemble testClasses`（編譯 main+test 並打包；
   legacy test 多為需外部服務的整合測試，執行留待 run 階段）。
+- layer 2（8 個：biz-common/common/core-log4j2/core-test/core-tool/flow-design/excel/prometheus）Actions 綠，15/105 jar。flow-design 有 4 個疑似 secret 設定檔排除。

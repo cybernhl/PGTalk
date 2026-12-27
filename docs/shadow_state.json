@@ -14,7 +14,21 @@
   "blade-core-tool",
   "blade-flow-design",
   "blade-starter-excel",
-  "blade-starter-prometheus"
+  "blade-starter-prometheus",
+  "blade-admin",
+  "blade-core-context",
+  "blade-core-db",
+  "blade-gateway-admin",
+  "blade-gateway-app",
+  "blade-starter-actuate",
+  "blade-starter-api-crypto",
+  "blade-starter-auth",
+  "blade-starter-develop",
+  "blade-starter-http",
+  "blade-starter-mongo",
+  "blade-starter-redis",
+  "blade-starter-trace",
+  "wdcx-im-tool"
  ],
  "blocked": {},
  "excluded_files": {
@@ -23,6 +37,15 @@
    "src/main/resources/application-prod.yml",
    "src/main/resources/application-test.yml",
    "src/main/resources/application.yml"
+  ],
+  "blade-admin": [
+   "src/main/resources/bootstrap.yml"
+  ],
+  "blade-core-db": [
+   "src/main/resources/blade-db.yml"
+  ],
+  "blade-starter-develop": [
+   "src/main/resources/templates/code.properties"
   ]
  }
 }
