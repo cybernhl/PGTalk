@@ -19,6 +19,8 @@ on:
       - ".github/workflows/run-services.yml"
       - "tools/services.json"
       - "tools/smoke_test.py"
+      - "modules/**/build.gradle.kts"
+      - "build.gradle.kts"
   workflow_dispatch:
 
 permissions:
