@@ -24,10 +24,10 @@ jobs:
         include:
           - module: blade-flow
             port: 18080
-            extra: ""
+            extra: "--flowable.database-schema-update=true --flowable.process.database-schema-update=true"
           - module: pgtalk-activity
             port: 18080
-            extra: ""
+            extra: "--email.host=127.0.0.1 --email.username=dummy --email.password=dummy --email.port=25"
           - module: pgtalk-user
             port: 18080
             extra: ""

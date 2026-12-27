@@ -54,7 +54,10 @@
   "source": "source/pgtalk-admin-service/blade-ops/blade-flow",
   "batch": "batch3-admin-biz",
   "port": 18080,
-  "extraArgs": []
+  "extraArgs": [
+   "--flowable.database-schema-update=true",
+   "--flowable.process.database-schema-update=true"
+  ]
  },
  {
   "module": "blade-log",
@@ -152,7 +155,12 @@
   "source": "source/pgtalk-app-service/pgtalk-biz-service/pgtalk-app/pgtalk-activity",
   "batch": "batch4-app-biz",
   "port": 18080,
-  "extraArgs": []
+  "extraArgs": [
+   "--email.host=127.0.0.1",
+   "--email.username=dummy",
+   "--email.password=dummy",
+   "--email.port=25"
+  ]
  },
  {
   "module": "pgtalk-coupon",
