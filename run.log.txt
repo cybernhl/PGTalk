@@ -1,0 +1,1111 @@
+> Task :modules:blade-core-cloud:processResources
+> Task :modules:blade-core-boot:processResources
+> Task :modules:blade-biz-common:processResources
+> Task :modules:blade-core-db:processResources
+> Task :modules:blade-core-context:processResources
+> Task :modules:blade-core-launch:processResources
+> Task :modules:blade-core-secure:processResources
+> Task :modules:blade-starter-auth:processResources
+> Task :modules:blade-starter-excel:processResources
+> Task :modules:blade-core-tool:processResources
+> Task :modules:blade-starter-cache:processResources
+> Task :modules:blade-starter-metrics:processResources
+> Task :modules:blade-starter-jwt:processResources
+> Task :modules:blade-starter-log:processResources
+> Task :modules:blade-starter-mongo:processResources
+> Task :modules:blade-starter-ribbon:processResources
+> Task :modules:blade-starter-redis:processResources
+> Task :modules:blade-starter-mybatis:processResources
+> Task :modules:blade-starter-tenant:processResources
+> Task :modules:blade-starter-trace:processResources
+> Task :modules:blade-starter-transaction:processResources
+> Task :modules:blade-starter-swagger:processResources
+> Task :modules:blade-system-api:processResources
+> Task :modules:blade-core-auto:compileJava FROM-CACHE
+> Task :modules:pgtalk-common-starter:processResources
+> Task :modules:pgtalk-common-tool:processResources
+> Task :modules:blade-core-auto:processResources
+> Task :modules:blade-core-auto:classes
+> Task :modules:pgtalk-mongo-model:processResources
+> Task :modules:pgtalk-feed:processResources
+> Task :modules:blade-core-auto:jar
+> Task :modules:wdcx-im-cache:processResources
+> Task :modules:wdcx-im-activity-api:processResources
+> Task :modules:blade-starter-jwt:compileJava FROM-CACHE
+> Task :modules:blade-starter-jwt:classes
+> Task :modules:blade-core-launch:compileJava FROM-CACHE
+> Task :modules:blade-starter-jwt:jar
+> Task :modules:blade-core-launch:classes
+> Task :modules:blade-core-launch:jar
+> Task :modules:blade-starter-ribbon:compileJava FROM-CACHE
+> Task :modules:blade-starter-excel:compileJava FROM-CACHE
+> Task :modules:blade-starter-excel:classes
+> Task :modules:blade-starter-excel:jar
+> Task :modules:blade-core-tool:compileJava FROM-CACHE
+> Task :modules:blade-starter-metrics:compileJava FROM-CACHE
+> Task :modules:blade-core-context:compileJava FROM-CACHE
+> Task :modules:blade-starter-auth:compileJava FROM-CACHE
+> Task :modules:blade-core-db:compileJava FROM-CACHE
+> Task :modules:blade-starter-cache:compileJava FROM-CACHE
+> Task :modules:blade-core-cloud:compileJava FROM-CACHE
+> Task :modules:blade-core-secure:compileJava FROM-CACHE
+> Task :modules:blade-starter-log:compileJava FROM-CACHE
+> Task :modules:blade-starter-mybatis:compileJava FROM-CACHE
+> Task :modules:blade-core-cloud:classes
+> Task :modules:blade-starter-redis:compileJava FROM-CACHE
+> Task :modules:blade-core-cloud:jar
+> Task :modules:blade-core-context:classes
+> Task :modules:blade-core-context:jar
+> Task :modules:blade-core-db:classes
+> Task :modules:blade-core-db:jar
+> Task :modules:blade-core-secure:classes
+> Task :modules:blade-core-secure:jar
+> Task :modules:blade-core-tool:classes
+> Task :modules:blade-core-tool:jar
+> Task :modules:blade-core-boot:compileJava FROM-CACHE
+> Task :modules:blade-starter-auth:classes
+> Task :modules:blade-core-boot:classes
+> Task :modules:blade-starter-auth:jar
+> Task :modules:blade-starter-cache:classes
+> Task :modules:blade-core-boot:jar
+> Task :modules:blade-starter-log:classes
+> Task :modules:blade-starter-cache:jar
+> Task :modules:blade-starter-metrics:classes
+> Task :modules:blade-starter-metrics:jar
+> Task :modules:blade-starter-log:jar
+> Task :modules:blade-starter-mybatis:classes
+> Task :modules:blade-starter-mybatis:jar
+> Task :modules:blade-starter-redis:classes
+> Task :modules:blade-starter-redis:jar
+> Task :modules:blade-starter-ribbon:classes
+> Task :modules:blade-starter-ribbon:jar
+> Task :modules:blade-starter-swagger:compileJava FROM-CACHE
+> Task :modules:blade-starter-swagger:classes
+> Task :modules:blade-starter-swagger:jar
+> Task :modules:blade-starter-tenant:compileJava FROM-CACHE
+> Task :modules:blade-starter-tenant:classes
+> Task :modules:blade-starter-tenant:jar
+> Task :modules:blade-biz-common:compileJava
+> Task :modules:blade-biz-common:classes
+> Task :modules:blade-biz-common:jar
+> Task :modules:blade-starter-mongo:compileJava
+> Task :modules:blade-starter-mongo:classes
+> Task :modules:blade-starter-mongo:jar
+> Task :modules:wdcx-im-mq:compileJava
+> Task :modules:blade-system-api:compileJava FROM-CACHE
+> Task :modules:blade-system-api:classes
+> Task :modules:blade-system-api:jar
+> Task :modules:wdcx-im-activity-api:compileJava
+> Task :modules:wdcx-im-tool:compileJava
+> Task :modules:blade-starter-trace:compileJava
+> Task :modules:blade-starter-trace:classes
+> Task :modules:blade-starter-trace:jar
+> Task :modules:blade-starter-transaction:compileJava
+> Task :modules:blade-starter-transaction:classes
+> Task :modules:blade-starter-transaction:jar
+> Task :modules:wdcx-im-coupon-api:compileJava
+> Task :modules:wdcx-im-creaitcard-api:compileJava
+
+> Task :modules:wdcx-im-cache:compileJava
+Note: /home/runner/work/PGTalk/PGTalk/source/pgtalk-app-service/pgtalk-commom/wdcx-im-cache/src/main/java/org/springblade/common/cache/msg/MsgManager.java uses unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+
+> Task :modules:wdcx-im-feed-api:compileJava
+/home/runner/work/PGTalk/PGTalk/source/pgtalk-app-service/pgtalk-service-api/wdcx-im-feed-api/src/main/java/org/springblade/im/feed/vo/FeedDetailVO.java:14: warning: Generating equals/hashCode implementation but without a call to superclass, even though this class does not extend java.lang.Object. If this is intentional, add '@EqualsAndHashCode(callSuper=false)' to your type.
+@Data
+^
+1 warning
+
+> Task :modules:wdcx-im-friend-api:compileJava
+> Task :modules:wdcx-im-group-api:compileJava
+> Task :modules:wdcx-im-movie-api:compileJava
+> Task :modules:wdcx-im-finance-api:compileJava
+> Task :modules:wdcx-im-operation-api:compileJava
+> Task :modules:wdcx-im-activity-api:classes
+> Task :modules:wdcx-im-activity-api:jar
+> Task :modules:wdcx-im-cache:classes
+> Task :modules:wdcx-im-cache:jar
+> Task :modules:wdcx-im-coupon-api:processResources
+> Task :modules:wdcx-im-coupon-api:classes
+> Task :modules:wdcx-im-coupon-api:jar
+> Task :modules:wdcx-im-creaitcard-api:processResources
+> Task :modules:wdcx-im-creaitcard-api:classes
+> Task :modules:wdcx-im-creaitcard-api:jar
+> Task :modules:wdcx-im-dao:processResources
+> Task :modules:wdcx-im-feed-api:processResources
+> Task :modules:wdcx-im-feed-api:classes
+> Task :modules:wdcx-im-feed-api:jar
+> Task :modules:wdcx-im-finance-api:processResources
+> Task :modules:wdcx-im-finance-api:classes
+> Task :modules:wdcx-im-finance-api:jar
+> Task :modules:wdcx-im-friend-api:processResources
+> Task :modules:wdcx-im-friend-api:classes
+> Task :modules:wdcx-im-friend-api:jar
+> Task :modules:wdcx-im-group-api:processResources
+> Task :modules:wdcx-im-group-api:classes
+> Task :modules:wdcx-im-group-api:jar
+> Task :modules:wdcx-im-movie-api:processResources
+> Task :modules:wdcx-im-movie-api:classes
+> Task :modules:wdcx-im-live-api:compileJava
+> Task :modules:wdcx-im-movie-api:jar
+> Task :modules:wdcx-im-mq:processResources
+> Task :modules:wdcx-im-mq:classes
+> Task :modules:wdcx-im-live-api:processResources
+> Task :modules:wdcx-im-live-api:classes
+> Task :modules:wdcx-im-mq:jar
+> Task :modules:wdcx-im-operation-api:processResources
+> Task :modules:wdcx-im-operation-api:classes
+> Task :modules:wdcx-im-operation-api:jar
+> Task :modules:wdcx-im-tool:processResources
+> Task :modules:wdcx-im-tool:classes
+> Task :modules:wdcx-im-live-api:jar
+> Task :modules:wdcx-im-tool:jar
+> Task :modules:wdcx-im-third-api:compileJava
+> Task :modules:wdcx-im-third-api:processResources
+> Task :modules:wdcx-im-third-api:classes
+> Task :modules:wdcx-im-third-api:jar
+> Task :modules:wdcx-im-user-api:compileJava
+> Task :modules:wdcx-im-user-api:processResources
+> Task :modules:wdcx-im-user-api:classes
+> Task :modules:wdcx-im-user-api:jar
+
+> Task :modules:wdcx-im-dao:compileJava
+/home/runner/work/PGTalk/PGTalk/source/pgtalk-app-service/pgtalk-biz-service/wdcx-im-dao/src/main/java/org/springblade/im/excel/TouristFeedbackExcelVo.java:17: warning: Generating equals/hashCode implementation but without a call to superclass, even though this class does not extend java.lang.Object. If this is intentional, add '@EqualsAndHashCode(callSuper=false)' to your type.
+@Data
+^
+/home/runner/work/PGTalk/PGTalk/source/pgtalk-app-service/pgtalk-biz-service/wdcx-im-dao/src/main/java/org/springblade/im/excel/AppFeedbackExcelVo.java:17: warning: Generating equals/hashCode implementation but without a call to superclass, even though this class does not extend java.lang.Object. If this is intentional, add '@EqualsAndHashCode(callSuper=false)' to your type.
+@Data
+^
+Note: /home/runner/work/PGTalk/PGTalk/source/pgtalk-app-service/pgtalk-biz-service/wdcx-im-dao/src/main/java/org/springblade/im/mapper/GroupMapper.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+2 warnings
+
+> Task :modules:wdcx-im-dao:classes
+> Task :modules:wdcx-im-dao:jar
+
+> Task :modules:pgtalk-common-tool:compileJava
+Note: /home/runner/work/PGTalk/PGTalk/source/pgtalk-app-service/pgtalk-biz-service/pgtalk-app/pgtalk-common-tool/src/main/java/org/springblade/common/utils/JwtUtils.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Note: Some input files use unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+
+> Task :modules:pgtalk-mongo-model:compileJava
+> Task :modules:pgtalk-mongo-model:classes
+> Task :modules:pgtalk-mongo-model:jar
+> Task :modules:pgtalk-common-tool:classes
+> Task :modules:pgtalk-common-tool:jar
+> Task :modules:pgtalk-common-starter:compileJava
+> Task :modules:pgtalk-common-starter:classes
+> Task :modules:pgtalk-common-starter:jar
+
+> Task :modules:pgtalk-feed:compileJava
+Note: Some input files use unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+
+> Task :modules:pgtalk-feed:classes
+
+> Task :modules:pgtalk-feed:runApp
+----启动中，读取到的环境变量:[dev]，jar地址:[/home/runner/work/PGTalk/PGTalk/modules/pgtalk-feed/build/classes/java/main/]----
+2026-12-27 20:23:42.221  INFO [pgTalk-feed,,,] 4725 --- [kground-preinit] o.h.validator.internal.util.Version      : HV000001: Hibernate Validator 6.1.7.Final
+2026-12-27 20:23:42.645  WARN [pgTalk-feed,,,] 4725 --- [kground-preinit] o.s.h.c.j.Jackson2ObjectMapperBuilder    : For Jackson Kotlin classes support please add "com.fasterxml.jackson.module:jackson-module-kotlin" to the classpath
+            ______  _             _       ___   ___
+            | ___ \| |           | |      \  \ /  /
+            | |_/ /| |  __ _   __| |  ___  \  V  /
+            | ___ \| | / _` | / _` | / _ \   > <
+            | |_/ /| || (_| || (_| ||  __/ /  .  \
+            \____/ |_| \__,_| \__,_| \___|/__/ \__\
+
+:: BladeX :: pgTalk-feed:dev :: Running SpringBoot 2.3.12.RELEASE :: 
+
+2026-12-27 20:23:42.867  INFO [pgTalk-feed,,,] 4725 --- [           main] org.reflections.Reflections              : Reflections took 36 ms to scan 1 urls, producing 3 keys and 6 values 
+2026-12-27 20:23:42.900  INFO [pgTalk-feed,,,] 4725 --- [           main] org.reflections.Reflections              : Reflections took 17 ms to scan 1 urls, producing 4 keys and 9 values 
+2026-12-27 20:23:42.917  INFO [pgTalk-feed,,,] 4725 --- [           main] org.reflections.Reflections              : Reflections took 14 ms to scan 1 urls, producing 3 keys and 10 values 
+2026-12-27 20:23:43.089  INFO [pgTalk-feed,,,] 4725 --- [           main] org.reflections.Reflections              : Reflections took 166 ms to scan 376 urls, producing 0 keys and 0 values 
+2026-12-27 20:23:43.096  INFO [pgTalk-feed,,,] 4725 --- [           main] org.reflections.Reflections              : Reflections took 6 ms to scan 1 urls, producing 1 keys and 5 values 
+2026-12-27 20:23:43.104  INFO [pgTalk-feed,,,] 4725 --- [           main] org.reflections.Reflections              : Reflections took 6 ms to scan 1 urls, producing 1 keys and 7 values 
+2026-12-27 20:23:43.112  INFO [pgTalk-feed,,,] 4725 --- [           main] org.reflections.Reflections              : Reflections took 6 ms to scan 1 urls, producing 2 keys and 8 values 
+2026-12-27 20:23:43.169  INFO [pgTalk-feed,,,] 4725 --- [           main] org.reflections.Reflections              : Reflections took 54 ms to scan 376 urls, producing 0 keys and 0 values 
+2026-12-27 20:23:43.776  WARN [pgTalk-feed,,,] 4725 --- [           main] c.a.c.n.c.NacosPropertySourceBuilder     : Ignore the empty nacos configuration and get it based on dataId[blade.yaml] & group[DEFAULT_GROUP]
+2026-12-27 20:23:43.783  WARN [pgTalk-feed,,,] 4725 --- [           main] c.a.c.n.c.NacosPropertySourceBuilder     : Ignore the empty nacos configuration and get it based on dataId[blade-dev.yaml] & group[DEFAULT_GROUP]
+2026-12-27 20:23:43.788  WARN [pgTalk-feed,,,] 4725 --- [           main] c.a.c.n.c.NacosPropertySourceBuilder     : Ignore the empty nacos configuration and get it based on dataId[pgTalk-feed] & group[DEFAULT_GROUP]
+2026-12-27 20:23:43.793  WARN [pgTalk-feed,,,] 4725 --- [           main] c.a.c.n.c.NacosPropertySourceBuilder     : Ignore the empty nacos configuration and get it based on dataId[pgTalk-feed.yaml] & group[DEFAULT_GROUP]
+2026-12-27 20:23:43.797  WARN [pgTalk-feed,,,] 4725 --- [           main] c.a.c.n.c.NacosPropertySourceBuilder     : Ignore the empty nacos configuration and get it based on dataId[pgTalk-feed-dev.yaml] & group[DEFAULT_GROUP]
+2026-12-27 20:23:43.798  INFO [pgTalk-feed,,,] 4725 --- [           main] b.c.PropertySourceBootstrapConfiguration : Located property source: [BootstrapPropertySource {name='bootstrapProperties-pgTalk-feed-dev.yaml,DEFAULT_GROUP'}, BootstrapPropertySource {name='bootstrapProperties-pgTalk-feed.yaml,DEFAULT_GROUP'}, BootstrapPropertySource {name='bootstrapProperties-pgTalk-feed,DEFAULT_GROUP'}, BootstrapPropertySource {name='bootstrapProperties-blade-dev.yaml,DEFAULT_GROUP'}, BootstrapPropertySource {name='bootstrapProperties-blade.yaml,DEFAULT_GROUP'}]
+2026-12-27 20:23:43.814  INFO [pgTalk-feed,,,] 4725 --- [           main] org.springblade.feed.FeedApplication     : The following profiles are active: dev
+2026-12-27 20:23:44.311  WARN [pgTalk-feed,,,] 4725 --- [           main] o.s.c.c.u.SpringFactoryImportSelector    : More than one implementation of @EnableCircuitBreaker (now relying on @Conditionals to pick one): [org.springframework.cloud.netflix.hystrix.HystrixCircuitBreakerConfiguration, com.alibaba.cloud.sentinel.custom.SentinelCircuitBreakerConfiguration]
+2026-12-27 20:23:45.229  WARN [pgTalk-feed,,,] 4725 --- [           main] o.s.boot.actuate.endpoint.EndpointId     : Endpoint ID 'dynamic-tp' contains invalid characters, please migrate to a valid format.
+2026-12-27 20:23:45.450  INFO [pgTalk-feed,,,] 4725 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode!
+2026-12-27 20:23:45.452  INFO [pgTalk-feed,,,] 4725 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data MongoDB repositories in DEFAULT mode.
+2026-12-27 20:23:45.467  INFO [pgTalk-feed,,,] 4725 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 13ms. Found 0 MongoDB repository interfaces.
+2026-12-27 20:23:45.477  INFO [pgTalk-feed,,,] 4725 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode!
+2026-12-27 20:23:45.478  INFO [pgTalk-feed,,,] 4725 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-12-27 20:23:45.488  INFO [pgTalk-feed,,,] 4725 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 2ms. Found 0 Redis repository interfaces.
+2026-12-27 20:23:45.538  WARN [pgTalk-feed,,,] 4725 --- [           main] o.s.boot.actuate.endpoint.EndpointId     : Endpoint ID 'service-registry' contains invalid characters, please migrate to a valid format.
+2026-12-27 20:23:45.582  WARN [pgTalk-feed,,,] 4725 --- [           main] o.s.boot.actuate.endpoint.EndpointId     : Endpoint ID 'hystrix.stream' contains invalid characters, please migrate to a valid format.
+2026-12-27 20:23:45.827  INFO [pgTalk-feed,,,] 4725 --- [           main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=f557616d-0101-37b1-8d35-5f7713c810e2
+2026-12-27 20:23:45.842  INFO [pgTalk-feed,,,] 4725 --- [           main] s.c.l.p.BladePropertySourcePostProcessor : BladePropertySourcePostProcessor init.
+2026-12-27 20:23:45.842  INFO [pgTalk-feed,,,] 4725 --- [           main] s.c.l.p.BladePropertySourcePostProcessor : BladePropertySourcePostProcessor process @BladePropertySource bean.
+2026-12-27 20:23:46.076  INFO [pgTalk-feed,,,] 4725 --- [           main] i.s.s.b.a.SeataAutoConfiguration         : Automatically configure Seata
+2026-12-27 20:23:46.079  INFO [pgTalk-feed,,,] 4725 --- [           main] io.seata.config.FileConfiguration        : The file name of the operation is registry
+2026-12-27 20:23:46.136  INFO [pgTalk-feed,,,] 4725 --- [           main] io.seata.config.ConfigurationFactory     : load Configuration:FileConfiguration$$EnhancerByCGLIB$$862af1eb
+2026-12-27 20:23:49.157 ERROR [pgTalk-feed,,,] 4725 --- [           main] c.a.n.c.remote.client.grpc.GrpcClient    : Server check fail, please check server 192.168.2.22 ,port 9848 is available , error ={}
+
+java.util.concurrent.TimeoutException: Waited 3000 milliseconds (plus 84435 nanoseconds delay) for com.alibaba.nacos.shaded.io.grpc.stub.ClientCalls$GrpcFuture@4e111e08[status=PENDING, info=[GrpcFuture{clientCall={delegate={delegate=ClientCallImpl{method=MethodDescriptor{fullMethodName=Request/request, type=UNARY, idempotent=false, safe=false, sampledToLocalTracing=true, requestMarshaller=com.alibaba.nacos.shaded.io.grpc.protobuf.lite.ProtoLiteUtils$MessageMarshaller@59263f7b, responseMarshaller=com.alibaba.nacos.shaded.io.grpc.protobuf.lite.ProtoLiteUtils$MessageMarshaller@7ddcd3d, schemaDescriptor=com.alibaba.nacos.api.grpc.auto.RequestGrpc$RequestMethodDescriptorSupplier@447a557b}}}}}]]
+	at com.alibaba.nacos.shaded.com.google.common.util.concurrent.AbstractFuture.get(AbstractFuture.java:508)
+	at com.alibaba.nacos.common.remote.client.grpc.GrpcClient.serverCheck(GrpcClient.java:146)
+	at com.alibaba.nacos.common.remote.client.grpc.GrpcClient.connectToServer(GrpcClient.java:268)
+	at com.alibaba.nacos.common.remote.client.RpcClient.start(RpcClient.java:394)
+	at com.alibaba.nacos.client.config.impl.ClientWorker$ConfigRpcTransportClient.ensureRpcClient(ClientWorker.java:941)
+	at com.alibaba.nacos.client.config.impl.ClientWorker$ConfigRpcTransportClient.getOneRunningClient(ClientWorker.java:1104)
+	at com.alibaba.nacos.client.config.impl.ClientWorker$ConfigRpcTransportClient.queryConfig(ClientWorker.java:996)
+	at com.alibaba.nacos.client.config.impl.ClientWorker.getServerConfig(ClientWorker.java:407)
+	at com.alibaba.nacos.client.config.NacosConfigService.getConfigInner(NacosConfigService.java:166)
+	at com.alibaba.nacos.client.config.NacosConfigService.getConfig(NacosConfigService.java:94)
+	at io.seata.config.nacos.NacosConfiguration.initSeataConfig(NacosConfiguration.java:301)
+	at io.seata.config.nacos.NacosConfiguration.<init>(NacosConfiguration.java:101)
+	at io.seata.config.nacos.NacosConfiguration.getInstance(NacosConfiguration.java:87)
+	at io.seata.config.nacos.NacosConfigurationProvider.provide(NacosConfigurationProvider.java:29)
+	at io.seata.config.ConfigurationFactory.buildConfiguration(ConfigurationFactory.java:131)
+	at io.seata.config.ConfigurationFactory.getInstance(ConfigurationFactory.java:94)
+	at io.seata.spring.annotation.GlobalTransactionScanner.<init>(GlobalTransactionScanner.java:87)
+	at io.seata.spring.annotation.GlobalTransactionScanner.<init>(GlobalTransactionScanner.java:143)
+	at io.seata.spring.boot.autoconfigure.SeataAutoConfiguration.globalTransactionScanner(SeataAutoConfiguration.java:55)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.springframework.beans.factory.support.SimpleInstantiationStrategy.instantiate(SimpleInstantiationStrategy.java:154)
+	at org.springframework.beans.factory.support.ConstructorResolver.instantiate(ConstructorResolver.java:652)
+	at org.springframework.beans.factory.support.ConstructorResolver.instantiateUsingFactoryMethod(ConstructorResolver.java:637)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.instantiateUsingFactoryMethod(AbstractAutowireCapableBeanFactory.java:1341)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBeanInstance(AbstractAutowireCapableBeanFactory.java:1181)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:556)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:516)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:324)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:234)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:322)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:207)
+	at org.springframework.context.support.PostProcessorRegistrationDelegate.registerBeanPostProcessors(PostProcessorRegistrationDelegate.java:229)
+	at org.springframework.context.support.AbstractApplicationContext.registerBeanPostProcessors(AbstractApplicationContext.java:723)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:536)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:143)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:755)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:747)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:402)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:312)
+	at org.springframework.boot.builder.SpringApplicationBuilder.run(SpringApplicationBuilder.java:140)
+	at org.springblade.core.launch.BladeApplication.run(BladeApplication.java:50)
+	at org.springblade.feed.FeedApplication.main(FeedApplication.java:25)
+
+2026-12-27 20:23:52.162 ERROR [pgTalk-feed,,,] 4725 --- [           main] c.a.n.c.remote.client.grpc.GrpcClient    : Server check fail, please check server 192.168.2.22 ,port 9848 is available , error ={}
+
+java.util.concurrent.TimeoutException: Waited 3000 milliseconds (plus 84936 nanoseconds delay) for com.alibaba.nacos.shaded.io.grpc.stub.ClientCalls$GrpcFuture@72998021[status=PENDING, info=[GrpcFuture{clientCall={delegate={delegate=ClientCallImpl{method=MethodDescriptor{fullMethodName=Request/request, type=UNARY, idempotent=false, safe=false, sampledToLocalTracing=true, requestMarshaller=com.alibaba.nacos.shaded.io.grpc.protobuf.lite.ProtoLiteUtils$MessageMarshaller@59263f7b, responseMarshaller=com.alibaba.nacos.shaded.io.grpc.protobuf.lite.ProtoLiteUtils$MessageMarshaller@7ddcd3d, schemaDescriptor=com.alibaba.nacos.api.grpc.auto.RequestGrpc$RequestMethodDescriptorSupplier@447a557b}}}}}]]
+	at com.alibaba.nacos.shaded.com.google.common.util.concurrent.AbstractFuture.get(AbstractFuture.java:508)
+	at com.alibaba.nacos.common.remote.client.grpc.GrpcClient.serverCheck(GrpcClient.java:146)
+	at com.alibaba.nacos.common.remote.client.grpc.GrpcClient.connectToServer(GrpcClient.java:268)
+	at com.alibaba.nacos.common.remote.client.RpcClient.start(RpcClient.java:394)
+	at com.alibaba.nacos.client.config.impl.ClientWorker$ConfigRpcTransportClient.ensureRpcClient(ClientWorker.java:941)
+	at com.alibaba.nacos.client.config.impl.ClientWorker$ConfigRpcTransportClient.getOneRunningClient(ClientWorker.java:1104)
+	at com.alibaba.nacos.client.config.impl.ClientWorker$ConfigRpcTransportClient.queryConfig(ClientWorker.java:996)
+	at com.alibaba.nacos.client.config.impl.ClientWorker.getServerConfig(ClientWorker.java:407)
+	at com.alibaba.nacos.client.config.NacosConfigService.getConfigInner(NacosConfigService.java:166)
+	at com.alibaba.nacos.client.config.NacosConfigService.getConfig(NacosConfigService.java:94)
+	at io.seata.config.nacos.NacosConfiguration.initSeataConfig(NacosConfiguration.java:301)
+	at io.seata.config.nacos.NacosConfiguration.<init>(NacosConfiguration.java:101)
+	at io.seata.config.nacos.NacosConfiguration.getInstance(NacosConfiguration.java:87)
+	at io.seata.config.nacos.NacosConfigurationProvider.provide(NacosConfigurationProvider.java:29)
+	at io.seata.config.ConfigurationFactory.buildConfiguration(ConfigurationFactory.java:131)
+	at io.seata.config.ConfigurationFactory.getInstance(ConfigurationFactory.java:94)
+	at io.seata.spring.annotation.GlobalTransactionScanner.<init>(GlobalTransactionScanner.java:87)
+	at io.seata.spring.annotation.GlobalTransactionScanner.<init>(GlobalTransactionScanner.java:143)
+	at io.seata.spring.boot.autoconfigure.SeataAutoConfiguration.globalTransactionScanner(SeataAutoConfiguration.java:55)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.springframework.beans.factory.support.SimpleInstantiationStrategy.instantiate(SimpleInstantiationStrategy.java:154)
+	at org.springframework.beans.factory.support.ConstructorResolver.instantiate(ConstructorResolver.java:652)
+	at org.springframework.beans.factory.support.ConstructorResolver.instantiateUsingFactoryMethod(ConstructorResolver.java:637)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.instantiateUsingFactoryMethod(AbstractAutowireCapableBeanFactory.java:1341)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBeanInstance(AbstractAutowireCapableBeanFactory.java:1181)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:556)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:516)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:324)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:234)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:322)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:207)
+	at org.springframework.context.support.PostProcessorRegistrationDelegate.registerBeanPostProcessors(PostProcessorRegistrationDelegate.java:229)
+	at org.springframework.context.support.AbstractApplicationContext.registerBeanPostProcessors(AbstractApplicationContext.java:723)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:536)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:143)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:755)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:747)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:402)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:312)
+	at org.springframework.boot.builder.SpringApplicationBuilder.run(SpringApplicationBuilder.java:140)
+	at org.springblade.core.launch.BladeApplication.run(BladeApplication.java:50)
+	at org.springblade.feed.FeedApplication.main(FeedApplication.java:25)
+
+2026-12-27 20:23:55.164 ERROR [pgTalk-feed,,,] 4725 --- [           main] c.a.n.c.remote.client.grpc.GrpcClient    : Server check fail, please check server 192.168.2.22 ,port 9848 is available , error ={}
+
+java.util.concurrent.TimeoutException: Waited 3000 milliseconds (plus 70531 nanoseconds delay) for com.alibaba.nacos.shaded.io.grpc.stub.ClientCalls$GrpcFuture@43de88f3[status=PENDING, info=[GrpcFuture{clientCall={delegate={delegate=ClientCallImpl{method=MethodDescriptor{fullMethodName=Request/request, type=UNARY, idempotent=false, safe=false, sampledToLocalTracing=true, requestMarshaller=com.alibaba.nacos.shaded.io.grpc.protobuf.lite.ProtoLiteUtils$MessageMarshaller@59263f7b, responseMarshaller=com.alibaba.nacos.shaded.io.grpc.protobuf.lite.ProtoLiteUtils$MessageMarshaller@7ddcd3d, schemaDescriptor=com.alibaba.nacos.api.grpc.auto.RequestGrpc$RequestMethodDescriptorSupplier@447a557b}}}}}]]
+	at com.alibaba.nacos.shaded.com.google.common.util.concurrent.AbstractFuture.get(AbstractFuture.java:508)
+	at com.alibaba.nacos.common.remote.client.grpc.GrpcClient.serverCheck(GrpcClient.java:146)
+	at com.alibaba.nacos.common.remote.client.grpc.GrpcClient.connectToServer(GrpcClient.java:268)
+	at com.alibaba.nacos.common.remote.client.RpcClient.start(RpcClient.java:394)
+	at com.alibaba.nacos.client.config.impl.ClientWorker$ConfigRpcTransportClient.ensureRpcClient(ClientWorker.java:941)
+	at com.alibaba.nacos.client.config.impl.ClientWorker$ConfigRpcTransportClient.getOneRunningClient(ClientWorker.java:1104)
+	at com.alibaba.nacos.client.config.impl.ClientWorker$ConfigRpcTransportClient.queryConfig(ClientWorker.java:996)
+	at com.alibaba.nacos.client.config.impl.ClientWorker.getServerConfig(ClientWorker.java:407)
+	at com.alibaba.nacos.client.config.NacosConfigService.getConfigInner(NacosConfigService.java:166)
+	at com.alibaba.nacos.client.config.NacosConfigService.getConfig(NacosConfigService.java:94)
+	at io.seata.config.nacos.NacosConfiguration.initSeataConfig(NacosConfiguration.java:301)
+	at io.seata.config.nacos.NacosConfiguration.<init>(NacosConfiguration.java:101)
+	at io.seata.config.nacos.NacosConfiguration.getInstance(NacosConfiguration.java:87)
+	at io.seata.config.nacos.NacosConfigurationProvider.provide(NacosConfigurationProvider.java:29)
+	at io.seata.config.ConfigurationFactory.buildConfiguration(ConfigurationFactory.java:131)
+	at io.seata.config.ConfigurationFactory.getInstance(ConfigurationFactory.java:94)
+	at io.seata.spring.annotation.GlobalTransactionScanner.<init>(GlobalTransactionScanner.java:87)
+	at io.seata.spring.annotation.GlobalTransactionScanner.<init>(GlobalTransactionScanner.java:143)
+	at io.seata.spring.boot.autoconfigure.SeataAutoConfiguration.globalTransactionScanner(SeataAutoConfiguration.java:55)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.springframework.beans.factory.support.SimpleInstantiationStrategy.instantiate(SimpleInstantiationStrategy.java:154)
+	at org.springframework.beans.factory.support.ConstructorResolver.instantiate(ConstructorResolver.java:652)
+	at org.springframework.beans.factory.support.ConstructorResolver.instantiateUsingFactoryMethod(ConstructorResolver.java:637)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.instantiateUsingFactoryMethod(AbstractAutowireCapableBeanFactory.java:1341)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBeanInstance(AbstractAutowireCapableBeanFactory.java:1181)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:556)
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:516)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:324)
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:234)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:322)
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:207)
+	at org.springframework.context.support.PostProcessorRegistrationDelegate.registerBeanPostProcessors(PostProcessorRegistrationDelegate.java:229)
+	at org.springframework.context.support.AbstractApplicationContext.registerBeanPostProcessors(AbstractApplicationContext.java:723)
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:536)
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:143)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:755)
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:747)
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:402)
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:312)
+	at org.springframework.boot.builder.SpringApplicationBuilder.run(SpringApplicationBuilder.java:140)
+	at org.springblade.core.launch.BladeApplication.run(BladeApplication.java:50)
+	at org.springblade.feed.FeedApplication.main(FeedApplication.java:25)
+
+2026-12-27 20:23:55.267 ERROR [pgTalk-feed,,,] 4725 --- [           main] com.alibaba.nacos.common.remote.client   : Send request fail, request=ConfigQueryRequest{headers={charset=UTF-8, Client-AppName=unknown, Client-RequestToken=44ad4289ec61837548f4fd4aded3cd9c, Client-RequestTS=1798403035166, exConfigInfo=true, notify=false, Timestamp=1798403035167}, requestId='null'}, retryTimes=0,errorMessage=Client not connected,current status:STARTING
+2026-12-27 20:23:55.368 ERROR [pgTalk-feed,,,] 4725 --- [           main] com.alibaba.nacos.common.remote.client   : Send request fail, request=ConfigQueryRequest{headers={charset=UTF-8, Client-AppName=unknown, Client-RequestToken=44ad4289ec61837548f4fd4aded3cd9c, Client-RequestTS=1798403035166, exConfigInfo=true, notify=false, Timestamp=1798403035167}, requestId='null'}, retryTimes=1,errorMessage=Client not connected,current status:STARTING
+2026-12-27 20:23:55.468 ERROR [pgTalk-feed,,,] 4725 --- [           main] com.alibaba.nacos.common.remote.client   : Send request fail, request=ConfigQueryRequest{headers={charset=UTF-8, Client-AppName=unknown, Client-RequestToken=44ad4289ec61837548f4fd4aded3cd9c, Client-RequestTS=1798403035166, exConfigInfo=true, notify=false, Timestamp=1798403035167}, requestId='null'}, retryTimes=2,errorMessage=Client not connected,current status:STARTING
+2026-12-27 20:23:55.715 ERROR [pgTalk-feed,,,] 4725 --- [           main] com.alibaba.nacos.common.remote.client   : Send request fail, request=ConfigQueryRequest{headers={charset=UTF-8, Client-AppName=unknown, Client-RequestToken=2e8bec53ca68afa8829a17237b064b75, Client-RequestTS=1798403035614, exConfigInfo=true, notify=false, Timestamp=1798403035614}, requestId='null'}, retryTimes=0,errorMessage=Client not connected,current status:STARTING
+2026-12-27 20:23:55.815 ERROR [pgTalk-feed,,,] 4725 --- [           main] com.alibaba.nacos.common.remote.client   : Send request fail, request=ConfigQueryRequest{headers={charset=UTF-8, Client-AppName=unknown, Client-RequestToken=2e8bec53ca68afa8829a17237b064b75, Client-RequestTS=1798403035614, exConfigInfo=true, notify=false, Timestamp=1798403035614}, requestId='null'}, retryTimes=1,errorMessage=Client not connected,current status:STARTING
+2026-12-27 20:23:55.915 ERROR [pgTalk-feed,,,] 4725 --- [           main] com.alibaba.nacos.common.remote.client   : Send request fail, request=ConfigQueryRequest{headers={charset=UTF-8, Client-AppName=unknown, Client-RequestToken=2e8bec53ca68afa8829a17237b064b75, Client-RequestTS=1798403035614, exConfigInfo=true, notify=false, Timestamp=1798403035614}, requestId='null'}, retryTimes=2,errorMessage=Client not connected,current status:STARTING
+2026-12-27 20:23:55.917  INFO [pgTalk-feed,,,] 4725 --- [           main] i.s.s.a.GlobalTransactionScanner         : Initializing Global Transaction Clients ... 
+2026-12-27 20:23:56.024 ERROR [pgTalk-feed,,,] 4725 --- [           main] com.alibaba.nacos.common.remote.client   : Send request fail, request=ConfigQueryRequest{headers={charset=UTF-8, Client-AppName=unknown, Client-RequestToken=b52464aba03f5a3f9038e170d256df8f, Client-RequestTS=1798403035923, exConfigInfo=true, notify=false, Timestamp=1798403035923}, requestId='null'}, retryTimes=0,errorMessage=Client not connected,current status:STARTING
+2026-12-27 20:23:56.124 ERROR [pgTalk-feed,,,] 4725 --- [           main] com.alibaba.nacos.common.remote.client   : Send request fail, request=ConfigQueryRequest{headers={charset=UTF-8, Client-AppName=unknown, Client-RequestToken=b52464aba03f5a3f9038e170d256df8f, Client-RequestTS=1798403035923, exConfigInfo=true, notify=false, Timestamp=1798403035923}, requestId='null'}, retryTimes=1,errorMessage=Client not connected,current status:STARTING
+2026-12-27 20:23:56.225 ERROR [pgTalk-feed,,,] 4725 --- [           main] com.alibaba.nacos.common.remote.client   : Send request fail, request=ConfigQueryRequest{headers={charset=UTF-8, Client-AppName=unknown, Client-RequestToken=b52464aba03f5a3f9038e170d256df8f, Client-RequestTS=1798403035923, exConfigInfo=true, notify=false, Timestamp=1798403035923}, requestId='null'}, retryTimes=2,errorMessage=Client not connected,current status:STARTING
+2026-12-27 20:23:56.327 ERROR [pgTalk-feed,,,] 4725 --- [           main] com.alibaba.nacos.common.remote.client   : Send request fail, request=ConfigQueryRequest{headers={charset=UTF-8, Client-AppName=unknown, Client-RequestToken=48d1ff81816d67901c9c07766d577e37, Client-RequestTS=1798403036227, exConfigInfo=true, notify=false, Timestamp=1798403036227}, requestId='null'}, retryTimes=0,errorMessage=Client not connected,current status:STARTING
+2026-12-27 20:23:56.428 ERROR [pgTalk-feed,,,] 4725 --- [           main] com.alibaba.nacos.common.remote.client   : Send request fail, request=ConfigQueryRequest{headers={charset=UTF-8, Client-AppName=unknown, Client-RequestToken=48d1ff81816d67901c9c07766d577e37, Client-RequestTS=1798403036227, exConfigInfo=true, notify=false, Timestamp=1798403036227}, requestId='null'}, retryTimes=1,errorMessage=Client not connected,current status:STARTING
+2026-12-27 20:23:56.528 ERROR [pgTalk-feed,,,] 4725 --- [           main] com.alibaba.nacos.common.remote.client   : Send request fail, request=ConfigQueryRequest{headers={charset=UTF-8, Client-AppName=unknown, Client-RequestToken=48d1ff81816d67901c9c07766d577e37, Client-RequestTS=1798403036227, exConfigInfo=true, notify=false, Timestamp=1798403036227}, requestId='null'}, retryTimes=2,errorMessage=Client not connected,current status:STARTING
+2026-12-27 20:23:56.631 ERROR [pgTalk-feed,,,] 4725 --- [           main] com.alibaba.nacos.common.remote.client   : Send request fail, request=ConfigQueryRequest{headers={charset=UTF-8, Client-AppName=unknown, Client-RequestToken=350447f63a5d437ca37e53e7db9eda99, Client-RequestTS=1798403036530, exConfigInfo=true, notify=false, Timestamp=1798403036531}, requestId='null'}, retryTimes=0,errorMessage=Client not connected,current status:STARTING
+2026-12-27 20:23:56.732 ERROR [pgTalk-feed,,,] 4725 --- [           main] com.alibaba.nacos.common.remote.client   : Send request fail, request=ConfigQueryRequest{headers={charset=UTF-8, Client-AppName=unknown, Client-RequestToken=350447f63a5d437ca37e53e7db9eda99, Client-RequestTS=1798403036530, exConfigInfo=true, notify=false, Timestamp=1798403036531}, requestId='null'}, retryTimes=1,errorMessage=Client not connected,current status:STARTING
+2026-12-27 20:23:56.832 ERROR [pgTalk-feed,,,] 4725 --- [           main] com.alibaba.nacos.common.remote.client   : Send request fail, request=ConfigQueryRequest{headers={charset=UTF-8, Client-AppName=unknown, Client-RequestToken=350447f63a5d437ca37e53e7db9eda99, Client-RequestTS=1798403036530, exConfigInfo=true, notify=false, Timestamp=1798403036531}, requestId='null'}, retryTimes=2,errorMessage=Client not connected,current status:STARTING
+2026-12-27 20:23:56.935 ERROR [pgTalk-feed,,,] 4725 --- [           main] com.alibaba.nacos.common.remote.client   : Send request fail, request=ConfigQueryRequest{headers={charset=UTF-8, Client-AppName=unknown, Client-RequestToken=40fe5d267d6eb475504dc041f1d876a7, Client-RequestTS=1798403036835, exConfigInfo=true, notify=false, Timestamp=1798403036835}, requestId='null'}, retryTimes=0,errorMessage=Client not connected,current status:STARTING
+2026-12-27 20:23:57.036 ERROR [pgTalk-feed,,,] 4725 --- [           main] com.alibaba.nacos.common.remote.client   : Send request fail, request=ConfigQueryRequest{headers={charset=UTF-8, Client-AppName=unknown, Client-RequestToken=40fe5d267d6eb475504dc041f1d876a7, Client-RequestTS=1798403036835, exConfigInfo=true, notify=false, Timestamp=1798403036835}, requestId='null'}, retryTimes=1,errorMessage=Client not connected,current status:STARTING
+2026-12-27 20:23:57.136 ERROR [pgTalk-feed,,,] 4725 --- [           main] com.alibaba.nacos.common.remote.client   : Send request fail, request=ConfigQueryRequest{headers={charset=UTF-8, Client-AppName=unknown, Client-RequestToken=40fe5d267d6eb475504dc041f1d876a7, Client-RequestTS=1798403036835, exConfigInfo=true, notify=false, Timestamp=1798403036835}, requestId='null'}, retryTimes=2,errorMessage=Client not connected,current status:STARTING
+2026-12-27 20:23:57.239 ERROR [pgTalk-feed,,,] 4725 --- [           main] com.alibaba.nacos.common.remote.client   : Send request fail, request=ConfigQueryRequest{headers={charset=UTF-8, Client-AppName=unknown, Client-RequestToken=cd4db4659b5e76bd5f6447f7e7012052, Client-RequestTS=1798403037138, exConfigInfo=true, notify=false, Timestamp=1798403037138}, requestId='null'}, retryTimes=0,errorMessage=Client not connected,current status:STARTING
+2026-12-27 20:23:57.339 ERROR [pgTalk-feed,,,] 4725 --- [           main] com.alibaba.nacos.common.remote.client   : Send request fail, request=ConfigQueryRequest{headers={charset=UTF-8, Client-AppName=unknown, Client-RequestToken=cd4db4659b5e76bd5f6447f7e7012052, Client-RequestTS=1798403037138, exConfigInfo=true, notify=false, Timestamp=1798403037138}, requestId='null'}, retryTimes=1,errorMessage=Client not connected,current status:STARTING
+2026-12-27 20:23:57.439 ERROR [pgTalk-feed,,,] 4725 --- [           main] com.alibaba.nacos.common.remote.client   : Send request fail, request=ConfigQueryRequest{headers={charset=UTF-8, Client-AppName=unknown, Client-RequestToken=cd4db4659b5e76bd5f6447f7e7012052, Client-RequestTS=1798403037138, exConfigInfo=true, notify=false, Timestamp=1798403037138}, requestId='null'}, retryTimes=2,errorMessage=Client not connected,current status:STARTING
+2026-12-27 20:23:57.543 ERROR [pgTalk-feed,,,] 4725 --- [           main] com.alibaba.nacos.common.remote.client   : Send request fail, request=ConfigQueryRequest{headers={charset=UTF-8, Client-AppName=unknown, Client-RequestToken=01eb3fcf4a2962557283b277203e02b5, Client-RequestTS=1798403037443, exConfigInfo=true, notify=false, Timestamp=1798403037443}, requestId='null'}, retryTimes=0,errorMessage=Client not connected,current status:STARTING
+2026-12-27 20:23:57.644 ERROR [pgTalk-feed,,,] 4725 --- [           main] com.alibaba.nacos.common.remote.client   : Send request fail, request=ConfigQueryRequest{headers={charset=UTF-8, Client-AppName=unknown, Client-RequestToken=01eb3fcf4a2962557283b277203e02b5, Client-RequestTS=1798403037443, exConfigInfo=true, notify=false, Timestamp=1798403037443}, requestId='null'}, retryTimes=1,errorMessage=Client not connected,current status:STARTING
+2026-12-27 20:23:57.744 ERROR [pgTalk-feed,,,] 4725 --- [           main] com.alibaba.nacos.common.remote.client   : Send request fail, request=ConfigQueryRequest{headers={charset=UTF-8, Client-AppName=unknown, Client-RequestToken=01eb3fcf4a2962557283b277203e02b5, Client-RequestTS=1798403037443, exConfigInfo=true, notify=false, Timestamp=1798403037443}, requestId='null'}, retryTimes=2,errorMessage=Client not connected,current status:STARTING
+2026-12-27 20:23:57.850 ERROR [pgTalk-feed,,,] 4725 --- [           main] com.alibaba.nacos.common.remote.client   : Send request fail, request=ConfigQueryRequest{headers={charset=UTF-8, Client-AppName=unknown, Client-RequestToken=a66ec3b10da056744bb3ffdfeb535ef2, Client-RequestTS=1798403037750, exConfigInfo=true, notify=false, Timestamp=1798403037750}, requestId='null'}, retryTimes=0,errorMessage=Client not connected,current status:STARTING
+2026-12-27 20:23:57.951 ERROR [pgTalk-feed,,,] 4725 --- [           main] com.alibaba.nacos.common.remote.client   : Send request fail, request=ConfigQueryRequest{headers={charset=UTF-8, Client-AppName=unknown, Client-RequestToken=a66ec3b10da056744bb3ffdfeb535ef2, Client-RequestTS=1798403037750, exConfigInfo=true, notify=false, Timestamp=1798403037750}, requestId='null'}, retryTimes=1,errorMessage=Client not connected,current status:STARTING
+2026-12-27 20:23:58.051 ERROR [pgTalk-feed,,,] 4725 --- [           main] com.alibaba.nacos.common.remote.client   : Send request fail, request=ConfigQueryRequest{headers={charset=UTF-8, Client-AppName=unknown, Client-RequestToken=a66ec3b10da056744bb3ffdfeb535ef2, Client-RequestTS=1798403037750, exConfigInfo=true, notify=false, Timestamp=1798403037750}, requestId='null'}, retryTimes=2,errorMessage=Client not connected,current status:STARTING
+2026-12-27 20:23:58.154 ERROR [pgTalk-feed,,,] 4725 --- [           main] com.alibaba.nacos.common.remote.client   : Send request fail, request=ConfigQueryRequest{headers={charset=UTF-8, Client-AppName=unknown, Client-RequestToken=4d01f6efaf6437d648befa4ecfbed3de, Client-RequestTS=1798403038053, exConfigInfo=true, notify=false, Timestamp=1798403038054}, requestId='null'}, retryTimes=0,errorMessage=Client not connected,current status:STARTING
+2026-12-27 20:23:58.171 ERROR [pgTalk-feed,,,] 4725 --- [t.remote.worker] c.a.n.c.remote.client.grpc.GrpcClient    : Server check fail, please check server 192.168.2.22 ,port 9848 is available , error ={}
+
+java.util.concurrent.TimeoutException: Waited 3000 milliseconds (plus 67186 nanoseconds delay) for com.alibaba.nacos.shaded.io.grpc.stub.ClientCalls$GrpcFuture@35216065[status=PENDING, info=[GrpcFuture{clientCall={delegate={delegate=ClientCallImpl{method=MethodDescriptor{fullMethodName=Request/request, type=UNARY, idempotent=false, safe=false, sampledToLocalTracing=true, requestMarshaller=com.alibaba.nacos.shaded.io.grpc.protobuf.lite.ProtoLiteUtils$MessageMarshaller@59263f7b, responseMarshaller=com.alibaba.nacos.shaded.io.grpc.protobuf.lite.ProtoLiteUtils$MessageMarshaller@7ddcd3d, schemaDescriptor=com.alibaba.nacos.api.grpc.auto.RequestGrpc$RequestMethodDescriptorSupplier@447a557b}}}}}]]
+	at com.alibaba.nacos.shaded.com.google.common.util.concurrent.AbstractFuture.get(AbstractFuture.java:508)
+	at com.alibaba.nacos.common.remote.client.grpc.GrpcClient.serverCheck(GrpcClient.java:146)
+	at com.alibaba.nacos.common.remote.client.grpc.GrpcClient.connectToServer(GrpcClient.java:268)
+	at com.alibaba.nacos.common.remote.client.RpcClient.reconnect(RpcClient.java:528)
+	at com.alibaba.nacos.common.remote.client.RpcClient$3.run(RpcClient.java:373)
+	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:511)
+	at java.util.concurrent.FutureTask.run(FutureTask.java:266)
+	at java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.access$201(ScheduledThreadPoolExecutor.java:180)
+	at java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:293)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1149)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+	at java.lang.Thread.run(Thread.java:750)
+
+2026-12-27 20:23:58.255 ERROR [pgTalk-feed,,,] 4725 --- [           main] com.alibaba.nacos.common.remote.client   : Send request fail, request=ConfigQueryRequest{headers={charset=UTF-8, Client-AppName=unknown, Client-RequestToken=4d01f6efaf6437d648befa4ecfbed3de, Client-RequestTS=1798403038053, exConfigInfo=true, notify=false, Timestamp=1798403038054}, requestId='null'}, retryTimes=1,errorMessage=Client not connected,current status:STARTING
+2026-12-27 20:23:58.355 ERROR [pgTalk-feed,,,] 4725 --- [           main] com.alibaba.nacos.common.remote.client   : Send request fail, request=ConfigQueryRequest{headers={charset=UTF-8, Client-AppName=unknown, Client-RequestToken=4d01f6efaf6437d648befa4ecfbed3de, Client-RequestTS=1798403038053, exConfigInfo=true, notify=false, Timestamp=1798403038054}, requestId='null'}, retryTimes=2,errorMessage=Client not connected,current status:STARTING
+2026-12-27 20:23:58.465 ERROR [pgTalk-feed,,,] 4725 --- [           main] com.alibaba.nacos.common.remote.client   : Send request fail, request=ConfigQueryRequest{headers={charset=UTF-8, Client-AppName=unknown, Client-RequestToken=e056b522bc4c7acf74209db86f02a7f9, Client-RequestTS=1798403038364, exConfigInfo=true, notify=false, Timestamp=1798403038364}, requestId='null'}, retryTimes=0,errorMessage=Client not connected,current status:STARTING
+2026-12-27 20:23:58.565 ERROR [pgTalk-feed,,,] 4725 --- [           main] com.alibaba.nacos.common.remote.client   : Send request fail, request=ConfigQueryRequest{headers={charset=UTF-8, Client-AppName=unknown, Client-RequestToken=e056b522bc4c7acf74209db86f02a7f9, Client-RequestTS=1798403038364, exConfigInfo=true, notify=false, Timestamp=1798403038364}, requestId='null'}, retryTimes=1,errorMessage=Client not connected,current status:STARTING
+2026-12-27 20:23:58.665 ERROR [pgTalk-feed,,,] 4725 --- [           main] com.alibaba.nacos.common.remote.client   : Send request fail, request=ConfigQueryRequest{headers={charset=UTF-8, Client-AppName=unknown, Client-RequestToken=e056b522bc4c7acf74209db86f02a7f9, Client-RequestTS=1798403038364, exConfigInfo=true, notify=false, Timestamp=1798403038364}, requestId='null'}, retryTimes=2,errorMessage=Client not connected,current status:STARTING
+2026-12-27 20:23:58.770 ERROR [pgTalk-feed,,,] 4725 --- [           main] com.alibaba.nacos.common.remote.client   : Send request fail, request=ConfigQueryRequest{headers={charset=UTF-8, Client-AppName=unknown, Client-RequestToken=3c45e44098656ce226733c427139cd5b, Client-RequestTS=1798403038670, exConfigInfo=true, notify=false, Timestamp=1798403038670}, requestId='null'}, retryTimes=0,errorMessage=Client not connected,current status:STARTING
+2026-12-27 20:23:58.871 ERROR [pgTalk-feed,,,] 4725 --- [           main] com.alibaba.nacos.common.remote.client   : Send request fail, request=ConfigQueryRequest{headers={charset=UTF-8, Client-AppName=unknown, Client-RequestToken=3c45e44098656ce226733c427139cd5b, Client-RequestTS=1798403038670, exConfigInfo=true, notify=false, Timestamp=1798403038670}, requestId='null'}, retryTimes=1,errorMessage=Client not connected,current status:STARTING
+2026-12-27 20:23:58.971 ERROR [pgTalk-feed,,,] 4725 --- [           main] com.alibaba.nacos.common.remote.client   : Send request fail, request=ConfigQueryRequest{headers={charset=UTF-8, Client-AppName=unknown, Client-RequestToken=3c45e44098656ce226733c427139cd5b, Client-RequestTS=1798403038670, exConfigInfo=true, notify=false, Timestamp=1798403038670}, requestId='null'}, retryTimes=2,errorMessage=Client not connected,current status:STARTING
+2026-12-27 20:23:59.097 ERROR [pgTalk-feed,,,] 4725 --- [           main] com.alibaba.nacos.common.remote.client   : Send request fail, request=ConfigQueryRequest{headers={charset=UTF-8, Client-AppName=unknown, Client-RequestToken=aa83ef3040b24b431549d869526a6544, Client-RequestTS=1798403038996, exConfigInfo=true, notify=false, Timestamp=1798403038996}, requestId='null'}, retryTimes=0,errorMessage=Client not connected,current status:STARTING
+2026-12-27 20:23:59.197 ERROR [pgTalk-feed,,,] 4725 --- [           main] com.alibaba.nacos.common.remote.client   : Send request fail, request=ConfigQueryRequest{headers={charset=UTF-8, Client-AppName=unknown, Client-RequestToken=aa83ef3040b24b431549d869526a6544, Client-RequestTS=1798403038996, exConfigInfo=true, notify=false, Timestamp=1798403038996}, requestId='null'}, retryTimes=1,errorMessage=Client not connected,current status:STARTING
+2026-12-27 20:23:59.297 ERROR [pgTalk-feed,,,] 4725 --- [           main] com.alibaba.nacos.common.remote.client   : Send request fail, request=ConfigQueryRequest{headers={charset=UTF-8, Client-AppName=unknown, Client-RequestToken=aa83ef3040b24b431549d869526a6544, Client-RequestTS=1798403038996, exConfigInfo=true, notify=false, Timestamp=1798403038996}, requestId='null'}, retryTimes=2,errorMessage=Client not connected,current status:STARTING
+2026-12-27 20:23:59.305  INFO [pgTalk-feed,,,] 4725 --- [           main] i.s.core.rpc.netty.NettyClientBootstrap  : NettyClientBootstrap has started
+2026-12-27 20:23:59.306  INFO [pgTalk-feed,,,] 4725 --- [           main] i.s.s.a.GlobalTransactionScanner         : Transaction Manager Client is initialized. applicationId[pgTalk-feed] txServiceGroup[pgTalk-feed-group]
+2026-12-27 20:23:59.414 ERROR [pgTalk-feed,,,] 4725 --- [           main] com.alibaba.nacos.common.remote.client   : Send request fail, request=ConfigQueryRequest{headers={charset=UTF-8, Client-AppName=unknown, Client-RequestToken=92b62b10f9c6ff2aed1fcafa6ace2e42, Client-RequestTS=1798403039313, exConfigInfo=true, notify=false, Timestamp=1798403039313}, requestId='null'}, retryTimes=0,errorMessage=Client not connected,current status:STARTING
+2026-12-27 20:23:59.514 ERROR [pgTalk-feed,,,] 4725 --- [           main] com.alibaba.nacos.common.remote.client   : Send request fail, request=ConfigQueryRequest{headers={charset=UTF-8, Client-AppName=unknown, Client-RequestToken=92b62b10f9c6ff2aed1fcafa6ace2e42, Client-RequestTS=1798403039313, exConfigInfo=true, notify=false, Timestamp=1798403039313}, requestId='null'}, retryTimes=1,errorMessage=Client not connected,current status:STARTING
+2026-12-27 20:23:59.614 ERROR [pgTalk-feed,,,] 4725 --- [           main] com.alibaba.nacos.common.remote.client   : Send request fail, request=ConfigQueryRequest{headers={charset=UTF-8, Client-AppName=unknown, Client-RequestToken=92b62b10f9c6ff2aed1fcafa6ace2e42, Client-RequestTS=1798403039313, exConfigInfo=true, notify=false, Timestamp=1798403039313}, requestId='null'}, retryTimes=2,errorMessage=Client not connected,current status:STARTING
+2026-12-27 20:23:59.615  INFO [pgTalk-feed,,,] 4725 --- [           main] io.seata.rm.datasource.AsyncWorker       : Async Commit Buffer Limit: 10000
+2026-12-27 20:23:59.616  INFO [pgTalk-feed,,,] 4725 --- [           main] i.s.rm.datasource.xa.ResourceManagerXA   : ResourceManagerXA init ...
+2026-12-27 20:23:59.621  INFO [pgTalk-feed,,,] 4725 --- [           main] i.s.core.rpc.netty.NettyClientBootstrap  : NettyClientBootstrap has started
+2026-12-27 20:23:59.622  INFO [pgTalk-feed,,,] 4725 --- [           main] i.s.s.a.GlobalTransactionScanner         : Resource Manager is initialized. applicationId[pgTalk-feed] txServiceGroup[pgTalk-feed-group]
+2026-12-27 20:23:59.622  INFO [pgTalk-feed,,,] 4725 --- [           main] i.s.s.a.GlobalTransactionScanner         : Global Transaction Clients are initialized. 
+2026-12-27 20:24:00.967  INFO [pgTalk-feed,,,] 4725 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 18080 (http)
+2026-12-27 20:24:00.982  INFO [pgTalk-feed,,,] 4725 --- [           main] o.a.coyote.http11.Http11NioProtocol      : Initializing ProtocolHandler ["http-nio-18080"]
+2026-12-27 20:24:00.982  INFO [pgTalk-feed,,,] 4725 --- [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-27 20:24:00.983  INFO [pgTalk-feed,,,] 4725 --- [           main] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.46]
+2026-12-27 20:24:01.113  INFO [pgTalk-feed,,,] 4725 --- [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-12-27 20:24:01.113  INFO [pgTalk-feed,,,] 4725 --- [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 17276 ms
+2026-12-27 20:24:01.273 ERROR [pgTalk-feed,,,] 4725 --- [t.remote.worker] c.a.n.c.remote.client.grpc.GrpcClient    : Server check fail, please check server 192.168.2.22 ,port 9848 is available , error ={}
+
+java.util.concurrent.TimeoutException: Waited 3000 milliseconds (plus 324885 nanoseconds delay) for com.alibaba.nacos.shaded.io.grpc.stub.ClientCalls$GrpcFuture@56213148[status=PENDING, info=[GrpcFuture{clientCall={delegate={delegate=ClientCallImpl{method=MethodDescriptor{fullMethodName=Request/request, type=UNARY, idempotent=false, safe=false, sampledToLocalTracing=true, requestMarshaller=com.alibaba.nacos.shaded.io.grpc.protobuf.lite.ProtoLiteUtils$MessageMarshaller@59263f7b, responseMarshaller=com.alibaba.nacos.shaded.io.grpc.protobuf.lite.ProtoLiteUtils$MessageMarshaller@7ddcd3d, schemaDescriptor=com.alibaba.nacos.api.grpc.auto.RequestGrpc$RequestMethodDescriptorSupplier@447a557b}}}}}]]
+	at com.alibaba.nacos.shaded.com.google.common.util.concurrent.AbstractFuture.get(AbstractFuture.java:508)
+	at com.alibaba.nacos.common.remote.client.grpc.GrpcClient.serverCheck(GrpcClient.java:146)
+	at com.alibaba.nacos.common.remote.client.grpc.GrpcClient.connectToServer(GrpcClient.java:268)
+	at com.alibaba.nacos.common.remote.client.RpcClient.reconnect(RpcClient.java:528)
+	at com.alibaba.nacos.common.remote.client.RpcClient$3.run(RpcClient.java:373)
+	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:511)
+	at java.util.concurrent.FutureTask.run(FutureTask.java:266)
+	at java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.access$201(ScheduledThreadPoolExecutor.java:180)
+	at java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:293)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1149)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+	at java.lang.Thread.run(Thread.java:750)
+
+2026-12-27 20:24:01.430  WARN [pgTalk-feed,,,] 4725 --- [           main] c.n.c.sources.URLConfigurationSource     : No URLs will be polled as dynamic configuration sources.
+2026-12-27 20:24:01.430  INFO [pgTalk-feed,,,] 4725 --- [           main] c.n.c.sources.URLConfigurationSource     : To enable URLs as dynamic configuration sources, define System property archaius.configurationSource.additionalUrls or make config.properties available on classpath.
+2026-12-27 20:24:01.438  INFO [pgTalk-feed,,,] 4725 --- [           main] c.netflix.config.DynamicPropertyFactory  : DynamicPropertyFactory is initialized with configuration sources: com.netflix.config.ConcurrentCompositeConfiguration@11fb4f69
+2026-12-27 20:24:02.549  INFO [pgTalk-feed,,,] 4725 --- [           main] c.a.d.s.b.a.DruidDataSourceAutoConfigure : Init DruidDataSource
+2026-12-27 20:24:02.921  INFO [pgTalk-feed,,,] 4725 --- [           main] com.alibaba.druid.pool.DruidDataSource   : {dataSource-1} inited
+2026-12-27 20:24:02.988  INFO [pgTalk-feed,,,] 4725 --- [           main] .s.s.a.d.SeataAutoDataSourceProxyCreator : Auto proxy of [dataSource]
+2026-12-27 20:24:03.142 ERROR [pgTalk-feed,,,] 4725 --- [           main] com.alibaba.nacos.common.remote.client   : Send request fail, request=ConfigQueryRequest{headers={charset=UTF-8, Client-AppName=unknown, Client-RequestToken=fa3a05df5df758c052808330437ccd32, Client-RequestTS=1798403043042, exConfigInfo=true, notify=false, Timestamp=1798403043042}, requestId='null'}, retryTimes=0,errorMessage=Client not connected,current status:STARTING
+2026-12-27 20:24:03.243 ERROR [pgTalk-feed,,,] 4725 --- [           main] com.alibaba.nacos.common.remote.client   : Send request fail, request=ConfigQueryRequest{headers={charset=UTF-8, Client-AppName=unknown, Client-RequestToken=fa3a05df5df758c052808330437ccd32, Client-RequestTS=1798403043042, exConfigInfo=true, notify=false, Timestamp=1798403043042}, requestId='null'}, retryTimes=1,errorMessage=Client not connected,current status:STARTING
+2026-12-27 20:24:03.344 ERROR [pgTalk-feed,,,] 4725 --- [           main] com.alibaba.nacos.common.remote.client   : Send request fail, request=ConfigQueryRequest{headers={charset=UTF-8, Client-AppName=unknown, Client-RequestToken=fa3a05df5df758c052808330437ccd32, Client-RequestTS=1798403043042, exConfigInfo=true, notify=false, Timestamp=1798403043042}, requestId='null'}, retryTimes=2,errorMessage=Client not connected,current status:STARTING
+2026-12-27 20:24:03.450 ERROR [pgTalk-feed,,,] 4725 --- [           main] com.alibaba.nacos.common.remote.client   : Send request fail, request=ConfigQueryRequest{headers={charset=UTF-8, Client-AppName=unknown, Client-RequestToken=431967dff83e9fe6282790b1b0bc7af5, Client-RequestTS=1798403043349, exConfigInfo=true, notify=false, Timestamp=1798403043349}, requestId='null'}, retryTimes=0,errorMessage=Client not connected,current status:STARTING
+2026-12-27 20:24:03.550 ERROR [pgTalk-feed,,,] 4725 --- [           main] com.alibaba.nacos.common.remote.client   : Send request fail, request=ConfigQueryRequest{headers={charset=UTF-8, Client-AppName=unknown, Client-RequestToken=431967dff83e9fe6282790b1b0bc7af5, Client-RequestTS=1798403043349, exConfigInfo=true, notify=false, Timestamp=1798403043349}, requestId='null'}, retryTimes=1,errorMessage=Client not connected,current status:STARTING
+2026-12-27 20:24:03.651 ERROR [pgTalk-feed,,,] 4725 --- [           main] com.alibaba.nacos.common.remote.client   : Send request fail, request=ConfigQueryRequest{headers={charset=UTF-8, Client-AppName=unknown, Client-RequestToken=431967dff83e9fe6282790b1b0bc7af5, Client-RequestTS=1798403043349, exConfigInfo=true, notify=false, Timestamp=1798403043349}, requestId='null'}, retryTimes=2,errorMessage=Client not connected,current status:STARTING
+2026-12-27 20:24:03.981 ERROR [pgTalk-feed,,,] 4725 --- [           main] com.alibaba.nacos.common.remote.client   : Send request fail, request=ConfigQueryRequest{headers={charset=UTF-8, Client-AppName=unknown, Client-RequestToken=16d99f5e911b451ba8711796f7847c7e, Client-RequestTS=1798403043880, exConfigInfo=true, notify=false, Timestamp=1798403043880}, requestId='null'}, retryTimes=0,errorMessage=Client not connected,current status:STARTING
+2026-12-27 20:24:04.081 ERROR [pgTalk-feed,,,] 4725 --- [           main] com.alibaba.nacos.common.remote.client   : Send request fail, request=ConfigQueryRequest{headers={charset=UTF-8, Client-AppName=unknown, Client-RequestToken=16d99f5e911b451ba8711796f7847c7e, Client-RequestTS=1798403043880, exConfigInfo=true, notify=false, Timestamp=1798403043880}, requestId='null'}, retryTimes=1,errorMessage=Client not connected,current status:STARTING
+2026-12-27 20:24:04.181 ERROR [pgTalk-feed,,,] 4725 --- [           main] com.alibaba.nacos.common.remote.client   : Send request fail, request=ConfigQueryRequest{headers={charset=UTF-8, Client-AppName=unknown, Client-RequestToken=16d99f5e911b451ba8711796f7847c7e, Client-RequestTS=1798403043880, exConfigInfo=true, notify=false, Timestamp=1798403043880}, requestId='null'}, retryTimes=2,errorMessage=Client not connected,current status:STARTING
+2026-12-27 20:24:04.334 ERROR [pgTalk-feed,,,] 4725 --- [s.client.Worker] com.alibaba.nacos.common.remote.client   : Send request fail, request=ConfigBatchListenRequest{headers={charset=UTF-8, Client-AppName=unknown, Client-RequestToken=076465f9d37c8774ee19a8b5fbb2049b, Client-RequestTS=1798403044233, exConfigInfo=true, Timestamp=1798403044233}, requestId='null'}, retryTimes=0,errorMessage=Client not connected,current status:STARTING
+2026-12-27 20:24:04.335 ERROR [pgTalk-feed,,,] 4725 --- [           main] com.alibaba.nacos.common.remote.client   : Send request fail, request=ConfigQueryRequest{headers={charset=UTF-8, Client-AppName=unknown, Client-RequestToken=6e0844ddc0fbdfdab25fdc372099fe28, Client-RequestTS=1798403044234, exConfigInfo=true, notify=false, Timestamp=1798403044234}, requestId='null'}, retryTimes=0,errorMessage=Client not connected,current status:STARTING
+2026-12-27 20:24:04.435 ERROR [pgTalk-feed,,,] 4725 --- [s.client.Worker] com.alibaba.nacos.common.remote.client   : Send request fail, request=ConfigBatchListenRequest{headers={charset=UTF-8, Client-AppName=unknown, Client-RequestToken=076465f9d37c8774ee19a8b5fbb2049b, Client-RequestTS=1798403044233, exConfigInfo=true, Timestamp=1798403044233}, requestId='null'}, retryTimes=1,errorMessage=Client not connected,current status:STARTING
+2026-12-27 20:24:04.435 ERROR [pgTalk-feed,,,] 4725 --- [           main] com.alibaba.nacos.common.remote.client   : Send request fail, request=ConfigQueryRequest{headers={charset=UTF-8, Client-AppName=unknown, Client-RequestToken=6e0844ddc0fbdfdab25fdc372099fe28, Client-RequestTS=1798403044234, exConfigInfo=true, notify=false, Timestamp=1798403044234}, requestId='null'}, retryTimes=1,errorMessage=Client not connected,current status:STARTING
+2026-12-27 20:24:04.478 ERROR [pgTalk-feed,,,] 4725 --- [t.remote.worker] c.a.n.c.remote.client.grpc.GrpcClient    : Server check fail, please check server 192.168.2.22 ,port 9848 is available , error ={}
+
+java.util.concurrent.TimeoutException: Waited 3000 milliseconds (plus 78277 nanoseconds delay) for com.alibaba.nacos.shaded.io.grpc.stub.ClientCalls$GrpcFuture@c173882[status=PENDING, info=[GrpcFuture{clientCall={delegate={delegate=ClientCallImpl{method=MethodDescriptor{fullMethodName=Request/request, type=UNARY, idempotent=false, safe=false, sampledToLocalTracing=true, requestMarshaller=com.alibaba.nacos.shaded.io.grpc.protobuf.lite.ProtoLiteUtils$MessageMarshaller@59263f7b, responseMarshaller=com.alibaba.nacos.shaded.io.grpc.protobuf.lite.ProtoLiteUtils$MessageMarshaller@7ddcd3d, schemaDescriptor=com.alibaba.nacos.api.grpc.auto.RequestGrpc$RequestMethodDescriptorSupplier@447a557b}}}}}]]
+	at com.alibaba.nacos.shaded.com.google.common.util.concurrent.AbstractFuture.get(AbstractFuture.java:508)
+	at com.alibaba.nacos.common.remote.client.grpc.GrpcClient.serverCheck(GrpcClient.java:146)
+	at com.alibaba.nacos.common.remote.client.grpc.GrpcClient.connectToServer(GrpcClient.java:268)
+	at com.alibaba.nacos.common.remote.client.RpcClient.reconnect(RpcClient.java:528)
+	at com.alibaba.nacos.common.remote.client.RpcClient$3.run(RpcClient.java:373)
+	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:511)
+	at java.util.concurrent.FutureTask.run(FutureTask.java:266)
+	at java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.access$201(ScheduledThreadPoolExecutor.java:180)
+	at java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:293)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1149)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+	at java.lang.Thread.run(Thread.java:750)
+
+2026-12-27 20:24:04.535 ERROR [pgTalk-feed,,,] 4725 --- [s.client.Worker] com.alibaba.nacos.common.remote.client   : Send request fail, request=ConfigBatchListenRequest{headers={charset=UTF-8, Client-AppName=unknown, Client-RequestToken=076465f9d37c8774ee19a8b5fbb2049b, Client-RequestTS=1798403044233, exConfigInfo=true, Timestamp=1798403044233}, requestId='null'}, retryTimes=2,errorMessage=Client not connected,current status:STARTING
+2026-12-27 20:24:04.535 ERROR [pgTalk-feed,,,] 4725 --- [           main] com.alibaba.nacos.common.remote.client   : Send request fail, request=ConfigQueryRequest{headers={charset=UTF-8, Client-AppName=unknown, Client-RequestToken=6e0844ddc0fbdfdab25fdc372099fe28, Client-RequestTS=1798403044234, exConfigInfo=true, notify=false, Timestamp=1798403044234}, requestId='null'}, retryTimes=2,errorMessage=Client not connected,current status:STARTING
+2026-12-27 20:24:04.535 ERROR [pgTalk-feed,,,] 4725 --- [s.client.Worker] c.a.n.client.config.impl.ClientWorker    : Async listen config change error 
+
+com.alibaba.nacos.api.exception.NacosException: Client not connected,current status:STARTING
+	at com.alibaba.nacos.common.remote.client.RpcClient.request(RpcClient.java:655)
+	at com.alibaba.nacos.client.config.impl.ClientWorker$ConfigRpcTransportClient.requestProxy(ClientWorker.java:1067)
+	at com.alibaba.nacos.client.config.impl.ClientWorker$ConfigRpcTransportClient.requestProxy(ClientWorker.java:1042)
+	at com.alibaba.nacos.client.config.impl.ClientWorker$ConfigRpcTransportClient.executeConfigListen(ClientWorker.java:831)
+	at com.alibaba.nacos.client.config.impl.ClientWorker$ConfigRpcTransportClient$4.run(ClientWorker.java:748)
+	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:511)
+	at java.util.concurrent.FutureTask.run(FutureTask.java:266)
+	at java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.access$201(ScheduledThreadPoolExecutor.java:180)
+	at java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:293)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1149)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+	at java.lang.Thread.run(Thread.java:750)
+
+2026-12-27 20:24:04.639 ERROR [pgTalk-feed,,,] 4725 --- [           main] com.alibaba.nacos.common.remote.client   : Send request fail, request=ConfigQueryRequest{headers={charset=UTF-8, Client-AppName=unknown, Client-RequestToken=f8773d6add95fc85feea2d98fe37e7ff, Client-RequestTS=1798403044538, exConfigInfo=true, notify=false, Timestamp=1798403044538}, requestId='null'}, retryTimes=0,errorMessage=Client not connected,current status:STARTING
+2026-12-27 20:24:04.739 ERROR [pgTalk-feed,,,] 4725 --- [           main] com.alibaba.nacos.common.remote.client   : Send request fail, request=ConfigQueryRequest{headers={charset=UTF-8, Client-AppName=unknown, Client-RequestToken=f8773d6add95fc85feea2d98fe37e7ff, Client-RequestTS=1798403044538, exConfigInfo=true, notify=false, Timestamp=1798403044538}, requestId='null'}, retryTimes=1,errorMessage=Client not connected,current status:STARTING
+2026-12-27 20:24:04.840 ERROR [pgTalk-feed,,,] 4725 --- [           main] com.alibaba.nacos.common.remote.client   : Send request fail, request=ConfigQueryRequest{headers={charset=UTF-8, Client-AppName=unknown, Client-RequestToken=f8773d6add95fc85feea2d98fe37e7ff, Client-RequestTS=1798403044538, exConfigInfo=true, notify=false, Timestamp=1798403044538}, requestId='null'}, retryTimes=2,errorMessage=Client not connected,current status:STARTING
+2026-12-27 20:24:04.841 ERROR [pgTalk-feed,,,] 4725 --- [           main] i.s.c.r.netty.NettyClientChannelManager  : can not get cluster name in registry config 'service.vgroupMapping.pgTalk-feed-group', please make sure registry config correct
+2026-12-27 20:24:04.998  INFO [pgTalk-feed,,,] 4725 --- [           main] org.mongodb.driver.cluster               : Cluster created with settings {hosts=[127.0.0.1:27017], mode=SINGLE, requiredClusterType=UNKNOWN, serverSelectionTimeout='30000 ms'}
+2026-12-27 20:24:05.065  INFO [pgTalk-feed,,,] 4725 --- [127.0.0.1:27017] org.mongodb.driver.connection            : Opened connection [connectionId{localValue:1, serverValue:1}] to 127.0.0.1:27017
+2026-12-27 20:24:05.070  INFO [pgTalk-feed,,,] 4725 --- [127.0.0.1:27017] org.mongodb.driver.cluster               : Monitor thread successfully connected to server with description ServerDescription{address=127.0.0.1:27017, type=STANDALONE, state=CONNECTED, ok=true, minWireVersion=0, maxWireVersion=9, maxDocumentSize=16777216, logicalSessionTimeoutMinutes=30, roundTripTimeNanos=3626534}
+2026-12-27 20:24:05.165  WARN [pgTalk-feed,,,] 4725 --- [           main] o.s.data.convert.CustomConversions       : Registering converter from class org.bson.BasicBSONObject to class com.fasterxml.jackson.databind.JsonNode as reading converter although it doesn't convert from a store-supported type! You might want to check your annotation setup at the converter implementation.
+2026-12-27 20:24:05.166  WARN [pgTalk-feed,,,] 4725 --- [           main] o.s.data.convert.CustomConversions       : Registering converter from class java.time.LocalDateTime to class org.joda.time.LocalDateTime as reading converter although it doesn't convert from a store-supported type! You might want to check your annotation setup at the converter implementation.
+2026-12-27 20:24:05.217  WARN [pgTalk-feed,,,] 4725 --- [           main] o.s.data.convert.CustomConversions       : Registering converter from class java.time.LocalDateTime to class org.joda.time.LocalDateTime as reading converter although it doesn't convert from a store-supported type! You might want to check your annotation setup at the converter implementation.
+2026-12-27 20:24:07.257  INFO [pgTalk-feed,,,] 4725 --- [           main] o.s.c.openfeign.FeignClientFactoryBean   : For 'pgTalk-friend' URL not provided. Will try picking an instance via load-balancing.
+2026-12-27 20:24:07.698  INFO [pgTalk-feed,,,] 4725 --- [           main] o.s.c.openfeign.FeignClientFactoryBean   : For 'pgTalk-user' URL not provided. Will try picking an instance via load-balancing.
+2026-12-27 20:24:07.781 ERROR [pgTalk-feed,,,] 4725 --- [t.remote.worker] c.a.n.c.remote.client.grpc.GrpcClient    : Server check fail, please check server 192.168.2.22 ,port 9848 is available , error ={}
+
+java.util.concurrent.TimeoutException: Waited 3000 milliseconds (plus 87290 nanoseconds delay) for com.alibaba.nacos.shaded.io.grpc.stub.ClientCalls$GrpcFuture@2f6a8c07[status=PENDING, info=[GrpcFuture{clientCall={delegate={delegate=ClientCallImpl{method=MethodDescriptor{fullMethodName=Request/request, type=UNARY, idempotent=false, safe=false, sampledToLocalTracing=true, requestMarshaller=com.alibaba.nacos.shaded.io.grpc.protobuf.lite.ProtoLiteUtils$MessageMarshaller@59263f7b, responseMarshaller=com.alibaba.nacos.shaded.io.grpc.protobuf.lite.ProtoLiteUtils$MessageMarshaller@7ddcd3d, schemaDescriptor=com.alibaba.nacos.api.grpc.auto.RequestGrpc$RequestMethodDescriptorSupplier@447a557b}}}}}]]
+	at com.alibaba.nacos.shaded.com.google.common.util.concurrent.AbstractFuture.get(AbstractFuture.java:508)
+	at com.alibaba.nacos.common.remote.client.grpc.GrpcClient.serverCheck(GrpcClient.java:146)
+	at com.alibaba.nacos.common.remote.client.grpc.GrpcClient.connectToServer(GrpcClient.java:268)
+	at com.alibaba.nacos.common.remote.client.RpcClient.reconnect(RpcClient.java:528)
+	at com.alibaba.nacos.common.remote.client.RpcClient$3.run(RpcClient.java:373)
+	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:511)
+	at java.util.concurrent.FutureTask.run(FutureTask.java:266)
+	at java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.access$201(ScheduledThreadPoolExecutor.java:180)
+	at java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:293)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1149)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+	at java.lang.Thread.run(Thread.java:750)
+
+2026-12-27 20:24:07.903 ERROR [pgTalk-feed,,,] 4725 --- [           main] com.alibaba.nacos.common.remote.client   : Send request fail, request=ConfigQueryRequest{headers={charset=UTF-8, Client-AppName=unknown, Client-RequestToken=fc3bc8d565688accfbe4d4939a8e16ef, Client-RequestTS=1798403047802, exConfigInfo=true, notify=false, Timestamp=1798403047802}, requestId='null'}, retryTimes=0,errorMessage=Client not connected,current status:STARTING
+2026-12-27 20:24:08.003 ERROR [pgTalk-feed,,,] 4725 --- [           main] com.alibaba.nacos.common.remote.client   : Send request fail, request=ConfigQueryRequest{headers={charset=UTF-8, Client-AppName=unknown, Client-RequestToken=fc3bc8d565688accfbe4d4939a8e16ef, Client-RequestTS=1798403047802, exConfigInfo=true, notify=false, Timestamp=1798403047802}, requestId='null'}, retryTimes=1,errorMessage=Client not connected,current status:STARTING
+2026-12-27 20:24:08.104 ERROR [pgTalk-feed,,,] 4725 --- [           main] com.alibaba.nacos.common.remote.client   : Send request fail, request=ConfigQueryRequest{headers={charset=UTF-8, Client-AppName=unknown, Client-RequestToken=fc3bc8d565688accfbe4d4939a8e16ef, Client-RequestTS=1798403047802, exConfigInfo=true, notify=false, Timestamp=1798403047802}, requestId='null'}, retryTimes=2,errorMessage=Client not connected,current status:STARTING
+2026-12-27 20:24:08.205 ERROR [pgTalk-feed,,,] 4725 --- [           main] com.alibaba.nacos.common.remote.client   : Send request fail, request=ConfigQueryRequest{headers={charset=UTF-8, Client-AppName=unknown, Client-RequestToken=82328cf865c3232245657c307a070727, Client-RequestTS=1798403048104, exConfigInfo=true, notify=false, Timestamp=1798403048104}, requestId='null'}, retryTimes=0,errorMessage=Client not connected,current status:STARTING
+2026-12-27 20:24:08.305 ERROR [pgTalk-feed,,,] 4725 --- [           main] com.alibaba.nacos.common.remote.client   : Send request fail, request=ConfigQueryRequest{headers={charset=UTF-8, Client-AppName=unknown, Client-RequestToken=82328cf865c3232245657c307a070727, Client-RequestTS=1798403048104, exConfigInfo=true, notify=false, Timestamp=1798403048104}, requestId='null'}, retryTimes=1,errorMessage=Client not connected,current status:STARTING
+2026-12-27 20:24:08.405 ERROR [pgTalk-feed,,,] 4725 --- [           main] com.alibaba.nacos.common.remote.client   : Send request fail, request=ConfigQueryRequest{headers={charset=UTF-8, Client-AppName=unknown, Client-RequestToken=82328cf865c3232245657c307a070727, Client-RequestTS=1798403048104, exConfigInfo=true, notify=false, Timestamp=1798403048104}, requestId='null'}, retryTimes=2,errorMessage=Client not connected,current status:STARTING
+2026-12-27 20:24:08.406  INFO [pgTalk-feed,,,] 4725 --- [           main] i.s.s.a.GlobalTransactionScanner         : Bean[org.springblade.feed.service.impl.FeedFansServiceImpl$$EnhancerBySpringCGLIB$$214a2de4] with name [feedFansServiceImpl] would use interceptor [io.seata.spring.annotation.GlobalTransactionalInterceptor]
+2026-12-27 20:24:08.507 ERROR [pgTalk-feed,,,] 4725 --- [s.client.Worker] com.alibaba.nacos.common.remote.client   : Send request fail, request=ConfigBatchListenRequest{headers={charset=UTF-8, Client-AppName=unknown, Client-RequestToken=67044dceb148a21fcb7eecfac82e328e, Client-RequestTS=1798403048406, exConfigInfo=true, Timestamp=1798403048406}, requestId='null'}, retryTimes=0,errorMessage=Client not connected,current status:STARTING
+2026-12-27 20:24:08.528  INFO [pgTalk-feed,,,] 4725 --- [           main] com.dtp.core.DtpRegistry                 : DynamicTp register dtpExecutor, source: beanPostProcessor, executor: DtpMainProp(dtpName=asyncTaskExecutor, corePoolSize=2, maxPoolSize=4, keepAliveTime=30, queueType=VariableLinkedBlockingQueue, queueCapacity=100, rejectType=AbortPolicy, allowCoreThreadTimeOut=false)
+2026-12-27 20:24:08.608 ERROR [pgTalk-feed,,,] 4725 --- [s.client.Worker] com.alibaba.nacos.common.remote.client   : Send request fail, request=ConfigBatchListenRequest{headers={charset=UTF-8, Client-AppName=unknown, Client-RequestToken=67044dceb148a21fcb7eecfac82e328e, Client-RequestTS=1798403048406, exConfigInfo=true, Timestamp=1798403048406}, requestId='null'}, retryTimes=1,errorMessage=Client not connected,current status:STARTING
+2026-12-27 20:24:08.708 ERROR [pgTalk-feed,,,] 4725 --- [s.client.Worker] com.alibaba.nacos.common.remote.client   : Send request fail, request=ConfigBatchListenRequest{headers={charset=UTF-8, Client-AppName=unknown, Client-RequestToken=67044dceb148a21fcb7eecfac82e328e, Client-RequestTS=1798403048406, exConfigInfo=true, Timestamp=1798403048406}, requestId='null'}, retryTimes=2,errorMessage=Client not connected,current status:STARTING
+2026-12-27 20:24:08.708 ERROR [pgTalk-feed,,,] 4725 --- [s.client.Worker] c.a.n.client.config.impl.ClientWorker    : Async listen config change error 
+
+com.alibaba.nacos.api.exception.NacosException: Client not connected,current status:STARTING
+	at com.alibaba.nacos.common.remote.client.RpcClient.request(RpcClient.java:655)
+	at com.alibaba.nacos.client.config.impl.ClientWorker$ConfigRpcTransportClient.requestProxy(ClientWorker.java:1067)
+	at com.alibaba.nacos.client.config.impl.ClientWorker$ConfigRpcTransportClient.requestProxy(ClientWorker.java:1042)
+	at com.alibaba.nacos.client.config.impl.ClientWorker$ConfigRpcTransportClient.executeConfigListen(ClientWorker.java:831)
+	at com.alibaba.nacos.client.config.impl.ClientWorker$ConfigRpcTransportClient$4.run(ClientWorker.java:748)
+	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:511)
+	at java.util.concurrent.FutureTask.run(FutureTask.java:266)
+	at java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.access$201(ScheduledThreadPoolExecutor.java:180)
+	at java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:293)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1149)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+	at java.lang.Thread.run(Thread.java:750)
+
+2026-12-27 20:24:08.859 ERROR [pgTalk-feed,,,] 4725 --- [s.client.Worker] com.alibaba.nacos.common.remote.client   : Send request fail, request=ConfigBatchListenRequest{headers={charset=UTF-8, Client-AppName=unknown, Client-RequestToken=094b563284a8000ee8251d84dbec0a2e, Client-RequestTS=1798403048758, exConfigInfo=true, Timestamp=1798403048758}, requestId='null'}, retryTimes=0,errorMessage=Client not connected,current status:STARTING
+2026-12-27 20:24:08.960 ERROR [pgTalk-feed,,,] 4725 --- [s.client.Worker] com.alibaba.nacos.common.remote.client   : Send request fail, request=ConfigBatchListenRequest{headers={charset=UTF-8, Client-AppName=unknown, Client-RequestToken=094b563284a8000ee8251d84dbec0a2e, Client-RequestTS=1798403048758, exConfigInfo=true, Timestamp=1798403048758}, requestId='null'}, retryTimes=1,errorMessage=Client not connected,current status:STARTING
+2026-12-27 20:24:09.061 ERROR [pgTalk-feed,,,] 4725 --- [s.client.Worker] com.alibaba.nacos.common.remote.client   : Send request fail, request=ConfigBatchListenRequest{headers={charset=UTF-8, Client-AppName=unknown, Client-RequestToken=094b563284a8000ee8251d84dbec0a2e, Client-RequestTS=1798403048758, exConfigInfo=true, Timestamp=1798403048758}, requestId='null'}, retryTimes=2,errorMessage=Client not connected,current status:STARTING
+2026-12-27 20:24:09.061 ERROR [pgTalk-feed,,,] 4725 --- [s.client.Worker] c.a.n.client.config.impl.ClientWorker    : Async listen config change error 
+
+com.alibaba.nacos.api.exception.NacosException: Client not connected,current status:STARTING
+	at com.alibaba.nacos.common.remote.client.RpcClient.request(RpcClient.java:655)
+	at com.alibaba.nacos.client.config.impl.ClientWorker$ConfigRpcTransportClient.requestProxy(ClientWorker.java:1067)
+	at com.alibaba.nacos.client.config.impl.ClientWorker$ConfigRpcTransportClient.requestProxy(ClientWorker.java:1042)
+	at com.alibaba.nacos.client.config.impl.ClientWorker$ConfigRpcTransportClient.executeConfigListen(ClientWorker.java:831)
+	at com.alibaba.nacos.client.config.impl.ClientWorker$ConfigRpcTransportClient$4.run(ClientWorker.java:748)
+	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:511)
+	at java.util.concurrent.FutureTask.run(FutureTask.java:266)
+	at java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.access$201(ScheduledThreadPoolExecutor.java:180)
+	at java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:293)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1149)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+	at java.lang.Thread.run(Thread.java:750)
+
+2026-12-27 20:24:09.623  INFO [pgTalk-feed,,,] 4725 --- [           main] c.a.c.s.SentinelWebAutoConfiguration     : [Sentinel Starter] register SentinelWebInterceptor with urlPatterns: [/**].
+2026-12-27 20:24:09.677  INFO [pgTalk-feed,,,] 4725 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{[GET, POST] /feed/addFeed}" onto org.springblade.feed.controller.FeedController#addFeed(Long, FeedAddDTO)
+2026-12-27 20:24:09.677  INFO [pgTalk-feed,,,] 4725 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{[GET, POST] /feed/addLife}" onto org.springblade.feed.controller.FeedController#addLife(Long, FeedAddDTO)
+2026-12-27 20:24:09.677  INFO [pgTalk-feed,,,] 4725 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{[GET, POST] /feed/addFeedComment}" onto org.springblade.feed.controller.FeedController#addFeedComment(long, String, Long, long)
+2026-12-27 20:24:09.677  INFO [pgTalk-feed,,,] 4725 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{[GET, POST] /feed/addFeedPraise}" onto org.springblade.feed.controller.FeedController#addFeedPraise(long, Long)
+2026-12-27 20:24:09.677  INFO [pgTalk-feed,,,] 4725 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{[GET, POST] /feed/getPraiseUserList}" onto org.springblade.feed.controller.FeedController#getPraisePersonList(long, PageDTO)
+2026-12-27 20:24:09.677  INFO [pgTalk-feed,,,] 4725 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{[GET, POST] /feed/canclePraise}" onto org.springblade.feed.controller.FeedController#canclePraise(long, Long)
+2026-12-27 20:24:09.677  INFO [pgTalk-feed,,,] 4725 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{[GET, POST] /feed/getFeedAlbum}" onto org.springblade.feed.controller.FeedController#getFeedAlbum(long)
+2026-12-27 20:24:09.677  INFO [pgTalk-feed,,,] 4725 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{[GET, POST] /feed/getFeedCommentList}" onto org.springblade.feed.controller.FeedController#getFeedCommentList(long, PageDTO)
+2026-12-27 20:24:09.677  INFO [pgTalk-feed,,,] 4725 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{[GET, POST] /feed/deleteFeed}" onto org.springblade.feed.controller.FeedController#deleteFeed(long, Long)
+2026-12-27 20:24:09.677  INFO [pgTalk-feed,,,] 4725 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{[GET, POST] /feed/getOneFeed}" onto org.springblade.feed.controller.FeedController#getOneFeed(long, Long)
+2026-12-27 20:24:09.677  INFO [pgTalk-feed,,,] 4725 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{[GET, POST] /feed/getFeed}" onto org.springblade.feed.controller.FeedController#getFeed(Long, int)
+2026-12-27 20:24:09.677  INFO [pgTalk-feed,,,] 4725 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{[GET, POST] /feed/getMyFeed}" onto org.springblade.feed.controller.FeedController#getMyFeed(Long, long, int)
+2026-12-27 20:24:09.677  INFO [pgTalk-feed,,,] 4725 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{[GET, POST] /feed/getFriendFeed}" onto org.springblade.feed.controller.FeedController#getFriendFeed(Long, long, int)
+2026-12-27 20:24:09.677  INFO [pgTalk-feed,,,] 4725 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{[GET, POST] /feed/getFeedDetail}" onto org.springblade.feed.controller.FeedController#getFeedDetail(long, long, Long)
+2026-12-27 20:24:09.677  INFO [pgTalk-feed,,,] 4725 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{[GET, POST] /feed/setFeedAuth}" onto org.springblade.feed.controller.FeedController#setFeedAuth(Long, long, int, int)
+2026-12-27 20:24:09.677  INFO [pgTalk-feed,,,] 4725 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{[GET, POST] /feed/searchFeed}" onto org.springblade.feed.controller.FeedController#searchFeed(Long, long, int, int)
+2026-12-27 20:24:09.678  INFO [pgTalk-feed,,,] 4725 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{[GET, POST] /feed/delFeedComment}" onto org.springblade.feed.controller.FeedController#delFeedComment(Long, long)
+2026-12-27 20:24:09.678  INFO [pgTalk-feed,,,] 4725 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{[GET, POST] /feed/getNewSixHotLifeList}" onto org.springblade.feed.controller.FeedController#getNewSixHotLifeList(Long)
+2026-12-27 20:24:09.678  INFO [pgTalk-feed,,,] 4725 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{GET /feedFans/subscribe/{userId}}" onto org.springblade.feed.controller.FeedFansController#subscribe(Long, Long)
+2026-12-27 20:24:09.678  INFO [pgTalk-feed,,,] 4725 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{GET /feedFans/unSubscribe/{userId}}" onto org.springblade.feed.controller.FeedFansController#unSubscribe(Long, Long)
+2026-12-27 20:24:09.678  INFO [pgTalk-feed,,,] 4725 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{GET /feedFans/getFeedSubscribeList}" onto org.springblade.feed.controller.FeedFansController#getFeedSubscribeList(Long, PageDTO)
+2026-12-27 20:24:09.678  INFO [pgTalk-feed,,,] 4725 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{GET /feedFans/getFriendFeedSubscribeList}" onto org.springblade.feed.controller.FeedFansController#getFriendFeedSubscribeList(Long, Long, PageDTO)
+2026-12-27 20:24:09.678  INFO [pgTalk-feed,,,] 4725 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{GET /feedFans/enablePush}" onto org.springblade.feed.controller.FeedFansController#enablePush(Long, Long, Integer)
+2026-12-27 20:24:09.678  INFO [pgTalk-feed,,,] 4725 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{POST /feedFans/subscribeUsers}" onto org.springblade.feed.controller.FeedFansController#subscribeUsers(Long, SubscribeUserDTO)
+2026-12-27 20:24:09.678  INFO [pgTalk-feed,,,] 4725 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{GET /feed/isBlack/{friendId}}" onto org.springblade.feed.controller.LifeController#isBlack(Long, Long)
+2026-12-27 20:24:09.678  INFO [pgTalk-feed,,,] 4725 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{POST /feed/removeBlack/{friendId}}" onto org.springblade.feed.controller.LifeController#removeBlack(Long, Long)
+2026-12-27 20:24:09.678  INFO [pgTalk-feed,,,] 4725 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{POST /feed/share/{feedId}}" onto org.springblade.feed.controller.LifeController#shareLife(Long, Long, String)
+2026-12-27 20:24:09.678  INFO [pgTalk-feed,,,] 4725 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{[POST, GET] /feed/photoWall}" onto org.springblade.feed.controller.LifeController#photoWall(int, Long, Long, String, Integer)
+2026-12-27 20:24:09.678  INFO [pgTalk-feed,,,] 4725 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{GET /feed/lifeFeedRandom}" onto org.springblade.feed.controller.LifeController#lifeFeedRandom(Long, int, Integer)
+2026-12-27 20:24:09.678  INFO [pgTalk-feed,,,] 4725 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{POST /feed/lifeFeedSearch}" onto org.springblade.feed.controller.LifeController#lifeFeedSearch(Long, LifeSearchDTO)
+2026-12-27 20:24:09.678  INFO [pgTalk-feed,,,] 4725 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{GET /feed/getFeedCollect}" onto org.springblade.feed.controller.LifeController#getFeedCollect(Long, Long)
+2026-12-27 20:24:09.678  INFO [pgTalk-feed,,,] 4725 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{POST /feed/updateLife}" onto org.springblade.feed.controller.LifeController#updateFeed(Long, FeedUpdateDTO)
+2026-12-27 20:24:09.678  INFO [pgTalk-feed,,,] 4725 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{POST /feed/shield}" onto org.springblade.feed.controller.LifeController#shield(Long, LifeBlackDTO)
+2026-12-27 20:24:09.678  INFO [pgTalk-feed,,,] 4725 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{GET /recommendUser/officialStar}" onto org.springblade.feed.controller.RecommendUserController#officialStar()
+2026-12-27 20:24:09.678  INFO [pgTalk-feed,,,] 4725 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{GET /recommendUser/getRecommendUserList}" onto org.springblade.feed.controller.RecommendUserController#getRecommendUserList(Long, RecommendUserPageDTO)
+2026-12-27 20:24:09.678  INFO [pgTalk-feed,,,] 4725 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{POST /client/subscribe}" onto org.springblade.feed.feign.FeedClient#subscribe(Long, Long)
+2026-12-27 20:24:09.678  INFO [pgTalk-feed,,,] 4725 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{POST /client/addFeed}" onto org.springblade.feed.feign.FeedClient#addFeed(FeedAddDTO)
+2026-12-27 20:24:09.678  INFO [pgTalk-feed,,,] 4725 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{POST /client/delete-feed}" onto org.springblade.feed.feign.FeedClient#deleteFeedByExt(String)
+2026-12-27 20:24:09.678  INFO [pgTalk-feed,,,] 4725 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{POST /client/delete-friend-feed}" onto org.springblade.feed.feign.FeedClient#deleteFriendFeed(long, long)
+2026-12-27 20:24:09.678  INFO [pgTalk-feed,,,] 4725 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{POST /client/delete-user-feed}" onto org.springblade.feed.feign.FeedClient#deleteUserFeed(long)
+2026-12-27 20:24:09.678  INFO [pgTalk-feed,,,] 4725 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{POST /client/unSubscribe}" onto org.springblade.feed.feign.FeedClient#unSubscribe(Long, Long)
+2026-12-27 20:24:09.678  INFO [pgTalk-feed,,,] 4725 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{POST /client/update-feed}" onto org.springblade.feed.feign.FeedClient#updateFeed(long, String, String)
+2026-12-27 20:24:09.678  INFO [pgTalk-feed,,,] 4725 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{ /swagger-resources/configuration/security}" onto springfox.documentation.swagger.web.ApiResourceController#securityConfiguration()
+2026-12-27 20:24:09.678  INFO [pgTalk-feed,,,] 4725 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{ /swagger-resources/configuration/ui}" onto springfox.documentation.swagger.web.ApiResourceController#uiConfiguration()
+2026-12-27 20:24:09.678  INFO [pgTalk-feed,,,] 4725 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{ /swagger-resources}" onto springfox.documentation.swagger.web.ApiResourceController#swaggerResources()
+2026-12-27 20:24:09.678  INFO [pgTalk-feed,,,] 4725 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{ /error, produces [text/html]}" onto org.springframework.boot.autoconfigure.web.servlet.error.BasicErrorController#errorHtml(HttpServletRequest, HttpServletResponse)
+2026-12-27 20:24:09.678  INFO [pgTalk-feed,,,] 4725 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{ /error}" onto org.springframework.boot.autoconfigure.web.servlet.error.BasicErrorController#error(HttpServletRequest)
+2026-12-27 20:24:09.743  INFO [pgTalk-feed,,,] 4725 --- [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 2 endpoint(s) beneath base path '/actuator'
+2026-12-27 20:24:10.027  INFO [pgTalk-feed,,,] 4725 --- [           main] o.s.c.b.config.BladeRetryConfiguration   : configServerRetryInterceptor: Changing backOffOptions to initial: 1000, multiplier: 1.2, maxInterval: 5000
+2026-12-27 20:24:10.194  INFO [pgTalk-feed,,,] 4725 --- [           main] pertySourcedRequestMappingHandlerMapping : Mapped URL path [/v2/api-docs] onto method [springfox.documentation.swagger2.web.Swagger2ControllerWebMvc#getDocumentation(String, HttpServletRequest)]
+2026-12-27 20:24:10.278  INFO [pgTalk-feed,,,] 4725 --- [           main] o.s.core.log.logger.BladeLogger          : pgTalk-feed: BladeLogger init success!
+2026-12-27 20:24:10.300  INFO [pgTalk-feed,,,] 4725 --- [           main] o.s.c.openfeign.FeignClientFactoryBean   : For 'blade-log' URL not provided. Will try picking an instance via load-balancing.
+2026-12-27 20:24:10.501  WARN [pgTalk-feed,,,] 4725 --- [           main] c.n.c.sources.URLConfigurationSource     : No URLs will be polled as dynamic configuration sources.
+2026-12-27 20:24:10.501  INFO [pgTalk-feed,,,] 4725 --- [           main] c.n.c.sources.URLConfigurationSource     : To enable URLs as dynamic configuration sources, define System property archaius.configurationSource.additionalUrls or make config.properties available on classpath.
+2026-12-27 20:24:10.853  INFO [pgTalk-feed,,,] 4725 --- [           main] o.s.s.c.ThreadPoolTaskScheduler          : Initializing ExecutorService 'Nacos-Watch-Task-Scheduler'
+2026-12-27 20:24:10.965  INFO [pgTalk-feed,,,] 4725 --- [           main] com.dtp.core.support.DtpBannerPrinter    : 
+|  __ \                            (_) |__   __|   
+| |  | |_   _ _ __   __ _ _ __ ___  _  ___| |_ __  
+| |  | | | | | '_ \ / _` | '_ ` _ \| |/ __| | '_ \ 
+| |__| | |_| | | | | (_| | | | | | | | (__| | |_) |
+|_____/ \__, |_| |_|\__,_|_| |_| |_|_|\___|_| .__/ 
+         __/ |                              | |    
+        |___/                               |_|    
+ :: Dynamic Thread Pool :: 
+2026-12-27 20:24:11.184 ERROR [pgTalk-feed,,,] 4725 --- [t.remote.worker] c.a.n.c.remote.client.grpc.GrpcClient    : Server check fail, please check server 192.168.2.22 ,port 9848 is available , error ={}
+
+java.util.concurrent.TimeoutException: Waited 3000 milliseconds (plus 778023 nanoseconds delay) for com.alibaba.nacos.shaded.io.grpc.stub.ClientCalls$GrpcFuture@29ef7f4b[status=PENDING, info=[GrpcFuture{clientCall={delegate={delegate=ClientCallImpl{method=MethodDescriptor{fullMethodName=Request/request, type=UNARY, idempotent=false, safe=false, sampledToLocalTracing=true, requestMarshaller=com.alibaba.nacos.shaded.io.grpc.protobuf.lite.ProtoLiteUtils$MessageMarshaller@59263f7b, responseMarshaller=com.alibaba.nacos.shaded.io.grpc.protobuf.lite.ProtoLiteUtils$MessageMarshaller@7ddcd3d, schemaDescriptor=com.alibaba.nacos.api.grpc.auto.RequestGrpc$RequestMethodDescriptorSupplier@447a557b}}}}}]]
+	at com.alibaba.nacos.shaded.com.google.common.util.concurrent.AbstractFuture.get(AbstractFuture.java:508)
+	at com.alibaba.nacos.common.remote.client.grpc.GrpcClient.serverCheck(GrpcClient.java:146)
+	at com.alibaba.nacos.common.remote.client.grpc.GrpcClient.connectToServer(GrpcClient.java:268)
+	at com.alibaba.nacos.common.remote.client.RpcClient.reconnect(RpcClient.java:528)
+	at com.alibaba.nacos.common.remote.client.RpcClient$3.run(RpcClient.java:373)
+	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:511)
+	at java.util.concurrent.FutureTask.run(FutureTask.java:266)
+	at java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.access$201(ScheduledThreadPoolExecutor.java:180)
+	at java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:293)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1149)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+	at java.lang.Thread.run(Thread.java:750)
+
+2026-12-27 20:24:11.404  INFO [pgTalk-feed,,,] 4725 --- [           main] o.s.s.c.ThreadPoolTaskScheduler          : Initializing ExecutorService 'taskScheduler'
+2026-12-27 20:24:14.212 ERROR [pgTalk-feed,,,] 4725 --- [s.client.Worker] com.alibaba.nacos.common.remote.client   : Send request fail, request=ConfigBatchListenRequest{headers={charset=UTF-8, Client-AppName=unknown, Client-RequestToken=66a8a37601d06ed8d25dfba38f2de02d, Client-RequestTS=1798403054111, exConfigInfo=true, Timestamp=1798403054111}, requestId='null'}, retryTimes=0,errorMessage=Client not connected,current status:STARTING
+2026-12-27 20:24:14.312 ERROR [pgTalk-feed,,,] 4725 --- [s.client.Worker] com.alibaba.nacos.common.remote.client   : Send request fail, request=ConfigBatchListenRequest{headers={charset=UTF-8, Client-AppName=unknown, Client-RequestToken=66a8a37601d06ed8d25dfba38f2de02d, Client-RequestTS=1798403054111, exConfigInfo=true, Timestamp=1798403054111}, requestId='null'}, retryTimes=1,errorMessage=Client not connected,current status:STARTING
+2026-12-27 20:24:14.412 ERROR [pgTalk-feed,,,] 4725 --- [s.client.Worker] com.alibaba.nacos.common.remote.client   : Send request fail, request=ConfigBatchListenRequest{headers={charset=UTF-8, Client-AppName=unknown, Client-RequestToken=66a8a37601d06ed8d25dfba38f2de02d, Client-RequestTS=1798403054111, exConfigInfo=true, Timestamp=1798403054111}, requestId='null'}, retryTimes=2,errorMessage=Client not connected,current status:STARTING
+2026-12-27 20:24:14.413 ERROR [pgTalk-feed,,,] 4725 --- [s.client.Worker] c.a.n.client.config.impl.ClientWorker    : Async listen config change error 
+
+com.alibaba.nacos.api.exception.NacosException: Client not connected,current status:STARTING
+	at com.alibaba.nacos.common.remote.client.RpcClient.request(RpcClient.java:655)
+	at com.alibaba.nacos.client.config.impl.ClientWorker$ConfigRpcTransportClient.requestProxy(ClientWorker.java:1067)
+	at com.alibaba.nacos.client.config.impl.ClientWorker$ConfigRpcTransportClient.requestProxy(ClientWorker.java:1042)
+	at com.alibaba.nacos.client.config.impl.ClientWorker$ConfigRpcTransportClient.executeConfigListen(ClientWorker.java:831)
+	at com.alibaba.nacos.client.config.impl.ClientWorker$ConfigRpcTransportClient$4.run(ClientWorker.java:748)
+	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:511)
+	at java.util.concurrent.FutureTask.run(FutureTask.java:266)
+	at java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.access$201(ScheduledThreadPoolExecutor.java:180)
+	at java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:293)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1149)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+	at java.lang.Thread.run(Thread.java:750)
+
+2026-12-27 20:24:14.689 ERROR [pgTalk-feed,,,] 4725 --- [t.remote.worker] c.a.n.c.remote.client.grpc.GrpcClient    : Server check fail, please check server 192.168.2.22 ,port 9848 is available , error ={}
+
+java.util.concurrent.TimeoutException: Waited 3000 milliseconds (plus 73805 nanoseconds delay) for com.alibaba.nacos.shaded.io.grpc.stub.ClientCalls$GrpcFuture@6e6aad7c[status=PENDING, info=[GrpcFuture{clientCall={delegate={delegate=ClientCallImpl{method=MethodDescriptor{fullMethodName=Request/request, type=UNARY, idempotent=false, safe=false, sampledToLocalTracing=true, requestMarshaller=com.alibaba.nacos.shaded.io.grpc.protobuf.lite.ProtoLiteUtils$MessageMarshaller@59263f7b, responseMarshaller=com.alibaba.nacos.shaded.io.grpc.protobuf.lite.ProtoLiteUtils$MessageMarshaller@7ddcd3d, schemaDescriptor=com.alibaba.nacos.api.grpc.auto.RequestGrpc$RequestMethodDescriptorSupplier@447a557b}}}}}]]
+	at com.alibaba.nacos.shaded.com.google.common.util.concurrent.AbstractFuture.get(AbstractFuture.java:508)
+	at com.alibaba.nacos.common.remote.client.grpc.GrpcClient.serverCheck(GrpcClient.java:146)
+	at com.alibaba.nacos.common.remote.client.grpc.GrpcClient.connectToServer(GrpcClient.java:268)
+	at com.alibaba.nacos.common.remote.client.RpcClient.reconnect(RpcClient.java:528)
+	at com.alibaba.nacos.common.remote.client.RpcClient$3.run(RpcClient.java:373)
+	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:511)
+	at java.util.concurrent.FutureTask.run(FutureTask.java:266)
+	at java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.access$201(ScheduledThreadPoolExecutor.java:180)
+	at java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:293)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1149)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+	at java.lang.Thread.run(Thread.java:750)
+
+2026-12-27 20:24:15.545  INFO [pgTalk-feed,,,] 4725 --- [           main] o.a.coyote.http11.Http11NioProtocol      : Starting ProtocolHandler ["http-nio-18080"]
+2026-12-27 20:24:15.558  INFO [pgTalk-feed,,,] 4725 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 18080 (http) with context path ''
+2026-12-27 20:24:15.575  INFO [pgTalk-feed,,,] 4725 --- [           main] c.a.c.n.registry.NacosServiceRegistry    : nacos registry, DEFAULT_GROUP pgTalk-feed 10.1.0.235:18080 register finished
+2026-12-27 20:24:15.583  INFO [pgTalk-feed,,,] 4725 --- [           main] d.s.w.p.DocumentationPluginsBootstrapper : Documentation plugins bootstrapped
+2026-12-27 20:24:15.587  INFO [pgTalk-feed,,,] 4725 --- [           main] d.s.w.p.DocumentationPluginsBootstrapper : Found 1 custom documentation plugin(s)
+2026-12-27 20:24:15.620  INFO [pgTalk-feed,a4aa95e92ada827d,a4aa95e92ada827d,true] 4725 --- [sync-scheduler1] o.s.core.launch.StartEventListener       : ---[PGTALK-FEED]---启动完成，当前使用的端口:[18080]，环境变量:[dev]---
+2026-12-27 20:24:15.641  INFO [pgTalk-feed,,,] 4725 --- [           main] s.d.s.w.s.ApiListingReferenceScanner     : Scanning for api listing references
+2026-12-27 20:24:15.969  INFO [pgTalk-feed,,,] 4725 --- [           main] org.springblade.feed.FeedApplication     : Started FeedApplication in 34.344 seconds (JVM running for 34.75)
+2026-12-27 20:24:16.006  INFO [pgTalk-feed,,,] 4725 --- [           main] com.dtp.core.DtpRegistry                 : DtpRegistry initialization end, remote dtpExecutors: [asyncTaskExecutor], local dtpExecutors: []
+2026-12-27 20:24:16.006  WARN [pgTalk-feed,,,] 4725 --- [           main] com.dtp.core.DtpRegistry                 : DtpRegistry initialization end, no notify platforms configured.
+2026-12-27 20:24:18.035  INFO [pgTalk-feed,,,] 4725 --- [io-18080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-27 20:24:18.035  INFO [pgTalk-feed,,,] 4725 --- [io-18080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-27 20:24:18.048  INFO [pgTalk-feed,,,] 4725 --- [io-18080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 13 ms
+INFO: Sentinel log output type is: file
+INFO: Sentinel log charset is: utf-8
+INFO: Sentinel log base directory is: /home/runner/logs/csp/
+INFO: Sentinel log name use pid is: false
+2026-12-27 20:24:18.103  INFO [pgTalk-feed,3255cacce85c1217,3255cacce85c1217,false] 4725 --- [io-18080-exec-1] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [127.0.0.1:5672]
+2026-12-27 20:24:18.154  INFO [pgTalk-feed,3255cacce85c1217,3255cacce85c1217,false] 4725 --- [io-18080-exec-1] o.s.a.r.c.CachingConnectionFactory       : Created new connection: rabbitConnectionFactory#676c3745:0/SimpleConnection@3452b5c8 [delegate=amqp://guest@127.0.0.1:5672/, localPort= 35218]
+2026-12-27 20:24:18.162  INFO [pgTalk-feed,3255cacce85c1217,3255cacce85c1217,false] 4725 --- [io-18080-exec-1] o.s.amqp.rabbit.core.RabbitAdmin         : Auto-declaring a non-durable or auto-delete Exchange (direct.msg.from_p2p) durable:false, auto-delete:false. It will be deleted by the broker if it shuts down, and can be redeclared by closing and reopening the connection.
+2026-12-27 20:24:18.162  INFO [pgTalk-feed,3255cacce85c1217,3255cacce85c1217,false] 4725 --- [io-18080-exec-1] o.s.amqp.rabbit.core.RabbitAdmin         : Auto-declaring a non-durable or auto-delete Exchange (direct.msg.from_group) durable:false, auto-delete:false. It will be deleted by the broker if it shuts down, and can be redeclared by closing and reopening the connection.
+2026-12-27 20:24:18.162  INFO [pgTalk-feed,3255cacce85c1217,3255cacce85c1217,false] 4725 --- [io-18080-exec-1] o.s.amqp.rabbit.core.RabbitAdmin         : Auto-declaring a non-durable or auto-delete Exchange (direct.msg.from_voice_chat) durable:false, auto-delete:false. It will be deleted by the broker if it shuts down, and can be redeclared by closing and reopening the connection.
+2026-12-27 20:24:18.162  INFO [pgTalk-feed,3255cacce85c1217,3255cacce85c1217,false] 4725 --- [io-18080-exec-1] o.s.amqp.rabbit.core.RabbitAdmin         : Auto-declaring a non-durable or auto-delete Exchange (direct.msg.from_sys) durable:false, auto-delete:false. It will be deleted by the broker if it shuts down, and can be redeclared by closing and reopening the connection.
+2026-12-27 20:24:18.162  INFO [pgTalk-feed,3255cacce85c1217,3255cacce85c1217,false] 4725 --- [io-18080-exec-1] o.s.amqp.rabbit.core.RabbitAdmin         : Auto-declaring a non-durable or auto-delete Exchange (direct.msg.from_live) durable:false, auto-delete:false. It will be deleted by the broker if it shuts down, and can be redeclared by closing and reopening the connection.
+2026-12-27 20:24:18.162  INFO [pgTalk-feed,3255cacce85c1217,3255cacce85c1217,false] 4725 --- [io-18080-exec-1] o.s.amqp.rabbit.core.RabbitAdmin         : Auto-declaring a non-durable, auto-delete, or exclusive Queue (msg.from_p2p) durable:false, auto-delete:false, exclusive:false. It will be redeclared if the broker stops and is restarted while the connection factory is alive, but all messages will be lost.
+2026-12-27 20:24:18.162  INFO [pgTalk-feed,3255cacce85c1217,3255cacce85c1217,false] 4725 --- [io-18080-exec-1] o.s.amqp.rabbit.core.RabbitAdmin         : Auto-declaring a non-durable, auto-delete, or exclusive Queue (msg.from_group) durable:false, auto-delete:false, exclusive:false. It will be redeclared if the broker stops and is restarted while the connection factory is alive, but all messages will be lost.
+2026-12-27 20:24:18.162  INFO [pgTalk-feed,3255cacce85c1217,3255cacce85c1217,false] 4725 --- [io-18080-exec-1] o.s.amqp.rabbit.core.RabbitAdmin         : Auto-declaring a non-durable, auto-delete, or exclusive Queue (msg.from_voice_chat) durable:false, auto-delete:false, exclusive:false. It will be redeclared if the broker stops and is restarted while the connection factory is alive, but all messages will be lost.
+2026-12-27 20:24:18.162  INFO [pgTalk-feed,3255cacce85c1217,3255cacce85c1217,false] 4725 --- [io-18080-exec-1] o.s.amqp.rabbit.core.RabbitAdmin         : Auto-declaring a non-durable, auto-delete, or exclusive Queue (msg.from_sys) durable:false, auto-delete:false, exclusive:false. It will be redeclared if the broker stops and is restarted while the connection factory is alive, but all messages will be lost.
+2026-12-27 20:24:18.162  INFO [pgTalk-feed,3255cacce85c1217,3255cacce85c1217,false] 4725 --- [io-18080-exec-1] o.s.amqp.rabbit.core.RabbitAdmin         : Auto-declaring a non-durable, auto-delete, or exclusive Queue (msg:from_live) durable:false, auto-delete:false, exclusive:false. It will be redeclared if the broker stops and is restarted while the connection factory is alive, but all messages will be lost.
+2026-12-27 20:24:18.238  INFO [pgTalk-feed,3255cacce85c1217,3255cacce85c1217,false] 4725 --- [io-18080-exec-1] org.mongodb.driver.connection            : Opened connection [connectionId{localValue:2, serverValue:2}] to 127.0.0.1:27017
+2026-12-27 20:24:18.295 ERROR [pgTalk-feed,,,] 4725 --- [t.remote.worker] c.a.n.c.remote.client.grpc.GrpcClient    : Server check fail, please check server 192.168.2.22 ,port 9848 is available , error ={}
+
+java.util.concurrent.TimeoutException: Waited 3000 milliseconds (plus 78574 nanoseconds delay) for com.alibaba.nacos.shaded.io.grpc.stub.ClientCalls$GrpcFuture@71466b97[status=PENDING, info=[GrpcFuture{clientCall={delegate={delegate=ClientCallImpl{method=MethodDescriptor{fullMethodName=Request/request, type=UNARY, idempotent=false, safe=false, sampledToLocalTracing=true, requestMarshaller=com.alibaba.nacos.shaded.io.grpc.protobuf.lite.ProtoLiteUtils$MessageMarshaller@59263f7b, responseMarshaller=com.alibaba.nacos.shaded.io.grpc.protobuf.lite.ProtoLiteUtils$MessageMarshaller@7ddcd3d, schemaDescriptor=com.alibaba.nacos.api.grpc.auto.RequestGrpc$RequestMethodDescriptorSupplier@447a557b}}}}}]]
+	at com.alibaba.nacos.shaded.com.google.common.util.concurrent.AbstractFuture.get(AbstractFuture.java:508) ~[nacos-client-2.0.3.jar:na]
+	at com.alibaba.nacos.common.remote.client.grpc.GrpcClient.serverCheck(GrpcClient.java:146) [nacos-client-2.0.3.jar:na]
+	at com.alibaba.nacos.common.remote.client.grpc.GrpcClient.connectToServer(GrpcClient.java:268) [nacos-client-2.0.3.jar:na]
+	at com.alibaba.nacos.common.remote.client.RpcClient.reconnect(RpcClient.java:528) [nacos-client-2.0.3.jar:na]
+	at com.alibaba.nacos.common.remote.client.RpcClient$3.run(RpcClient.java:373) [nacos-client-2.0.3.jar:na]
+	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:511) [na:1.8.0_514]
+	at java.util.concurrent.FutureTask.run(FutureTask.java:266) [na:1.8.0_514]
+	at java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.access$201(ScheduledThreadPoolExecutor.java:180) [na:1.8.0_514]
+	at java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:293) [na:1.8.0_514]
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1149) [na:1.8.0_514]
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624) [na:1.8.0_514]
+	at java.lang.Thread.run(Thread.java:750) [na:1.8.0_514]
+
+2026-12-27 20:24:18.716 ERROR [pgTalk-feed,1031cb52272c30a2,1031cb52272c30a2,false] 4725 --- [io-18080-exec-4] o.s.core.log.error.BladeErrorAttributes  : URL:/doc.html error status:404
+2026-12-27 20:24:18.731 ERROR [pgTalk-feed,1031cb52272c30a2,1031cb52272c30a2,false] 4725 --- [io-18080-exec-4] o.s.c.l.e.BladeRestExceptionTranslator   : 服务器异常
+
+java.lang.UnsupportedOperationException: null
+	at org.springframework.cglib.beans.BeanMap.remove(BeanMap.java:239) ~[spring-core-5.2.15.RELEASE.jar:5.2.15.RELEASE]
+	at org.springframework.boot.web.servlet.error.DefaultErrorAttributes.getErrorAttributes(DefaultErrorAttributes.java:115) ~[spring-boot-2.3.12.RELEASE.jar:2.3.12.RELEASE]
+	at org.springframework.boot.autoconfigure.web.servlet.error.AbstractErrorController.getErrorAttributes(AbstractErrorController.java:89) ~[spring-boot-autoconfigure-2.3.12.RELEASE.jar:2.3.12.RELEASE]
+	at org.springframework.boot.autoconfigure.web.servlet.error.BasicErrorController.error(BasicErrorController.java:105) ~[spring-boot-autoconfigure-2.3.12.RELEASE.jar:2.3.12.RELEASE]
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[na:1.8.0_514]
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62) ~[na:1.8.0_514]
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[na:1.8.0_514]
+	at java.lang.reflect.Method.invoke(Method.java:498) ~[na:1.8.0_514]
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:190) ~[spring-web-5.2.15.RELEASE.jar:5.2.15.RELEASE]
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:138) ~[spring-web-5.2.15.RELEASE.jar:5.2.15.RELEASE]
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:105) ~[spring-webmvc-5.2.15.RELEASE.jar:5.2.15.RELEASE]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:878) ~[spring-webmvc-5.2.15.RELEASE.jar:5.2.15.RELEASE]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:792) ~[spring-webmvc-5.2.15.RELEASE.jar:5.2.15.RELEASE]
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87) ~[spring-webmvc-5.2.15.RELEASE.jar:5.2.15.RELEASE]
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1040) ~[spring-webmvc-5.2.15.RELEASE.jar:5.2.15.RELEASE]
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:943) ~[spring-webmvc-5.2.15.RELEASE.jar:5.2.15.RELEASE]
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1006) [spring-webmvc-5.2.15.RELEASE.jar:5.2.15.RELEASE]
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:898) [spring-webmvc-5.2.15.RELEASE.jar:5.2.15.RELEASE]
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:497) [jakarta.servlet-api-4.0.4.jar:4.0.4]
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:883) [spring-webmvc-5.2.15.RELEASE.jar:5.2.15.RELEASE]
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:584) [jakarta.servlet-api-4.0.4.jar:4.0.4]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:227) [tomcat-embed-core-9.0.46.jar:9.0.46]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:162) [tomcat-embed-core-9.0.46.jar:9.0.46]
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100) [spring-web-5.2.15.RELEASE.jar:5.2.15.RELEASE]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:119) [spring-web-5.2.15.RELEASE.jar:5.2.15.RELEASE]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:189) [tomcat-embed-core-9.0.46.jar:9.0.46]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:162) [tomcat-embed-core-9.0.46.jar:9.0.46]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:103) [spring-web-5.2.15.RELEASE.jar:5.2.15.RELEASE]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:189) [tomcat-embed-core-9.0.46.jar:9.0.46]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:162) [tomcat-embed-core-9.0.46.jar:9.0.46]
+	at brave.servlet.TracingFilter.doFilter(TracingFilter.java:68) [brave-instrumentation-servlet-5.12.7.jar:na]
+	at org.springframework.cloud.sleuth.instrument.web.LazyTracingFilter.doFilter(TraceWebServletAutoConfiguration.java:141) [spring-cloud-sleuth-core-2.2.8.RELEASE.jar:2.2.8.RELEASE]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:189) [tomcat-embed-core-9.0.46.jar:9.0.46]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:162) [tomcat-embed-core-9.0.46.jar:9.0.46]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:103) [spring-web-5.2.15.RELEASE.jar:5.2.15.RELEASE]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:189) [tomcat-embed-core-9.0.46.jar:9.0.46]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:162) [tomcat-embed-core-9.0.46.jar:9.0.46]
+	at org.apache.catalina.core.ApplicationDispatcher.invoke(ApplicationDispatcher.java:710) [tomcat-embed-core-9.0.46.jar:9.0.46]
+	at org.apache.catalina.core.ApplicationDispatcher.processRequest(ApplicationDispatcher.java:459) [tomcat-embed-core-9.0.46.jar:9.0.46]
+	at org.apache.catalina.core.ApplicationDispatcher.doForward(ApplicationDispatcher.java:384) [tomcat-embed-core-9.0.46.jar:9.0.46]
+	at org.apache.catalina.core.ApplicationDispatcher.forward(ApplicationDispatcher.java:312) [tomcat-embed-core-9.0.46.jar:9.0.46]
+	at org.apache.catalina.core.StandardHostValve.custom(StandardHostValve.java:398) [tomcat-embed-core-9.0.46.jar:9.0.46]
+	at org.apache.catalina.core.StandardHostValve.status(StandardHostValve.java:257) [tomcat-embed-core-9.0.46.jar:9.0.46]
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:179) [tomcat-embed-core-9.0.46.jar:9.0.46]
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:92) [tomcat-embed-core-9.0.46.jar:9.0.46]
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:78) [tomcat-embed-core-9.0.46.jar:9.0.46]
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:357) [tomcat-embed-core-9.0.46.jar:9.0.46]
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:374) [tomcat-embed-core-9.0.46.jar:9.0.46]
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:65) [tomcat-embed-core-9.0.46.jar:9.0.46]
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:893) [tomcat-embed-core-9.0.46.jar:9.0.46]
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1707) [tomcat-embed-core-9.0.46.jar:9.0.46]
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:49) [tomcat-embed-core-9.0.46.jar:9.0.46]
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1149) [na:1.8.0_514]
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624) [na:1.8.0_514]
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:61) [tomcat-embed-core-9.0.46.jar:9.0.46]
+	at java.lang.Thread.run(Thread.java:750) [na:1.8.0_514]
+
+java.io.IOException: Stream closed
+	at org.apache.catalina.connector.InputBuffer.throwIfClosed(InputBuffer.java:527)
+	at org.apache.catalina.connector.InputBuffer.read(InputBuffer.java:338)
+	at org.apache.catalina.connector.CoyoteInputStream.read(CoyoteInputStream.java:132)
+	at sun.nio.cs.StreamDecoder.readBytes(StreamDecoder.java:284)
+	at sun.nio.cs.StreamDecoder.implRead(StreamDecoder.java:326)
+	at sun.nio.cs.StreamDecoder.read(StreamDecoder.java:178)
+	at java.io.InputStreamReader.read(InputStreamReader.java:184)
+	at java.io.BufferedReader.fill(BufferedReader.java:161)
+	at java.io.BufferedReader.readLine(BufferedReader.java:324)
+	at java.io.BufferedReader.readLine(BufferedReader.java:389)
+	at org.springblade.core.tool.utils.WebUtil.getRequestBody(WebUtil.java:253)
+	at org.springblade.core.tool.utils.WebUtil.getRequestContent(WebUtil.java:293)
+	at org.springblade.core.log.utils.LogAbstractUtil.addRequestInfoToLog(LogAbstractUtil.java:49)
+	at org.springblade.core.log.publisher.ErrorLogPublisher.publishEvent(ErrorLogPublisher.java:57)
+	at org.springblade.core.log.error.BladeRestExceptionTranslator.handleError(BladeRestExceptionTranslator.java:72)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:190)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:138)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:105)
+	at org.springframework.web.servlet.mvc.method.annotation.ExceptionHandlerExceptionResolver.doResolveHandlerMethodException(ExceptionHandlerExceptionResolver.java:407)
+	at org.springframework.web.servlet.handler.AbstractHandlerMethodExceptionResolver.doResolveException(AbstractHandlerMethodExceptionResolver.java:61)
+	at org.springframework.web.servlet.handler.AbstractHandlerExceptionResolver.resolveException(AbstractHandlerExceptionResolver.java:141)
+	at org.springframework.web.servlet.handler.HandlerExceptionResolverComposite.resolveException(HandlerExceptionResolverComposite.java:80)
+	at org.springframework.web.servlet.DispatcherServlet.processHandlerException(DispatcherServlet.java:1300)
+	at org.springframework.web.servlet.DispatcherServlet.processDispatchResult(DispatcherServlet.java:1111)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1057)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:943)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1006)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:898)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:497)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:883)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:584)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:227)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:162)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:119)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:189)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:162)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:103)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:189)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:162)
+	at brave.servlet.TracingFilter.doFilter(TracingFilter.java:68)
+	at org.springframework.cloud.sleuth.instrument.web.LazyTracingFilter.doFilter(TraceWebServletAutoConfiguration.java:141)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:189)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:162)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:103)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:189)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:162)
+	at org.apache.catalina.core.ApplicationDispatcher.invoke(ApplicationDispatcher.java:710)
+	at org.apache.catalina.core.ApplicationDispatcher.processRequest(ApplicationDispatcher.java:459)
+	at org.apache.catalina.core.ApplicationDispatcher.doForward(ApplicationDispatcher.java:384)
+	at org.apache.catalina.core.ApplicationDispatcher.forward(ApplicationDispatcher.java:312)
+	at org.apache.catalina.core.StandardHostValve.custom(StandardHostValve.java:398)
+	at org.apache.catalina.core.StandardHostValve.status(StandardHostValve.java:257)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:179)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:92)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:78)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:357)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:374)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:65)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:893)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1707)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:49)
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1149)
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:61)
+	at java.lang.Thread.run(Thread.java:750)
+2026-12-27 20:24:18.899  WARN [pgTalk-feed,c9d13f5f551a57e1,c9d13f5f551a57e1,true] 4725 --- [io-18080-exec-7] o.s.web.servlet.PageNotFound             : No mapping for GET /
+2026-12-27 20:24:18.899 ERROR [pgTalk-feed,c9d13f5f551a57e1,c9d13f5f551a57e1,true] 4725 --- [io-18080-exec-7] o.s.c.log.error.RestExceptionTranslator  : 404没找到请求:No handler found for GET /
+2026-12-27 20:24:18.900 ERROR [pgTalk-feed,a98b71fb8a34403a,a98b71fb8a34403a,true] 4725 --- [io-18080-exec-6] o.s.c.l.e.BladeRestExceptionTranslator   : 服务器异常
+
+org.apache.catalina.connector.ClientAbortException: java.io.IOException: Broken pipe
+	at org.apache.catalina.connector.OutputBuffer.realWriteBytes(OutputBuffer.java:353) ~[tomcat-embed-core-9.0.46.jar:9.0.46]
+	at org.apache.catalina.connector.OutputBuffer.flushByteBuffer(OutputBuffer.java:783) ~[tomcat-embed-core-9.0.46.jar:9.0.46]
+	at org.apache.catalina.connector.OutputBuffer.append(OutputBuffer.java:688) ~[tomcat-embed-core-9.0.46.jar:9.0.46]
+	at org.apache.catalina.connector.OutputBuffer.writeBytes(OutputBuffer.java:388) ~[tomcat-embed-core-9.0.46.jar:9.0.46]
+	at org.apache.catalina.connector.OutputBuffer.write(OutputBuffer.java:366) ~[tomcat-embed-core-9.0.46.jar:9.0.46]
+	at org.apache.catalina.connector.CoyoteOutputStream.write(CoyoteOutputStream.java:96) ~[tomcat-embed-core-9.0.46.jar:9.0.46]
+	at com.fasterxml.jackson.core.json.UTF8JsonGenerator._flushBuffer(UTF8JsonGenerator.java:2171) ~[jackson-core-2.13.2.jar:2.13.2]
+	at com.fasterxml.jackson.core.json.UTF8JsonGenerator.writeRaw(UTF8JsonGenerator.java:689) ~[jackson-core-2.13.2.jar:2.13.2]
+	at com.fasterxml.jackson.core.json.UTF8JsonGenerator.writeRaw(UTF8JsonGenerator.java:661) ~[jackson-core-2.13.2.jar:2.13.2]
+	at com.fasterxml.jackson.core.base.GeneratorBase.writeRawValue(GeneratorBase.java:328) ~[jackson-core-2.13.2.jar:2.13.2]
+	at com.fasterxml.jackson.databind.ser.std.RawSerializer.serialize(RawSerializer.java:31) ~[jackson-databind-2.13.2.jar:2.13.2]
+	at com.fasterxml.jackson.databind.ser.std.JsonValueSerializer.serialize(JsonValueSerializer.java:253) ~[jackson-databind-2.13.2.jar:2.13.2]
+	at com.fasterxml.jackson.databind.ser.DefaultSerializerProvider._serialize(DefaultSerializerProvider.java:480) ~[jackson-databind-2.13.2.jar:2.13.2]
+	at com.fasterxml.jackson.databind.ser.DefaultSerializerProvider.serializeValue(DefaultSerializerProvider.java:319) ~[jackson-databind-2.13.2.jar:2.13.2]
+	at com.fasterxml.jackson.databind.ObjectWriter$Prefetch.serialize(ObjectWriter.java:1518) ~[jackson-databind-2.13.2.jar:2.13.2]
+	at com.fasterxml.jackson.databind.ObjectWriter.writeValue(ObjectWriter.java:1007) ~[jackson-databind-2.13.2.jar:2.13.2]
+	at org.springblade.core.tool.jackson.AbstractReadWriteJackson2HttpMessageConverter.writeInternal(AbstractReadWriteJackson2HttpMessageConverter.java:116) ~[blade-core-tool-2.9.0.RELEASE.jar:na]
+	at org.springblade.core.tool.jackson.MappingApiJackson2HttpMessageConverter.writeInternal(MappingApiJackson2HttpMessageConverter.java:73) ~[blade-core-tool-2.9.0.RELEASE.jar:na]
+	at org.springframework.http.converter.AbstractGenericHttpMessageConverter.write(AbstractGenericHttpMessageConverter.java:104) ~[spring-web-5.2.15.RELEASE.jar:5.2.15.RELEASE]
+	at org.springframework.web.servlet.mvc.method.annotation.AbstractMessageConverterMethodProcessor.writeWithMessageConverters(AbstractMessageConverterMethodProcessor.java:277) ~[spring-webmvc-5.2.15.RELEASE.jar:5.2.15.RELEASE]
+	at org.springframework.web.servlet.mvc.method.annotation.HttpEntityMethodProcessor.handleReturnValue(HttpEntityMethodProcessor.java:219) ~[spring-webmvc-5.2.15.RELEASE.jar:5.2.15.RELEASE]
+	at org.springframework.web.method.support.HandlerMethodReturnValueHandlerComposite.handleReturnValue(HandlerMethodReturnValueHandlerComposite.java:82) ~[spring-web-5.2.15.RELEASE.jar:5.2.15.RELEASE]
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:123) ~[spring-webmvc-5.2.15.RELEASE.jar:5.2.15.RELEASE]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:878) ~[spring-webmvc-5.2.15.RELEASE.jar:5.2.15.RELEASE]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:792) ~[spring-webmvc-5.2.15.RELEASE.jar:5.2.15.RELEASE]
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87) ~[spring-webmvc-5.2.15.RELEASE.jar:5.2.15.RELEASE]
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1040) ~[spring-webmvc-5.2.15.RELEASE.jar:5.2.15.RELEASE]
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:943) ~[spring-webmvc-5.2.15.RELEASE.jar:5.2.15.RELEASE]
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1006) [spring-webmvc-5.2.15.RELEASE.jar:5.2.15.RELEASE]
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:898) [spring-webmvc-5.2.15.RELEASE.jar:5.2.15.RELEASE]
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:497) [jakarta.servlet-api-4.0.4.jar:4.0.4]
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:883) [spring-webmvc-5.2.15.RELEASE.jar:5.2.15.RELEASE]
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:584) [jakarta.servlet-api-4.0.4.jar:4.0.4]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:227) [tomcat-embed-core-9.0.46.jar:9.0.46]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:162) [tomcat-embed-core-9.0.46.jar:9.0.46]
+	at brave.servlet.TracingFilter.doFilter(TracingFilter.java:68) [brave-instrumentation-servlet-5.12.7.jar:na]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:189) [tomcat-embed-core-9.0.46.jar:9.0.46]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:162) [tomcat-embed-core-9.0.46.jar:9.0.46]
+	at org.springblade.core.log.filter.LogTraceFilter.doFilter(LogTraceFilter.java:39) [blade-starter-log-2.9.0.RELEASE.jar:na]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:189) [tomcat-embed-core-9.0.46.jar:9.0.46]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:162) [tomcat-embed-core-9.0.46.jar:9.0.46]
+	at org.springblade.core.boot.request.BladeRequestFilter.doFilter(BladeRequestFilter.java:58) [blade-core-boot-2.9.0.RELEASE.jar:na]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:189) [tomcat-embed-core-9.0.46.jar:9.0.46]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:162) [tomcat-embed-core-9.0.46.jar:9.0.46]
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100) [spring-web-5.2.15.RELEASE.jar:5.2.15.RELEASE]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:119) [spring-web-5.2.15.RELEASE.jar:5.2.15.RELEASE]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:189) [tomcat-embed-core-9.0.46.jar:9.0.46]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:162) [tomcat-embed-core-9.0.46.jar:9.0.46]
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93) [spring-web-5.2.15.RELEASE.jar:5.2.15.RELEASE]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:119) [spring-web-5.2.15.RELEASE.jar:5.2.15.RELEASE]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:189) [tomcat-embed-core-9.0.46.jar:9.0.46]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:162) [tomcat-embed-core-9.0.46.jar:9.0.46]
+	at brave.servlet.TracingFilter.doFilter(TracingFilter.java:87) [brave-instrumentation-servlet-5.12.7.jar:na]
+	at org.springframework.cloud.sleuth.instrument.web.LazyTracingFilter.doFilter(TraceWebServletAutoConfiguration.java:141) [spring-cloud-sleuth-core-2.2.8.RELEASE.jar:2.2.8.RELEASE]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:189) [tomcat-embed-core-9.0.46.jar:9.0.46]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:162) [tomcat-embed-core-9.0.46.jar:9.0.46]
+	at org.springframework.boot.actuate.metrics.web.servlet.WebMvcMetricsFilter.doFilterInternal(WebMvcMetricsFilter.java:97) [spring-boot-actuator-2.3.12.RELEASE.jar:2.3.12.RELEASE]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:119) [spring-web-5.2.15.RELEASE.jar:5.2.15.RELEASE]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:189) [tomcat-embed-core-9.0.46.jar:9.0.46]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:162) [tomcat-embed-core-9.0.46.jar:9.0.46]
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201) [spring-web-5.2.15.RELEASE.jar:5.2.15.RELEASE]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:119) [spring-web-5.2.15.RELEASE.jar:5.2.15.RELEASE]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:189) [tomcat-embed-core-9.0.46.jar:9.0.46]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:162) [tomcat-embed-core-9.0.46.jar:9.0.46]
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:202) [tomcat-embed-core-9.0.46.jar:9.0.46]
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:97) [tomcat-embed-core-9.0.46.jar:9.0.46]
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:542) [tomcat-embed-core-9.0.46.jar:9.0.46]
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:143) [tomcat-embed-core-9.0.46.jar:9.0.46]
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:92) [tomcat-embed-core-9.0.46.jar:9.0.46]
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:78) [tomcat-embed-core-9.0.46.jar:9.0.46]
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:357) [tomcat-embed-core-9.0.46.jar:9.0.46]
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:374) [tomcat-embed-core-9.0.46.jar:9.0.46]
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:65) [tomcat-embed-core-9.0.46.jar:9.0.46]
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:893) [tomcat-embed-core-9.0.46.jar:9.0.46]
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1707) [tomcat-embed-core-9.0.46.jar:9.0.46]
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:49) [tomcat-embed-core-9.0.46.jar:9.0.46]
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1149) [na:1.8.0_514]
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624) [na:1.8.0_514]
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:61) [tomcat-embed-core-9.0.46.jar:9.0.46]
+	at java.lang.Thread.run(Thread.java:750) [na:1.8.0_514]
+Caused by: java.io.IOException: Broken pipe
+	at sun.nio.ch.FileDispatcherImpl.write0(Native Method) ~[na:1.8.0_514]
+	at sun.nio.ch.SocketDispatcher.write(SocketDispatcher.java:47) ~[na:1.8.0_514]
+	at sun.nio.ch.IOUtil.writeFromNativeBuffer(IOUtil.java:93) ~[na:1.8.0_514]
+	at sun.nio.ch.IOUtil.write(IOUtil.java:65) ~[na:1.8.0_514]
+	at sun.nio.ch.SocketChannelImpl.write(SocketChannelImpl.java:470) ~[na:1.8.0_514]
+	at org.apache.tomcat.util.net.NioChannel.write(NioChannel.java:135) ~[tomcat-embed-core-9.0.46.jar:9.0.46]
+	at org.apache.tomcat.util.net.NioBlockingSelector.write(NioBlockingSelector.java:118) ~[tomcat-embed-core-9.0.46.jar:9.0.46]
+	at org.apache.tomcat.util.net.NioSelectorPool.write(NioSelectorPool.java:151) ~[tomcat-embed-core-9.0.46.jar:9.0.46]
+	at org.apache.tomcat.util.net.NioEndpoint$NioSocketWrapper.doWrite(NioEndpoint.java:1367) ~[tomcat-embed-core-9.0.46.jar:9.0.46]
+	at org.apache.tomcat.util.net.SocketWrapperBase.doWrite(SocketWrapperBase.java:766) ~[tomcat-embed-core-9.0.46.jar:9.0.46]
+	at org.apache.tomcat.util.net.SocketWrapperBase.writeBlocking(SocketWrapperBase.java:586) ~[tomcat-embed-core-9.0.46.jar:9.0.46]
+	at org.apache.tomcat.util.net.SocketWrapperBase.write(SocketWrapperBase.java:530) ~[tomcat-embed-core-9.0.46.jar:9.0.46]
+	at org.apache.coyote.http11.Http11OutputBuffer$SocketOutputBuffer.doWrite(Http11OutputBuffer.java:546) ~[tomcat-embed-core-9.0.46.jar:9.0.46]
+	at org.apache.coyote.http11.filters.ChunkedOutputFilter.doWrite(ChunkedOutputFilter.java:112) ~[tomcat-embed-core-9.0.46.jar:9.0.46]
+	at org.apache.coyote.http11.Http11OutputBuffer.doWrite(Http11OutputBuffer.java:193) ~[tomcat-embed-core-9.0.46.jar:9.0.46]
+	at org.apache.coyote.Response.doWrite(Response.java:606) ~[tomcat-embed-core-9.0.46.jar:9.0.46]
+	at org.apache.catalina.connector.OutputBuffer.realWriteBytes(OutputBuffer.java:340) ~[tomcat-embed-core-9.0.46.jar:9.0.46]
+	... 79 common frames omitted
+
+2026-12-27 20:24:18.902  WARN [pgTalk-feed,a98b71fb8a34403a,a98b71fb8a34403a,true] 4725 --- [io-18080-exec-6] .m.m.a.ExceptionHandlerExceptionResolver : Failure in @ExceptionHandler org.springblade.core.log.error.BladeRestExceptionTranslator#handleError(Throwable)
+
+org.apache.catalina.connector.ClientAbortException: java.io.IOException: Broken pipe
+	at org.apache.catalina.connector.OutputBuffer.realWriteBytes(OutputBuffer.java:353) ~[tomcat-embed-core-9.0.46.jar:9.0.46]
+	at org.apache.catalina.connector.OutputBuffer.flushByteBuffer(OutputBuffer.java:783) ~[tomcat-embed-core-9.0.46.jar:9.0.46]
+	at org.apache.catalina.connector.OutputBuffer.append(OutputBuffer.java:688) ~[tomcat-embed-core-9.0.46.jar:9.0.46]
+	at org.apache.catalina.connector.OutputBuffer.writeBytes(OutputBuffer.java:388) ~[tomcat-embed-core-9.0.46.jar:9.0.46]
+	at org.apache.catalina.connector.OutputBuffer.write(OutputBuffer.java:366) ~[tomcat-embed-core-9.0.46.jar:9.0.46]
+	at org.apache.catalina.connector.CoyoteOutputStream.write(CoyoteOutputStream.java:96) ~[tomcat-embed-core-9.0.46.jar:9.0.46]
+	at com.fasterxml.jackson.core.json.UTF8JsonGenerator._flushBuffer(UTF8JsonGenerator.java:2171) ~[jackson-core-2.13.2.jar:2.13.2]
+	at com.fasterxml.jackson.core.json.UTF8JsonGenerator.flush(UTF8JsonGenerator.java:1184) ~[jackson-core-2.13.2.jar:2.13.2]
+	at com.fasterxml.jackson.databind.ObjectWriter.writeValue(ObjectWriter.java:1009) ~[jackson-databind-2.13.2.jar:2.13.2]
+	at org.springblade.core.tool.jackson.AbstractReadWriteJackson2HttpMessageConverter.writeInternal(AbstractReadWriteJackson2HttpMessageConverter.java:116) ~[blade-core-tool-2.9.0.RELEASE.jar:na]
+	at org.springblade.core.tool.jackson.MappingApiJackson2HttpMessageConverter.writeInternal(MappingApiJackson2HttpMessageConverter.java:73) ~[blade-core-tool-2.9.0.RELEASE.jar:na]
+	at org.springframework.http.converter.AbstractGenericHttpMessageConverter.write(AbstractGenericHttpMessageConverter.java:104) ~[spring-web-5.2.15.RELEASE.jar:5.2.15.RELEASE]
+	at org.springframework.web.servlet.mvc.method.annotation.AbstractMessageConverterMethodProcessor.writeWithMessageConverters(AbstractMessageConverterMethodProcessor.java:277) ~[spring-webmvc-5.2.15.RELEASE.jar:5.2.15.RELEASE]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestResponseBodyMethodProcessor.handleReturnValue(RequestResponseBodyMethodProcessor.java:181) ~[spring-webmvc-5.2.15.RELEASE.jar:5.2.15.RELEASE]
+	at org.springframework.web.method.support.HandlerMethodReturnValueHandlerComposite.handleReturnValue(HandlerMethodReturnValueHandlerComposite.java:82) ~[spring-web-5.2.15.RELEASE.jar:5.2.15.RELEASE]
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:123) ~[spring-webmvc-5.2.15.RELEASE.jar:5.2.15.RELEASE]
+	at org.springframework.web.servlet.mvc.method.annotation.ExceptionHandlerExceptionResolver.doResolveHandlerMethodException(ExceptionHandlerExceptionResolver.java:403) ~[spring-webmvc-5.2.15.RELEASE.jar:5.2.15.RELEASE]
+	at org.springframework.web.servlet.handler.AbstractHandlerMethodExceptionResolver.doResolveException(AbstractHandlerMethodExceptionResolver.java:61) [spring-webmvc-5.2.15.RELEASE.jar:5.2.15.RELEASE]
+	at org.springframework.web.servlet.handler.AbstractHandlerExceptionResolver.resolveException(AbstractHandlerExceptionResolver.java:141) [spring-webmvc-5.2.15.RELEASE.jar:5.2.15.RELEASE]
+	at org.springframework.web.servlet.handler.HandlerExceptionResolverComposite.resolveException(HandlerExceptionResolverComposite.java:80) [spring-webmvc-5.2.15.RELEASE.jar:5.2.15.RELEASE]
+	at org.springframework.web.servlet.DispatcherServlet.processHandlerException(DispatcherServlet.java:1300) [spring-webmvc-5.2.15.RELEASE.jar:5.2.15.RELEASE]
+	at org.springframework.web.servlet.DispatcherServlet.processDispatchResult(DispatcherServlet.java:1111) [spring-webmvc-5.2.15.RELEASE.jar:5.2.15.RELEASE]
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1057) [spring-webmvc-5.2.15.RELEASE.jar:5.2.15.RELEASE]
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:943) [spring-webmvc-5.2.15.RELEASE.jar:5.2.15.RELEASE]
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1006) [spring-webmvc-5.2.15.RELEASE.jar:5.2.15.RELEASE]
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:898) [spring-webmvc-5.2.15.RELEASE.jar:5.2.15.RELEASE]
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:497) [jakarta.servlet-api-4.0.4.jar:4.0.4]
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:883) [spring-webmvc-5.2.15.RELEASE.jar:5.2.15.RELEASE]
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:584) [jakarta.servlet-api-4.0.4.jar:4.0.4]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:227) [tomcat-embed-core-9.0.46.jar:9.0.46]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:162) [tomcat-embed-core-9.0.46.jar:9.0.46]
+	at brave.servlet.TracingFilter.doFilter(TracingFilter.java:68) [brave-instrumentation-servlet-5.12.7.jar:na]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:189) [tomcat-embed-core-9.0.46.jar:9.0.46]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:162) [tomcat-embed-core-9.0.46.jar:9.0.46]
+	at org.springblade.core.log.filter.LogTraceFilter.doFilter(LogTraceFilter.java:39) [blade-starter-log-2.9.0.RELEASE.jar:na]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:189) [tomcat-embed-core-9.0.46.jar:9.0.46]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:162) [tomcat-embed-core-9.0.46.jar:9.0.46]
+	at org.springblade.core.boot.request.BladeRequestFilter.doFilter(BladeRequestFilter.java:58) [blade-core-boot-2.9.0.RELEASE.jar:na]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:189) [tomcat-embed-core-9.0.46.jar:9.0.46]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:162) [tomcat-embed-core-9.0.46.jar:9.0.46]
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100) [spring-web-5.2.15.RELEASE.jar:5.2.15.RELEASE]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:119) [spring-web-5.2.15.RELEASE.jar:5.2.15.RELEASE]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:189) [tomcat-embed-core-9.0.46.jar:9.0.46]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:162) [tomcat-embed-core-9.0.46.jar:9.0.46]
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93) [spring-web-5.2.15.RELEASE.jar:5.2.15.RELEASE]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:119) [spring-web-5.2.15.RELEASE.jar:5.2.15.RELEASE]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:189) [tomcat-embed-core-9.0.46.jar:9.0.46]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:162) [tomcat-embed-core-9.0.46.jar:9.0.46]
+	at brave.servlet.TracingFilter.doFilter(TracingFilter.java:87) [brave-instrumentation-servlet-5.12.7.jar:na]
+	at org.springframework.cloud.sleuth.instrument.web.LazyTracingFilter.doFilter(TraceWebServletAutoConfiguration.java:141) [spring-cloud-sleuth-core-2.2.8.RELEASE.jar:2.2.8.RELEASE]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:189) [tomcat-embed-core-9.0.46.jar:9.0.46]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:162) [tomcat-embed-core-9.0.46.jar:9.0.46]
+	at org.springframework.boot.actuate.metrics.web.servlet.WebMvcMetricsFilter.doFilterInternal(WebMvcMetricsFilter.java:97) [spring-boot-actuator-2.3.12.RELEASE.jar:2.3.12.RELEASE]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:119) [spring-web-5.2.15.RELEASE.jar:5.2.15.RELEASE]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:189) [tomcat-embed-core-9.0.46.jar:9.0.46]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:162) [tomcat-embed-core-9.0.46.jar:9.0.46]
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201) [spring-web-5.2.15.RELEASE.jar:5.2.15.RELEASE]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:119) [spring-web-5.2.15.RELEASE.jar:5.2.15.RELEASE]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:189) [tomcat-embed-core-9.0.46.jar:9.0.46]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:162) [tomcat-embed-core-9.0.46.jar:9.0.46]
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:202) [tomcat-embed-core-9.0.46.jar:9.0.46]
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:97) [tomcat-embed-core-9.0.46.jar:9.0.46]
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:542) [tomcat-embed-core-9.0.46.jar:9.0.46]
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:143) [tomcat-embed-core-9.0.46.jar:9.0.46]
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:92) [tomcat-embed-core-9.0.46.jar:9.0.46]
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:78) [tomcat-embed-core-9.0.46.jar:9.0.46]
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:357) [tomcat-embed-core-9.0.46.jar:9.0.46]
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:374) [tomcat-embed-core-9.0.46.jar:9.0.46]
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:65) [tomcat-embed-core-9.0.46.jar:9.0.46]
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:893) [tomcat-embed-core-9.0.46.jar:9.0.46]
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1707) [tomcat-embed-core-9.0.46.jar:9.0.46]
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:49) [tomcat-embed-core-9.0.46.jar:9.0.46]
+	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1149) [na:1.8.0_514]
+	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:624) [na:1.8.0_514]
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:61) [tomcat-embed-core-9.0.46.jar:9.0.46]
+	at java.lang.Thread.run(Thread.java:750) [na:1.8.0_514]
+Caused by: java.io.IOException: Broken pipe
+	at sun.nio.ch.FileDispatcherImpl.write0(Native Method) ~[na:1.8.0_514]
+	at sun.nio.ch.SocketDispatcher.write(SocketDispatcher.java:47) ~[na:1.8.0_514]
+	at sun.nio.ch.IOUtil.writeFromNativeBuffer(IOUtil.java:93) ~[na:1.8.0_514]
+	at sun.nio.ch.IOUtil.write(IOUtil.java:65) ~[na:1.8.0_514]
+	at sun.nio.ch.SocketChannelImpl.write(SocketChannelImpl.java:470) ~[na:1.8.0_514]
+	at org.apache.tomcat.util.net.NioChannel.write(NioChannel.java:135) ~[tomcat-embed-core-9.0.46.jar:9.0.46]
+	at org.apache.tomcat.util.net.NioBlockingSelector.write(NioBlockingSelector.java:118) ~[tomcat-embed-core-9.0.46.jar:9.0.46]
+	at org.apache.tomcat.util.net.NioSelectorPool.write(NioSelectorPool.java:151) ~[tomcat-embed-core-9.0.46.jar:9.0.46]
+	at org.apache.tomcat.util.net.NioEndpoint$NioSocketWrapper.doWrite(NioEndpoint.java:1367) ~[tomcat-embed-core-9.0.46.jar:9.0.46]
+	at org.apache.tomcat.util.net.SocketWrapperBase.doWrite(SocketWrapperBase.java:766) ~[tomcat-embed-core-9.0.46.jar:9.0.46]
+	at org.apache.tomcat.util.net.SocketWrapperBase.writeBlocking(SocketWrapperBase.java:586) ~[tomcat-embed-core-9.0.46.jar:9.0.46]
+	at org.apache.tomcat.util.net.SocketWrapperBase.write(SocketWrapperBase.java:530) ~[tomcat-embed-core-9.0.46.jar:9.0.46]
+	at org.apache.coyote.http11.Http11OutputBuffer$SocketOutputBuffer.doWrite(Http11OutputBuffer.java:546) ~[tomcat-embed-core-9.0.46.jar:9.0.46]
+	at org.apache.coyote.http11.filters.ChunkedOutputFilter.doWrite(ChunkedOutputFilter.java:110) ~[tomcat-embed-core-9.0.46.jar:9.0.46]
+	at org.apache.coyote.http11.Http11OutputBuffer.doWrite(Http11OutputBuffer.java:193) ~[tomcat-embed-core-9.0.46.jar:9.0.46]
+	at org.apache.coyote.Response.doWrite(Response.java:606) ~[tomcat-embed-core-9.0.46.jar:9.0.46]
+	at org.apache.catalina.connector.OutputBuffer.realWriteBytes(OutputBuffer.java:340) ~[tomcat-embed-core-9.0.46.jar:9.0.46]
+	... 75 common frames omitted
+
