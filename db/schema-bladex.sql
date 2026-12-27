@@ -1481,3 +1481,4 @@ CREATE TABLE `ACT_RU_VARIABLE`  (
 SET FOREIGN_KEY_CHECKS=1;
 SET UNIQUE_CHECKS=1;
 INSERT INTO `ACT_GE_PROPERTY` VALUES ('cfg.execution-related-entities-count','true',1),('cfg.task-related-entities-count','true',1),('common.schema.version','6.5.0.1',1),('entitylink.schema.version','6.5.0.1',1),('eventsubscription.schema.version','6.5.0.1',1),('identitylink.schema.version','6.5.0.1',1),('job.schema.version','6.5.0.1',1),('next.dbid','1',1),('schema.history','create(6.5.0.1)',1),('schema.version','6.5.0.1',1),('task.schema.version','6.5.0.1',1),('variable.schema.version','6.5.0.1',1);
+INSERT IGNORE INTO `ACT_GE_PROPERTY` VALUES ('app.schema.version','6.5.0.1',1),('dmn.schema.version','6.5.0.1',1),('cmmn.schema.version','6.5.0.1',1),('eventregistry.schema.version','6.5.0.1',1),('idm.schema.version','6.5.0.1',1),('content.schema.version','6.5.0.1',1),('form.schema.version','6.5.0.1',1);
