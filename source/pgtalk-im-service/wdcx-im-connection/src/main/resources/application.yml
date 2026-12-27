@@ -1,0 +1,12 @@
+#server
+server:
+  port: 9000
+
+logging:
+  level:
+    io:
+      lettuce:
+        core: info
+    com:
+      corundumstudio:
+        socketio: debug

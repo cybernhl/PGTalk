@@ -78,7 +78,13 @@
   "blade-user",
   "blade-xxljob",
   "wdcx-im-cache",
-  "wdcx-im-dao"
+  "wdcx-im-dao",
+  "pgtalk-common-tool",
+  "pgtalk-mongo-model",
+  "wdcx-im-connection",
+  "wdcx-im-dispatcher-starter",
+  "wdcx-im-push",
+  "wdcx-im-store"
  ],
  "blocked": {},
  "excluded_files": {
@@ -113,6 +119,17 @@
   ],
   "blade-resource": [
    "src/main/resources/application.yml"
+  ],
+  "wdcx-im-push": [
+   "src/main/resources/ApnsPush_dev.p12",
+   "src/main/resources/VoipPush.p12",
+   "src/main/resources/application-dev.yml",
+   "src/main/resources/application-prod.yml",
+   "src/main/resources/application-sim.yml",
+   "src/main/resources/application-test.yml"
+  ],
+  "wdcx-im-store": [
+   "src/main/resources/application-dev.yml"
   ]
  }
 }

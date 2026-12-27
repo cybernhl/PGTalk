@@ -1,0 +1,19 @@
+spring:
+  datasource:
+    url: ${blade.datasource.sim.url}
+    username: ${blade.datasource.sim.username}
+    password: ${blade.datasource.sim.password}
+  rabbitmq:
+      listener:
+          simple:
+              acknowledge-mode: manual
+              prefetch: 250
+              default-requeue-rejected: false
+              concurrency: 10
+              max-concurrency: 100
+              retry:
+                  enabled: true
+                  max-attempts: 5
+                  multiplier: 2
+                  initial-interval: 3000
+                  max-interval: 3600000

@@ -1,0 +1,26 @@
+# wdcx-im-push
+
+Shadow subproject 對應原 Maven module `pgtalk-im-service/wdcx-im-push`（org.springblade:wdcx-im-push:2.9.0.RELEASE）。
+
+## 這一層做什麼（依名稱/package 推斷）
+
+推播、即時通訊
+
+- Java 檔：34 個
+- 主要 package：`org.springblade.im.push`、`org.springblade.im.push.cache`、`org.springblade.im.push.conf`、`org.springblade.im.push.feign`、`org.springblade.im.push.model`、`org.springblade.im.push.mq`
+- Spring Boot 入口：`PushApplication`
+- 內部依賴：`blade-biz-common`、`blade-core-auto`、`blade-core-boot`、`blade-core-test`、`blade-starter-http`、`blade-starter-metrics`、`blade-starter-redis`、`wdcx-im-cache`、`wdcx-im-mq`、`wdcx-im-push-api`、`wdcx-im-tool`
+
+原碼在 `source/pgtalk-im-service/wdcx-im-push/`（唯讀），本目錄只有 Gradle 投影設定，sourceSets 指回原碼。dependency 由 `tools/generate_shadow.py` 照原 pom 繼承鏈翻譯，版本照原 POM/BOM 鎖定。
+
+## 因疑似含 secret 未進公開 repo 的檔案
+
+- `src/main/resources/ApnsPush_dev.p12`
+- `src/main/resources/VoipPush.p12`
+- `src/main/resources/application-dev.yml`
+- `src/main/resources/application-prod.yml`
+- `src/main/resources/application-sim.yml`
+- `src/main/resources/application-test.yml`
+
+（原檔仍在交付壓縮檔中；run 階段需以本機設定補回。）
+

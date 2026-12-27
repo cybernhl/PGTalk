@@ -113,3 +113,4 @@
 - layer 4（7 個）Actions 綠，36/105 jar。
 - layer 5（10 個）Actions 綠，46/105 jar。
 - layer 6（21 個 api module + core-boot/oss）Actions 綠，67/105 jar。
+- layer 7（12 個業務服務）Actions 綠，79/105 jar。
