@@ -240,7 +240,13 @@
   "source": "source/pgtalk-im-service/pgtalk-dispatcher/wdcx-im-dispatcher-group",
   "batch": "batch2-im",
   "port": 18080,
-  "extraArgs": []
+  "extraArgs": [
+   "--spring.dynamic.tp.enabled=true",
+   "--spring.dynamic.tp.executors[0].thread-pool-name=asyncTaskExecutor",
+   "--spring.dynamic.tp.executors[0].core-pool-size=2",
+   "--spring.dynamic.tp.executors[0].maximum-pool-size=4",
+   "--spring.dynamic.tp.executors[0].queue-capacity=100"
+  ]
  },
  {
   "module": "wdcx-im-dispatcher-p2p",
@@ -272,7 +278,13 @@
   "source": "source/pgtalk-im-service/wdcx-im-connection",
   "batch": "batch2-im",
   "port": 18080,
-  "extraArgs": []
+  "extraArgs": [
+   "--spring.dynamic.tp.enabled=true",
+   "--spring.dynamic.tp.executors[0].thread-pool-name=asyncTaskExecutor",
+   "--spring.dynamic.tp.executors[0].core-pool-size=2",
+   "--spring.dynamic.tp.executors[0].maximum-pool-size=4",
+   "--spring.dynamic.tp.executors[0].queue-capacity=100"
+  ]
  },
  {
   "module": "wdcx-im-push",
@@ -280,7 +292,22 @@
   "source": "source/pgtalk-im-service/wdcx-im-push",
   "batch": "batch2-im",
   "port": 18080,
-  "extraArgs": []
+  "extraArgs": [
+   "--airship.app-key=dummy",
+   "--airship.master-secret=dummy",
+   "--jpush.app-key=dummy",
+   "--jpush.master-secret=dummy",
+   "--aliyun.push.app-id=1",
+   "--aliyun.push.access-key-id=dummy",
+   "--aliyun.push.secret-key=dummy",
+   "--aliyun.push.workspace-id=dummy",
+   "--apns.credential=dummy",
+   "--apns.password=dummy",
+   "--apns.topic=dummy",
+   "--apns.production=false",
+   "--pushserver.app-key=dummy",
+   "--pushserver.request-url=http://127.0.0.1:9/"
+  ]
  },
  {
   "module": "wdcx-im-store",
