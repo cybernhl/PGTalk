@@ -22,14 +22,14 @@ Mock-first：真實 service containers（nacos/redis/mysql/rabbitmq/mongo）+ du
 | blade-user | batch3-admin-biz | run-verified | Started+HTTP+smoke OK, MariaDB4j（ci-run-blade-user） |
 | blade-gateway-app | batch1-ops | run-verified | Started+HTTP+smoke OK（ci-run-blade-gateway-app） |
 | pgtalk-activity | batch4-app-biz | pending |  |
-| pgtalk-coupon | batch4-app-biz | pending |  |
-| pgtalk-feed | batch4-app-biz | pending |  |
-| pgtalk-friend | batch4-app-biz | pending |  |
-| pgtalk-group | batch4-app-biz | pending |  |
-| pgtalk-live | batch4-app-biz | pending |  |
-| pgtalk-movie | batch4-app-biz | pending |  |
-| pgtalk-operation | batch4-app-biz | pending |  |
-| pgtalk-user-auth | batch4-app-biz | pending |  |
+| pgtalk-coupon | batch4-app-biz | run-verified | Started+HTTP+smoke OK, MariaDB4j（ci-run-pgtalk-coupon） |
+| pgtalk-feed | batch4-app-biz | run-verified | Started+HTTP+smoke OK, MariaDB4j（ci-run-pgtalk-feed） |
+| pgtalk-friend | batch4-app-biz | run-verified | Started+HTTP+smoke OK, MariaDB4j（ci-run-pgtalk-friend） |
+| pgtalk-group | batch4-app-biz | run-verified | Started+HTTP+smoke OK, MariaDB4j（ci-run-pgtalk-group） |
+| pgtalk-live | batch4-app-biz | run-verified | Started+HTTP+smoke OK, MariaDB4j（ci-run-pgtalk-live） |
+| pgtalk-movie | batch4-app-biz | run-verified | Started+HTTP+smoke OK, MariaDB4j（ci-run-pgtalk-movie） |
+| pgtalk-operation | batch4-app-biz | run-verified | Started+HTTP+smoke OK, MariaDB4j（ci-run-pgtalk-operation） |
+| pgtalk-user-auth | batch4-app-biz | run-verified | Started+HTTP+smoke OK, MariaDB4j（ci-run-pgtalk-user-auth） |
 | pgtalk-user | batch4-app-biz | pending |  |
 | wdcx-im-admin | batch5-blocked | pending |  |
 | wdcx-im-dispatcher-group | batch2-im | run-verified | Started+HTTP+smoke OK（ci-run-wdcx-im-dispatcher-group） |

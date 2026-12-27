@@ -96,6 +96,7 @@ jobs:
           ARGS="$ARGS --spring.rabbitmq.host=127.0.0.1 --spring.rabbitmq.port=5672 --spring.rabbitmq.username=guest --spring.rabbitmq.password=guest"
           ARGS="$ARGS --spring.data.mongodb.uri=mongodb://127.0.0.1:27017/pgtalk"
           ARGS="$ARGS --spring.dynamic.tp.enabled=true --spring.dynamic.tp.executors[0].thread-pool-name=asyncTaskExecutor --spring.dynamic.tp.executors[0].core-pool-size=2 --spring.dynamic.tp.executors[0].maximum-pool-size=4 --spring.dynamic.tp.executors[0].queue-capacity=100"
+          ARGS="$ARGS --blade.lock.enabled=true --blade.lock.address=redis://127.0.0.1:6379"
           ARGS="$ARGS --spring.zipkin.base-url=http://127.0.0.1:9411 --spring.zipkin.enabled=false"
           gradle :modules:${{ matrix.module }}:dependencyInsight --dependency org.springframework.boot:spring-boot --configuration runtimeClasspath --console=plain > deps.txt 2>&1 || true
           gradle :modules:${{ matrix.module }}:runApp --console=plain --args="$ARGS ${{ matrix.extra }}" > run.log 2>&1 &
