@@ -19,5 +19,5 @@ public class ApiClient {
     public String getOid() { return oid; } public String getSecureStatus() { return "0"; }
     public String getTransCode() { return transCode; } public String getTransMode() { return transMode; }
     public String getTransAmt() { return transAmt; } public String getTransDate() { return ""; }
-    public String getTransTime() { return ""; } public String getExecute() { return ""; }
+    public String getTransTime() { return ""; } public String getExecute() { return ""; } public String getRequestDate() { return ""; } public String getRequestAmt() { return ""; }
 }
