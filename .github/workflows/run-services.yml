@@ -1,4 +1,4 @@
-name: run-services-wdcx-im-admin,blade-flow
+name: run-services-blade-flow
 
 on:
   push:
@@ -24,10 +24,7 @@ jobs:
         include:
           - module: blade-flow
             port: 18080
-            extra: "--flowable.database-schema-update=false --flowable.idm.database-schema-update=true --flowable.identity.database-schema-update=true"
-          - module: wdcx-im-admin
-            port: 18080
-            extra: ""
+            extra: "--flowable.database-schema-update=false --flowable.idm.database-schema-update=true --flowable.identity.database-schema-update=true --flowable.app.database-schema-update=true --flowable.dmn.database-schema-update=true --flowable.cmmn.database-schema-update=true --flowable.eventregistry.database-schema-update=true"
     services:
       nacos:
         image: nacos/nacos-server:v2.0.3

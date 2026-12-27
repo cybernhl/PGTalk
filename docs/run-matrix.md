@@ -31,7 +31,7 @@ Mock-first：真實 service containers（nacos/redis/mysql/rabbitmq/mongo）+ du
 | pgtalk-operation | batch4-app-biz | run-verified | Started+HTTP+smoke OK, MariaDB4j（ci-run-pgtalk-operation） |
 | pgtalk-user-auth | batch4-app-biz | run-verified | Started+HTTP+smoke OK, MariaDB4j（ci-run-pgtalk-user-auth） |
 | pgtalk-user | batch4-app-biz | run-verified | Started+HTTP+smoke OK, MariaDB4j（ci-run-pgtalk-user） |
-| wdcx-im-admin | batch5-blocked | pending |  |
+| wdcx-im-admin | batch5-blocked | run-verified | Started+HTTP+smoke OK, bank mock stub（ci-run-wdcx-im-admin） |
 | wdcx-im-dispatcher-group | batch2-im | run-verified | Started+HTTP+smoke OK（ci-run-wdcx-im-dispatcher-group） |
 | wdcx-im-dispatcher-p2p | batch2-im | run-verified | Started+HTTP+smoke OK（ci-run-wdcx-im-dispatcher-p2p） |
 | wdcx-im-dispatcher-sys | batch2-im | run-verified | Started+HTTP+smoke OK（ci-run-wdcx-im-dispatcher-sys） |

@@ -31,3 +31,6 @@ subprojects {
         }
     }
 }
+subprojects {
+    tasks.withType<Jar> { duplicatesStrategy = DuplicatesStrategy.EXCLUDE }
+}
