@@ -123,7 +123,7 @@ jobs:
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git checkout --orphan ci-run-${{ matrix.module }}
           git rm -rf . >/dev/null 2>&1 || true
-          for f in run.log smoke.log result.txt started.txt deps.txt; do mv $f $f.txt 2>/dev/null || echo "missing $f" > $f.txt; done
+          for f in run.log smoke.log result.txt started.txt deps.txt mariadb.log; do mv $f $f.txt 2>/dev/null || echo "missing $f" > $f.txt; done
           git add *.txt
           git commit -m "ci run evidence ${{ matrix.module }} ${{ github.sha }}"
           git push -f origin ci-run-${{ matrix.module }}
