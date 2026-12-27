@@ -6,8 +6,23 @@
   "blade-core-launch",
   "blade-starter-jwt",
   "blade-starter-metrics",
-  "blade-starter-ribbon"
+  "blade-starter-ribbon",
+  "blade-biz-common",
+  "blade-common",
+  "blade-core-log4j2",
+  "blade-core-test",
+  "blade-core-tool",
+  "blade-flow-design",
+  "blade-starter-excel",
+  "blade-starter-prometheus"
  ],
  "blocked": {},
- "excluded_files": {}
+ "excluded_files": {
+  "blade-flow-design": [
+   "src/main/resources/application-dev.yml",
+   "src/main/resources/application-prod.yml",
+   "src/main/resources/application-test.yml",
+   "src/main/resources/application.yml"
+  ]
+ }
 }

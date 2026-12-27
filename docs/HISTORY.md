@@ -89,3 +89,22 @@
   每個 shadow folder 寫 README 說明這一層做什麼。
 - 後續改批次流水線：依拓撲層級逐批投影＋Actions 驗證，紅燈原地修，
   里程碑回報，不再逐 module 請示。
+
+## 2026-12-27 — 自主流水線啟動：產生器 + layer 1 綠（7/105 jar）
+
+- Sit 授權自主排進度：做完一個接下一個、不用逐一請示；先全體編譯、再 run、
+  最後抽進真實 subproject；每個 shadow folder 寫 README 說明這一層做什麼。
+- `tools/generate_shadow.py` 解析全部 pom（parent 繼承、properties、
+  dependencyManagement 含樹內 blade-bom + boot/cloud/platform BOM），
+  compile→api、provided→compileOnly、optional→compileOnly、內部依賴→project()，
+  版本全數由 pom/BOM 解析（無未管理版號），逐一鎖定。
+- 拓撲 11 層（layer 0 已綠 3 個）；layer 1：blade-core-launch、blade-starter-jwt
+  （JwtConstant 硬編碼 secret 已 placeholder 遮蔽）、metrics、ribbon，Actions 綠。
+- 外部依賴 147 件逐一驗證 Maven Central：僅 5 件不存在——com.ctbc.bank 兩件 +
+  com.dxc.epos:client（銀行 install-file jar，壓縮檔「部署/信用卡依賴包」內有 jar
+  但屬專有，不上公開 repo）→ pgtalk-creditcard-starter 及其真實下游
+  pgtalk-creditcard/finance/third 預計 blocked；com.oracle:ojdbc7、com.taobao:taobao-sdk
+  在 Central 與原建置用的 aliyun 公共鏡像皆無、且程式碼零 import，
+  以記錄式 deviation 排除（不替代版本），run 階段若真用 Oracle 再補 driver。
+- workflow 改為 `gradle assemble testClasses`（編譯 main+test 並打包；
+  legacy test 多為需外部服務的整合測試，執行留待 run 階段）。
