@@ -1,0 +1,2 @@
+module=wdcx-im-dispatcher-group http_probe_ok=1
+SMOKE OK
