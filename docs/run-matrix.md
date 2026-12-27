@@ -5,22 +5,22 @@ Mock-first：真實 service containers（nacos/redis/mysql/rabbitmq/mongo）+ du
 | 服務 | 批次 | 狀態 | 證據 |
 |---|---|---|---|
 | blade-auth | batch3-admin-biz | pending |  |
-| blade-gateway-admin | batch1-ops | pending |  |
-| blade-admin | batch1-ops | pending |  |
-| blade-develop | batch1-ops | pending |  |
-| blade-flow-design | batch1-ops | pending |  |
+| blade-gateway-admin | batch1-ops | run-verified | Started+HTTP+smoke OK（ci-run-blade-gateway-admin） |
+| blade-admin | batch1-ops | run-verified | Started+HTTP+smoke OK（ci-run-blade-admin） |
+| blade-develop | batch1-ops | run-verified | Started+HTTP+smoke OK（ci-run-blade-develop） |
+| blade-flow-design | batch1-ops | run-verified | Started+HTTP+smoke OK（ci-run-blade-flow-design） |
 | blade-flow | batch3-admin-biz | pending |  |
-| blade-log | batch1-ops | pending |  |
-| blade-report | batch1-ops | pending |  |
-| blade-resource | batch1-ops | pending |  |
+| blade-log | batch1-ops | run-verified | Started+HTTP+smoke OK（ci-run-blade-log） |
+| blade-report | batch1-ops | run-verified | Started+HTTP+smoke OK（ci-run-blade-report） |
+| blade-resource | batch1-ops | run-verified | Started+HTTP+smoke OK（ci-run-blade-resource） |
 | blade-swagger | done | run-verified | health UP, doc.html 200, Nacos healthy（master 6abf0b8） |
-| blade-turbine | batch1-ops | pending |  |
-| blade-xxljob-admin | batch1-ops | pending |  |
-| blade-xxljob | batch1-ops | pending |  |
+| blade-turbine | batch1-ops | run-verified | Started+HTTP+smoke OK（ci-run-blade-turbine） |
+| blade-xxljob-admin | batch1-ops | run-verified | Started+HTTP+smoke OK（ci-run-blade-xxljob-admin） |
+| blade-xxljob | batch1-ops | run-verified | Started+HTTP+smoke OK（ci-run-blade-xxljob） |
 | blade-desk | batch3-admin-biz | pending |  |
 | blade-system | batch3-admin-biz | pending |  |
 | blade-user | batch3-admin-biz | pending |  |
-| blade-gateway-app | batch1-ops | pending |  |
+| blade-gateway-app | batch1-ops | run-verified | Started+HTTP+smoke OK（ci-run-blade-gateway-app） |
 | pgtalk-activity | batch4-app-biz | pending |  |
 | pgtalk-coupon | batch4-app-biz | pending |  |
 | pgtalk-feed | batch4-app-biz | pending |  |

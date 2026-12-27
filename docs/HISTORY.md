@@ -170,3 +170,8 @@
   存證：ci-run-evidence branch（run.log.txt + smoke.log.txt）。
   未證明：聚合下游真實服務的 api-docs（routes 指原內網 IP，下游不在場）；
   其餘 34 個入口未跑。
+
+## 2026-12-28 — run batch1-ops 11/11 綠
+gateway x2（reactive）、admin（reactive+dummy user）、develop、flow-design（idm-url mock）、
+log、report、resource、turbine、xxljob-admin、xxljob 全 Started+smoke OK。
+關鍵修正：原 Maven compiler -parameters 未翻譯，已補 root build（Feign 參數名依賴它）。

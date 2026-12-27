@@ -1,4 +1,4 @@
-name: run-services-batch1-ops
+name: run-services-batch2-im
 
 on:
   push:
@@ -19,39 +19,27 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - module: blade-gateway-admin
-            port: 18080
-            extra: "--spring.main.web-application-type=reactive"
-          - module: blade-admin
-            port: 18080
-            extra: "--spring.security.user.name=dummy --spring.security.user.password=dummy --spring.main.web-application-type=reactive"
-          - module: blade-develop
+          - module: wdcx-im-dispatcher-group
             port: 18080
             extra: ""
-          - module: blade-flow-design
-            port: 18080
-            extra: "--flowable.common.app.idm-url=http://127.0.0.1:18080/idm-app --flowable.common.app.idm-redirect-url=http://127.0.0.1:18080/"
-          - module: blade-log
+          - module: wdcx-im-dispatcher-p2p
             port: 18080
             extra: ""
-          - module: blade-report
+          - module: wdcx-im-dispatcher-sys
             port: 18080
             extra: ""
-          - module: blade-resource
+          - module: wdcx-im-dispatcher-voice
             port: 18080
             extra: ""
-          - module: blade-turbine
+          - module: wdcx-im-connection
             port: 18080
             extra: ""
-          - module: blade-xxljob-admin
+          - module: wdcx-im-push
             port: 18080
             extra: ""
-          - module: blade-xxljob
+          - module: wdcx-im-store
             port: 18080
             extra: ""
-          - module: blade-gateway-app
-            port: 18080
-            extra: "--spring.main.web-application-type=reactive"
     services:
       nacos:
         image: nacos/nacos-server:v2.0.3
