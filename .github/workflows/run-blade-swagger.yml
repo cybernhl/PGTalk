@@ -1,0 +1,78 @@
+name: run-blade-swagger
+
+on:
+  push:
+    branches: [master]
+    paths:
+      - "modules/blade-swagger/**"
+      - ".github/workflows/run-blade-swagger.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    services:
+      nacos:
+        image: nacos/nacos-server:v2.0.3
+        env:
+          MODE: standalone
+          JVM_XMS: 512m
+          JVM_XMX: 512m
+          JVM_XMN: 256m
+        ports:
+          - 8848:8848
+          - 9848:9848
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "8"
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: "7.6.4"
+      - name: Wait for Nacos
+        run: |
+          for i in $(seq 1 60); do
+            if curl -sf http://127.0.0.1:8848/nacos/actuator/health; then echo; echo "nacos up"; exit 0; fi
+            sleep 3
+          done
+          echo "nacos did not come up"; exit 1
+      - name: Run blade-swagger and probe HTTP
+        run: |
+          set -o pipefail
+          gradle :modules:blade-swagger:runSwagger --console=plain \
+            --args="--spring.cloud.nacos.config.server-addr=127.0.0.1:8848 --spring.cloud.nacos.discovery.server-addr=127.0.0.1:8848 --spring.cloud.sentinel.transport.dashboard=127.0.0.1:8719 --spring.boot.admin.client.enabled=false --management.endpoints.web.exposure.include=health,info" \
+            > run.log 2>&1 &
+          echo $! > run.pid
+          ok=""
+          for i in $(seq 1 60); do
+            code=$(curl -s -o health.json -w "%{http_code}" http://127.0.0.1:18000/actuator/health || true)
+            echo "probe $i health=$code"
+            if [ "$code" = "200" ]; then ok=1; break; fi
+            if ! kill -0 $(cat run.pid) 2>/dev/null; then echo "process exited early"; break; fi
+            sleep 5
+          done
+          echo "=== health.json ==="; cat health.json 2>/dev/null; echo
+          echo "=== doc.html status ==="; curl -s -o /dev/null -w "%{http_code}\n" http://127.0.0.1:18000/doc.html || true
+          echo "=== nacos instances blade-swagger ==="
+          curl -s "http://127.0.0.1:8848/nacos/v1/ns/instance/list?serviceName=blade-swagger" || true; echo
+          echo "=== started lines ==="; grep -E "Started SwaggerApplication|Tomcat started|Netty started|register finished|nacos registry" run.log || true
+          kill $(cat run.pid) 2>/dev/null || true
+          sleep 3
+          if [ -z "$ok" ]; then echo "HEALTH CHECK FAILED"; tail -120 run.log; exit 1; fi
+          echo "RUN PROOF OK"
+      - name: Publish failure log to ci-diagnostics branch
+        if: failure()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git checkout --orphan ci-diagnostics
+          git rm -rf . >/dev/null 2>&1 || true
+          mv run.log ci-build.log 2>/dev/null || echo "no run.log" > ci-build.log
+          git add ci-build.log
+          git commit -m "ci run failure log ${{ github.sha }}"
+          git push -f origin ci-diagnostics

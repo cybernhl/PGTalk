@@ -127,3 +127,20 @@
   疑似 secret 檔案共排除 37 個（17 個 module，逐一列在各 README）；
   Java 硬編碼 secret placeholder 遮蔽 5 處（jwt/feed/live/movie/user）。
 - CI 觀察：100 module 全建 daemon heap 不足會拖慢，gradle.properties 設 -Xmx4g + parallel。
+
+## 2026-12-28 — run 階段選服務：blade-swagger
+
+- 盤點 35 個 *Application 入口後選 blade-swagger（Knife4j 文件聚合）：
+  只有 1 個 Java、內部依賴僅 blade-common/blade-core-cloud/blade-starter-metrics，
+  無 DB/Redis/RabbitMQ/Mongo 需求；唯一外部服務是經 blade-core-cloud 帶入的
+  Nacos（config+discovery）、Sentinel dashboard、Boot Admin client。
+  設定檔（application.yml 等）未被 secret 排除、已在 repo，port 18000。
+  對照組：blade-auth 需 MySQL+Redis+OAuth、wdcx-im-store 需 Mongo+Redis+RabbitMQ、
+  dispatcher 需 RabbitMQ+Redis、push 需多家推播憑證，皆較重。
+- 打包方式：JavaExec task `runSwagger`（main class 與 runtime classpath 照原樣），
+  不引入原建置沒有的 Spring Boot Gradle plugin 版本配對。
+- 驗證方式：獨立 workflow run-blade-swagger，Nacos 以 service container
+  （nacos/nacos-server:v2.0.3 standalone，對齊 nacos-client 2.0.3）提供，
+  位址以命令列參數覆寫 LauncherConstant 的內網預設；Sentinel dashboard 指向
+  dummy、Boot Admin client 停用。啟動後 curl /actuator/health 與 /doc.html，
+  並查 Nacos instance list 證明註冊。

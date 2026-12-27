@@ -41,3 +41,13 @@ dependencies {
     annotationProcessor("org.projectlombok:lombok:1.18.22")
     testAnnotationProcessor("org.projectlombok:lombok:1.18.22")
 }
+
+// Run stage (2026-12-28): JavaExec instead of bootJar to avoid introducing a
+// Spring Boot Gradle plugin version pairing not present in the original build;
+// main class and runtime classpath are the original ones.
+tasks.register<JavaExec>("runSwagger") {
+    group = "application"
+    description = "Run SwaggerApplication (blade-swagger) from shadow projection"
+    mainClass.set("org.springblade.swagger.SwaggerApplication")
+    classpath = sourceSets.main.get().runtimeClasspath
+}
