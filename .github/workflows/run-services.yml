@@ -1,4 +1,4 @@
-name: run-services-wdcx-im-push
+name: run-services-batch3-admin-biz
 
 on:
   push:
@@ -21,9 +21,21 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - module: wdcx-im-push
+          - module: blade-auth
             port: 18080
-            extra: "--airship.app-key=dummy --airship.master-secret=dummy --jpush.app-key=dummyappkey1234567890abc --jpush.master-secret=dummymastersecret1234567 --aliyun.push.app-id=1 --aliyun.push.access-key-id=dummy --aliyun.push.secret-key=dummy --aliyun.push.workspace-id=dummy --apns.credential=dummy --apns.password=dummy --apns.topic=dummy --apns.production=false --pushserver.app-key=dummy --pushserver.request-url=http://127.0.0.1:9/ --airship.enable=false --jpush.enable=false --aliyun.push.enable=false --apns.enable=false --pushserver.enable=false --aliyun.enable=false"
+            extra: ""
+          - module: blade-flow
+            port: 18080
+            extra: ""
+          - module: blade-desk
+            port: 18080
+            extra: ""
+          - module: blade-system
+            port: 18080
+            extra: ""
+          - module: blade-user
+            port: 18080
+            extra: ""
     services:
       nacos:
         image: nacos/nacos-server:v2.0.3
@@ -43,6 +55,12 @@ jobs:
       - uses: actions/setup-java@v4
         id: jdk17
         with: {distribution: temurin, java-version: "17"}
+      - uses: actions/cache@v4
+        with:
+          path: |
+            ~/.mariadb4j
+            ~/.gradle/caches
+          key: mariadb4j-${{ runner.os }}
       - name: MariaDB4j embedded MariaDB (Sit mariadb4j-intellij-plugin CLI)
         run: |
           git clone --depth 1 https://github.com/cybernhl/mariadb4j-intellij-plugin /tmp/mariadb4j
@@ -78,12 +96,13 @@ jobs:
           ARGS="$ARGS --spring.redis.host=127.0.0.1 --spring.redis.port=6379 --spring.redis.password="
           ARGS="$ARGS --spring.rabbitmq.host=127.0.0.1 --spring.rabbitmq.port=5672 --spring.rabbitmq.username=guest --spring.rabbitmq.password=guest"
           ARGS="$ARGS --spring.data.mongodb.uri=mongodb://127.0.0.1:27017/pgtalk"
+          ARGS="$ARGS --spring.dynamic.tp.enabled=true --spring.dynamic.tp.executors[0].thread-pool-name=asyncTaskExecutor --spring.dynamic.tp.executors[0].core-pool-size=2 --spring.dynamic.tp.executors[0].maximum-pool-size=4 --spring.dynamic.tp.executors[0].queue-capacity=100"
           ARGS="$ARGS --spring.zipkin.base-url=http://127.0.0.1:9411 --spring.zipkin.enabled=false"
           gradle :modules:${{ matrix.module }}:dependencyInsight --dependency org.springframework.boot:spring-boot --configuration runtimeClasspath --console=plain > deps.txt 2>&1 || true
           gradle :modules:${{ matrix.module }}:runApp --console=plain --args="$ARGS ${{ matrix.extra }}" > run.log 2>&1 &
           echo $! > run.pid
           ok=""
-          for i in $(seq 1 72); do
+          for i in $(seq 1 40); do
             code=$(curl -s -o /dev/null -w "%{http_code}" http://127.0.0.1:${{ matrix.port }}/actuator/health || true)
             echo "probe $i health=$code"
             if [ "$code" != "000" ]; then ok=1; break; fi

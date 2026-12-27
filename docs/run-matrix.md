@@ -32,10 +32,10 @@ Mock-first：真實 service containers（nacos/redis/mysql/rabbitmq/mongo）+ du
 | pgtalk-user-auth | batch4-app-biz | pending |  |
 | pgtalk-user | batch4-app-biz | pending |  |
 | wdcx-im-admin | batch5-blocked | pending |  |
-| wdcx-im-dispatcher-group | batch2-im | pending |  |
-| wdcx-im-dispatcher-p2p | batch2-im | pending |  |
-| wdcx-im-dispatcher-sys | batch2-im | pending |  |
-| wdcx-im-dispatcher-voice | batch2-im | pending |  |
-| wdcx-im-connection | batch2-im | pending |  |
+| wdcx-im-dispatcher-group | batch2-im | run-verified | Started+HTTP+smoke OK（ci-run-wdcx-im-dispatcher-group） |
+| wdcx-im-dispatcher-p2p | batch2-im | run-verified | Started+HTTP+smoke OK（ci-run-wdcx-im-dispatcher-p2p） |
+| wdcx-im-dispatcher-sys | batch2-im | run-verified | Started+HTTP+smoke OK（ci-run-wdcx-im-dispatcher-sys） |
+| wdcx-im-dispatcher-voice | batch2-im | run-verified | Started+HTTP+smoke OK（ci-run-wdcx-im-dispatcher-voice） |
+| wdcx-im-connection | batch2-im | run-verified | Started+HTTP+smoke OK（ci-run-wdcx-im-connection） |
 | wdcx-im-push | batch2-im | pending |  |
-| wdcx-im-store | batch2-im | pending |  |
+| wdcx-im-store | batch2-im | run-verified | Started+HTTP+smoke OK（ci-run-wdcx-im-store） |

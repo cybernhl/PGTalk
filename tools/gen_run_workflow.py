@@ -53,6 +53,12 @@ jobs:
       - uses: actions/setup-java@v4
         id: jdk17
         with: {distribution: temurin, java-version: "17"}
+      - uses: actions/cache@v4
+        with:
+          path: |
+            ~/.mariadb4j
+            ~/.gradle/caches
+          key: mariadb4j-${{ runner.os }}
       - name: MariaDB4j embedded MariaDB (Sit mariadb4j-intellij-plugin CLI)
         run: |
           git clone --depth 1 https://github.com/cybernhl/mariadb4j-intellij-plugin /tmp/mariadb4j
@@ -88,12 +94,13 @@ jobs:
           ARGS="$ARGS --spring.redis.host=127.0.0.1 --spring.redis.port=6379 --spring.redis.password="
           ARGS="$ARGS --spring.rabbitmq.host=127.0.0.1 --spring.rabbitmq.port=5672 --spring.rabbitmq.username=guest --spring.rabbitmq.password=guest"
           ARGS="$ARGS --spring.data.mongodb.uri=mongodb://127.0.0.1:27017/pgtalk"
+          ARGS="$ARGS --spring.dynamic.tp.enabled=true --spring.dynamic.tp.executors[0].thread-pool-name=asyncTaskExecutor --spring.dynamic.tp.executors[0].core-pool-size=2 --spring.dynamic.tp.executors[0].maximum-pool-size=4 --spring.dynamic.tp.executors[0].queue-capacity=100"
           ARGS="$ARGS --spring.zipkin.base-url=http://127.0.0.1:9411 --spring.zipkin.enabled=false"
           gradle :modules:${{ matrix.module }}:dependencyInsight --dependency org.springframework.boot:spring-boot --configuration runtimeClasspath --console=plain > deps.txt 2>&1 || true
           gradle :modules:${{ matrix.module }}:runApp --console=plain --args="$ARGS ${{ matrix.extra }}" > run.log 2>&1 &
           echo $! > run.pid
           ok=""
-          for i in $(seq 1 72); do
+          for i in $(seq 1 40); do
             code=$(curl -s -o /dev/null -w "%%{http_code}" http://127.0.0.1:${{ matrix.port }}/actuator/health || true)
             echo "probe $i health=$code"
             if [ "$code" != "000" ]; then ok=1; break; fi

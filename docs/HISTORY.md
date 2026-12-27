@@ -175,3 +175,11 @@
 gateway x2（reactive）、admin（reactive+dummy user）、develop、flow-design（idm-url mock）、
 log、report、resource、turbine、xxljob-admin、xxljob 全 Started+smoke OK。
 關鍵修正：原 Maven compiler -parameters 未翻譯，已補 root build（Feign 參數名依賴它）。
+
+## 2026-12-28 — run batch2-im 6/7 綠，MariaDB4j 路線導入
+dispatcher x4、connection、store 綠；push 待 dynamic-tp 全域設定重跑。
+根源修正：傳遞依賴把 Spring Boot 拉到 2.5.8，root 強制回原 depMgmt 2.3.12。
+Sit 指示 MySQL 用 mariadb4j-intellij-plugin CLI 嵌入式 MariaDB 11.4.5：
+workflow 以 JDK17 建 CLI、load db/schema-bladex.sql（DDL only）--keep-running 3307，
+服務 JDBC mysql driver 連入；batch2 store 已在此 workflow 下綠。與真實 MySQL 差異：
+MariaDB 11.4 vs MySQL 5.7/8 語法相容但非同一引擎，seed 資料未匯入。
