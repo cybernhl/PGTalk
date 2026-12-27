@@ -21,16 +21,16 @@ jobs:
         include:
           - module: blade-gateway-admin
             port: 18080
-            extra: ""
+            extra: "--spring.main.web-application-type=reactive"
           - module: blade-admin
             port: 18080
-            extra: ""
+            extra: "--spring.security.user.name=dummy --spring.security.user.password=dummy"
           - module: blade-develop
             port: 18080
             extra: ""
           - module: blade-flow-design
             port: 18080
-            extra: ""
+            extra: "--flowable.common.app.idm-url=http://127.0.0.1:18080/idm-app --flowable.common.app.idm-redirect-url=http://127.0.0.1:18080/"
           - module: blade-log
             port: 18080
             extra: ""
@@ -51,7 +51,7 @@ jobs:
             extra: ""
           - module: blade-gateway-app
             port: 18080
-            extra: ""
+            extra: "--spring.main.web-application-type=reactive"
     services:
       nacos:
         image: nacos/nacos-server:v2.0.3

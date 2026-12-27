@@ -6,3 +6,11 @@ subprojects {
         mavenCentral()
     }
 }
+
+// Original Maven compiler plugin used -parameters (Feign/Spring param names).
+subprojects {
+    tasks.withType<JavaCompile> {
+        options.compilerArgs.add("-parameters")
+        options.encoding = "UTF-8"
+    }
+}

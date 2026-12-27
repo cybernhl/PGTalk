@@ -13,7 +13,9 @@
   "source": "source/pgtalk-admin-service/blade-gateway",
   "batch": "batch1-ops",
   "port": 18080,
-  "extraArgs": []
+  "extraArgs": [
+   "--spring.main.web-application-type=reactive"
+  ]
  },
  {
   "module": "blade-admin",
@@ -21,7 +23,10 @@
   "source": "source/pgtalk-admin-service/blade-ops/blade-admin",
   "batch": "batch1-ops",
   "port": 18080,
-  "extraArgs": []
+  "extraArgs": [
+   "--spring.security.user.name=dummy",
+   "--spring.security.user.password=dummy"
+  ]
  },
  {
   "module": "blade-develop",
@@ -37,7 +42,10 @@
   "source": "source/pgtalk-admin-service/blade-ops/blade-flow-design",
   "batch": "batch1-ops",
   "port": 18080,
-  "extraArgs": []
+  "extraArgs": [
+   "--flowable.common.app.idm-url=http://127.0.0.1:18080/idm-app",
+   "--flowable.common.app.idm-redirect-url=http://127.0.0.1:18080/"
+  ]
  },
  {
   "module": "blade-flow",
@@ -133,7 +141,9 @@
   "source": "source/pgtalk-app-service/blade-gateway",
   "batch": "batch1-ops",
   "port": 18080,
-  "extraArgs": []
+  "extraArgs": [
+   "--spring.main.web-application-type=reactive"
+  ]
  },
  {
   "module": "pgtalk-activity",
