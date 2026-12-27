@@ -1,0 +1,2 @@
+2026-12-27 20:31:39.142  INFO [pgTalk-activity,,,] 4302 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 18080 (http) with context path ''
+2026-12-27 20:31:39.162  INFO [pgTalk-activity,,,] 4302 --- [           main] c.a.c.n.registry.NacosServiceRegistry    : nacos registry, DEFAULT_GROUP pgTalk-activity 10.0.131.187:18080 register finished
