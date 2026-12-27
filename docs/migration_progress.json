@@ -1,9 +1,15 @@
 {
  "phase": "shadow-compile-complete",
  "current_focus": {
-  "stage": "compile-green-100-of-105-jar",
-  "status": "actions-green-run22-cd06f6f",
-  "note": "Sit 2026-12-27 autonomous pipeline: compile all, then run, then extract into real subprojects"
+  "stage": "run-stage-first-service-done",
+  "target": "blade-swagger",
+  "status": "running-verified",
+  "next_candidates": [
+   "blade-turbine",
+   "blade-gateway-admin",
+   "wdcx-im-dispatcher-sys (mock rabbit/redis)",
+   "extract source into real subprojects"
+  ]
  },
  "stats": {
   "modules_total": 122,
@@ -654,5 +660,23 @@
    "path": "pgtalk-tool-service/blade-bom",
    "status": "structural"
   }
- ]
+ ],
+ "run_stage": {
+  "service": "blade-swagger",
+  "status": "running-verified-actions",
+  "workflow": "run-blade-swagger",
+  "run_number": 3,
+  "commit": "0536ea1",
+  "evidence": "Undertow port 18000; Nacos register finished; Started SwaggerApplication in 4.869s; python smoke: health 200 UP, info 200, doc.html 200, swagger-resources 200, v2/api-docs 404, root 404, nacos instances 200 healthy",
+  "external_services_real": [
+   "nacos/nacos-server:v2.0.3 standalone",
+   "redis:6-alpine"
+  ],
+  "mocked": [
+   "sentinel dashboard dummy addr",
+   "boot admin client disabled",
+   "knife4j aggregation routes point to original intranet IP (downstreams absent)"
+  ],
+  "not_proven": "business aggregation against real downstream services; other 34 entrypoints"
+ }
 }

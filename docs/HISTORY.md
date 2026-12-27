@@ -158,3 +158,15 @@
   傳遞依賴帶入 spring-data-redis（reactive）health indicator，連不上
   localhost:6379。發現：blade-swagger 表面無 Redis 需求，實際 classpath 有。
   修法：workflow 加 redis:6-alpine service container（真實服務，非 mock）。
+- 第二次 run（加 smoke、未加 redis）：health 仍 503，smoke 證據同上。
+- 第三次 run 成功（run #3, master 0536ea1, Actions success）：
+  Undertow started port 18000、Nacos register finished、
+  Started SwaggerApplication in 4.869 seconds。
+  Python smoke 結果：/actuator/health 200 {"status":"UP"}、
+  /actuator/info 200 {"version":"2.9.0.RELEASE","desc":"blade-swagger"}、
+  /doc.html 200（Knife4j UI）、/swagger-resources 200（聚合清單，含工作台/群組等模組）、
+  /v2/api-docs 404（本服務無自身 controller，預期）、/ 404（預期）、
+  Nacos instance list 200 healthy=true。SMOKE OK。
+  存證：ci-run-evidence branch（run.log.txt + smoke.log.txt）。
+  未證明：聚合下游真實服務的 api-docs（routes 指原內網 IP，下游不在場）；
+  其餘 34 個入口未跑。
