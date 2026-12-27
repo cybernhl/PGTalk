@@ -14,3 +14,20 @@ subprojects {
         options.encoding = "UTF-8"
     }
 }
+
+// Maven dependencyManagement locked Spring Boot to 2.3.12.RELEASE; Gradle
+// platform constraints lose to explicit transitive versions (observed
+// spring-boot 2.5.8 via transitive deps breaking Hoxton cloud context).
+// Force the original Boot version for every org.springframework.boot artifact.
+subprojects {
+    configurations.all {
+        resolutionStrategy {
+            eachDependency {
+                if (requested.group == "org.springframework.boot") {
+                    useVersion("2.3.12.RELEASE")
+                    because("original Maven dependencyManagement spring.boot.version")
+                }
+            }
+        }
+    }
+}
