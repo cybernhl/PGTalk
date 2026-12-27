@@ -1,4 +1,4 @@
-name: run-services-pgtalk-user,blade-flow
+name: run-services-blade-flow
 
 on:
   push:
@@ -24,10 +24,7 @@ jobs:
         include:
           - module: blade-flow
             port: 18080
-            extra: "--flowable.database-schema-update=true --flowable.process.database-schema-update=true"
-          - module: pgtalk-user
-            port: 18080
-            extra: "--sliderVerification.appId=dummy --sliderVerification.appSecret=dummy"
+            extra: "--flowable.database-schema-update=false --flowable.idm.database-schema-update=true --flowable.identity.database-schema-update=true"
     services:
       nacos:
         image: nacos/nacos-server:v2.0.3

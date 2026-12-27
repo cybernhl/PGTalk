@@ -55,8 +55,9 @@
   "batch": "batch3-admin-biz",
   "port": 18080,
   "extraArgs": [
-   "--flowable.database-schema-update=true",
-   "--flowable.process.database-schema-update=true"
+   "--flowable.database-schema-update=false",
+   "--flowable.idm.database-schema-update=true",
+   "--flowable.identity.database-schema-update=true"
   ]
  },
  {
