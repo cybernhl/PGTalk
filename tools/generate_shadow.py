@@ -307,6 +307,8 @@ def scan_module(pom):
             continue
         if f.suffix.lower() in KEY_FILES or f.name in ("private.key",):
             excluded.append(str(rel)); continue
+        if f.name.startswith("messages_") or "/i18n/" in str(rel):
+            continue  # i18n message text, "password" is UI wording not a secret
         if f.suffix.lower() in (".yml", ".yaml", ".properties", ".xml", ".json", ".conf", ".ini"):
             try:
                 text = f.read_text(errors="ignore")

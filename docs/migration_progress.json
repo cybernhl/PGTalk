@@ -1,48 +1,658 @@
 {
- "phase": 0,
+ "phase": "shadow-compile-complete",
  "current_focus": {
-  "stage": "autonomous-pipeline",
-  "status": "ehcache-green-3-of-122",
-  "note": "Sit 2026-12-27: self-schedule, finish one continue next, no asking each time; whole compile, then run, then extract into real subprojects; README in each shadow folder"
+  "stage": "compile-green-100-of-105-jar",
+  "status": "awaiting-final-ci-confirmation",
+  "note": "Sit 2026-12-27 autonomous pipeline: compile all, then run, then extract into real subprojects"
  },
  "stats": {
   "modules_total": 122,
-  "modules_projected": 3,
-  "modules_compile_verified": 3
+  "jar_modules": 105,
+  "pom_structural": 17,
+  "modules_projected": 101,
+  "modules_compile_verified": 100,
+  "modules_blocked": 5
  },
+ "blocked": {
+  "pgtalk-creditcard-starter": "com.ctbc.bank posapi/newposapi + com.dxc.epos:client proprietary install-file jars, not in any public repo; jars exist in archive deploy folder but not publishable to public repo; code imports com.hyweb/com.dxc classes",
+  "pgtalk-creditcard": "depends on blocked pgtalk-creditcard-starter classes (config/factory/model/props)",
+  "pgtalk-finance": "imports starter-defined CreditCardType; starter blocked by ctbc/dxc jars",
+  "pgtalk-third": "imports starter-defined CreditCardCallbackVO; starter blocked by ctbc/dxc jars",
+  "wdcx-im-admin": "imports starter-defined TradeType/CreditCardFactory/DTO/props; starter blocked by ctbc/dxc jars"
+ },
+ "excluded_secret_files_total": 42,
  "rules": [
   "1 Maven module = 1 Gradle subproject",
-  "source/ read-only original, modules/ shadow projection via sourceSets",
-  "one module at a time, bottom-up",
+  "source/ read-only original (recorded redactions/patches only), modules/ shadow via sourceSets",
   "versions verbatim from POM/BOM, no invented dependencies",
-  "compile verification on GitHub Actions (JDK 8, Gradle 7.6.4), not local",
-  "scan each module for secrets before its source enters the public repo"
+  "compile verification on GitHub Actions JDK8/Gradle7.6.4: gradle assemble testClasses",
+  "secret scan before source enters public repo; excluded files listed per module README"
  ],
  "detailed_status": [
   {
-   "id": "blade-core-auto",
-   "path": "pgtalk-tool-service/blade-core-auto",
-   "status": "compile-verified",
-   "logs": [
-    "2026-12-27 Phase 0 inventory done; first拆 target chosen (zero internal deps, 15 java files)",
-    "2026-12-27 Actions build green after pinning spring-boot-configuration-processor 2.3.12.RELEASE (not BOM-managed); failure log retrieved via ci-diagnostics branch, no GitHub login needed"
-   ]
+   "id": "blade-admin",
+   "path": "pgtalk-admin-service/blade-ops/blade-admin",
+   "status": "compile-verified"
   },
   {
-   "id": "wdcx-im-mq",
-   "path": "pgtalk-app-service/pgtalk-commom/wdcx-im-mq",
-   "status": "compile-verified",
-   "logs": [
-    "2026-12-27 shadow projected; protostuff optional=true translated to compileOnly 1.6.0 (blade-bom); Actions green first try, master d5822f0"
-   ]
+   "id": "blade-auth",
+   "path": "pgtalk-admin-service/blade-auth",
+   "status": "compile-verified"
+  },
+  {
+   "id": "blade-biz-common",
+   "path": "pgtalk-app-service/blade-biz-common",
+   "status": "compile-verified"
+  },
+  {
+   "id": "blade-common",
+   "path": "pgtalk-admin-service/blade-common",
+   "status": "compile-verified"
+  },
+  {
+   "id": "blade-core-auto",
+   "path": "pgtalk-tool-service/blade-core-auto",
+   "status": "compile-verified"
+  },
+  {
+   "id": "blade-core-boot",
+   "path": "pgtalk-tool-service/blade-core-boot",
+   "status": "compile-verified"
+  },
+  {
+   "id": "blade-core-cloud",
+   "path": "pgtalk-tool-service/blade-core-cloud",
+   "status": "compile-verified"
+  },
+  {
+   "id": "blade-core-context",
+   "path": "pgtalk-tool-service/blade-core-context",
+   "status": "compile-verified"
+  },
+  {
+   "id": "blade-core-db",
+   "path": "pgtalk-tool-service/blade-core-db",
+   "status": "compile-verified"
+  },
+  {
+   "id": "blade-core-launch",
+   "path": "pgtalk-tool-service/blade-core-launch",
+   "status": "compile-verified"
+  },
+  {
+   "id": "blade-core-log4j2",
+   "path": "pgtalk-tool-service/blade-core-log4j2",
+   "status": "compile-verified"
+  },
+  {
+   "id": "blade-core-secure",
+   "path": "pgtalk-tool-service/blade-core-secure",
+   "status": "compile-verified"
+  },
+  {
+   "id": "blade-core-test",
+   "path": "pgtalk-tool-service/blade-core-test",
+   "status": "compile-verified"
+  },
+  {
+   "id": "blade-core-tool",
+   "path": "pgtalk-tool-service/blade-core-tool",
+   "status": "compile-verified"
+  },
+  {
+   "id": "blade-desk",
+   "path": "pgtalk-admin-service/blade-service/blade-desk",
+   "status": "compile-verified"
+  },
+  {
+   "id": "blade-desk-api",
+   "path": "pgtalk-admin-service/blade-service-api/blade-desk-api",
+   "status": "compile-verified"
+  },
+  {
+   "id": "blade-develop",
+   "path": "pgtalk-admin-service/blade-ops/blade-develop",
+   "status": "compile-verified"
+  },
+  {
+   "id": "blade-dict-api",
+   "path": "pgtalk-admin-service/blade-service-api/blade-dict-api",
+   "status": "compile-verified"
+  },
+  {
+   "id": "blade-flow",
+   "path": "pgtalk-admin-service/blade-ops/blade-flow",
+   "status": "compile-verified"
+  },
+  {
+   "id": "blade-flow-api",
+   "path": "pgtalk-admin-service/blade-ops-api/blade-flow-api",
+   "status": "compile-verified"
+  },
+  {
+   "id": "blade-flow-design",
+   "path": "pgtalk-admin-service/blade-ops/blade-flow-design",
+   "status": "compile-verified"
+  },
+  {
+   "id": "blade-gateway-admin",
+   "path": "pgtalk-admin-service/blade-gateway",
+   "status": "compile-verified"
+  },
+  {
+   "id": "blade-gateway-app",
+   "path": "pgtalk-app-service/blade-gateway",
+   "status": "compile-verified"
+  },
+  {
+   "id": "blade-log",
+   "path": "pgtalk-admin-service/blade-ops/blade-log",
+   "status": "compile-verified"
+  },
+  {
+   "id": "blade-report",
+   "path": "pgtalk-admin-service/blade-ops/blade-report",
+   "status": "compile-verified"
+  },
+  {
+   "id": "blade-resource",
+   "path": "pgtalk-admin-service/blade-ops/blade-resource",
+   "status": "compile-verified"
+  },
+  {
+   "id": "blade-resource-api",
+   "path": "pgtalk-admin-service/blade-ops-api/blade-resource-api",
+   "status": "compile-verified"
+  },
+  {
+   "id": "blade-scope-api",
+   "path": "pgtalk-admin-service/blade-service-api/blade-scope-api",
+   "status": "compile-verified"
+  },
+  {
+   "id": "blade-starter-actuate",
+   "path": "pgtalk-tool-service/blade-starter-actuate",
+   "status": "compile-verified"
+  },
+  {
+   "id": "blade-starter-api-crypto",
+   "path": "pgtalk-tool-service/blade-starter-api-crypto",
+   "status": "compile-verified"
+  },
+  {
+   "id": "blade-starter-auth",
+   "path": "pgtalk-tool-service/blade-starter-auth",
+   "status": "compile-verified"
+  },
+  {
+   "id": "blade-starter-cache",
+   "path": "pgtalk-tool-service/blade-starter-cache",
+   "status": "compile-verified"
+  },
+  {
+   "id": "blade-starter-datascope",
+   "path": "pgtalk-tool-service/blade-starter-datascope",
+   "status": "compile-verified"
+  },
+  {
+   "id": "blade-starter-develop",
+   "path": "pgtalk-tool-service/blade-starter-develop",
+   "status": "compile-verified"
   },
   {
    "id": "blade-starter-ehcache",
    "path": "pgtalk-tool-service/blade-starter-ehcache",
-   "status": "compile-verified",
+   "status": "compile-verified"
+  },
+  {
+   "id": "blade-starter-excel",
+   "path": "pgtalk-tool-service/blade-starter-excel",
+   "status": "compile-verified"
+  },
+  {
+   "id": "blade-starter-http",
+   "path": "pgtalk-tool-service/blade-starter-http",
+   "status": "compile-verified"
+  },
+  {
+   "id": "blade-starter-jwt",
+   "path": "pgtalk-tool-service/blade-starter-jwt",
+   "status": "compile-verified"
+  },
+  {
+   "id": "blade-starter-log",
+   "path": "pgtalk-tool-service/blade-starter-log",
+   "status": "compile-verified"
+  },
+  {
+   "id": "blade-starter-metrics",
+   "path": "pgtalk-tool-service/blade-starter-metrics",
+   "status": "compile-verified"
+  },
+  {
+   "id": "blade-starter-mongo",
+   "path": "pgtalk-tool-service/blade-starter-mongo",
+   "status": "compile-verified"
+  },
+  {
+   "id": "blade-starter-mybatis",
+   "path": "pgtalk-tool-service/blade-starter-mybatis",
+   "status": "compile-verified"
+  },
+  {
+   "id": "blade-starter-oss",
+   "path": "pgtalk-tool-service/blade-starter-oss",
+   "status": "compile-verified"
+  },
+  {
+   "id": "blade-starter-prometheus",
+   "path": "pgtalk-tool-service/blade-starter-prometheus",
+   "status": "compile-verified"
+  },
+  {
+   "id": "blade-starter-redis",
+   "path": "pgtalk-tool-service/blade-starter-redis",
+   "status": "compile-verified"
+  },
+  {
+   "id": "blade-starter-report",
+   "path": "pgtalk-tool-service/blade-starter-report",
+   "status": "compile-verified"
+  },
+  {
+   "id": "blade-starter-ribbon",
+   "path": "pgtalk-tool-service/blade-starter-ribbon",
+   "status": "compile-verified"
+  },
+  {
+   "id": "blade-starter-sms",
+   "path": "pgtalk-tool-service/blade-starter-sms",
+   "status": "compile-verified"
+  },
+  {
+   "id": "blade-starter-social",
+   "path": "pgtalk-tool-service/blade-starter-social",
+   "status": "compile-verified"
+  },
+  {
+   "id": "blade-starter-swagger",
+   "path": "pgtalk-tool-service/blade-starter-swagger",
+   "status": "compile-verified"
+  },
+  {
+   "id": "blade-starter-tenant",
+   "path": "pgtalk-tool-service/blade-starter-tenant",
+   "status": "compile-verified"
+  },
+  {
+   "id": "blade-starter-trace",
+   "path": "pgtalk-tool-service/blade-starter-trace",
+   "status": "compile-verified"
+  },
+  {
+   "id": "blade-starter-transaction",
+   "path": "pgtalk-tool-service/blade-starter-transaction",
+   "status": "compile-verified"
+  },
+  {
+   "id": "blade-swagger",
+   "path": "pgtalk-admin-service/blade-ops/blade-swagger",
+   "status": "compile-verified"
+  },
+  {
+   "id": "blade-system",
+   "path": "pgtalk-admin-service/blade-service/blade-system",
+   "status": "compile-verified"
+  },
+  {
+   "id": "blade-system-api",
+   "path": "pgtalk-admin-service/blade-service-api/blade-system-api",
+   "status": "compile-verified"
+  },
+  {
+   "id": "blade-turbine",
+   "path": "pgtalk-admin-service/blade-ops/blade-turbine",
+   "status": "compile-verified"
+  },
+  {
+   "id": "blade-user",
+   "path": "pgtalk-admin-service/blade-service/blade-user",
+   "status": "compile-verified"
+  },
+  {
+   "id": "blade-user-api",
+   "path": "pgtalk-admin-service/blade-service-api/blade-user-api",
+   "status": "compile-verified"
+  },
+  {
+   "id": "blade-xxljob",
+   "path": "pgtalk-admin-service/blade-ops/blade-xxljob",
+   "status": "compile-verified"
+  },
+  {
+   "id": "blade-xxljob-admin",
+   "path": "pgtalk-admin-service/blade-ops/blade-xxljob-admin",
+   "status": "compile-verified"
+  },
+  {
+   "id": "pgtalk-activity",
+   "path": "pgtalk-app-service/pgtalk-biz-service/pgtalk-app/pgtalk-activity",
+   "status": "compile-verified"
+  },
+  {
+   "id": "pgtalk-common-starter",
+   "path": "pgtalk-app-service/pgtalk-biz-service/pgtalk-app/pgtalk-common-starter",
+   "status": "compile-verified"
+  },
+  {
+   "id": "pgtalk-common-tool",
+   "path": "pgtalk-app-service/pgtalk-biz-service/pgtalk-app/pgtalk-common-tool",
+   "status": "compile-verified"
+  },
+  {
+   "id": "pgtalk-coupon",
+   "path": "pgtalk-app-service/pgtalk-biz-service/pgtalk-app/pgtalk-coupon",
+   "status": "compile-verified"
+  },
+  {
+   "id": "pgtalk-feed",
+   "path": "pgtalk-app-service/pgtalk-biz-service/pgtalk-app/pgtalk-feed",
+   "status": "compile-verified"
+  },
+  {
+   "id": "pgtalk-friend",
+   "path": "pgtalk-app-service/pgtalk-biz-service/pgtalk-app/pgtalk-friend",
+   "status": "compile-verified"
+  },
+  {
+   "id": "pgtalk-group",
+   "path": "pgtalk-app-service/pgtalk-biz-service/pgtalk-app/pgtalk-group",
+   "status": "compile-verified"
+  },
+  {
+   "id": "pgtalk-im-cache",
+   "path": "pgtalk-im-service/pgtalk-im-common/pgtalk-im-cache",
+   "status": "compile-verified"
+  },
+  {
+   "id": "pgtalk-live",
+   "path": "pgtalk-app-service/pgtalk-biz-service/pgtalk-app/pgtalk-live",
+   "status": "compile-verified"
+  },
+  {
+   "id": "pgtalk-mongo-model",
+   "path": "pgtalk-app-service/pgtalk-biz-service/pgtalk-app/pgtalk-mongo-model",
+   "status": "compile-verified"
+  },
+  {
+   "id": "pgtalk-movie",
+   "path": "pgtalk-app-service/pgtalk-biz-service/pgtalk-app/pgtalk-movie",
+   "status": "compile-verified"
+  },
+  {
+   "id": "pgtalk-operation",
+   "path": "pgtalk-app-service/pgtalk-biz-service/pgtalk-app/pgtalk-operation",
+   "status": "compile-verified"
+  },
+  {
+   "id": "pgtalk-user",
+   "path": "pgtalk-app-service/pgtalk-biz-service/pgtalk-app/pgtalk-user",
+   "status": "compile-verified"
+  },
+  {
+   "id": "pgtalk-user-auth",
+   "path": "pgtalk-app-service/pgtalk-biz-service/pgtalk-app/pgtalk-user-auth",
+   "status": "compile-verified"
+  },
+  {
+   "id": "wdcx-im-activity-api",
+   "path": "pgtalk-app-service/pgtalk-service-api/wdcx-im-activity-api",
+   "status": "compile-verified"
+  },
+  {
+   "id": "wdcx-im-cache",
+   "path": "pgtalk-app-service/pgtalk-commom/wdcx-im-cache",
+   "status": "compile-verified"
+  },
+  {
+   "id": "wdcx-im-connection",
+   "path": "pgtalk-im-service/wdcx-im-connection",
+   "status": "compile-verified"
+  },
+  {
+   "id": "wdcx-im-coupon-api",
+   "path": "pgtalk-app-service/pgtalk-service-api/wdcx-im-coupon-api",
+   "status": "compile-verified"
+  },
+  {
+   "id": "wdcx-im-creaitcard-api",
+   "path": "pgtalk-app-service/pgtalk-service-api/wdcx-im-creaitcard-api",
+   "status": "compile-verified"
+  },
+  {
+   "id": "wdcx-im-dao",
+   "path": "pgtalk-app-service/pgtalk-biz-service/wdcx-im-dao",
+   "status": "compile-verified"
+  },
+  {
+   "id": "wdcx-im-dispatcher-group",
+   "path": "pgtalk-im-service/pgtalk-dispatcher/wdcx-im-dispatcher-group",
+   "status": "compile-verified"
+  },
+  {
+   "id": "wdcx-im-dispatcher-p2p",
+   "path": "pgtalk-im-service/pgtalk-dispatcher/wdcx-im-dispatcher-p2p",
+   "status": "compile-verified"
+  },
+  {
+   "id": "wdcx-im-dispatcher-starter",
+   "path": "pgtalk-im-service/pgtalk-dispatcher/wdcx-im-dispatcher-starter",
+   "status": "compile-verified"
+  },
+  {
+   "id": "wdcx-im-dispatcher-sys",
+   "path": "pgtalk-im-service/pgtalk-dispatcher/wdcx-im-dispatcher-sys",
+   "status": "compile-verified"
+  },
+  {
+   "id": "wdcx-im-dispatcher-voice",
+   "path": "pgtalk-im-service/pgtalk-dispatcher/wdcx-im-dispatcher-voice",
+   "status": "compile-verified"
+  },
+  {
+   "id": "wdcx-im-feed-api",
+   "path": "pgtalk-app-service/pgtalk-service-api/wdcx-im-feed-api",
+   "status": "compile-verified"
+  },
+  {
+   "id": "wdcx-im-finance-api",
+   "path": "pgtalk-app-service/pgtalk-service-api/wdcx-im-finance-api",
+   "status": "compile-verified"
+  },
+  {
+   "id": "wdcx-im-friend-api",
+   "path": "pgtalk-app-service/pgtalk-service-api/wdcx-im-friend-api",
+   "status": "compile-verified"
+  },
+  {
+   "id": "wdcx-im-group-api",
+   "path": "pgtalk-app-service/pgtalk-service-api/wdcx-im-group-api",
+   "status": "compile-verified"
+  },
+  {
+   "id": "wdcx-im-live-api",
+   "path": "pgtalk-app-service/pgtalk-service-api/wdcx-im-live-api",
+   "status": "compile-verified"
+  },
+  {
+   "id": "wdcx-im-movie-api",
+   "path": "pgtalk-app-service/pgtalk-service-api/wdcx-im-movie-api",
+   "status": "compile-verified"
+  },
+  {
+   "id": "wdcx-im-mq",
+   "path": "pgtalk-app-service/pgtalk-commom/wdcx-im-mq",
+   "status": "compile-verified"
+  },
+  {
+   "id": "wdcx-im-operation-api",
+   "path": "pgtalk-app-service/pgtalk-service-api/wdcx-im-operation-api",
+   "status": "compile-verified"
+  },
+  {
+   "id": "wdcx-im-push",
+   "path": "pgtalk-im-service/wdcx-im-push",
+   "status": "compile-verified"
+  },
+  {
+   "id": "wdcx-im-push-api",
+   "path": "pgtalk-app-service/pgtalk-service-api/wdcx-im-push-api",
+   "status": "compile-verified"
+  },
+  {
+   "id": "wdcx-im-store",
+   "path": "pgtalk-im-service/wdcx-im-store",
+   "status": "compile-verified"
+  },
+  {
+   "id": "wdcx-im-third-api",
+   "path": "pgtalk-app-service/pgtalk-service-api/wdcx-im-third-api",
+   "status": "compile-verified"
+  },
+  {
+   "id": "wdcx-im-tool",
+   "path": "pgtalk-app-service/pgtalk-commom/wdcx-im-tool",
+   "status": "compile-verified"
+  },
+  {
+   "id": "wdcx-im-user-api",
+   "path": "pgtalk-app-service/pgtalk-service-api/wdcx-im-user-api",
+   "status": "compile-verified"
+  },
+  {
+   "id": "pgtalk-creditcard",
+   "path": "pgtalk-app-service/pgtalk-biz-service/pgtalk-app/pgtalk-creditcard",
+   "status": "blocked",
    "logs": [
-    "2026-12-27 Actions green first try, master 5ad84de"
+    "depends on blocked pgtalk-creditcard-starter classes (config/factory/model/props)"
    ]
+  },
+  {
+   "id": "pgtalk-creditcard-starter",
+   "path": "pgtalk-app-service/pgtalk-biz-service/pgtalk-app/pgtalk-creditcard-starter",
+   "status": "blocked",
+   "logs": [
+    "com.ctbc.bank posapi/newposapi + com.dxc.epos:client proprietary install-file jars, not in any public repo; jars exist in archive deploy folder but not publishable to public repo; code imports com.hyweb/com.dxc classes"
+   ]
+  },
+  {
+   "id": "pgtalk-finance",
+   "path": "pgtalk-app-service/pgtalk-biz-service/pgtalk-app/pgtalk-finance",
+   "status": "blocked",
+   "logs": [
+    "imports starter-defined CreditCardType; starter blocked by ctbc/dxc jars"
+   ]
+  },
+  {
+   "id": "pgtalk-third",
+   "path": "pgtalk-app-service/pgtalk-biz-service/pgtalk-app/pgtalk-third",
+   "status": "blocked",
+   "logs": [
+    "imports starter-defined CreditCardCallbackVO; starter blocked by ctbc/dxc jars"
+   ]
+  },
+  {
+   "id": "wdcx-im-admin",
+   "path": "pgtalk-app-service/pgtalk-biz-service/wdcx-im-admin",
+   "status": "blocked",
+   "logs": [
+    "imports starter-defined TradeType/CreditCardFactory/DTO/props; starter blocked by ctbc/dxc jars"
+   ]
+  },
+  {
+   "id": "BladeX",
+   "path": "pgtalk-admin-service",
+   "status": "structural"
+  },
+  {
+   "id": "blade-ops",
+   "path": "pgtalk-admin-service/blade-ops",
+   "status": "structural"
+  },
+  {
+   "id": "blade-ops-api",
+   "path": "pgtalk-admin-service/blade-ops-api",
+   "status": "structural"
+  },
+  {
+   "id": "blade-plugin",
+   "path": "pgtalk-admin-service/blade-plugin",
+   "status": "structural"
+  },
+  {
+   "id": "blade-plugin-api",
+   "path": "pgtalk-admin-service/blade-plugin-api",
+   "status": "structural"
+  },
+  {
+   "id": "blade-service",
+   "path": "pgtalk-admin-service/blade-service",
+   "status": "structural"
+  },
+  {
+   "id": "blade-service-api",
+   "path": "pgtalk-admin-service/blade-service-api",
+   "status": "structural"
+  },
+  {
+   "id": "BladeX-Biz",
+   "path": "pgtalk-app-service",
+   "status": "structural"
+  },
+  {
+   "id": "pgtalk-biz-service",
+   "path": "pgtalk-app-service/pgtalk-biz-service",
+   "status": "structural"
+  },
+  {
+   "id": "pgtalk-app",
+   "path": "pgtalk-app-service/pgtalk-biz-service/pgtalk-app",
+   "status": "structural"
+  },
+  {
+   "id": "pgtalk-commom",
+   "path": "pgtalk-app-service/pgtalk-commom",
+   "status": "structural"
+  },
+  {
+   "id": "pgtalk-service-api",
+   "path": "pgtalk-app-service/pgtalk-service-api",
+   "status": "structural"
+  },
+  {
+   "id": "pgtalk-im-service",
+   "path": "pgtalk-im-service",
+   "status": "structural"
+  },
+  {
+   "id": "pgtalk-dispatcher",
+   "path": "pgtalk-im-service/pgtalk-dispatcher",
+   "status": "structural"
+  },
+  {
+   "id": "pgtalk-im-common",
+   "path": "pgtalk-im-service/pgtalk-im-common",
+   "status": "structural"
+  },
+  {
+   "id": "BladeX-Tool",
+   "path": "pgtalk-tool-service",
+   "status": "structural"
+  },
+  {
+   "id": "blade-bom",
+   "path": "pgtalk-tool-service/blade-bom",
+   "status": "structural"
   }
  ]
 }

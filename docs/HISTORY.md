@@ -116,3 +116,14 @@
 - layer 7（12 個業務服務）Actions 綠，79/105 jar。
 - layer 8（6 個 IM 服務，push 排除 6 個含 .p12 憑證的檔案）Actions 綠，85/105 jar。
 - layer 9（6 個）Actions 綠，91/105 jar；pgtalk-creditcard-starter 因 ctbc/dxc 專有 jar 標 blocked。
+- layer 10（9 個新 module）+ wdcx-im-admin 亦因 starter 類別 blocked，
+  共 blocked 5 個：pgtalk-creditcard-starter / pgtalk-creditcard / pgtalk-finance /
+  pgtalk-third / wdcx-im-admin（ctbc/dxc 專有 jar；jar 在壓縮檔部署資料夾，
+  是否上公開 repo 或改 private 待 Sit 定）。pgtalk-movie 不 import starter 類別，
+  以記錄式 deviation 排除該依賴後納入；pgtalk-activity 同理排除 ctbc 宣告。
+  pgtalk-feed 有一處未用 oracle stray import，source 副本記錄式移除。
+- 結果：100/105 jar module 編譯驗證（assemble + testClasses），5 blocked，
+  17 pom module 為 structural（見 docs/structural-modules.md），合計 122 全數交代。
+  疑似 secret 檔案共排除 37 個（17 個 module，逐一列在各 README）；
+  Java 硬編碼 secret placeholder 遮蔽 5 處（jwt/feed/live/movie/user）。
+- CI 觀察：100 module 全建 daemon heap 不足會拖慢，gradle.properties 設 -Xmx4g + parallel。

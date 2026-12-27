@@ -12,13 +12,3 @@ Shadow subproject 對應原 Maven module `pgtalk-app-service/pgtalk-biz-service/
 
 原碼在 `source/pgtalk-app-service/pgtalk-biz-service/pgtalk-app/pgtalk-common-starter/`（唯讀），本目錄只有 Gradle 投影設定，sourceSets 指回原碼。dependency 由 `tools/generate_shadow.py` 照原 pom 繼承鏈翻譯，版本照原 POM/BOM 鎖定。
 
-## 因疑似含 secret 未進公開 repo 的檔案
-
-- `src/main/resources/messages_en_JP.properties`
-- `src/main/resources/messages_en_TH.properties`
-- `src/main/resources/messages_en_US.properties`
-- `src/main/resources/messages_zh_CN.properties`
-- `src/main/resources/messages_zh_TW.properties`
-
-（原檔仍在交付壓縮檔中；run 階段需以本機設定補回。）
-

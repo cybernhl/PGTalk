@@ -16,7 +16,6 @@ Shadow subproject 對應原 Maven module `pgtalk-admin-service/blade-ops/blade-x
 ## 因疑似含 secret 未進公開 repo 的檔案
 
 - `doc/nacos/blade-xxljob-admin-dev.yaml`
-- `src/main/resources/i18n/message_en.properties`
 
 （原檔仍在交付壓縮檔中；run 階段需以本機設定補回。）
 
