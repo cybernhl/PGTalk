@@ -42,11 +42,6 @@ jobs:
       redis:
         image: redis:6-alpine
         ports: ["6379:6379"]
-      mysql:
-        image: mysql:5.7
-        env: {MYSQL_ROOT_PASSWORD: dummy, MYSQL_DATABASE: pgtalk}
-        ports: ["3306:3306"]
-        options: --health-cmd="mysqladmin ping" --health-interval=5s --health-timeout=3s --health-retries=20
       rabbitmq:
         image: rabbitmq:3-alpine
         ports: ["5672:5672"]
@@ -55,6 +50,22 @@ jobs:
         ports: ["27017:27017"]
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        id: jdk17
+        with: {distribution: temurin, java-version: "17"}
+      - name: MariaDB4j embedded MariaDB (Sit mariadb4j-intellij-plugin CLI)
+        run: |
+          git clone --depth 1 https://github.com/cybernhl/mariadb4j-intellij-plugin /tmp/mariadb4j
+          cd /tmp/mariadb4j && ./gradlew :mariadb4j-cli:installDist --console=plain -q
+          CLI=/tmp/mariadb4j/mariadb4j-cli/build/install/mariadb4j-cli/bin/mariadb4j-cli
+          cd $GITHUB_WORKSPACE
+          JAVA_HOME=${{ steps.jdk17.outputs.path }} $CLI load db/schema-bladex.sql --keep-running --port 3307 --db pgtalk --data-dir .mariadb4j/data > mariadb.log 2>&1 &
+          echo $! > mariadb.pid
+          for i in $(seq 1 90); do
+            if (echo > /dev/tcp/127.0.0.1/3307) 2>/dev/null; then echo "mariadb4j up"; break; fi
+            sleep 3
+          done
+          tail -20 mariadb.log || true
       - uses: actions/setup-java@v4
         with: {distribution: temurin, java-version: "8"}
       - uses: gradle/actions/setup-gradle@v4
@@ -72,8 +83,8 @@ jobs:
           ARGS="$ARGS --spring.cloud.nacos.config.server-addr=127.0.0.1:8848 --spring.cloud.nacos.discovery.server-addr=127.0.0.1:8848"
           ARGS="$ARGS --spring.cloud.sentinel.transport.dashboard=127.0.0.1:8719 --spring.boot.admin.client.enabled=false"
           ARGS="$ARGS --management.endpoints.web.exposure.include=health,info --management.endpoint.health.show-details=always"
-          ARGS="$ARGS --spring.datasource.url=jdbc:mysql://127.0.0.1:3306/pgtalk?useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true&characterEncoding=utf8"
-          ARGS="$ARGS --spring.datasource.username=root --spring.datasource.password=dummy"
+          ARGS="$ARGS --spring.datasource.url=jdbc:mysql://127.0.0.1:3307/pgtalk?useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true&characterEncoding=utf8"
+          ARGS="$ARGS --spring.datasource.username=root --spring.datasource.password="
           ARGS="$ARGS --spring.redis.host=127.0.0.1 --spring.redis.port=6379 --spring.redis.password="
           ARGS="$ARGS --spring.rabbitmq.host=127.0.0.1 --spring.rabbitmq.port=5672 --spring.rabbitmq.username=guest --spring.rabbitmq.password=guest"
           ARGS="$ARGS --spring.data.mongodb.uri=mongodb://127.0.0.1:27017/pgtalk"

@@ -308,7 +308,12 @@
    "--apns.topic=dummy",
    "--apns.production=false",
    "--pushserver.app-key=dummy",
-   "--pushserver.request-url=http://127.0.0.1:9/"
+   "--pushserver.request-url=http://127.0.0.1:9/",
+   "--airship.enable=false",
+   "--jpush.enable=false",
+   "--aliyun.push.enable=false",
+   "--apns.enable=false",
+   "--pushserver.enable=false"
   ]
  },
  {
