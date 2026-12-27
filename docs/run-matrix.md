@@ -37,5 +37,5 @@ Mock-first：真實 service containers（nacos/redis/mysql/rabbitmq/mongo）+ du
 | wdcx-im-dispatcher-sys | batch2-im | run-verified | Started+HTTP+smoke OK（ci-run-wdcx-im-dispatcher-sys） |
 | wdcx-im-dispatcher-voice | batch2-im | run-verified | Started+HTTP+smoke OK（ci-run-wdcx-im-dispatcher-voice） |
 | wdcx-im-connection | batch2-im | run-verified | Started+HTTP+smoke OK（ci-run-wdcx-im-connection） |
-| wdcx-im-push | batch2-im | pending |  |
+| wdcx-im-push | batch2-im | run-verified | Started+HTTP+smoke OK, provider mock（ci-run-wdcx-im-push） |
 | wdcx-im-store | batch2-im | run-verified | Started+HTTP+smoke OK（ci-run-wdcx-im-store） |
