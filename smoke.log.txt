@@ -1,0 +1,9 @@
+smoke target: http://127.0.0.1:18080
+GET  /actuator/health       -> 200 (application/vnd.spring-boot.actuator.v3+json) Spring Boot actuator health | {"status":"UP","components":{"db":{"status":"UP","details":{"database":"MySQL","validationQuery":"isValid()"}},"discoveryComposite":{"status":"UP","components":{"discoveryClient":{"status":"UP","detai
+GET  /actuator/info         -> 200 (application/vnd.spring-boot.actuator.v3+json) actuator info | {"version":"2.9.0.RELEASE","desc":"blade-auth"}
+GET  /doc.html              -> 401 (application/json) Knife4j aggregation UI | {"error":"unauthorized","error_description":"Full authentication is required to access this resource"}
+GET  /swagger-resources     -> 401 (application/json) Knife4j aggregated resources | {"error":"unauthorized","error_description":"Full authentication is required to access this resource"}
+GET  /v2/api-docs           -> 200 (application/json) Swagger 2 api-docs | {"swagger":"2.0","info":{"description":"BladeX 接口文档系统","version":"2.9.0.RELEASE","title":"BladeX 接口文档系统","termsOfService":"https://bladex.vip","contact":{"name":"smallchill","url":"https://gitee.com/s
+GET  /                      -> 401 (application/json) root | {"error":"unauthorized","error_description":"Full authentication is required to access this resource"}
+NACOS instances blade-auth     -> 200 | {"name":"DEFAULT_GROUP@@blade-auth","groupName":"DEFAULT_GROUP","clusters":"","cacheMillis":10000,"hosts":[{"ip":"10.1.0.218","port":18080,"weight":1.0,"healthy":true,"enabled":true,"ephemeral":true,"clusterName":"DEFAULT","serviceName":"DEFAULT_GROUP@@blade-auth","metadata":{"preserved.register.sou
+SMOKE OK

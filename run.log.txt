@@ -1,0 +1,294 @@
+> Task :modules:blade-common:processResources
+> Task :modules:blade-biz-common:processResources
+> Task :modules:blade-auth:processResources
+> Task :modules:blade-core-db:processResources
+> Task :modules:blade-core-context:processResources
+> Task :modules:blade-core-cloud:processResources
+> Task :modules:blade-starter-auth:processResources
+> Task :modules:blade-core-launch:processResources
+> Task :modules:blade-core-tool:processResources
+> Task :modules:blade-starter-cache:processResources
+> Task :modules:blade-starter-jwt:processResources
+> Task :modules:blade-starter-metrics:processResources
+> Task :modules:blade-starter-mybatis:processResources
+> Task :modules:blade-starter-ribbon:processResources
+> Task :modules:blade-starter-redis:processResources
+> Task :modules:blade-starter-social:processResources
+> Task :modules:blade-starter-swagger:processResources
+> Task :modules:blade-starter-tenant:processResources
+> Task :modules:blade-starter-trace:processResources
+> Task :modules:blade-system-api:processResources
+> Task :modules:blade-user-api:processResources
+> Task :modules:wdcx-im-user-api:processResources
+> Task :modules:blade-core-auto:compileJava
+> Task :modules:blade-core-auto:processResources
+> Task :modules:blade-core-auto:classes
+> Task :modules:blade-core-auto:jar
+
+> Task :modules:blade-core-launch:compileJava
+warning: unknown enum constant javax.annotation.meta.When.MAYBE
+  reason: class file for javax.annotation.meta.When not found
+warning: unknown enum constant When.MAYBE
+  reason: class file for javax.annotation.meta.When not found
+warning: unknown enum constant When.MAYBE
+  reason: class file for javax.annotation.meta.When not found
+warning: unknown enum constant When.MAYBE
+  reason: class file for javax.annotation.meta.When not found
+warning: unknown enum constant When.MAYBE
+  reason: class file for javax.annotation.meta.When not found
+5 warnings
+
+> Task :modules:blade-starter-jwt:compileJava
+> Task :modules:blade-starter-jwt:classes
+> Task :modules:blade-starter-jwt:jar
+> Task :modules:blade-starter-metrics:compileJava
+> Task :modules:blade-starter-metrics:classes
+> Task :modules:blade-starter-metrics:jar
+
+> Task :modules:blade-starter-ribbon:compileJava
+warning: unknown enum constant DataSourceType.GAUGE
+  reason: class file for com.netflix.servo.annotations.DataSourceType not found
+warning: unknown enum constant DataSourceType.INFORMATIONAL
+Note: /home/runner/work/PGTalk/PGTalk/source/pgtalk-tool-service/blade-starter-ribbon/src/main/java/org/springblade/core/ribbon/utils/BeanUtil.java uses unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+2 warnings
+
+> Task :modules:blade-core-launch:classes
+> Task :modules:blade-core-launch:jar
+> Task :modules:blade-starter-ribbon:classes
+> Task :modules:blade-starter-ribbon:jar
+> Task :modules:blade-common:compileJava
+> Task :modules:blade-common:classes
+> Task :modules:blade-common:jar
+> Task :modules:blade-biz-common:compileJava
+> Task :modules:blade-biz-common:classes
+> Task :modules:blade-biz-common:jar
+
+> Task :modules:blade-core-tool:compileJava
+Note: /home/runner/work/PGTalk/PGTalk/source/pgtalk-tool-service/blade-core-tool/src/main/java/org/springblade/core/tool/beans/BladeBeanCopier.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Note: Some input files use unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+
+> Task :modules:blade-core-context:compileJava
+> Task :modules:blade-starter-auth:compileJava
+
+> Task :modules:blade-starter-redis:compileJava
+/home/runner/work/PGTalk/PGTalk/source/pgtalk-tool-service/blade-starter-redis/src/main/java/org/springblade/core/redis/cache/BladeStringRedis.java:212: warning: non-varargs call of varargs method with inexact argument type for last parameter;
+		valueOps.multiSet(CollectionUtil.toMap(keysValues));
+		                                       ^
+  cast to Object for a varargs call
+  cast to Object[] for a non-varargs call and to suppress this warning
+/home/runner/work/PGTalk/PGTalk/source/pgtalk-tool-service/blade-starter-redis/src/main/java/org/springblade/core/redis/cache/BladeStringRedis.java:433: warning: non-varargs call of varargs method with inexact argument type for last parameter;
+		return hashOps.delete(key, fields);
+		                           ^
+  cast to Object for a varargs call
+  cast to Object[] for a non-varargs call and to suppress this warning
+/home/runner/work/PGTalk/PGTalk/source/pgtalk-tool-service/blade-starter-redis/src/main/java/org/springblade/core/redis/cache/BladeStringRedis.java:679: warning: non-varargs call of varargs method with inexact argument type for last parameter;
+		return setOps.remove(key, members);
+		                          ^
+  cast to Object for a varargs call
+  cast to Object[] for a non-varargs call and to suppress this warning
+/home/runner/work/PGTalk/PGTalk/source/pgtalk-tool-service/blade-starter-redis/src/main/java/org/springblade/core/redis/cache/BladeStringRedis.java:809: warning: non-varargs call of varargs method with inexact argument type for last parameter;
+		return zSetOps.remove(key, members);
+		                           ^
+  cast to Object for a varargs call
+  cast to Object[] for a non-varargs call and to suppress this warning
+Note: /home/runner/work/PGTalk/PGTalk/source/pgtalk-tool-service/blade-starter-redis/src/main/java/org/springblade/core/redis/config/BladeRedisCacheAutoConfiguration.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+4 warnings
+
+> Task :modules:blade-core-db:compileJava
+
+> Task :modules:blade-starter-cache:compileJava
+Note: /home/runner/work/PGTalk/PGTalk/source/pgtalk-tool-service/blade-starter-cache/src/main/java/org/springblade/core/cache/utils/CacheUtil.java uses unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+
+> Task :modules:blade-starter-mybatis:compileJava
+Note: /home/runner/work/PGTalk/PGTalk/source/pgtalk-tool-service/blade-starter-mybatis/src/main/java/org/springblade/core/mp/service/impl/BladeServiceImpl.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :modules:blade-starter-trace:compileJava
+
+> Task :modules:blade-core-cloud:compileJava
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Note: /home/runner/work/PGTalk/PGTalk/source/pgtalk-tool-service/blade-core-cloud/src/main/java/org/springblade/core/cloud/sentinel/BladeFeignSentinel.java uses unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+
+> Task :modules:blade-starter-social:compileJava
+Note: /home/runner/work/PGTalk/PGTalk/source/pgtalk-tool-service/blade-starter-social/src/main/java/org/springblade/core/social/utils/SocialUtil.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :modules:blade-core-context:classes
+> Task :modules:blade-core-context:jar
+> Task :modules:blade-core-db:classes
+> Task :modules:blade-core-db:jar
+> Task :modules:blade-core-tool:classes
+> Task :modules:blade-core-tool:jar
+> Task :modules:blade-starter-auth:classes
+> Task :modules:blade-starter-auth:jar
+> Task :modules:blade-starter-cache:classes
+> Task :modules:blade-starter-cache:jar
+> Task :modules:blade-starter-mybatis:classes
+> Task :modules:blade-starter-mybatis:jar
+> Task :modules:blade-starter-redis:classes
+> Task :modules:blade-starter-redis:jar
+> Task :modules:blade-starter-social:classes
+> Task :modules:blade-starter-social:jar
+> Task :modules:blade-starter-trace:classes
+> Task :modules:blade-starter-trace:jar
+
+> Task :modules:blade-starter-swagger:compileJava
+Note: /home/runner/work/PGTalk/PGTalk/source/pgtalk-tool-service/blade-starter-swagger/src/main/java/org/springblade/core/swagger/SwaggerUtil.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :modules:blade-starter-tenant:compileJava
+> Task :modules:blade-core-cloud:classes
+> Task :modules:blade-core-cloud:jar
+> Task :modules:blade-starter-swagger:classes
+> Task :modules:blade-starter-swagger:jar
+> Task :modules:blade-starter-tenant:classes
+> Task :modules:blade-starter-tenant:jar
+> Task :modules:blade-user-api:compileJava
+> Task :modules:blade-user-api:classes
+> Task :modules:blade-user-api:jar
+
+> Task :modules:blade-system-api:compileJava
+Note: /home/runner/work/PGTalk/PGTalk/source/pgtalk-admin-service/blade-service-api/blade-system-api/src/main/java/org/springblade/system/cache/SysCache.java uses unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+
+> Task :modules:blade-system-api:classes
+> Task :modules:blade-system-api:jar
+> Task :modules:wdcx-im-user-api:compileJava
+> Task :modules:wdcx-im-user-api:classes
+> Task :modules:wdcx-im-user-api:jar
+> Task :modules:blade-auth:compileJava
+> Task :modules:blade-auth:classes
+
+> Task :modules:blade-auth:runApp
+----启动中，读取到的环境变量:[dev]，jar地址:[/home/runner/work/PGTalk/PGTalk/modules/blade-auth/build/classes/java/main/]----
+2026-12-27 19:52:04.625  WARN [blade-auth,,,] 4539 --- [kground-preinit] o.s.h.c.j.Jackson2ObjectMapperBuilder    : For Jackson Kotlin classes support please add "com.fasterxml.jackson.module:jackson-module-kotlin" to the classpath
+                   ______  _             _       ___   ___
+                   | ___ \| |           | |      \  \ /  /
+                   | |_/ /| |  __ _   __| |  ___  \  V  /
+                   | ___ \| | / _` | / _` | / _ \   > <
+                   | |_/ /| || (_| || (_| ||  __/ /  .  \
+                   \____/ |_| \__,_| \__,_| \___|/__/ \__\
+
+:: BladeX 2.9.0.RELEASE :: blade-auth:dev :: Running SpringBoot 2.3.12.RELEASE :: 
+
+2026-12-27 19:52:04.888  INFO [blade-auth,,,] 4539 --- [           main] org.reflections.Reflections              : Reflections took 55 ms to scan 1 urls, producing 3 keys and 6 values 
+2026-12-27 19:52:04.952  INFO [blade-auth,,,] 4539 --- [           main] org.reflections.Reflections              : Reflections took 26 ms to scan 1 urls, producing 4 keys and 9 values 
+2026-12-27 19:52:04.971  INFO [blade-auth,,,] 4539 --- [           main] org.reflections.Reflections              : Reflections took 17 ms to scan 1 urls, producing 3 keys and 10 values 
+2026-12-27 19:52:05.101  INFO [blade-auth,,,] 4539 --- [           main] org.reflections.Reflections              : Reflections took 127 ms to scan 310 urls, producing 0 keys and 0 values 
+2026-12-27 19:52:05.110  INFO [blade-auth,,,] 4539 --- [           main] org.reflections.Reflections              : Reflections took 7 ms to scan 1 urls, producing 1 keys and 5 values 
+2026-12-27 19:52:05.122  INFO [blade-auth,,,] 4539 --- [           main] org.reflections.Reflections              : Reflections took 10 ms to scan 1 urls, producing 1 keys and 7 values 
+2026-12-27 19:52:05.134  INFO [blade-auth,,,] 4539 --- [           main] org.reflections.Reflections              : Reflections took 9 ms to scan 1 urls, producing 2 keys and 8 values 
+2026-12-27 19:52:05.208  INFO [blade-auth,,,] 4539 --- [           main] org.reflections.Reflections              : Reflections took 71 ms to scan 310 urls, producing 0 keys and 0 values 
+2026-12-27 19:52:06.112  WARN [blade-auth,,,] 4539 --- [           main] c.a.c.n.c.NacosPropertySourceBuilder     : Ignore the empty nacos configuration and get it based on dataId[blade.yaml] & group[DEFAULT_GROUP]
+2026-12-27 19:52:06.119  WARN [blade-auth,,,] 4539 --- [           main] c.a.c.n.c.NacosPropertySourceBuilder     : Ignore the empty nacos configuration and get it based on dataId[blade-dev.yaml] & group[DEFAULT_GROUP]
+2026-12-27 19:52:06.124  WARN [blade-auth,,,] 4539 --- [           main] c.a.c.n.c.NacosPropertySourceBuilder     : Ignore the empty nacos configuration and get it based on dataId[blade-auth] & group[DEFAULT_GROUP]
+2026-12-27 19:52:06.129  WARN [blade-auth,,,] 4539 --- [           main] c.a.c.n.c.NacosPropertySourceBuilder     : Ignore the empty nacos configuration and get it based on dataId[blade-auth.yaml] & group[DEFAULT_GROUP]
+2026-12-27 19:52:06.135  WARN [blade-auth,,,] 4539 --- [           main] c.a.c.n.c.NacosPropertySourceBuilder     : Ignore the empty nacos configuration and get it based on dataId[blade-auth-dev.yaml] & group[DEFAULT_GROUP]
+2026-12-27 19:52:06.136  INFO [blade-auth,,,] 4539 --- [           main] b.c.PropertySourceBootstrapConfiguration : Located property source: [BootstrapPropertySource {name='bootstrapProperties-blade-auth-dev.yaml,DEFAULT_GROUP'}, BootstrapPropertySource {name='bootstrapProperties-blade-auth.yaml,DEFAULT_GROUP'}, BootstrapPropertySource {name='bootstrapProperties-blade-auth,DEFAULT_GROUP'}, BootstrapPropertySource {name='bootstrapProperties-blade-dev.yaml,DEFAULT_GROUP'}, BootstrapPropertySource {name='bootstrapProperties-blade.yaml,DEFAULT_GROUP'}]
+2026-12-27 19:52:06.187  INFO [blade-auth,,,] 4539 --- [           main] org.springblade.auth.AuthApplication     : The following profiles are active: dev
+2026-12-27 19:52:06.310  WARN [blade-auth,,,] 4539 --- [           main] o.s.c.c.u.SpringFactoryImportSelector    : More than one implementation of @EnableCircuitBreaker (now relying on @Conditionals to pick one): [org.springframework.cloud.netflix.hystrix.HystrixCircuitBreakerConfiguration, com.alibaba.cloud.sentinel.custom.SentinelCircuitBreakerConfiguration]
+2026-12-27 19:52:07.611  INFO [blade-auth,,,] 4539 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode!
+2026-12-27 19:52:07.614  INFO [blade-auth,,,] 4539 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-12-27 19:52:07.633  INFO [blade-auth,,,] 4539 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 8ms. Found 0 Redis repository interfaces.
+2026-12-27 19:52:07.703  WARN [blade-auth,,,] 4539 --- [           main] o.s.boot.actuate.endpoint.EndpointId     : Endpoint ID 'service-registry' contains invalid characters, please migrate to a valid format.
+2026-12-27 19:52:07.762  WARN [blade-auth,,,] 4539 --- [           main] o.s.boot.actuate.endpoint.EndpointId     : Endpoint ID 'hystrix.stream' contains invalid characters, please migrate to a valid format.
+2026-12-27 19:52:07.896  WARN [blade-auth,,,] 4539 --- [           main] o.m.s.mapper.ClassPathMapperScanner      : No MyBatis mapper was found in '[org.springblade.auth]' package. Please check your configuration.
+2026-12-27 19:52:08.052  INFO [blade-auth,,,] 4539 --- [           main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=55f762eb-ba5d-35ed-8b0b-0bfa72f18222
+2026-12-27 19:52:08.071  INFO [blade-auth,,,] 4539 --- [           main] s.c.l.p.BladePropertySourcePostProcessor : BladePropertySourcePostProcessor init.
+2026-12-27 19:52:08.071  INFO [blade-auth,,,] 4539 --- [           main] s.c.l.p.BladePropertySourcePostProcessor : BladePropertySourcePostProcessor process @BladePropertySource bean.
+2026-12-27 19:52:08.955  INFO [blade-auth,,,] 4539 --- [           main] trationDelegate$BeanPostProcessorChecker : Bean 'spring.cloud.sentinel-com.alibaba.cloud.sentinel.SentinelProperties' of type [com.alibaba.cloud.sentinel.SentinelProperties] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2026-12-27 19:52:09.039  INFO [blade-auth,,,] 4539 --- [           main] trationDelegate$BeanPostProcessorChecker : Bean 'com.alibaba.cloud.sentinel.custom.SentinelAutoConfiguration' of type [com.alibaba.cloud.sentinel.custom.SentinelAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2026-12-27 19:52:09.552  INFO [blade-auth,,,] 4539 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 18080 (http)
+2026-12-27 19:52:09.564  INFO [blade-auth,,,] 4539 --- [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-27 19:52:09.565  INFO [blade-auth,,,] 4539 --- [           main] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.46]
+2026-12-27 19:52:09.687  INFO [blade-auth,,,] 4539 --- [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-12-27 19:52:09.687  INFO [blade-auth,,,] 4539 --- [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 3459 ms
+2026-12-27 19:52:09.922  WARN [blade-auth,,,] 4539 --- [           main] c.n.c.sources.URLConfigurationSource     : No URLs will be polled as dynamic configuration sources.
+2026-12-27 19:52:09.923  INFO [blade-auth,,,] 4539 --- [           main] c.n.c.sources.URLConfigurationSource     : To enable URLs as dynamic configuration sources, define System property archaius.configurationSource.additionalUrls or make config.properties available on classpath.
+2026-12-27 19:52:09.935  INFO [blade-auth,,,] 4539 --- [           main] c.netflix.config.DynamicPropertyFactory  : DynamicPropertyFactory is initialized with configuration sources: com.netflix.config.ConcurrentCompositeConfiguration@5e198c40
+2026-12-27 19:52:10.407  INFO [blade-auth,,,] 4539 --- [           main] com.alibaba.nacos.client.naming          : initializer namespace from System Property : null
+2026-12-27 19:52:10.408  INFO [blade-auth,,,] 4539 --- [           main] com.alibaba.nacos.client.naming          : initializer namespace from System Environment :null
+2026-12-27 19:52:10.408  INFO [blade-auth,,,] 4539 --- [           main] com.alibaba.nacos.client.naming          : initializer namespace from System Property :null
+2026-12-27 19:52:10.425  INFO [blade-auth,,,] 4539 --- [           main] com.alibaba.nacos.common.remote.client   : [RpcClientFactory] create a new rpc client of 53b7d2e7-e644-475c-b5cb-67679a54cf34
+2026-12-27 19:52:10.425  INFO [blade-auth,,,] 4539 --- [           main] com.alibaba.nacos.common.remote.client   : [53b7d2e7-e644-475c-b5cb-67679a54cf34]RpcClient init label, labels={module=naming, source=sdk}
+2026-12-27 19:52:10.426  INFO [blade-auth,,,] 4539 --- [           main] com.alibaba.nacos.common.remote.client   : [53b7d2e7-e644-475c-b5cb-67679a54cf34]RpcClient init, ServerListFactory =com.alibaba.nacos.client.naming.core.ServerListManager
+2026-12-27 19:52:10.427  INFO [blade-auth,,,] 4539 --- [           main] com.alibaba.nacos.common.remote.client   : [53b7d2e7-e644-475c-b5cb-67679a54cf34]Registry connection listener to current client:com.alibaba.nacos.client.naming.remote.gprc.redo.NamingGrpcRedoService
+2026-12-27 19:52:10.427  INFO [blade-auth,,,] 4539 --- [           main] com.alibaba.nacos.common.remote.client   : [53b7d2e7-e644-475c-b5cb-67679a54cf34]Register server push request handler:com.alibaba.nacos.client.naming.remote.gprc.NamingPushRequestHandler
+2026-12-27 19:52:10.428  INFO [blade-auth,,,] 4539 --- [           main] com.alibaba.nacos.common.remote.client   : [53b7d2e7-e644-475c-b5cb-67679a54cf34] Try to connect to server on start up, server: {serverIp='127.0.0.1', server main port=8848}
+2026-12-27 19:52:10.550  INFO [blade-auth,,,] 4539 --- [           main] com.alibaba.nacos.common.remote.client   : [53b7d2e7-e644-475c-b5cb-67679a54cf34] Success to connect to server [127.0.0.1:8848] on start up,connectionId=1798401130436_172.18.0.1_57494
+2026-12-27 19:52:10.550  INFO [blade-auth,,,] 4539 --- [           main] com.alibaba.nacos.common.remote.client   : [53b7d2e7-e644-475c-b5cb-67679a54cf34]Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$ConnectResetRequestHandler
+2026-12-27 19:52:10.550  INFO [blade-auth,,,] 4539 --- [           main] com.alibaba.nacos.common.remote.client   : [53b7d2e7-e644-475c-b5cb-67679a54cf34]Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$4
+2026-12-27 19:52:10.551  INFO [blade-auth,,,] 4539 --- [t.remote.worker] com.alibaba.nacos.common.remote.client   : [53b7d2e7-e644-475c-b5cb-67679a54cf34]Notify connected event to listeners.
+2026-12-27 19:52:10.551  INFO [blade-auth,,,] 4539 --- [t.remote.worker] com.alibaba.nacos.client.naming          : Grpc connection connect
+2026-12-27 19:52:10.576  INFO [blade-auth,,,] 4539 --- [           main] c.a.d.s.b.a.DruidDataSourceAutoConfigure : Init DruidDataSource
+2026-12-27 19:52:11.043  INFO [blade-auth,,,] 4539 --- [           main] com.alibaba.druid.pool.DruidDataSource   : {dataSource-1} inited
+2026-12-27 19:52:12.189  INFO [blade-auth,,,] 4539 --- [           main] o.s.c.openfeign.FeignClientFactoryBean   : For 'blade-user' URL not provided. Will try picking an instance via load-balancing.
+2026-12-27 19:52:12.283  INFO [blade-auth,,,] 4539 --- [           main] o.s.c.openfeign.FeignClientFactoryBean   : For 'blade-system' URL not provided. Will try picking an instance via load-balancing.
+2026-12-27 19:52:12.483  WARN [blade-auth,,,] 4539 --- [           main] o.s.s.o.p.t.s.JwtAccessTokenConverter    : Unable to create an RSA verifier from verifierKey (ignoreable if using MAC)
+2026-12-27 19:52:12.514  INFO [blade-auth,,,] 4539 --- [           main] o.s.c.openfeign.FeignClientFactoryBean   : For 'pgTalk-user' URL not provided. Will try picking an instance via load-balancing.
+2026-12-27 19:52:12.559  INFO [blade-auth,,,] 4539 --- [           main] o.s.c.openfeign.FeignClientFactoryBean   : For 'pgTalk-admin' URL not provided. Will try picking an instance via load-balancing.
+2026-12-27 19:52:12.970  INFO [blade-auth,,,] 4539 --- [           main] c.a.c.s.SentinelWebAutoConfiguration     : [Sentinel Starter] register SentinelWebInterceptor with urlPatterns: [/**].
+2026-12-27 19:52:12.986  INFO [blade-auth,,,] 4539 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{ /oauth/callback/{source}}" onto org.springblade.auth.endpoint.BladeSocialEndpoint#login(String, AuthCallback)
+2026-12-27 19:52:12.986  INFO [blade-auth,,,] 4539 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{ /oauth/render/{source}}" onto org.springblade.auth.endpoint.BladeSocialEndpoint#renderAuth(String, HttpServletResponse)
+2026-12-27 19:52:12.986  INFO [blade-auth,,,] 4539 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{ /oauth/revoke/{source}/{token}}" onto org.springblade.auth.endpoint.BladeSocialEndpoint#revokeAuth(String, String)
+2026-12-27 19:52:12.986  INFO [blade-auth,,,] 4539 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{ /oauth/refresh/{source}}" onto org.springblade.auth.endpoint.BladeSocialEndpoint#refreshAuth(String, String)
+2026-12-27 19:52:12.986  INFO [blade-auth,,,] 4539 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{GET /oauth/clear-cache}" onto org.springblade.auth.endpoint.BladeTokenEndPoint#clearCache()
+2026-12-27 19:52:12.986  INFO [blade-auth,,,] 4539 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{GET /oauth/logout}" onto org.springblade.auth.endpoint.BladeTokenEndPoint#logout()
+2026-12-27 19:52:12.986  INFO [blade-auth,,,] 4539 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{GET /oauth/user-info}" onto org.springblade.auth.endpoint.BladeTokenEndPoint#currentUser(Authentication)
+2026-12-27 19:52:12.986  INFO [blade-auth,,,] 4539 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{GET /oauth/captcha}" onto org.springblade.auth.endpoint.BladeTokenEndPoint#captcha()
+2026-12-27 19:52:12.986  INFO [blade-auth,,,] 4539 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{ /swagger-resources/configuration/ui}" onto springfox.documentation.swagger.web.ApiResourceController#uiConfiguration()
+2026-12-27 19:52:12.986  INFO [blade-auth,,,] 4539 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{ /swagger-resources}" onto springfox.documentation.swagger.web.ApiResourceController#swaggerResources()
+2026-12-27 19:52:12.986  INFO [blade-auth,,,] 4539 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{ /swagger-resources/configuration/security}" onto springfox.documentation.swagger.web.ApiResourceController#securityConfiguration()
+2026-12-27 19:52:12.986  INFO [blade-auth,,,] 4539 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{ /error, produces [text/html]}" onto org.springframework.boot.autoconfigure.web.servlet.error.BasicErrorController#errorHtml(HttpServletRequest, HttpServletResponse)
+2026-12-27 19:52:12.986  INFO [blade-auth,,,] 4539 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{ /error}" onto org.springframework.boot.autoconfigure.web.servlet.error.BasicErrorController#error(HttpServletRequest)
+2026-12-27 19:52:13.013  INFO [blade-auth,,,] 4539 --- [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 2 endpoint(s) beneath base path '/actuator'
+2026-12-27 19:52:13.221  WARN [blade-auth,,,] 4539 --- [           main] c.n.c.sources.URLConfigurationSource     : No URLs will be polled as dynamic configuration sources.
+2026-12-27 19:52:13.221  INFO [blade-auth,,,] 4539 --- [           main] c.n.c.sources.URLConfigurationSource     : To enable URLs as dynamic configuration sources, define System property archaius.configurationSource.additionalUrls or make config.properties available on classpath.
+2026-12-27 19:52:13.329  INFO [blade-auth,,,] 4539 --- [           main] o.s.s.concurrent.ThreadPoolTaskExecutor  : Initializing ExecutorService 'applicationTaskExecutor'
+2026-12-27 19:52:13.508  INFO [blade-auth,,,] 4539 --- [           main] o.s.s.c.ThreadPoolTaskScheduler          : Initializing ExecutorService 'Nacos-Watch-Task-Scheduler'
+2026-12-27 19:52:14.044  INFO [blade-auth,,,] 4539 --- [           main] f.a.AutowiredAnnotationBeanPostProcessor : Inconsistent constructor declaration on bean with name 'org.springblade.core.launch.server.ServerInfo': single autowire-marked constructor flagged as optional - this constructor is effectively required since there is no default constructor to fall back to: public org.springblade.core.launch.server.ServerInfo(org.springframework.boot.autoconfigure.web.ServerProperties)
+2026-12-27 19:52:14.217  INFO [blade-auth,,,] 4539 --- [           main] pertySourcedRequestMappingHandlerMapping : Mapped URL path [/v2/api-docs] onto method [springfox.documentation.swagger2.web.Swagger2ControllerWebMvc#getDocumentation(String, HttpServletRequest)]
+2026-12-27 19:52:14.649  INFO [blade-auth,,,] 4539 --- [           main] o.s.s.web.DefaultSecurityFilterChain     : Creating filter chain: OrRequestMatcher [requestMatchers=[Ant [pattern='/oauth/token'], Ant [pattern='/oauth/token_key'], Ant [pattern='/oauth/check_token']]], [org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@6b989889, org.springframework.security.web.context.SecurityContextPersistenceFilter@7eaa52d6, org.springframework.security.web.header.HeaderWriterFilter@533ed36e, org.springframework.security.web.authentication.logout.LogoutFilter@70f5f6c7, org.springframework.security.oauth2.provider.client.ClientCredentialsTokenEndpointFilter@d56d9f6, org.springframework.security.web.authentication.www.BasicAuthenticationFilter@142f0ac1, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@4c821dc7, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@3b5d0c4d, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@42748f59, org.springframework.security.web.session.SessionManagementFilter@2625eb84, org.springframework.security.web.access.ExceptionTranslationFilter@beac39c, org.springframework.security.web.access.intercept.FilterSecurityInterceptor@33c5d3e]
+2026-12-27 19:52:14.672  INFO [blade-auth,,,] 4539 --- [           main] o.s.s.web.DefaultSecurityFilterChain     : Creating filter chain: org.springframework.security.oauth2.config.annotation.web.configuration.ResourceServerConfiguration$NotOAuthRequestMatcher@9fe1e14, [org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@d4e17ec, org.springframework.security.web.context.SecurityContextPersistenceFilter@71cdb24, org.springframework.security.web.header.HeaderWriterFilter@12de62aa, org.springframework.security.web.authentication.logout.LogoutFilter@66008321, org.springframework.security.oauth2.provider.authentication.OAuth2AuthenticationProcessingFilter@3d36204f, org.springframework.security.web.authentication.UsernamePasswordAuthenticationFilter@6af6a3b, org.springframework.security.web.authentication.ui.DefaultLoginPageGeneratingFilter@79c4c973, org.springframework.security.web.authentication.ui.DefaultLogoutPageGeneratingFilter@41d34a11, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@33a1bb90, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@520b547c, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@2a58d00a, org.springframework.security.web.session.SessionManagementFilter@67398bad, org.springframework.security.web.access.ExceptionTranslationFilter@30c0993e, org.springframework.security.web.access.intercept.FilterSecurityInterceptor@5cb6fac3]
+2026-12-27 19:52:14.677  INFO [blade-auth,,,] 4539 --- [           main] o.s.s.web.DefaultSecurityFilterChain     : Creating filter chain: any request, [org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@4e92c6c2, org.springframework.security.web.context.SecurityContextPersistenceFilter@340b7fca, org.springframework.security.web.header.HeaderWriterFilter@45b4d2ff, org.springframework.security.web.authentication.logout.LogoutFilter@122557f8, org.springframework.security.web.authentication.www.BasicAuthenticationFilter@1e8f20bf, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@4ab8c3c0, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@2978d342, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@71a18feb, org.springframework.security.web.session.SessionManagementFilter@2aafd790, org.springframework.security.web.access.ExceptionTranslationFilter@4ef6177c, org.springframework.security.web.access.intercept.FilterSecurityInterceptor@2fe6bcbb]
+2026-12-27 19:52:14.941  WARN [blade-auth,,,] 4539 --- [           main] s.o.SpringCloudSecurityAutoConfiguration : All Spring Cloud Security modules and starters are deprecated. They will be moved to individual projects in the next major release.
+2026-12-27 19:52:15.089  INFO [blade-auth,,,] 4539 --- [           main] com.alibaba.nacos.client.naming          : init new ips(0) service: DEFAULT_GROUP@@blade-auth@@DEFAULT -> []
+2026-12-27 19:52:15.099  INFO [blade-auth,,,] 4539 --- [           main] com.alibaba.nacos.client.naming          : current ips:(0) service: DEFAULT_GROUP@@blade-auth@@DEFAULT -> []
+2026-12-27 19:52:15.123  INFO [blade-auth,,,] 4539 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 18080 (http) with context path ''
+2026-12-27 19:52:15.128  INFO [blade-auth,,,] 4539 --- [           main] com.alibaba.nacos.client.naming          : [REGISTER-SERVICE] public registering service blade-auth with instance Instance{instanceId='null', ip='10.1.0.218', port=18080, weight=1.0, healthy=true, enabled=true, ephemeral=true, clusterName='DEFAULT', serviceName='null', metadata={preserved.register.source=SPRING_CLOUD}}
+2026-12-27 19:52:15.146  INFO [blade-auth,,,] 4539 --- [           main] c.a.c.n.registry.NacosServiceRegistry    : nacos registry, DEFAULT_GROUP blade-auth 10.1.0.218:18080 register finished
+2026-12-27 19:52:15.162  INFO [blade-auth,3b2c4c7b1b66925f,3b2c4c7b1b66925f,true] 4539 --- [           main] o.s.core.launch.StartEventListener       : ---[BLADE-AUTH]---启动完成，当前使用的端口:[18080]，环境变量:[dev]---
+2026-12-27 19:52:15.169  INFO [blade-auth,,,] 4539 --- [           main] d.s.w.p.DocumentationPluginsBootstrapper : Documentation plugins bootstrapped
+2026-12-27 19:52:15.172  INFO [blade-auth,,,] 4539 --- [           main] d.s.w.p.DocumentationPluginsBootstrapper : Found 1 custom documentation plugin(s)
+2026-12-27 19:52:15.210  INFO [blade-auth,,,] 4539 --- [           main] s.d.s.w.s.ApiListingReferenceScanner     : Scanning for api listing references
+2026-12-27 19:52:15.451  INFO [blade-auth,,,] 4539 --- [           main] org.springblade.auth.AuthApplication     : Started AuthApplication in 11.798 seconds (JVM running for 12.293)
+2026-12-27 19:52:15.468  INFO [blade-auth,,,] 4539 --- [           main] c.a.n.client.config.impl.ClientWorker    : [config_rpc_client] [subscribe] blade-auth.yaml+DEFAULT_GROUP
+2026-12-27 19:52:15.470  INFO [blade-auth,,,] 4539 --- [           main] c.a.nacos.client.config.impl.CacheData   : [config_rpc_client] [add-listener] ok, tenant=, dataId=blade-auth.yaml, group=DEFAULT_GROUP, cnt=1
+2026-12-27 19:52:15.471  INFO [blade-auth,,,] 4539 --- [           main] c.a.n.client.config.impl.ClientWorker    : [config_rpc_client] [subscribe] blade-auth-dev.yaml+DEFAULT_GROUP
+2026-12-27 19:52:15.471  INFO [blade-auth,,,] 4539 --- [           main] c.a.nacos.client.config.impl.CacheData   : [config_rpc_client] [add-listener] ok, tenant=, dataId=blade-auth-dev.yaml, group=DEFAULT_GROUP, cnt=1
+2026-12-27 19:52:15.471  INFO [blade-auth,,,] 4539 --- [           main] c.a.n.client.config.impl.ClientWorker    : [config_rpc_client] [subscribe] blade.yaml+DEFAULT_GROUP
+2026-12-27 19:52:15.471  INFO [blade-auth,,,] 4539 --- [           main] c.a.nacos.client.config.impl.CacheData   : [config_rpc_client] [add-listener] ok, tenant=, dataId=blade.yaml, group=DEFAULT_GROUP, cnt=1
+2026-12-27 19:52:15.471  INFO [blade-auth,,,] 4539 --- [           main] c.a.n.client.config.impl.ClientWorker    : [config_rpc_client] [subscribe] blade-dev.yaml+DEFAULT_GROUP
+2026-12-27 19:52:15.472  INFO [blade-auth,,,] 4539 --- [           main] c.a.nacos.client.config.impl.CacheData   : [config_rpc_client] [add-listener] ok, tenant=, dataId=blade-dev.yaml, group=DEFAULT_GROUP, cnt=1
+2026-12-27 19:52:15.473  INFO [blade-auth,,,] 4539 --- [           main] c.a.n.client.config.impl.ClientWorker    : [config_rpc_client] [subscribe] blade-auth+DEFAULT_GROUP
+2026-12-27 19:52:15.473  INFO [blade-auth,,,] 4539 --- [           main] c.a.nacos.client.config.impl.CacheData   : [config_rpc_client] [add-listener] ok, tenant=, dataId=blade-auth, group=DEFAULT_GROUP, cnt=1
+2026-12-27 19:52:15.637  INFO [blade-auth,,,] 4539 --- [ient-executor-6] com.alibaba.nacos.common.remote.client   : [53b7d2e7-e644-475c-b5cb-67679a54cf34]receive server push request,request=NotifySubscriberRequest,requestId=1
+2026-12-27 19:52:15.643  INFO [blade-auth,,,] 4539 --- [ient-executor-6] com.alibaba.nacos.client.naming          : init new ips(1) service: DEFAULT_GROUP@@blade-auth -> [{"ip":"10.1.0.218","port":18080,"weight":1.0,"healthy":true,"enabled":true,"ephemeral":true,"clusterName":"DEFAULT","serviceName":"DEFAULT_GROUP@@blade-auth","metadata":{"preserved.register.source":"SPRING_CLOUD"},"instanceHeartBeatInterval":5000,"instanceHeartBeatTimeOut":15000,"ipDeleteTimeout":30000}]
+2026-12-27 19:52:15.643  INFO [blade-auth,,,] 4539 --- [ient-executor-6] com.alibaba.nacos.client.naming          : current ips:(1) service: DEFAULT_GROUP@@blade-auth -> [{"ip":"10.1.0.218","port":18080,"weight":1.0,"healthy":true,"enabled":true,"ephemeral":true,"clusterName":"DEFAULT","serviceName":"DEFAULT_GROUP@@blade-auth","metadata":{"preserved.register.source":"SPRING_CLOUD"},"instanceHeartBeatInterval":5000,"instanceHeartBeatTimeOut":15000,"ipDeleteTimeout":30000}]
+2026-12-27 19:52:15.644  INFO [blade-auth,,,] 4539 --- [ient-executor-6] com.alibaba.nacos.common.remote.client   : [53b7d2e7-e644-475c-b5cb-67679a54cf34]ack server push request,request=NotifySubscriberRequest,requestId=1
+2026-12-27 19:52:16.066  INFO [blade-auth,,,] 4539 --- [aming.updater.0] com.alibaba.nacos.client.naming          : new ips(1) service: DEFAULT_GROUP@@blade-auth@@DEFAULT -> [{"ip":"10.1.0.218","port":18080,"weight":1.0,"healthy":true,"enabled":true,"ephemeral":true,"clusterName":"DEFAULT","serviceName":"DEFAULT_GROUP@@blade-auth","metadata":{"preserved.register.source":"SPRING_CLOUD"},"instanceHeartBeatInterval":5000,"instanceHeartBeatTimeOut":15000,"ipDeleteTimeout":30000}]
+2026-12-27 19:52:16.066  INFO [blade-auth,,,] 4539 --- [aming.updater.0] com.alibaba.nacos.client.naming          : current ips:(1) service: DEFAULT_GROUP@@blade-auth@@DEFAULT -> [{"ip":"10.1.0.218","port":18080,"weight":1.0,"healthy":true,"enabled":true,"ephemeral":true,"clusterName":"DEFAULT","serviceName":"DEFAULT_GROUP@@blade-auth","metadata":{"preserved.register.source":"SPRING_CLOUD"},"instanceHeartBeatInterval":5000,"instanceHeartBeatTimeOut":15000,"ipDeleteTimeout":30000}]
+2026-12-27 19:52:16.834  INFO [blade-auth,,,] 4539 --- [io-18080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-27 19:52:16.834  INFO [blade-auth,,,] 4539 --- [io-18080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-27 19:52:16.859  INFO [blade-auth,,,] 4539 --- [io-18080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 25 ms
+INFO: Sentinel log output type is: file
+INFO: Sentinel log charset is: utf-8
+INFO: Sentinel log base directory is: /home/runner/logs/csp/
+INFO: Sentinel log name use pid is: false
