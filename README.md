@@ -4,12 +4,10 @@
 
 專案歷史沿革與每個決策背後的思考邏輯，記錄在 [docs/HISTORY.md](docs/HISTORY.md)。
 
-狀態（2026-12-27）：shadow 編譯階段完成。122 個 Maven module 全數交代——
-100/105 jar module 已投影為 Gradle subproject 並在 GitHub Actions（JDK 8 +
-Gradle 7.6.4，`gradle assemble testClasses`）編譯全綠；5 個因中國信託/DXC
-專有 jar（不在任何公開倉庫）blocked；17 個 pom module 為 structural
-（parent/聚合/BOM，見 docs/structural-modules.md）。
-每個 module 的說明在 `modules/<name>/README.md`，原碼唯讀在 `source/`，
-產生器在 `tools/generate_shadow.py`，進度在 `docs/migration_progress.json`。
-下一階段：把 server run 起來（需補回被排除的 secret 設定檔與外部服務），
-之後再把 source 抽進真實 subproject。
+狀態（2026-12-28）：全跑完成。105/105 jar module 編譯全綠（原 5 blocked
+以 bank-sdk-mock-stub 簽名 stub 解，見 modules/bank-sdk-mock-stub/README.md，
+真實銀行 SDK 仍需私有 jar）；35/35 入口 run-verified（mock-first +
+Python smoke，矩陣見 docs/run-matrix.md）；source 已抽入 modules/<name>/src
+真實 subproject，source/ 投影樹已移除。DB 批次用 MariaDB4j 嵌入式
+MariaDB 11.4.5（db/schema-bladex.sql DDL）。未證明：業務正確性、真實
+第三方整合、seed 資料、真實設定/secret（37 檔排除清單在各 module README）。

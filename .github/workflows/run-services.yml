@@ -1,4 +1,4 @@
-name: run-services-blade-flow
+name: run-services-blade-swagger,blade-flow,wdcx-im-admin
 
 on:
   push:
@@ -25,6 +25,12 @@ jobs:
           - module: blade-flow
             port: 18080
             extra: "--flowable.database-schema-update=true"
+          - module: blade-swagger
+            port: 18080
+            extra: ""
+          - module: wdcx-im-admin
+            port: 18080
+            extra: ""
     services:
       nacos:
         image: nacos/nacos-server:v2.0.3

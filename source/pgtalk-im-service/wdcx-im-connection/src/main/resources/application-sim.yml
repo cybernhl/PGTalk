@@ -1,5 +1,0 @@
-spring:
-  datasource:
-    url: ${blade.datasource.sim.url}
-    username: ${blade.datasource.sim.username}
-    password: ${blade.datasource.sim.password}

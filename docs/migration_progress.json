@@ -1,23 +1,17 @@
 {
  "phase": "shadow-compile-complete",
  "current_focus": {
-  "stage": "run-stage-first-service-done",
-  "target": "blade-swagger",
-  "status": "running-verified",
-  "next_candidates": [
-   "blade-turbine",
-   "blade-gateway-admin",
-   "wdcx-im-dispatcher-sys (mock rabbit/redis)",
-   "extract source into real subprojects"
-  ]
+  "stage": "complete",
+  "status": "35/35 run-verified, 105/105 jar compile (bank mock stub), source extracted into modules, source/ projection removed"
  },
  "stats": {
   "modules_total": 122,
   "jar_modules": 105,
-  "pom_structural": 17,
-  "modules_projected": 101,
-  "modules_compile_verified": 100,
-  "modules_blocked": 5
+  "compile_verified": 105,
+  "blocked": 0,
+  "structural": 17,
+  "run_verified_entrypoints": 35,
+  "entrypoints_total": 35
  },
  "blocked": {
   "pgtalk-creditcard-starter": "com.ctbc.bank posapi/newposapi + com.dxc.epos:client proprietary install-file jars, not in any public repo; jars exist in archive deploy folder but not publishable to public repo; code imports com.hyweb/com.dxc classes",

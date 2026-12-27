@@ -191,3 +191,9 @@ DB 批次用 MariaDB4j CLI 嵌入式 MariaDB 11.4.5（JDK17 建 CLI、load DDL�
 mysql driver 連入）；batch1/2 初期用 mysql service container，之後改 MariaDB4j。
 編譯 105/105 jar + bank-sdk-mock-stub 全綠（原 5 blocked 以 mock stub 解）。
 未證明：業務正確性、真實第三方整合（推播/簡訊/支付 mock）、seed 資料、真實銀行 SDK。
+
+## 2026-12-28 — B 段完成：source 抽入真實 subproject
+105 jar module + bank-sdk-mock-stub 的 src 已複製進 modules/<name>/src，
+移除自訂 sourceSets 改用 Gradle 預設，source/ 投影樹與 pom 副本移除
+（原路徑對照保留在各 module README 與 docs/topology_map.json）。
+被排除的 secret 設定檔維持排除、placeholder 保留標記。

@@ -1,6 +1,0 @@
-shorturl:
-  type: local
-  ttl: 365D
-  host: https://meta.pgtalk.com
-  defalutUrl: https://meta.pgtalk.com/pgTalk-operation/version/download/index
-  matchPath: /PGLive/
