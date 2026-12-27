@@ -1,0 +1,96 @@
+Starting a Gradle Daemon (subsequent builds will be faster)
+> Task :modules:blade-gateway-admin:processResources
+> Task :modules:blade-common:processResources
+> Task :modules:blade-core-launch:processResources
+> Task :modules:blade-starter-metrics:processResources
+> Task :modules:blade-starter-jwt:processResources
+> Task :modules:blade-starter-ribbon:processResources
+> Task :modules:blade-core-auto:compileJava FROM-CACHE
+> Task :modules:blade-core-auto:processResources
+> Task :modules:blade-core-auto:classes
+> Task :modules:blade-core-auto:jar
+> Task :modules:blade-starter-jwt:compileJava FROM-CACHE
+> Task :modules:blade-starter-jwt:classes
+> Task :modules:blade-starter-metrics:compileJava FROM-CACHE
+> Task :modules:blade-starter-metrics:classes
+> Task :modules:blade-starter-ribbon:compileJava FROM-CACHE
+> Task :modules:blade-core-launch:compileJava FROM-CACHE
+> Task :modules:blade-starter-ribbon:classes
+> Task :modules:blade-starter-metrics:jar
+> Task :modules:blade-core-launch:classes
+> Task :modules:blade-starter-jwt:jar
+> Task :modules:blade-starter-ribbon:jar
+> Task :modules:blade-core-launch:jar
+> Task :modules:blade-common:compileJava FROM-CACHE
+> Task :modules:blade-common:classes
+> Task :modules:blade-common:jar
+> Task :modules:blade-gateway-admin:compileJava FROM-CACHE
+> Task :modules:blade-gateway-admin:classes
+
+> Task :modules:blade-gateway-admin:runApp
+----启动中，读取到的环境变量:[dev]，jar地址:[/home/runner/work/PGTalk/PGTalk/modules/blade-gateway-admin/build/classes/java/main/]----
+                   ______  _             _       ___   ___
+                   | ___ \| |           | |      \  \ /  /
+                   | |_/ /| |  __ _   __| |  ___  \  V  /
+                   | ___ \| | / _` | / _` | / _ \   > <
+                   | |_/ /| || (_| || (_| ||  __/ /  .  \
+                   \____/ |_| \__,_| \__,_| \___|/__/ \__\
+
+:: BladeX 2.9.0.RELEASE :: blade-gateway:dev :: Running SpringBoot 2.3.12.RELEASE :: 
+
+2026-12-27 18:51:25.992  INFO 4476 --- [           main] org.reflections.Reflections              : Reflections took 68 ms to scan 1 urls, producing 3 keys and 6 values 
+2026-12-27 18:51:26.054  INFO 4476 --- [           main] org.reflections.Reflections              : Reflections took 32 ms to scan 1 urls, producing 4 keys and 9 values 
+2026-12-27 18:51:26.087  INFO 4476 --- [           main] org.reflections.Reflections              : Reflections took 31 ms to scan 1 urls, producing 3 keys and 10 values 
+2026-12-27 18:51:26.176  INFO 4476 --- [           main] org.reflections.Reflections              : Reflections took 86 ms to scan 176 urls, producing 0 keys and 0 values 
+2026-12-27 18:51:26.186  INFO 4476 --- [           main] org.reflections.Reflections              : Reflections took 8 ms to scan 1 urls, producing 1 keys and 5 values 
+2026-12-27 18:51:26.197  INFO 4476 --- [           main] org.reflections.Reflections              : Reflections took 9 ms to scan 1 urls, producing 1 keys and 7 values 
+2026-12-27 18:51:26.208  INFO 4476 --- [           main] org.reflections.Reflections              : Reflections took 8 ms to scan 1 urls, producing 2 keys and 8 values 
+2026-12-27 18:51:26.301  INFO 4476 --- [           main] org.reflections.Reflections              : Reflections took 91 ms to scan 176 urls, producing 0 keys and 0 values 
+2026-12-27 18:51:27.106  WARN 4476 --- [           main] c.a.c.n.c.NacosPropertySourceBuilder     : Ignore the empty nacos configuration and get it based on dataId[blade.yaml] & group[DEFAULT_GROUP]
+2026-12-27 18:51:27.115  WARN 4476 --- [           main] c.a.c.n.c.NacosPropertySourceBuilder     : Ignore the empty nacos configuration and get it based on dataId[blade-dev.yaml] & group[DEFAULT_GROUP]
+2026-12-27 18:51:27.121  WARN 4476 --- [           main] c.a.c.n.c.NacosPropertySourceBuilder     : Ignore the empty nacos configuration and get it based on dataId[blade-gateway] & group[DEFAULT_GROUP]
+2026-12-27 18:51:27.128  WARN 4476 --- [           main] c.a.c.n.c.NacosPropertySourceBuilder     : Ignore the empty nacos configuration and get it based on dataId[blade-gateway.yaml] & group[DEFAULT_GROUP]
+2026-12-27 18:51:27.134  WARN 4476 --- [           main] c.a.c.n.c.NacosPropertySourceBuilder     : Ignore the empty nacos configuration and get it based on dataId[blade-gateway-dev.yaml] & group[DEFAULT_GROUP]
+2026-12-27 18:51:27.135  INFO 4476 --- [           main] b.c.PropertySourceBootstrapConfiguration : Located property source: [BootstrapPropertySource {name='bootstrapProperties-blade-gateway-dev.yaml,DEFAULT_GROUP'}, BootstrapPropertySource {name='bootstrapProperties-blade-gateway.yaml,DEFAULT_GROUP'}, BootstrapPropertySource {name='bootstrapProperties-blade-gateway,DEFAULT_GROUP'}, BootstrapPropertySource {name='bootstrapProperties-blade-dev.yaml,DEFAULT_GROUP'}, BootstrapPropertySource {name='bootstrapProperties-blade.yaml,DEFAULT_GROUP'}]
+2026-12-27 18:51:27.141  INFO 4476 --- [           main] o.s.gateway.GateWayApplication           : The following profiles are active: dev
+2026-12-27 18:51:28.022  INFO 4476 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode!
+2026-12-27 18:51:28.037  INFO 4476 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-12-27 18:51:28.061  INFO 4476 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 13ms. Found 0 Redis repository interfaces.
+2026-12-27 18:51:28.104  WARN 4476 --- [           main] o.s.boot.actuate.endpoint.EndpointId     : Endpoint ID 'service-registry' contains invalid characters, please migrate to a valid format.
+2026-12-27 18:51:28.117  WARN 4476 --- [           main] o.s.boot.actuate.endpoint.EndpointId     : Endpoint ID 'hystrix.stream' contains invalid characters, please migrate to a valid format.
+2026-12-27 18:51:28.232  INFO 4476 --- [           main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=1dbaf77b-29ee-3629-b678-13b8d3f2fa2a
+2026-12-27 18:51:28.236  INFO 4476 --- [           main] s.c.l.p.BladePropertySourcePostProcessor : BladePropertySourcePostProcessor init.
+2026-12-27 18:51:28.236  INFO 4476 --- [           main] s.c.l.p.BladePropertySourcePostProcessor : BladePropertySourcePostProcessor process @BladePropertySource bean.
+2026-12-27 18:51:28.268  WARN 4476 --- [           main] s.c.l.p.BladePropertySourcePostProcessor : Not found @BladePropertySource on spring bean class.
+2026-12-27 18:51:28.497  INFO 4476 --- [           main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration' of type [org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2026-12-27 18:51:28.500  INFO 4476 --- [           main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration$ReactiveLoadBalancerConfig' of type [org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration$ReactiveLoadBalancerConfig] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2026-12-27 18:51:28.502  INFO 4476 --- [           main] trationDelegate$BeanPostProcessorChecker : Bean 'deferringLoadBalancerExchangeFilterFunction' of type [org.springframework.cloud.client.loadbalancer.reactive.DeferringLoadBalancerExchangeFilterFunction] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2026-12-27 18:51:28.941  WARN 4476 --- [           main] c.n.c.sources.URLConfigurationSource     : No URLs will be polled as dynamic configuration sources.
+2026-12-27 18:51:28.941  INFO 4476 --- [           main] c.n.c.sources.URLConfigurationSource     : To enable URLs as dynamic configuration sources, define System property archaius.configurationSource.additionalUrls or make config.properties available on classpath.
+2026-12-27 18:51:28.950  WARN 4476 --- [           main] c.n.c.sources.URLConfigurationSource     : No URLs will be polled as dynamic configuration sources.
+2026-12-27 18:51:28.951  INFO 4476 --- [           main] c.n.c.sources.URLConfigurationSource     : To enable URLs as dynamic configuration sources, define System property archaius.configurationSource.additionalUrls or make config.properties available on classpath.
+2026-12-27 18:51:30.048  INFO 4476 --- [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [After]
+2026-12-27 18:51:30.049  INFO 4476 --- [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Before]
+2026-12-27 18:51:30.049  INFO 4476 --- [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Between]
+2026-12-27 18:51:30.049  INFO 4476 --- [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Cookie]
+2026-12-27 18:51:30.049  INFO 4476 --- [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Header]
+2026-12-27 18:51:30.049  INFO 4476 --- [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Host]
+2026-12-27 18:51:30.049  INFO 4476 --- [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Method]
+2026-12-27 18:51:30.049  INFO 4476 --- [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Path]
+2026-12-27 18:51:30.049  INFO 4476 --- [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Query]
+2026-12-27 18:51:30.049  INFO 4476 --- [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [ReadBody]
+2026-12-27 18:51:30.049  INFO 4476 --- [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [RemoteAddr]
+2026-12-27 18:51:30.049  INFO 4476 --- [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Weight]
+2026-12-27 18:51:30.049  INFO 4476 --- [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [CloudFoundryRouteService]
+2026-12-27 18:51:30.543  INFO 4476 --- [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 2 endpoint(s) beneath base path '/actuator'
+2026-12-27 18:51:30.660  INFO 4476 --- [           main] o.s.s.c.ThreadPoolTaskScheduler          : Initializing ExecutorService 'Nacos-Watch-Task-Scheduler'
+2026-12-27 18:51:30.695  INFO 4476 --- [           main] f.a.AutowiredAnnotationBeanPostProcessor : Inconsistent constructor declaration on bean with name 'org.springblade.core.launch.server.ServerInfo': single autowire-marked constructor flagged as optional - this constructor is effectively required since there is no default constructor to fall back to: public org.springblade.core.launch.server.ServerInfo(org.springframework.boot.autoconfigure.web.ServerProperties)
+2026-12-27 18:51:30.790  INFO 4476 --- [           main] o.s.s.c.ThreadPoolTaskScheduler          : Initializing ExecutorService 'taskScheduler'
+2026-12-27 18:51:30.940  INFO 4476 --- [           main] io.undertow                              : starting server: Undertow - 2.1.7.Final
+2026-12-27 18:51:30.958  INFO 4476 --- [           main] org.xnio                                 : XNIO version 3.8.0.Final
+2026-12-27 18:51:30.968  INFO 4476 --- [           main] org.xnio.nio                             : XNIO NIO Implementation Version 3.8.0.Final
+2026-12-27 18:51:31.058  INFO 4476 --- [           main] org.jboss.threads                        : JBoss Threads version 3.1.0.Final
+2026-12-27 18:51:31.118  INFO 4476 --- [           main] o.s.b.w.e.undertow.UndertowWebServer     : Undertow started on port(s) 18080 (http)
+2026-12-27 18:51:31.162  INFO 4476 --- [           main] c.a.c.n.registry.NacosServiceRegistry    : nacos registry, DEFAULT_GROUP blade-gateway 10.1.0.132:18080 register finished
+2026-12-27 18:51:31.169  INFO 4476 --- [           main] o.s.core.launch.StartEventListener       : ---[BLADE-GATEWAY]---启动完成，当前使用的端口:[18080]，环境变量:[dev]---
+2026-12-27 18:51:31.224  INFO 4476 --- [           main] o.s.gateway.GateWayApplication           : Started GateWayApplication in 6.399 seconds (JVM running for 6.848)
