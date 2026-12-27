@@ -1,0 +1,9 @@
+smoke target: http://127.0.0.1:18080
+GET  /actuator/health       -> 200 (application/vnd.spring-boot.actuator.v3+json) Spring Boot actuator health | {"status":"UP","components":{"discoveryComposite":{"status":"UP","components":{"discoveryClient":{"status":"UP","details":{"services":["blade-admin"]}}}},"diskSpace":{"status":"UP","details":{"total":
+GET  /actuator/info         -> 200 (application/vnd.spring-boot.actuator.v3+json) actuator info | {"version":"2.9.0.RELEASE","desc":"blade-admin"}
+GET  /doc.html              -> 200 (text/html) Knife4j aggregation UI | <!DOCTYPE html><html><head><base href="http://127.0.0.1:18080/"><meta charset="utf-8"><meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1"><meta name="format-detection" content="telephone=no,
+GET  /swagger-resources     -> 200 (text/html) Knife4j aggregated resources | <!DOCTYPE html><html><head><base href="http://127.0.0.1:18080/"><meta charset="utf-8"><meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1"><meta name="format-detection" content="telephone=no,
+GET  /v2/api-docs           -> 200 (text/html) Swagger 2 api-docs | <!DOCTYPE html><html><head><base href="http://127.0.0.1:18080/"><meta charset="utf-8"><meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1"><meta name="format-detection" content="telephone=no,
+GET  /                      -> 200 (text/html) root | <!DOCTYPE html><html><head><base href="http://127.0.0.1:18080/"><meta charset="utf-8"><meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1"><meta name="format-detection" content="telephone=no,
+NACOS instances blade-admin    -> 200 | {"name":"DEFAULT_GROUP@@blade-admin","groupName":"DEFAULT_GROUP","clusters":"","cacheMillis":10000,"hosts":[{"ip":"10.1.0.28","port":18080,"weight":1.0,"healthy":true,"enabled":true,"ephemeral":true,"clusterName":"DEFAULT","serviceName":"DEFAULT_GROUP@@blade-admin","metadata":{"preserved.register.so
+SMOKE OK
