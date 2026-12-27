@@ -1,0 +1,2 @@
+2026-12-27 18:51:25.771  INFO 4139 --- [           main] o.s.b.w.e.undertow.UndertowWebServer     : Undertow started on port(s) 18080 (http)
+2026-12-27 18:51:25.796  INFO 4139 --- [           main] o.s.flow.FlowDesignApplication           : Started FlowDesignApplication in 7.686 seconds (JVM running for 7.997)

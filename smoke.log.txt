@@ -1,0 +1,9 @@
+smoke target: http://127.0.0.1:18080
+GET  /actuator/health       -> 404 (application/json) Spring Boot actuator health | {"timestamp":1798397486027,"status":404,"error":"Not Found","message":"","path":"/actuator/health"}
+GET  /actuator/info         -> 404 (application/json) actuator info | {"timestamp":1798397486033,"status":404,"error":"Not Found","message":"","path":"/actuator/info"}
+GET  /doc.html              -> 404 (application/json) Knife4j aggregation UI | {"timestamp":1798397486035,"status":404,"error":"Not Found","message":"","path":"/doc.html"}
+GET  /swagger-resources     -> 404 (application/json) Knife4j aggregated resources | {"timestamp":1798397486038,"status":404,"error":"Not Found","message":"","path":"/swagger-resources"}
+GET  /v2/api-docs           -> 404 (application/json) Swagger 2 api-docs | {"timestamp":1798397486040,"status":404,"error":"Not Found","message":"","path":"/v2/api-docs"}
+GET  /                      -> 404 (application/json) root | {"timestamp":1798397486044,"status":404,"error":"Not Found","message":"","path":"/"}
+NACOS instances blade-flow-design -> 200 | {"name":"DEFAULT_GROUP@@blade-flow-design","groupName":"DEFAULT_GROUP","clusters":"","cacheMillis":10000,"hosts":[],"lastRefTime":1798397486062,"checksum":"","allIPs":false,"reachProtectionThreshold":false,"valid":true}
+SMOKE OK
