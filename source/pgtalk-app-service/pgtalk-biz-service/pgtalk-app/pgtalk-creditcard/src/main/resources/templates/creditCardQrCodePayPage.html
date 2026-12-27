@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport"
+		  content="initial-scale=1.0, maximum-scale=1, minimum-scale=1, user-scalable=no,uc-fitscreen=yes">
+	<title>PGTalk</title>
+	<style>
+		* {
+			padding: 0;
+			margin: 0;
+		}
+		.successBox{
+			background-color: #F5F4F4;
+			min-height:100vh;
+		}
+		.waringBox{
+			background-color: #ffffff;
+			min-height:100vh;
+		}
+		.top{
+			background: linear-gradient(270deg, #006AB6, #6445C3 50.58%, #983CC9);
+			display: flex;
+			justify-content: center;
+			align-items: center;
+			width: 100%;
+			height: 30vh
+		}
+		.top img{
+			width: 25vw;
+			height: 25vw;
+			margin-right: 5vw
+		}
+		.top .info{
+			color: #ffffff;
+			flex: 0 0 40vw;
+		}
+		.top .info .info-top{
+			font-size: 4vw;
+			font-weight: bold;
+			margin-bottom: 0.5vh
+		}
+		.top .info .info-bottom{
+			font-size: 3.5vw
+		}
+		.bottom{
+			position: relative;
+		}
+		.exchange-info{
+			position: absolute;
+			width: 76vw;
+			left: 0;
+			right: 0;
+			top: -6vh;
+			margin: 0 auto;
+			background-color: #ffffff;
+			border-radius: 10px;
+			padding: 5vw 8vw;
+		}
+		.exchange-info .exchange-top{
+			display: flex;
+			align-items: center;
+			justify-content: flex-start;
+		}
+		.exchange-info .exchange-top img{
+			width: 30vw;
+			margin-right: 5vw
+		}
+		.exchange-info .exchange-top .exhange-money{
+			font-size: 7vw;
+			font-weight:bold;
+		}
+		.exchange-info .exchange-bottom{
+			padding-top: 2vh
+		}
+		.exchange-info .exchange-bottom{
+			display: flex;
+			flex-direction: column;
+
+		}
+		.exchange-info .exchange-bottom .row{
+			display: flex;
+			/*justify-content: space-evenly;*/
+			align-items: center;
+			padding: 0.5vh 0
+		}
+		.exchange-info .exchange-bottom .row .row-label{
+			flex: 0 0 23vw;
+			text-align: right;
+		}
+		.exchange-info .exchange-bottom .row .row-content{
+			flex: 0 0 45vw;
+			font-size: 3.5vw;
+			color: #666666
+		}
+		.waringInfo{
+			width: 100%;
+			display:flex;
+			flex-direction: column;
+			justify-content: center;
+			align-items: center;
+		}
+		.waringInfo img.waring-icon{
+			margin-top: 10vw;
+			width: 25vw;
+		}
+		.waringInfo .waring-title{
+			font-size: 4vw;
+			font-weight: bold;
+			margin-bottom: 3vw;
+		}
+		.waringInfo .waring-detail{
+			font-size: 3vw;
+			width:60vw;
+			text-align: center;
+			color: #999999
+		}
+		.downButton {
+			border: 0;
+			width: 100%;
+			display: flex;
+			line-height: 1.41176471;
+			overflow: hidden;
+			position: absolute;
+			justify-content: center;
+			bottom:10vh;
+		}
+        .sub {
+            width: 90vw;
+            height: 6vh;
+            background: linear-gradient(270deg, #006AB6, #6445C3 50.58%, #983CC9);
+            box-shadow: 0px 12px 20px 0px rgba(255, 100, 58, 0.2);
+            border-radius: 4px;
+            border: none;
+            font-size: 4.5vw;
+            font-family: PingFang SC;
+            font-weight: 500;
+            color: rgba(255, 255, 255, 1);
+        }
+	</style>
+</head>
+
+<body>
+<#if status == 1>
+<div class="successBox">
+	<div class="top">
+		<img src="../../../image/taxi/taxi-yes-icon.png">
+		<div class="info">
+			<div class="info-top">
+				收付成功
+			</div>
+			<div class="info-bottom">
+				感謝您使用PGTalk收付
+			</div>
+		</div>
+	</div>
+	<div class="bottom">
+		<div class="exchange-info">
+			<div class="exchange-top">
+				<img src="${order['avatar']!}" style="width: 13vw;height:13vw;overflow: hidden;border-radius: 50%;padding-left: 3vw">
+                <#if order.ptDiscountMoney == '0' >
+                <div class="exhange-money">${order["realMoney"]!} PGP</div>
+                <#else>
+                <div class="exhange-money">${order["realMoney"]!} PGP + ${order["ptDiscountMoney"]!} PT</div>
+                </#if>
+			</div>
+			<div class="exchange-bottom">
+				<div class="row">
+					<div class="row-label">收付對象：</div>
+					<div class="row-content">${order["nickName"]!}</div>
+				</div>
+				<div class="row">
+					<div class="row-label">訂單費用：</div>
+					<div class="row-content">${order["payment"]!} PGP</div>
+				</div>
+				<div class="row">
+					<div class="row-label">商家活動：</div>
+					<#if order.discountMoney == '0' >
+					<div class="row-content">0 PGP</div>
+					<#else>
+					<div class="row-content">-${order["discountMoney"]!} PGP</div>
+					</#if>
+				</div>
+                <div class="row">
+                        <div class="row-label">優惠券：</div>
+                        <#if order.couponDiscountMoney == '0' >
+                        <div class="row-content">0 PGP</div>
+                        <#else>
+                        <div class="row-content">-${order["couponDiscountMoney"]!} PGP</div>
+                        </#if>
+                </div>
+				<div class="row">
+					<div class="row-label">PT抵扣：</div>
+					<#if order.ptDiscountMoney == '0' >
+					<div class="row-content">0 PGP</div>
+					<#else>
+					<div class="row-content">-${order["ptDiscountMoney"]!} PGP</div>
+					</#if>
+				</div>
+				<div class="row">
+					<div class="row-label">實際費用：</div>
+					<div class="row-content">${order["realMoney"]!} PGP</div>
+				</div>
+				<div class="row">
+					<div class="row-label">收付時間：</div>
+					<div class="row-content">${(order["payTime"]?string("yyyy-MM-dd HH:mm:ss"))!}</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</div>
+<#else>
+	　　<!-- 支付失敗頁面 -->
+	<div class="waringBox">
+		<div class="waringInfo">
+			<img src="../../../image/pay/tips-waring-icon.png" class="waring-icon">
+			<div class="waring-title">
+                ${msg}
+			</div>
+		</div>
+        <#if status == 503>
+            <div class="downButton">
+                <button class="sub" type="button" onclick="refresh()">刷新</button>
+            </div>
+        </#if>
+	</div>
+</#if>
+</body>
+<script type="text/javascript">
+
+    function refresh(){
+        queryOrder();
+    }
+
+    var host = window.location.origin;
+    function queryOrder() {
+        let url = host + "/pgTalk-creditCard/creditCard/queryOrder/${orderType}/${creditCardOrderNo}?appType=${appType}&type=${type}";
+        location.replace(url)
+    }
+
+	/**
+	 *
+	 *params :傳遞參數
+	 **/
+	function initSendToApp(params){
+		let u = navigator.userAgent;
+		let isAndroid = u.indexOf('Android') > -1 || u.indexOf('Linux') > -1; //android终端或者uc浏览器
+		let isiOS = !!u.match(/\(i[^;]+;( U;)? CPU.+Mac OS X/); //ios终端
+		if (isAndroid) {
+			JSGetParams.getParams(params)
+		} else {
+			//getAppInfo为app定义
+			window.webkit.messageHandlers.getParams.postMessage(params);
+		}
+	}
+	/**
+	 *   調用方法
+	 **/
+	initSendToApp(${status})
+</script>
+</html>

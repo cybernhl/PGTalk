@@ -82,7 +82,6 @@ dependencies {
 
 tasks.register<JavaExec>("runApp") {
     group = "application"
-    description = "Run org.springblade.im.ImAdminApplication (mock-first run stage)"
     mainClass.set("org.springblade.im.ImAdminApplication")
     classpath = sourceSets.main.get().runtimeClasspath
 }

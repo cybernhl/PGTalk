@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <parent>
+        <artifactId>pgtalk-app</artifactId>
+        <groupId>org.springblade</groupId>
+        <version>2.9.0.RELEASE</version>
+    </parent>
+    <modelVersion>4.0.0</modelVersion>
+
+    <artifactId>pgtalk-creditcard-starter</artifactId>
+    <name>${project.artifactId}</name>
+    <version>${bladex.project.version}</version>
+    <packaging>jar</packaging>
+
+    <properties>
+        <maven.compiler.source>8</maven.compiler.source>
+        <maven.compiler.target>8</maven.compiler.target>
+    </properties>
+
+    <dependencies>
+        <dependency>
+            <groupId>org.springblade</groupId>
+            <artifactId>pgtalk-common-tool</artifactId>
+            <version>${bladex.project.version}</version>
+        </dependency>
+        <!--  中国信托 -->
+        <!--  mvn install:install-file -Dfile=d:\posapi_mac_j_npg.jar -DgroupId=com.ctbc.bank -DartifactId=posapi_mac_j_npg -Dversion=1.0 -Dpackaging=jar -->
+        <dependency>
+            <groupId>com.ctbc.bank</groupId>
+            <artifactId>posapi_mac_j_npg</artifactId>
+            <version>1.0</version>
+        </dependency>
+
+        <!--  mvn install:install-file -Dfile=d:\newposapi_j_npg.jar -DgroupId=com.ctbc.bank -DartifactId=newposapi_j_npg -Dversion=1.0 -Dpackaging=jar -->
+        <dependency>
+            <groupId>com.ctbc.bank</groupId>
+            <artifactId>newposapi_j_npg</artifactId>
+            <version>1.0</version>
+        </dependency>
+
+        <!--  mvn install:install-file -Dfile=D:\ApiClient.jar -DgroupId=com.dxc.epos -DartifactId=client -Dversion=1.0 -Dpackaging=jar -->
+        <dependency>
+            <groupId>com.dxc.epos</groupId>
+            <artifactId>client</artifactId>
+            <version>1.0</version>
+        </dependency>
+
+        <dependency>
+            <groupId>com.konghq</groupId>
+            <artifactId>unirest-java</artifactId>
+            <version>3.11.09</version>
+        </dependency>
+    </dependencies>
+    <build>
+        <plugins>
+            <plugin>
+                <groupId>org.springframework.boot</groupId>
+                <artifactId>spring-boot-maven-plugin</artifactId>
+                <configuration>
+                    <skip>true</skip>
+                    <finalName>${project.name}</finalName>
+                </configuration>
+            </plugin>
+        </plugins>
+    </build>
+
+    <repositories>
+        <repository>
+            <id>pgtalk-nexus</id>
+            <url>https://35.236.136.4:8888/repository/PG_Backend/</url>
+        </repository>
+    </repositories>
+</project>
