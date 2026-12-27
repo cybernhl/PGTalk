@@ -4,7 +4,7 @@ Mock-first：真實 service containers（nacos/redis/mysql/rabbitmq/mongo）+ du
 
 | 服務 | 批次 | 狀態 | 證據 |
 |---|---|---|---|
-| blade-auth | batch3-admin-biz | pending |  |
+| blade-auth | batch3-admin-biz | run-verified | Started+HTTP+smoke OK, MariaDB4j（ci-run-blade-auth） |
 | blade-gateway-admin | batch1-ops | run-verified | Started+HTTP+smoke OK（ci-run-blade-gateway-admin） |
 | blade-admin | batch1-ops | run-verified | Started+HTTP+smoke OK（ci-run-blade-admin） |
 | blade-develop | batch1-ops | run-verified | Started+HTTP+smoke OK（ci-run-blade-develop） |
@@ -17,9 +17,9 @@ Mock-first：真實 service containers（nacos/redis/mysql/rabbitmq/mongo）+ du
 | blade-turbine | batch1-ops | run-verified | Started+HTTP+smoke OK（ci-run-blade-turbine） |
 | blade-xxljob-admin | batch1-ops | run-verified | Started+HTTP+smoke OK（ci-run-blade-xxljob-admin） |
 | blade-xxljob | batch1-ops | run-verified | Started+HTTP+smoke OK（ci-run-blade-xxljob） |
-| blade-desk | batch3-admin-biz | pending |  |
-| blade-system | batch3-admin-biz | pending |  |
-| blade-user | batch3-admin-biz | pending |  |
+| blade-desk | batch3-admin-biz | run-verified | Started+HTTP+smoke OK, MariaDB4j（ci-run-blade-desk） |
+| blade-system | batch3-admin-biz | run-verified | Started+HTTP+smoke OK, MariaDB4j（ci-run-blade-system） |
+| blade-user | batch3-admin-biz | run-verified | Started+HTTP+smoke OK, MariaDB4j（ci-run-blade-user） |
 | blade-gateway-app | batch1-ops | run-verified | Started+HTTP+smoke OK（ci-run-blade-gateway-app） |
 | pgtalk-activity | batch4-app-biz | pending |  |
 | pgtalk-coupon | batch4-app-biz | pending |  |

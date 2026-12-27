@@ -6,7 +6,7 @@ dummy credentials, sentinel/boot-admin mocked off. Evidence per module
 pushed to ci-run-<module> branch."""
 import json, sys
 batch = sys.argv[1]
-apps = [a for a in json.load(open('tools/services.json')) if a['batch'] == batch or a['module'] == batch]
+apps = [a for a in json.load(open('tools/services.json')) if a['batch'] == batch or a['module'] in batch.split(',')]
 include = "\n".join(
     "          - module: %s\n            port: %s\n            extra: \"%s\"" % (
         a['module'], a['port'], " ".join(a.get('extraArgs', []))) for a in apps)
