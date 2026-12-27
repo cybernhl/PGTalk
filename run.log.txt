@@ -1,0 +1,331 @@
+Starting a Gradle Daemon (subsequent builds will be faster)
+> Task :modules:blade-core-cloud:processResources
+> Task :modules:blade-core-context:processResources
+> Task :modules:blade-common:processResources
+> Task :modules:blade-starter-auth:processResources
+> Task :modules:blade-core-launch:processResources
+> Task :modules:blade-core-tool:processResources
+> Task :modules:blade-starter-metrics:processResources
+> Task :modules:blade-starter-jwt:processResources
+> Task :modules:blade-starter-ribbon:processResources
+> Task :modules:blade-xxljob-admin:processResources
+> Task :modules:blade-core-auto:compileJava FROM-CACHE
+> Task :modules:blade-core-auto:processResources
+> Task :modules:blade-core-auto:classes
+> Task :modules:blade-core-auto:jar
+> Task :modules:blade-starter-metrics:compileJava FROM-CACHE
+> Task :modules:blade-starter-metrics:classes
+> Task :modules:blade-core-launch:compileJava FROM-CACHE
+> Task :modules:blade-starter-jwt:compileJava FROM-CACHE
+> Task :modules:blade-core-launch:classes
+> Task :modules:blade-starter-ribbon:compileJava FROM-CACHE
+> Task :modules:blade-core-launch:jar
+> Task :modules:blade-starter-jwt:classes
+> Task :modules:blade-starter-jwt:jar
+> Task :modules:blade-starter-ribbon:classes
+> Task :modules:blade-starter-ribbon:jar
+> Task :modules:blade-starter-metrics:jar
+> Task :modules:blade-common:compileJava FROM-CACHE
+> Task :modules:blade-common:classes
+> Task :modules:blade-common:jar
+> Task :modules:blade-core-tool:compileJava FROM-CACHE
+> Task :modules:blade-core-tool:classes
+> Task :modules:blade-core-tool:jar
+> Task :modules:blade-starter-auth:compileJava FROM-CACHE
+> Task :modules:blade-starter-auth:classes
+> Task :modules:blade-starter-auth:jar
+> Task :modules:blade-core-context:compileJava FROM-CACHE
+> Task :modules:blade-core-context:classes
+> Task :modules:blade-core-context:jar
+> Task :modules:blade-core-cloud:compileJava FROM-CACHE
+> Task :modules:blade-core-cloud:classes
+> Task :modules:blade-core-cloud:jar
+> Task :modules:blade-xxljob-admin:compileJava FROM-CACHE
+> Task :modules:blade-xxljob-admin:classes
+
+> Task :modules:blade-xxljob-admin:runApp
+----启动中，读取到的环境变量:[dev]，jar地址:[/home/runner/work/PGTalk/PGTalk/modules/blade-xxljob-admin/build/classes/java/main/]----
+2026-12-27 18:51:27.136  INFO 4210 --- [kground-preinit] o.h.validator.internal.util.Version      : HV000001: Hibernate Validator 6.1.7.Final
+2026-12-27 18:51:27.475  WARN 4210 --- [kground-preinit] o.s.h.c.j.Jackson2ObjectMapperBuilder    : For Jackson Kotlin classes support please add "com.fasterxml.jackson.module:jackson-module-kotlin" to the classpath
+                   ______  _             _       ___   ___
+                   | ___ \| |           | |      \  \ /  /
+                   | |_/ /| |  __ _   __| |  ___  \  V  /
+                   | ___ \| | / _` | / _` | / _ \   > <
+                   | |_/ /| || (_| || (_| ||  __/ /  .  \
+                   \____/ |_| \__,_| \__,_| \___|/__/ \__\
+
+:: BladeX 2.9.0.RELEASE :: blade-xxljob-admin:dev :: Running SpringBoot 2.3.12.RELEASE :: 
+
+2026-12-27 18:51:27.709  INFO 4210 --- [           main] org.reflections.Reflections              : Reflections took 35 ms to scan 1 urls, producing 3 keys and 6 values 
+2026-12-27 18:51:27.738  INFO 4210 --- [           main] org.reflections.Reflections              : Reflections took 15 ms to scan 1 urls, producing 4 keys and 9 values 
+2026-12-27 18:51:27.753  INFO 4210 --- [           main] org.reflections.Reflections              : Reflections took 13 ms to scan 1 urls, producing 3 keys and 10 values 
+2026-12-27 18:51:27.847  INFO 4210 --- [           main] org.reflections.Reflections              : Reflections took 92 ms to scan 235 urls, producing 0 keys and 0 values 
+2026-12-27 18:51:27.854  INFO 4210 --- [           main] org.reflections.Reflections              : Reflections took 4 ms to scan 1 urls, producing 1 keys and 5 values 
+2026-12-27 18:51:27.859  INFO 4210 --- [           main] org.reflections.Reflections              : Reflections took 3 ms to scan 1 urls, producing 1 keys and 7 values 
+2026-12-27 18:51:27.865  INFO 4210 --- [           main] org.reflections.Reflections              : Reflections took 4 ms to scan 1 urls, producing 2 keys and 8 values 
+2026-12-27 18:51:27.901  INFO 4210 --- [           main] org.reflections.Reflections              : Reflections took 34 ms to scan 235 urls, producing 0 keys and 0 values 
+2026-12-27 18:51:28.474  WARN 4210 --- [           main] c.a.c.n.c.NacosPropertySourceBuilder     : Ignore the empty nacos configuration and get it based on dataId[blade.yaml] & group[DEFAULT_GROUP]
+2026-12-27 18:51:28.481  WARN 4210 --- [           main] c.a.c.n.c.NacosPropertySourceBuilder     : Ignore the empty nacos configuration and get it based on dataId[blade-dev.yaml] & group[DEFAULT_GROUP]
+2026-12-27 18:51:28.486  WARN 4210 --- [           main] c.a.c.n.c.NacosPropertySourceBuilder     : Ignore the empty nacos configuration and get it based on dataId[blade-xxljob-admin] & group[DEFAULT_GROUP]
+2026-12-27 18:51:28.490  WARN 4210 --- [           main] c.a.c.n.c.NacosPropertySourceBuilder     : Ignore the empty nacos configuration and get it based on dataId[blade-xxljob-admin.yaml] & group[DEFAULT_GROUP]
+2026-12-27 18:51:28.495  WARN 4210 --- [           main] c.a.c.n.c.NacosPropertySourceBuilder     : Ignore the empty nacos configuration and get it based on dataId[blade-xxljob-admin-dev.yaml] & group[DEFAULT_GROUP]
+2026-12-27 18:51:28.495  INFO 4210 --- [           main] b.c.PropertySourceBootstrapConfiguration : Located property source: [BootstrapPropertySource {name='bootstrapProperties-blade-xxljob-admin-dev.yaml,DEFAULT_GROUP'}, BootstrapPropertySource {name='bootstrapProperties-blade-xxljob-admin.yaml,DEFAULT_GROUP'}, BootstrapPropertySource {name='bootstrapProperties-blade-xxljob-admin,DEFAULT_GROUP'}, BootstrapPropertySource {name='bootstrapProperties-blade-dev.yaml,DEFAULT_GROUP'}, BootstrapPropertySource {name='bootstrapProperties-blade.yaml,DEFAULT_GROUP'}]
+2026-12-27 18:51:28.500  INFO 4210 --- [           main] com.xxl.job.admin.JobAdminApplication    : The following profiles are active: dev
+2026-12-27 18:51:29.165  INFO 4210 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode!
+2026-12-27 18:51:29.168  INFO 4210 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-12-27 18:51:29.184  INFO 4210 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 8ms. Found 0 Redis repository interfaces.
+2026-12-27 18:51:29.225  WARN 4210 --- [           main] o.s.boot.actuate.endpoint.EndpointId     : Endpoint ID 'service-registry' contains invalid characters, please migrate to a valid format.
+2026-12-27 18:51:29.344  INFO 4210 --- [           main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=8091e24f-bdbd-3c6f-9069-08c1fef448ca
+2026-12-27 18:51:29.349  INFO 4210 --- [           main] s.c.l.p.BladePropertySourcePostProcessor : BladePropertySourcePostProcessor init.
+2026-12-27 18:51:29.349  INFO 4210 --- [           main] s.c.l.p.BladePropertySourcePostProcessor : BladePropertySourcePostProcessor process @BladePropertySource bean.
+2026-12-27 18:51:29.381  WARN 4210 --- [           main] s.c.l.p.BladePropertySourcePostProcessor : Not found @BladePropertySource on spring bean class.
+2026-12-27 18:51:29.667  INFO 4210 --- [           main] trationDelegate$BeanPostProcessorChecker : Bean 'spring.cloud.sentinel-com.alibaba.cloud.sentinel.SentinelProperties' of type [com.alibaba.cloud.sentinel.SentinelProperties] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2026-12-27 18:51:29.715  INFO 4210 --- [           main] trationDelegate$BeanPostProcessorChecker : Bean 'com.alibaba.cloud.sentinel.custom.SentinelAutoConfiguration' of type [com.alibaba.cloud.sentinel.custom.SentinelAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2026-12-27 18:51:29.874  WARN 4210 --- [           main] io.undertow.websockets.jsr               : UT026010: Buffer pool was not set on WebSocketDeploymentInfo, the default pool will be used
+2026-12-27 18:51:29.891  INFO 4210 --- [           main] io.undertow.servlet                      : Initializing Spring embedded WebApplicationContext
+2026-12-27 18:51:29.891  INFO 4210 --- [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1381 ms
+2026-12-27 18:51:30.003  WARN 4210 --- [           main] c.n.c.sources.URLConfigurationSource     : No URLs will be polled as dynamic configuration sources.
+2026-12-27 18:51:30.004  INFO 4210 --- [           main] c.n.c.sources.URLConfigurationSource     : To enable URLs as dynamic configuration sources, define System property archaius.configurationSource.additionalUrls or make config.properties available on classpath.
+2026-12-27 18:51:30.013  INFO 4210 --- [           main] c.netflix.config.DynamicPropertyFactory  : DynamicPropertyFactory is initialized with configuration sources: com.netflix.config.ConcurrentCompositeConfiguration@35e07e19
+2026-12-27 18:51:30.576  INFO 4210 --- [           main] c.x.j.a.core.scheduler.XxlJobScheduler   : >>>>>>>>> init xxl-job admin success.
+2026-12-27 18:51:30.588  WARN 4210 --- [           main] c.n.c.sources.URLConfigurationSource     : No URLs will be polled as dynamic configuration sources.
+2026-12-27 18:51:30.588  INFO 4210 --- [           main] c.n.c.sources.URLConfigurationSource     : To enable URLs as dynamic configuration sources, define System property archaius.configurationSource.additionalUrls or make config.properties available on classpath.
+2026-12-27 18:51:30.588  INFO 4210 --- [ilMonitorHelper] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-27 18:51:30.742  INFO 4210 --- [ilMonitorHelper] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-27 18:51:30.787  INFO 4210 --- [           main] o.s.s.concurrent.ThreadPoolTaskExecutor  : Initializing ExecutorService 'applicationTaskExecutor'
+2026-12-27 18:51:30.846  INFO 4210 --- [           main] c.a.c.s.SentinelWebAutoConfiguration     : [Sentinel Starter] register SentinelWebInterceptor with urlPatterns: [/**].
+2026-12-27 18:51:30.860 ERROR 4210 --- [ilMonitorHelper] c.x.j.a.c.thread.JobFailMonitorHelper    : >>>>>>>>>>> xxl-job, job fail monitor thread error:{}
+
+org.springframework.jdbc.BadSqlGrammarException: 
+### Error querying database.  Cause: java.sql.SQLSyntaxErrorException: Table 'pgtalk.xxl_job_log' doesn't exist
+### The error may exist in file [/home/runner/work/PGTalk/PGTalk/modules/blade-xxljob-admin/build/resources/main/mybatis-mapper/XxlJobLogMapper.xml]
+### The error may involve defaultParameterMap
+### The error occurred while setting parameters
+### SQL: SELECT id FROM `xxl_job_log`   WHERE !(    (trigger_code in (0, 200) and handle_code = 0)    OR    (handle_code = 200)   )   AND `alarm_status` = 0   ORDER BY id ASC   LIMIT ?
+### Cause: java.sql.SQLSyntaxErrorException: Table 'pgtalk.xxl_job_log' doesn't exist
+; bad SQL grammar []; nested exception is java.sql.SQLSyntaxErrorException: Table 'pgtalk.xxl_job_log' doesn't exist
+	at org.springframework.jdbc.support.SQLErrorCodeSQLExceptionTranslator.doTranslate(SQLErrorCodeSQLExceptionTranslator.java:239) ~[spring-jdbc-5.2.15.RELEASE.jar:5.2.15.RELEASE]
+	at org.springframework.jdbc.support.AbstractFallbackSQLExceptionTranslator.translate(AbstractFallbackSQLExceptionTranslator.java:72) ~[spring-jdbc-5.2.15.RELEASE.jar:5.2.15.RELEASE]
+	at org.mybatis.spring.MyBatisExceptionTranslator.translateExceptionIfPossible(MyBatisExceptionTranslator.java:73) ~[mybatis-spring-1.3.3.jar:1.3.3]
+	at org.mybatis.spring.SqlSessionTemplate$SqlSessionInterceptor.invoke(SqlSessionTemplate.java:446) ~[mybatis-spring-1.3.3.jar:1.3.3]
+	at com.sun.proxy.$Proxy117.selectList(Unknown Source) ~[na:na]
+	at org.mybatis.spring.SqlSessionTemplate.selectList(SqlSessionTemplate.java:230) ~[mybatis-spring-1.3.3.jar:1.3.3]
+	at org.apache.ibatis.binding.MapperMethod.executeForMany(MapperMethod.java:139) ~[mybatis-3.4.6.jar:3.4.6]
+	at org.apache.ibatis.binding.MapperMethod.execute(MapperMethod.java:76) ~[mybatis-3.4.6.jar:3.4.6]
+	at org.apache.ibatis.binding.MapperProxy.invoke(MapperProxy.java:59) ~[mybatis-3.4.6.jar:3.4.6]
+	at com.sun.proxy.$Proxy120.findFailJobLogIds(Unknown Source) ~[na:na]
+	at com.xxl.job.admin.core.thread.JobFailMonitorHelper$1.run(JobFailMonitorHelper.java:49) ~[main/:na]
+	at java.lang.Thread.run(Thread.java:750) [na:1.8.0_514]
+Caused by: java.sql.SQLSyntaxErrorException: Table 'pgtalk.xxl_job_log' doesn't exist
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:120) ~[mysql-connector-java-8.0.25.jar:8.0.25]
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:122) ~[mysql-connector-java-8.0.25.jar:8.0.25]
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeInternal(ClientPreparedStatement.java:953) ~[mysql-connector-java-8.0.25.jar:8.0.25]
+	at com.mysql.cj.jdbc.ClientPreparedStatement.execute(ClientPreparedStatement.java:370) ~[mysql-connector-java-8.0.25.jar:8.0.25]
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.execute(ProxyPreparedStatement.java:44) ~[HikariCP-3.4.5.jar:na]
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.execute(HikariProxyPreparedStatement.java) ~[HikariCP-3.4.5.jar:na]
+	at org.apache.ibatis.executor.statement.PreparedStatementHandler.query(PreparedStatementHandler.java:63) ~[mybatis-3.4.6.jar:3.4.6]
+	at org.apache.ibatis.executor.statement.RoutingStatementHandler.query(RoutingStatementHandler.java:79) ~[mybatis-3.4.6.jar:3.4.6]
+	at org.apache.ibatis.executor.SimpleExecutor.doQuery(SimpleExecutor.java:63) ~[mybatis-3.4.6.jar:3.4.6]
+	at org.apache.ibatis.executor.BaseExecutor.queryFromDatabase(BaseExecutor.java:326) ~[mybatis-3.4.6.jar:3.4.6]
+	at org.apache.ibatis.executor.BaseExecutor.query(BaseExecutor.java:156) ~[mybatis-3.4.6.jar:3.4.6]
+	at org.apache.ibatis.executor.CachingExecutor.query(CachingExecutor.java:109) ~[mybatis-3.4.6.jar:3.4.6]
+	at org.apache.ibatis.executor.CachingExecutor.query(CachingExecutor.java:83) ~[mybatis-3.4.6.jar:3.4.6]
+	at org.apache.ibatis.session.defaults.DefaultSqlSession.selectList(DefaultSqlSession.java:148) ~[mybatis-3.4.6.jar:3.4.6]
+	at org.apache.ibatis.session.defaults.DefaultSqlSession.selectList(DefaultSqlSession.java:141) ~[mybatis-3.4.6.jar:3.4.6]
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[na:1.8.0_514]
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62) ~[na:1.8.0_514]
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[na:1.8.0_514]
+	at java.lang.reflect.Method.invoke(Method.java:498) ~[na:1.8.0_514]
+	at org.mybatis.spring.SqlSessionTemplate$SqlSessionInterceptor.invoke(SqlSessionTemplate.java:433) ~[mybatis-spring-1.3.3.jar:1.3.3]
+	... 8 common frames omitted
+
+2026-12-27 18:51:30.861 ERROR 4210 --- [ryMonitorHelper] c.x.j.a.c.t.JobRegistryMonitorHelper     : >>>>>>>>>>> xxl-job, job registry monitor thread error:{}
+
+org.springframework.jdbc.BadSqlGrammarException: 
+### Error querying database.  Cause: java.sql.SQLSyntaxErrorException: Table 'pgtalk.xxl_job_group' doesn't exist
+### The error may exist in file [/home/runner/work/PGTalk/PGTalk/modules/blade-xxljob-admin/build/resources/main/mybatis-mapper/XxlJobGroupMapper.xml]
+### The error may involve com.xxl.job.admin.dao.XxlJobGroupDao.findByAddressType-Inline
+### The error occurred while setting parameters
+### SQL: SELECT     t.id,   t.app_name,   t.title,   t.`order`,   t.address_type,   t.address_list      FROM xxl_job_group AS t   WHERE t.address_type = ?   ORDER BY t.order ASC
+### Cause: java.sql.SQLSyntaxErrorException: Table 'pgtalk.xxl_job_group' doesn't exist
+; bad SQL grammar []; nested exception is java.sql.SQLSyntaxErrorException: Table 'pgtalk.xxl_job_group' doesn't exist
+	at org.springframework.jdbc.support.SQLErrorCodeSQLExceptionTranslator.doTranslate(SQLErrorCodeSQLExceptionTranslator.java:239) ~[spring-jdbc-5.2.15.RELEASE.jar:5.2.15.RELEASE]
+	at org.springframework.jdbc.support.AbstractFallbackSQLExceptionTranslator.translate(AbstractFallbackSQLExceptionTranslator.java:72) ~[spring-jdbc-5.2.15.RELEASE.jar:5.2.15.RELEASE]
+	at org.mybatis.spring.MyBatisExceptionTranslator.translateExceptionIfPossible(MyBatisExceptionTranslator.java:73) ~[mybatis-spring-1.3.3.jar:1.3.3]
+	at org.mybatis.spring.SqlSessionTemplate$SqlSessionInterceptor.invoke(SqlSessionTemplate.java:446) ~[mybatis-spring-1.3.3.jar:1.3.3]
+	at com.sun.proxy.$Proxy117.selectList(Unknown Source) ~[na:na]
+	at org.mybatis.spring.SqlSessionTemplate.selectList(SqlSessionTemplate.java:230) ~[mybatis-spring-1.3.3.jar:1.3.3]
+	at org.apache.ibatis.binding.MapperMethod.executeForMany(MapperMethod.java:139) ~[mybatis-3.4.6.jar:3.4.6]
+	at org.apache.ibatis.binding.MapperMethod.execute(MapperMethod.java:76) ~[mybatis-3.4.6.jar:3.4.6]
+	at org.apache.ibatis.binding.MapperProxy.invoke(MapperProxy.java:59) ~[mybatis-3.4.6.jar:3.4.6]
+	at com.sun.proxy.$Proxy118.findByAddressType(Unknown Source) ~[na:na]
+	at com.xxl.job.admin.core.thread.JobRegistryMonitorHelper$1.run(JobRegistryMonitorHelper.java:34) ~[main/:na]
+	at java.lang.Thread.run(Thread.java:750) [na:1.8.0_514]
+Caused by: java.sql.SQLSyntaxErrorException: Table 'pgtalk.xxl_job_group' doesn't exist
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:120) ~[mysql-connector-java-8.0.25.jar:8.0.25]
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:122) ~[mysql-connector-java-8.0.25.jar:8.0.25]
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeInternal(ClientPreparedStatement.java:953) ~[mysql-connector-java-8.0.25.jar:8.0.25]
+	at com.mysql.cj.jdbc.ClientPreparedStatement.execute(ClientPreparedStatement.java:370) ~[mysql-connector-java-8.0.25.jar:8.0.25]
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.execute(ProxyPreparedStatement.java:44) ~[HikariCP-3.4.5.jar:na]
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.execute(HikariProxyPreparedStatement.java) ~[HikariCP-3.4.5.jar:na]
+	at org.apache.ibatis.executor.statement.PreparedStatementHandler.query(PreparedStatementHandler.java:63) ~[mybatis-3.4.6.jar:3.4.6]
+	at org.apache.ibatis.executor.statement.RoutingStatementHandler.query(RoutingStatementHandler.java:79) ~[mybatis-3.4.6.jar:3.4.6]
+	at org.apache.ibatis.executor.SimpleExecutor.doQuery(SimpleExecutor.java:63) ~[mybatis-3.4.6.jar:3.4.6]
+	at org.apache.ibatis.executor.BaseExecutor.queryFromDatabase(BaseExecutor.java:326) ~[mybatis-3.4.6.jar:3.4.6]
+	at org.apache.ibatis.executor.BaseExecutor.query(BaseExecutor.java:156) ~[mybatis-3.4.6.jar:3.4.6]
+	at org.apache.ibatis.executor.CachingExecutor.query(CachingExecutor.java:109) ~[mybatis-3.4.6.jar:3.4.6]
+	at org.apache.ibatis.executor.CachingExecutor.query(CachingExecutor.java:83) ~[mybatis-3.4.6.jar:3.4.6]
+	at org.apache.ibatis.session.defaults.DefaultSqlSession.selectList(DefaultSqlSession.java:148) ~[mybatis-3.4.6.jar:3.4.6]
+	at org.apache.ibatis.session.defaults.DefaultSqlSession.selectList(DefaultSqlSession.java:141) ~[mybatis-3.4.6.jar:3.4.6]
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[na:1.8.0_514]
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62) ~[na:1.8.0_514]
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[na:1.8.0_514]
+	at java.lang.reflect.Method.invoke(Method.java:498) ~[na:1.8.0_514]
+	at org.mybatis.spring.SqlSessionTemplate$SqlSessionInterceptor.invoke(SqlSessionTemplate.java:433) ~[mybatis-spring-1.3.3.jar:1.3.3]
+	... 8 common frames omitted
+
+2026-12-27 18:51:30.862 ERROR 4210 --- [LogReportHelper] c.x.j.a.core.thread.JobLogReportHelper   : >>>>>>>>>>> xxl-job, job log report thread error:{}
+
+org.springframework.jdbc.BadSqlGrammarException: 
+### Error querying database.  Cause: java.sql.SQLSyntaxErrorException: Table 'pgtalk.xxl_job_log' doesn't exist
+### The error may exist in file [/home/runner/work/PGTalk/PGTalk/modules/blade-xxljob-admin/build/resources/main/mybatis-mapper/XxlJobLogMapper.xml]
+### The error may involve defaultParameterMap
+### The error occurred while setting parameters
+### SQL: SELECT    COUNT(handle_code) triggerDayCount,    SUM(CASE WHEN (trigger_code in (0, 200) and handle_code = 0) then 1 else 0 end) as triggerDayCountRunning,    SUM(CASE WHEN handle_code = 200 then 1 else 0 end) as triggerDayCountSuc   FROM xxl_job_log   WHERE trigger_time BETWEEN ? and ?
+### Cause: java.sql.SQLSyntaxErrorException: Table 'pgtalk.xxl_job_log' doesn't exist
+; bad SQL grammar []; nested exception is java.sql.SQLSyntaxErrorException: Table 'pgtalk.xxl_job_log' doesn't exist
+	at org.springframework.jdbc.support.SQLErrorCodeSQLExceptionTranslator.doTranslate(SQLErrorCodeSQLExceptionTranslator.java:239) ~[spring-jdbc-5.2.15.RELEASE.jar:5.2.15.RELEASE]
+	at org.springframework.jdbc.support.AbstractFallbackSQLExceptionTranslator.translate(AbstractFallbackSQLExceptionTranslator.java:72) ~[spring-jdbc-5.2.15.RELEASE.jar:5.2.15.RELEASE]
+	at org.mybatis.spring.MyBatisExceptionTranslator.translateExceptionIfPossible(MyBatisExceptionTranslator.java:73) ~[mybatis-spring-1.3.3.jar:1.3.3]
+	at org.mybatis.spring.SqlSessionTemplate$SqlSessionInterceptor.invoke(SqlSessionTemplate.java:446) ~[mybatis-spring-1.3.3.jar:1.3.3]
+	at com.sun.proxy.$Proxy117.selectOne(Unknown Source) ~[na:na]
+	at org.mybatis.spring.SqlSessionTemplate.selectOne(SqlSessionTemplate.java:166) ~[mybatis-spring-1.3.3.jar:1.3.3]
+	at org.apache.ibatis.binding.MapperMethod.execute(MapperMethod.java:83) ~[mybatis-3.4.6.jar:3.4.6]
+	at org.apache.ibatis.binding.MapperProxy.invoke(MapperProxy.java:59) ~[mybatis-3.4.6.jar:3.4.6]
+	at com.sun.proxy.$Proxy120.findLogReport(Unknown Source) ~[na:na]
+	at com.xxl.job.admin.core.thread.JobLogReportHelper$1.run(JobLogReportHelper.java:71) ~[main/:na]
+	at java.lang.Thread.run(Thread.java:750) [na:1.8.0_514]
+Caused by: java.sql.SQLSyntaxErrorException: Table 'pgtalk.xxl_job_log' doesn't exist
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:120) ~[mysql-connector-java-8.0.25.jar:8.0.25]
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:122) ~[mysql-connector-java-8.0.25.jar:8.0.25]
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeInternal(ClientPreparedStatement.java:953) ~[mysql-connector-java-8.0.25.jar:8.0.25]
+	at com.mysql.cj.jdbc.ClientPreparedStatement.execute(ClientPreparedStatement.java:370) ~[mysql-connector-java-8.0.25.jar:8.0.25]
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.execute(ProxyPreparedStatement.java:44) ~[HikariCP-3.4.5.jar:na]
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.execute(HikariProxyPreparedStatement.java) ~[HikariCP-3.4.5.jar:na]
+	at org.apache.ibatis.executor.statement.PreparedStatementHandler.query(PreparedStatementHandler.java:63) ~[mybatis-3.4.6.jar:3.4.6]
+	at org.apache.ibatis.executor.statement.RoutingStatementHandler.query(RoutingStatementHandler.java:79) ~[mybatis-3.4.6.jar:3.4.6]
+	at org.apache.ibatis.executor.SimpleExecutor.doQuery(SimpleExecutor.java:63) ~[mybatis-3.4.6.jar:3.4.6]
+	at org.apache.ibatis.executor.BaseExecutor.queryFromDatabase(BaseExecutor.java:326) ~[mybatis-3.4.6.jar:3.4.6]
+	at org.apache.ibatis.executor.BaseExecutor.query(BaseExecutor.java:156) ~[mybatis-3.4.6.jar:3.4.6]
+	at org.apache.ibatis.executor.CachingExecutor.query(CachingExecutor.java:109) ~[mybatis-3.4.6.jar:3.4.6]
+	at org.apache.ibatis.executor.CachingExecutor.query(CachingExecutor.java:83) ~[mybatis-3.4.6.jar:3.4.6]
+	at org.apache.ibatis.session.defaults.DefaultSqlSession.selectList(DefaultSqlSession.java:148) ~[mybatis-3.4.6.jar:3.4.6]
+	at org.apache.ibatis.session.defaults.DefaultSqlSession.selectList(DefaultSqlSession.java:141) ~[mybatis-3.4.6.jar:3.4.6]
+	at org.apache.ibatis.session.defaults.DefaultSqlSession.selectOne(DefaultSqlSession.java:77) ~[mybatis-3.4.6.jar:3.4.6]
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[na:1.8.0_514]
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62) ~[na:1.8.0_514]
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[na:1.8.0_514]
+	at java.lang.reflect.Method.invoke(Method.java:498) ~[na:1.8.0_514]
+	at org.mybatis.spring.SqlSessionTemplate$SqlSessionInterceptor.invoke(SqlSessionTemplate.java:433) ~[mybatis-spring-1.3.3.jar:1.3.3]
+	... 7 common frames omitted
+
+2026-12-27 18:51:30.898  INFO 4210 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{ /toLogin}" onto com.xxl.job.admin.controller.IndexController#toLogin(HttpServletRequest, HttpServletResponse)
+2026-12-27 18:51:30.899  INFO 4210 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{POST /login}" onto com.xxl.job.admin.controller.IndexController#loginDo(HttpServletRequest, HttpServletResponse, String, String, String)
+2026-12-27 18:51:30.899  INFO 4210 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{POST /logout}" onto com.xxl.job.admin.controller.IndexController#logout(HttpServletRequest, HttpServletResponse)
+2026-12-27 18:51:30.899  INFO 4210 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{ /chartInfo}" onto com.xxl.job.admin.controller.IndexController#chartInfo(Date, Date)
+2026-12-27 18:51:30.899  INFO 4210 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{ /}" onto com.xxl.job.admin.controller.IndexController#index(Model)
+2026-12-27 18:51:30.899  INFO 4210 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{ /help}" onto com.xxl.job.admin.controller.IndexController#help()
+2026-12-27 18:51:30.901  INFO 4210 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{ /api/callback}" onto com.xxl.job.admin.controller.JobApiController#callback(HttpServletRequest, String)
+2026-12-27 18:51:30.901  INFO 4210 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{ /api/registry}" onto com.xxl.job.admin.controller.JobApiController#registry(HttpServletRequest, String)
+2026-12-27 18:51:30.902  INFO 4210 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{ /api/registryRemove}" onto com.xxl.job.admin.controller.JobApiController#registryRemove(HttpServletRequest, String)
+2026-12-27 18:51:30.902  INFO 4210 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{ /api/add}" onto com.xxl.job.admin.controller.JobApiController#add(XxlJobInfo)
+2026-12-27 18:51:30.902  INFO 4210 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{ /api/update}" onto com.xxl.job.admin.controller.JobApiController#update(XxlJobInfo)
+2026-12-27 18:51:30.902  INFO 4210 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{ /api/delete}" onto com.xxl.job.admin.controller.JobApiController#delete(XxlJobInfo)
+2026-12-27 18:51:30.903  INFO 4210 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{ /jobcode}" onto com.xxl.job.admin.controller.JobCodeController#index(HttpServletRequest, Model, int)
+2026-12-27 18:51:30.903  INFO 4210 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{ /jobcode/save}" onto com.xxl.job.admin.controller.JobCodeController#save(Model, int, String, String)
+2026-12-27 18:51:30.903  INFO 4210 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{ /jobgroup/loadById}" onto com.xxl.job.admin.controller.JobGroupController#loadById(int)
+2026-12-27 18:51:30.903  INFO 4210 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{ /jobgroup}" onto com.xxl.job.admin.controller.JobGroupController#index(Model)
+2026-12-27 18:51:30.903  INFO 4210 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{ /jobgroup/remove}" onto com.xxl.job.admin.controller.JobGroupController#remove(int)
+2026-12-27 18:51:30.903  INFO 4210 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{ /jobgroup/update}" onto com.xxl.job.admin.controller.JobGroupController#update(XxlJobGroup)
+2026-12-27 18:51:30.903  INFO 4210 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{ /jobgroup/save}" onto com.xxl.job.admin.controller.JobGroupController#save(XxlJobGroup)
+2026-12-27 18:51:30.903  INFO 4210 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{ /jobinfo/pageList}" onto com.xxl.job.admin.controller.JobInfoController#pageList(int, int, int, int, String, String, String)
+2026-12-27 18:51:30.903  INFO 4210 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{ /jobinfo/stop}" onto com.xxl.job.admin.controller.JobInfoController#pause(int)
+2026-12-27 18:51:30.905  INFO 4210 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{ /jobinfo/trigger}" onto com.xxl.job.admin.controller.JobInfoController#triggerJob(int, String)
+2026-12-27 18:51:30.905  INFO 4210 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{ /jobinfo/nextTriggerTime}" onto com.xxl.job.admin.controller.JobInfoController#nextTriggerTime(String)
+2026-12-27 18:51:30.905  INFO 4210 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{ /jobinfo}" onto com.xxl.job.admin.controller.JobInfoController#index(HttpServletRequest, Model, int)
+2026-12-27 18:51:30.905  INFO 4210 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{ /jobinfo/add}" onto com.xxl.job.admin.controller.JobInfoController#add(XxlJobInfo)
+2026-12-27 18:51:30.905  INFO 4210 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{ /jobinfo/remove}" onto com.xxl.job.admin.controller.JobInfoController#remove(int)
+2026-12-27 18:51:30.906  INFO 4210 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{ /jobinfo/update}" onto com.xxl.job.admin.controller.JobInfoController#update(XxlJobInfo)
+2026-12-27 18:51:30.906  INFO 4210 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{ /jobinfo/start}" onto com.xxl.job.admin.controller.JobInfoController#start(int)
+2026-12-27 18:51:30.906  INFO 4210 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{ /joblog/pageList}" onto com.xxl.job.admin.controller.JobLogController#pageList(HttpServletRequest, int, int, int, int, int, String)
+2026-12-27 18:51:30.906  INFO 4210 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{ /joblog/getJobsByGroup}" onto com.xxl.job.admin.controller.JobLogController#getJobsByGroup(int)
+2026-12-27 18:51:30.906  INFO 4210 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{ /joblog/logDetailPage}" onto com.xxl.job.admin.controller.JobLogController#logDetailPage(int, Model)
+2026-12-27 18:51:30.907  INFO 4210 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{ /joblog/logDetailCat}" onto com.xxl.job.admin.controller.JobLogController#logDetailCat(String, long, long, int)
+2026-12-27 18:51:30.907  INFO 4210 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{ /joblog/logKill}" onto com.xxl.job.admin.controller.JobLogController#logKill(int)
+2026-12-27 18:51:30.907  INFO 4210 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{ /joblog/clearLog}" onto com.xxl.job.admin.controller.JobLogController#clearLog(int, int, int)
+2026-12-27 18:51:30.907  INFO 4210 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{ /joblog}" onto com.xxl.job.admin.controller.JobLogController#index(HttpServletRequest, Model, Integer)
+2026-12-27 18:51:30.908  INFO 4210 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{ /user/pageList}" onto com.xxl.job.admin.controller.UserController#pageList(int, int, String, int)
+2026-12-27 18:51:30.908  INFO 4210 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{ /user/updatePwd}" onto com.xxl.job.admin.controller.UserController#updatePwd(HttpServletRequest, String)
+2026-12-27 18:51:30.908  INFO 4210 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{ /user}" onto com.xxl.job.admin.controller.UserController#index(Model)
+2026-12-27 18:51:30.908  INFO 4210 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{ /user/add}" onto com.xxl.job.admin.controller.UserController#add(XxlJobUser)
+2026-12-27 18:51:30.908  INFO 4210 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{ /user/remove}" onto com.xxl.job.admin.controller.UserController#remove(HttpServletRequest, int)
+2026-12-27 18:51:30.908  INFO 4210 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{ /user/update}" onto com.xxl.job.admin.controller.UserController#update(HttpServletRequest, XxlJobUser)
+2026-12-27 18:51:30.909  INFO 4210 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{ /error, produces [text/html]}" onto org.springframework.boot.autoconfigure.web.servlet.error.BasicErrorController#errorHtml(HttpServletRequest, HttpServletResponse)
+2026-12-27 18:51:30.909  INFO 4210 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{ /error}" onto org.springframework.boot.autoconfigure.web.servlet.error.BasicErrorController#error(HttpServletRequest)
+Exception in thread "xxl-job, admin JobLogReportHelper" org.springframework.jdbc.BadSqlGrammarException: 
+### Error querying database.  Cause: java.sql.SQLSyntaxErrorException: Table 'pgtalk.xxl_job_log' doesn't exist
+### The error may exist in file [/home/runner/work/PGTalk/PGTalk/modules/blade-xxljob-admin/build/resources/main/mybatis-mapper/XxlJobLogMapper.xml]
+### The error may involve defaultParameterMap
+### The error occurred while setting parameters
+### SQL: SELECT id FROM xxl_job_log    WHERE  trigger_time  <=  ?    order by id asc   LIMIT ?
+### Cause: java.sql.SQLSyntaxErrorException: Table 'pgtalk.xxl_job_log' doesn't exist
+; bad SQL grammar []; nested exception is java.sql.SQLSyntaxErrorException: Table 'pgtalk.xxl_job_log' doesn't exist
+	at org.springframework.jdbc.support.SQLErrorCodeSQLExceptionTranslator.doTranslate(SQLErrorCodeSQLExceptionTranslator.java:239)
+	at org.springframework.jdbc.support.AbstractFallbackSQLExceptionTranslator.translate(AbstractFallbackSQLExceptionTranslator.java:72)
+	at org.mybatis.spring.MyBatisExceptionTranslator.translateExceptionIfPossible(MyBatisExceptionTranslator.java:73)
+	at org.mybatis.spring.SqlSessionTemplate$SqlSessionInterceptor.invoke(SqlSessionTemplate.java:446)
+	at com.sun.proxy.$Proxy117.selectList(Unknown Source)
+	at org.mybatis.spring.SqlSessionTemplate.selectList(SqlSessionTemplate.java:230)
+	at org.apache.ibatis.binding.MapperMethod.executeForMany(MapperMethod.java:139)
+	at org.apache.ibatis.binding.MapperMethod.execute(MapperMethod.java:76)
+	at org.apache.ibatis.binding.MapperProxy.invoke(MapperProxy.java:59)
+	at com.sun.proxy.$Proxy120.findClearLogIds(Unknown Source)
+	at com.xxl.job.admin.core.thread.JobLogReportHelper$1.run(JobLogReportHelper.java:112)
+	at java.lang.Thread.run(Thread.java:750)
+Caused by: java.sql.SQLSyntaxErrorException: Table 'pgtalk.xxl_job_log' doesn't exist
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:120)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:122)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeInternal(ClientPreparedStatement.java:953)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.execute(ClientPreparedStatement.java:370)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.execute(ProxyPreparedStatement.java:44)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.execute(HikariProxyPreparedStatement.java)
+	at org.apache.ibatis.executor.statement.PreparedStatementHandler.query(PreparedStatementHandler.java:63)
+	at org.apache.ibatis.executor.statement.RoutingStatementHandler.query(RoutingStatementHandler.java:79)
+	at org.apache.ibatis.executor.SimpleExecutor.doQuery(SimpleExecutor.java:63)
+	at org.apache.ibatis.executor.BaseExecutor.queryFromDatabase(BaseExecutor.java:326)
+	at org.apache.ibatis.executor.BaseExecutor.query(BaseExecutor.java:156)
+	at org.apache.ibatis.executor.CachingExecutor.query(CachingExecutor.java:109)
+	at org.apache.ibatis.executor.CachingExecutor.query(CachingExecutor.java:83)
+	at org.apache.ibatis.session.defaults.DefaultSqlSession.selectList(DefaultSqlSession.java:148)
+	at org.apache.ibatis.session.defaults.DefaultSqlSession.selectList(DefaultSqlSession.java:141)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.mybatis.spring.SqlSessionTemplate$SqlSessionInterceptor.invoke(SqlSessionTemplate.java:433)
+	... 8 more
+2026-12-27 18:51:30.958  INFO 4210 --- [           main] o.s.b.a.w.s.WelcomePageHandlerMapping    : Adding welcome page template: index
+2026-12-27 18:51:31.042  INFO 4210 --- [           main] o.s.s.c.ThreadPoolTaskScheduler          : Initializing ExecutorService 'Nacos-Watch-Task-Scheduler'
+2026-12-27 18:51:31.697  INFO 4210 --- [           main] f.a.AutowiredAnnotationBeanPostProcessor : Inconsistent constructor declaration on bean with name 'org.springblade.core.launch.server.ServerInfo': single autowire-marked constructor flagged as optional - this constructor is effectively required since there is no default constructor to fall back to: public org.springblade.core.launch.server.ServerInfo(org.springframework.boot.autoconfigure.web.ServerProperties)
+2026-12-27 18:51:32.035  INFO 4210 --- [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 2 endpoint(s) beneath base path '/actuator'
+2026-12-27 18:51:32.126  INFO 4210 --- [           main] io.undertow.servlet                      : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-27 18:51:32.126  INFO 4210 --- [           main] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-27 18:51:32.132  INFO 4210 --- [           main] o.s.web.servlet.DispatcherServlet        : Completed initialization in 6 ms
+2026-12-27 18:51:32.141  INFO 4210 --- [           main] io.undertow                              : starting server: Undertow - 2.1.7.Final
+2026-12-27 18:51:32.152  INFO 4210 --- [           main] org.xnio                                 : XNIO version 3.8.0.Final
+2026-12-27 18:51:32.163  INFO 4210 --- [           main] org.xnio.nio                             : XNIO NIO Implementation Version 3.8.0.Final
+2026-12-27 18:51:32.195  INFO 4210 --- [           main] org.jboss.threads                        : JBoss Threads version 3.1.0.Final
+2026-12-27 18:51:32.232  INFO 4210 --- [           main] o.s.b.w.e.undertow.UndertowWebServer     : Undertow started on port(s) 18080 (http) with context path '/xxl-job-admin'
+2026-12-27 18:51:32.250  INFO 4210 --- [           main] c.a.c.n.registry.NacosServiceRegistry    : nacos registry, DEFAULT_GROUP blade-xxljob-admin 10.1.0.236:18080 register finished
+2026-12-27 18:51:32.251  INFO 4210 --- [           main] o.s.core.launch.StartEventListener       : ---[BLADE-XXLJOB-ADMIN]---启动完成，当前使用的端口:[18080]，环境变量:[dev]---
+2026-12-27 18:51:32.269  INFO 4210 --- [           main] com.xxl.job.admin.JobAdminApplication    : Started JobAdminApplication in 5.36 seconds (JVM running for 5.708)

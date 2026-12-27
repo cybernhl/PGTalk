@@ -1,0 +1,9 @@
+smoke target: http://127.0.0.1:18080
+GET  /actuator/health       -> 404 (text/plain) Spring Boot actuator health | 
+GET  /actuator/info         -> 404 (text/plain) actuator info | 
+GET  /doc.html              -> 404 (text/plain) Knife4j aggregation UI | 
+GET  /swagger-resources     -> 404 (text/plain) Knife4j aggregated resources | 
+GET  /v2/api-docs           -> 404 (text/plain) Swagger 2 api-docs | 
+GET  /                      -> 404 (text/plain) root | 
+NACOS instances blade-xxljob-admin -> 200 | {"name":"DEFAULT_GROUP@@blade-xxljob-admin","groupName":"DEFAULT_GROUP","clusters":"","cacheMillis":10000,"hosts":[{"ip":"10.1.0.236","port":18080,"weight":1.0,"healthy":true,"enabled":true,"ephemeral":true,"clusterName":"DEFAULT","serviceName":"DEFAULT_GROUP@@blade-xxljob-admin","metadata":{"preser
+SMOKE OK
