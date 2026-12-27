@@ -283,7 +283,9 @@
    "--spring.dynamic.tp.executors[0].thread-pool-name=asyncTaskExecutor",
    "--spring.dynamic.tp.executors[0].core-pool-size=2",
    "--spring.dynamic.tp.executors[0].maximum-pool-size=4",
-   "--spring.dynamic.tp.executors[0].queue-capacity=100"
+   "--spring.dynamic.tp.executors[0].queue-capacity=100",
+   "--blade.lock.enabled=true",
+   "--blade.lock.address=redis://127.0.0.1:6379"
   ]
  },
  {
@@ -295,8 +297,8 @@
   "extraArgs": [
    "--airship.app-key=dummy",
    "--airship.master-secret=dummy",
-   "--jpush.app-key=dummy",
-   "--jpush.master-secret=dummy",
+   "--jpush.app-key=dummyappkey1234567890abc",
+   "--jpush.master-secret=dummymastersecret1234567",
    "--aliyun.push.app-id=1",
    "--aliyun.push.access-key-id=dummy",
    "--aliyun.push.secret-key=dummy",
