@@ -90,10 +90,23 @@
   "wdcx-im-dispatcher-group",
   "wdcx-im-dispatcher-p2p",
   "wdcx-im-dispatcher-sys",
-  "wdcx-im-dispatcher-voice"
+  "wdcx-im-dispatcher-voice",
+  "pgtalk-activity",
+  "pgtalk-coupon",
+  "pgtalk-feed",
+  "pgtalk-friend",
+  "pgtalk-group",
+  "pgtalk-live",
+  "pgtalk-movie",
+  "pgtalk-operation",
+  "pgtalk-user",
+  "wdcx-im-admin"
  ],
  "blocked": {
-  "pgtalk-creditcard-starter": "com.ctbc.bank posapi/newposapi + com.dxc.epos:client proprietary install-file jars, not in any public repo; jars exist in archive deploy folder but not publishable to public repo; code imports com.hyweb/com.dxc classes"
+  "pgtalk-creditcard-starter": "com.ctbc.bank posapi/newposapi + com.dxc.epos:client proprietary install-file jars, not in any public repo; jars exist in archive deploy folder but not publishable to public repo; code imports com.hyweb/com.dxc classes",
+  "pgtalk-creditcard": "depends on blocked pgtalk-creditcard-starter classes (config/factory/model/props)",
+  "pgtalk-finance": "imports starter-defined CreditCardType; starter blocked by ctbc/dxc jars",
+  "pgtalk-third": "imports starter-defined CreditCardCallbackVO; starter blocked by ctbc/dxc jars"
  },
  "excluded_files": {
   "blade-flow-design": [
@@ -149,6 +162,29 @@
   "pgtalk-user-auth": [
    "src/main/resources/private.key",
    "src/main/resources/publicKey.pem"
+  ],
+  "pgtalk-group": [
+   "src/test/resources/application-dev.yml"
+  ],
+  "pgtalk-live": [
+   "src/main/resources/application-dev.yml",
+   "src/main/resources/application-prod.yml",
+   "src/main/resources/application-sim.yml",
+   "src/main/resources/application-test.yml"
+  ],
+  "pgtalk-user": [
+   "src/main/resources/application-dev.yml",
+   "src/main/resources/application-prod.yml",
+   "src/main/resources/application-sim.yml",
+   "src/main/resources/application-test.yml",
+   "src/main/resources/private.key",
+   "src/main/resources/publicKey.pem"
+  ],
+  "wdcx-im-admin": [
+   "src/main/resources/application-dev.yml",
+   "src/main/resources/application-prod.yml",
+   "src/main/resources/application-sim.yml",
+   "src/main/resources/application-test.yml"
   ]
  }
 }

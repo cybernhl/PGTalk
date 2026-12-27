@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="initial-scale=1.0, maximum-scale=1, minimum-scale=1, user-scalable=no,uc-fitscreen=yes">
+    <script src="https://unpkg.com/callapp-lib@3.1.2/dist/index.umd.js"></script>
+    <script src="../../js/jquery-3.4.1.min.js"></script>
+    <script src="../../js/touchscroll.js"></script>
+    <title>PGTalk下載</title>
+    <style>
+        body {
+            width: 100%;
+            height: 100%;
+            background-color: #ffffff;
+            margin: 0;
+        }
+
+        .topimg {
+            width: 100%;
+        }
+
+        .buttondiv {
+            /* position: absolute; */
+            /* bottom: 8vh; */
+            /* top: 4.13rem; */
+            margin-bottom: 0.6rem;
+            width: 100%;
+            height: 41.5262vh;
+            left: 0px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .iPhonestyle {
+            width: 75%;
+            height: 7vh;
+            /* background: rgba(249, 139, 113, 1); */
+            background: rgba(255, 255, 255, 0);
+            background-image: url("../../image/b1.png");
+            background-size: 100% 100%;
+            border: hidden;
+            /* box-shadow: 0px 8px 20px 0px rgba(246, 60, 16, 0.3); */
+            /* border-radius: 48px; */
+            color: #ffffff;
+            font-size: 4vw;
+            font-family: PingFang SC;
+            font-weight: bold;
+            margin-bottom: 3vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .iPhonestyle img {
+            margin-right: 2.6667vw;
+            width: 4.8vw;
+            height: 3.0735vh;
+        }
+
+        .androidstyle {
+            width: 75%;
+            height: 7vh;
+            /* background: rgba(0, 185, 245, 1); */
+            background: rgba(255, 255, 255, 0);
+            background-image: url("../../image/b2.png");
+            background-size: 100% 100%;
+            border: hidden;
+            /* box-shadow: 0px 8px 20px 0px rgba(0, 185, 245, 0.3); */
+            /* border-radius: 48px; */
+            color: #ffffff;
+            font-size: 4vw;
+            font-family: PingFang SC;
+            font-weight: bold;
+            margin-bottom: 3vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .androidstyle img {
+            margin-right: 2.6667vw;
+            width: 4.8vw;
+            height: 3.0735vh;
+        }
+
+        .apkstyle {
+            width: 75%;
+            height: 7vh;
+            /* background: rgba(0, 185, 245, 1); */
+            background: rgba(255, 255, 255, 0);
+            background-image: url("../../image/b3.png");
+            background-size: 100% 100%;
+            border: hidden;
+            /* box-shadow: 0px 8px 20px 0px rgb(0 185 245 / 30%); */
+            /* border-radius: 48px; */
+            color: #ffffff;
+            font-size: 4vw;
+            font-family: PingFang SC;
+            font-weight: bold;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .apkstyle img {
+            margin-right: 2.6667vw;
+            width: 4.8vw;
+            height: 3.0735vh;
+        }
+
+        .gotofeedback {
+            /* margin-top: 5vh; */
+            margin-top: 3vh;
+            font-size: 0.15rem;
+            width: 100%;
+            text-align: center;
+            color: #3F92FF;
+        }
+        .openPgTalk{
+            position: fixed;
+            bottom: 0px;
+            width: 90%;
+            padding: 0 5%;
+            height: 9vh;
+            background: #fff;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0px 8px 20px 0px rgb(0 185 245 / 30%);
+        }
+        .openPgTalk .tips{
+            color: #8A42CA;
+            font-size: 17px;
+            font-weight: bold;
+        }
+        .openPgTalk .open-btn{
+            width: 25vw;
+            height: 5vh;
+            line-height: 5vh;
+            text-align: center;
+            border-radius: 5px;
+            background-image: linear-gradient(to right, #983cc9, #6445c3, #0079cf);
+            color: #ffffff;
+            font-size: 13px
+        }
+    </style>
+</head>
+
+<body>
+<script>
+    var w = document.documentElement.clientWidth / 3.75;
+    document.getElementsByTagName('html')[0].style['font-size'] = w + 'px'
+
+    var host = window.location.origin;
+    var androidUrl;
+    var iosUrl;
+    var googleUrl;
+    $.ajax({
+        url: host + `/pgTalk-operation/version/installPgTalkPackage`,
+        success: function(result) {
+            if (result && result.code == '1') {
+                androidUrl = result.data.androidUrl
+                iosUrl = result.data.iosUrl
+                googleUrl = result.data.googleUrl
+            }
+        }
+    });
+
+    // APK
+    function isWeixinAndroid() {
+        var ifr = document.createElement("iframe");
+        ifr.src = "";
+        //app地址
+        ifr.style.display = "none";
+        document.body.appendChild(ifr);
+        window.setTimeout(function() {
+            document.body.removeChild(ifr);
+            window.location.href = androidUrl;
+        }, 500)
+    }
+
+    // IOS
+    function isWeixinIos() {
+        var ifr = document.createElement("iframe");
+        ifr.src = "";
+        //app地址
+        ifr.style.display = "none";
+        document.body.appendChild(ifr);
+        window.setTimeout(function() {
+            window.location.href = iosUrl;
+        }, 2000)
+    }
+
+    // google(android)
+    function isWeixingoogle() {
+        var ifr = document.createElement("iframe");
+        ifr.src = "";
+        //app地址
+        ifr.style.display = "none";
+        document.body.appendChild(ifr);
+        window.setTimeout(function() {
+            if (googleUrl == '') {
+                window.location.href = 'https://play.google.com/store/apps/details?id=com.fbs.im.pgTalk';
+            } else {
+                window.location.href = googleUrl;
+            }
+        }, 2000)
+    }
+
+    function gotofeedback() {
+        window.location.href = host + '/pgTalk-operation/feedback/index'
+    }
+
+    function callApp(){
+        const options = {
+            scheme: {
+                protocol: 'pgtalkim'
+            },
+            intent: {
+                package: 'com.fbs.im.pgTalk',
+                scheme: 'pgtalkim'
+            },
+            timeout: '2000'
+        }
+        const callLib = new CallApp(options);
+        callLib.open({
+            path: `post`,
+            param: {
+            },//要传递的参数
+            callback(){
+                alert("若無安裝PG，請先安裝PG才能拉起。")
+            }
+        })
+    }
+</script>
+<div id="topimg" class="topimg">
+    <img src="../../image/bg@2x.png" alt="" style="width: 100%;height: 4.13rem">
+</div>
+<div id="buttondiv" class="buttondiv">
+    <button class="iPhonestyle" onclick="isWeixinIos()">iPhone下載</button>
+    <button class="androidstyle" onclick="isWeixingoogle()">安卓-國際版下載</button>
+    <button class="apkstyle" onclick="isWeixinAndroid()">安卓-中國大陸版下載</button>
+    <div class="gotofeedback" onclick="gotofeedback()">問題反饋</div>
+</div>
+<div class="openPgTalk">
+    <div class="tips">
+        我已經安裝PGTalk >>
+    </div>
+    <div class="open-btn" onclick="callApp()">
+        開啓APP
+    </div>
+</div>
+</body>
+
+</html>

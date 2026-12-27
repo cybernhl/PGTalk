@@ -1,0 +1,33 @@
+# pgtalk-live
+
+Shadow subproject 對應原 Maven module `pgtalk-app-service/pgtalk-biz-service/pgtalk-app/pgtalk-live`（org.springblade:pgtalk-live:2.9.0.RELEASE）。
+
+## 這一層做什麼（依名稱/package 推斷）
+
+直播
+
+- Java 檔：210 個
+- 主要 package：`org.springblade.live`、`org.springblade.live.agora.enums`、`org.springblade.live.agora.media`、`org.springblade.live.agora.modle`、`org.springblade.live.agora.token`、`org.springblade.live.cache`
+- 內部依賴：`blade-biz-common`、`blade-core-auto`、`blade-core-boot`、`blade-core-test`、`blade-starter-http`、`blade-starter-metrics`、`blade-starter-redis`、`blade-starter-swagger`、`blade-starter-transaction`、`blade-system-api`、`pgtalk-common-starter`、`pgtalk-common-tool`、`pgtalk-mongo-model`、`wdcx-im-cache`、`wdcx-im-dao`、`wdcx-im-live-api`、`wdcx-im-mq`、`wdcx-im-tool`、`wdcx-im-user-api`
+
+原碼在 `source/pgtalk-app-service/pgtalk-biz-service/pgtalk-app/pgtalk-live/`（唯讀），本目錄只有 Gradle 投影設定，sourceSets 指回原碼。dependency 由 `tools/generate_shadow.py` 照原 pom 繼承鏈翻譯，版本照原 POM/BOM 鎖定。
+
+## 因疑似含 secret 未進公開 repo 的檔案
+
+- `src/main/resources/application-dev.yml`
+- `src/main/resources/application-prod.yml`
+- `src/main/resources/application-sim.yml`
+- `src/main/resources/application-test.yml`
+
+（原檔仍在交付壓縮檔中；run 階段需以本機設定補回。）
+
+## Java 硬編碼 secret 已遮蔽（placeholder）
+
+- `src/test/java/LiveTest.java`
+
+高信心 secret 字面值已換成 placeholder 以便編譯；原值只在交付壓縮檔，run 階段需以本機設定補回。
+
+## Java 原碼疑似硬編碼 secret（低信心，保留待人工確認）
+
+- `src/main/java/org/springblade/live/utils/HmacSha.java`
+

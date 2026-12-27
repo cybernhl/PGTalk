@@ -115,3 +115,4 @@
 - layer 6（21 個 api module + core-boot/oss）Actions 綠，67/105 jar。
 - layer 7（12 個業務服務）Actions 綠，79/105 jar。
 - layer 8（6 個 IM 服務，push 排除 6 個含 .p12 憑證的檔案）Actions 綠，85/105 jar。
+- layer 9（6 個）Actions 綠，91/105 jar；pgtalk-creditcard-starter 因 ctbc/dxc 專有 jar 標 blocked。
