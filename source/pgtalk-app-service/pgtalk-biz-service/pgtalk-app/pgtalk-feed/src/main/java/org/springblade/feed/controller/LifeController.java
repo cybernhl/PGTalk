@@ -2,7 +2,6 @@ package org.springblade.feed.controller;
 
 import io.swagger.annotations.Api;
 import io.swagger.annotations.ApiOperation;
-import oracle.jdbc.proxy.annotation.Post;
 import org.apache.ibatis.annotations.Param;
 import org.springblade.common.annotation.Login;
 import org.springblade.common.annotation.LoginUser;

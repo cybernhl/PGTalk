@@ -401,6 +401,14 @@ DROP_INTERNAL = {
                      "starter blocked by proprietary ctbc/dxc jars; movie imports none of its classes"},
 }
 
+# Recorded deviations applied to the source/ copy only (archive original
+# untouched): stray unused imports of artifacts that exist in no public repo.
+SOURCE_PATCHES = {
+    "pgtalk-feed": [("src/main/java/org/springblade/feed/controller/LifeController.java",
+                     "import oracle.jdbc.proxy.annotation.Post;\n",
+                     "unused stray import; ojdbc7 not in any public repo")],
+}
+
 def redact_java(path):
     """Replace high-confidence hardcoded secret literals with a placeholder.
     Returns number redacted. Original file stays in the delivered archive."""
@@ -441,6 +449,12 @@ def gen_module(name, state):
                 out.append(n)
         return out
     shutil.copytree(pom.dir, dest, ignore=ignore)
+    patched = []
+    for rel, old, why in SOURCE_PATCHES.get(name, []):
+        f = dest / rel
+        if f.exists() and old in f.read_text(errors="ignore"):
+            f.write_text(f.read_text(errors="ignore").replace(old, ""))
+            patched.append(f"{rel} ({why})")
     redacted = []
     for rel in java_secrets:
         f = dest / rel
@@ -552,6 +566,10 @@ def gen_module(name, state):
         rd.append("## 因疑似含 secret 未進公開 repo 的檔案\n")
         rd += [f"- `{e}`" for e in excluded]
         rd.append("\n（原檔仍在交付壓縮檔中；run 階段需以本機設定補回。）\n")
+    if patched:
+        rd.append("## source/ 副本的記錄式修正（原檔在壓縮檔未動）\n")
+        rd += [f"- `{e}`" for e in patched]
+        rd.append("")
     if redacted:
         rd.append("## Java 硬編碼 secret 已遮蔽（placeholder）\n")
         rd += [f"- `{e}`" for e in redacted]

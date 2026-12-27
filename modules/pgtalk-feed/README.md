@@ -12,6 +12,10 @@ Shadow subproject 對應原 Maven module `pgtalk-app-service/pgtalk-biz-service/
 
 原碼在 `source/pgtalk-app-service/pgtalk-biz-service/pgtalk-app/pgtalk-feed/`（唯讀），本目錄只有 Gradle 投影設定，sourceSets 指回原碼。dependency 由 `tools/generate_shadow.py` 照原 pom 繼承鏈翻譯，版本照原 POM/BOM 鎖定。
 
+## source/ 副本的記錄式修正（原檔在壓縮檔未動）
+
+- `src/main/java/org/springblade/feed/controller/LifeController.java (unused stray import; ojdbc7 not in any public repo)`
+
 ## Java 硬編碼 secret 已遮蔽（placeholder）
 
 - `src/main/java/org/springblade/feed/config/LifeConfig.java`
