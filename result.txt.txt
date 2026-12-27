@@ -1,0 +1,2 @@
+module=pgtalk-group http_probe_ok=1
+SMOKE OK

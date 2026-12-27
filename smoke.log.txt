@@ -1,0 +1,9 @@
+smoke target: http://127.0.0.1:18080
+GET  /actuator/health       -> 200 (application/vnd.spring-boot.actuator.v3+json) Spring Boot actuator health | {"status":"UP","components":{"db":{"status":"UP","details":{"database":"MySQL","validationQuery":"isValid()"}},"discoveryComposite":{"status":"UP","components":{"discoveryClient":{"status":"UP","detai
+GET  /actuator/info         -> 200 (application/vnd.spring-boot.actuator.v3+json) actuator info | {"version":"2.9.0.RELEASE","desc":"pgTalk-group"}
+GET  /doc.html              -> 500 (application/json) Knife4j aggregation UI | {"code":"500","success":false,"data":{},"msg":"服务器异常"}
+GET  /swagger-resources     -> 200 (application/json) Knife4j aggregated resources | [{"name":"default","url":"/v2/api-docs","swaggerVersion":"2.0","location":"/v2/api-docs"}]
+GET  /v2/api-docs           -> 200 (application/json) Swagger 2 api-docs | {"swagger":"2.0","info":{"description":"BladeX 接口文档系统","version":"2.9.0.RELEASE","title":"BladeX 接口文档系统","termsOfService":"https://bladex.vip","contact":{"name":"smallchill","url":"https://gitee.com/s
+GET  /                      -> 404 (application/json) root | {"code":"404","success":false,"data":{},"msg":"No handler found for GET /"}
+NACOS instances pgtalk-group   -> 200 | {"name":"DEFAULT_GROUP@@pgtalk-group","groupName":"DEFAULT_GROUP","clusters":"","cacheMillis":10000,"hosts":[],"lastRefTime":1798403086870,"checksum":"","allIPs":false,"reachProtectionThreshold":false,"valid":true}
+SMOKE OK
