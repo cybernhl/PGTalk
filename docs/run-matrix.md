@@ -21,7 +21,7 @@ Mock-first：真實 service containers（nacos/redis/mysql/rabbitmq/mongo）+ du
 | blade-system | batch3-admin-biz | run-verified | Started+HTTP+smoke OK, MariaDB4j（ci-run-blade-system） |
 | blade-user | batch3-admin-biz | run-verified | Started+HTTP+smoke OK, MariaDB4j（ci-run-blade-user） |
 | blade-gateway-app | batch1-ops | run-verified | Started+HTTP+smoke OK（ci-run-blade-gateway-app） |
-| pgtalk-activity | batch4-app-biz | pending |  |
+| pgtalk-activity | batch4-app-biz | run-verified | Started+HTTP+smoke OK, MariaDB4j（ci-run-pgtalk-activity） |
 | pgtalk-coupon | batch4-app-biz | run-verified | Started+HTTP+smoke OK, MariaDB4j（ci-run-pgtalk-coupon） |
 | pgtalk-feed | batch4-app-biz | run-verified | Started+HTTP+smoke OK, MariaDB4j（ci-run-pgtalk-feed） |
 | pgtalk-friend | batch4-app-biz | run-verified | Started+HTTP+smoke OK, MariaDB4j（ci-run-pgtalk-friend） |

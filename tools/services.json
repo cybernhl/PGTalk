@@ -232,7 +232,10 @@
   "source": "source/pgtalk-app-service/pgtalk-biz-service/pgtalk-app/pgtalk-user",
   "batch": "batch4-app-biz",
   "port": 18080,
-  "extraArgs": []
+  "extraArgs": [
+   "--sliderVerification.appId=dummy",
+   "--sliderVerification.appSecret=dummy"
+  ]
  },
  {
   "module": "wdcx-im-admin",
