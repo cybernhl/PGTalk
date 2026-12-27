@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="org.springblade.im.mapper.LiveRobotTalkTemplateContentMapper">
+
+    <!-- 通用查询映射结果 -->
+    <resultMap id="liveRobotTalkTemplateContentResultMap" type="org.springblade.im.live.entity.LiveRobotTalkTemplateContent">
+        <id column="id" property="id"/>
+        <result column="order_num" property="orderNum"/>
+        <result column="template_id" property="templateId"/>
+        <result column="role_name" property="roleName"/>
+        <result column="content" property="content"/>
+        <result column="operator" property="operator"/>
+        <result column="create_time" property="createTime"/>
+        <result column="update_time" property="updateTime"/>
+    </resultMap>
+
+
+    <select id="selectLiveRobotTalkTemplateContentPage" resultMap="liveRobotTalkTemplateContentResultMap">
+        select * from im_live_robot_talk_template_content where is_deleted = 0
+    </select>
+
+
+    <select id="exportLiveRobotTalkTemplateContent" resultType="org.springblade.im.excel.LiveRobotTalkTemplateContentExcelVo">
+        select * from im_live_robot_talk_template_content
+        ${ew.customSqlSegment}
+    </select>
+
+
+</mapper>

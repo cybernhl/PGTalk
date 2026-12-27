@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="org.springblade.im.mapper.TransformAaRecordMapper">
+
+    <!-- 通用查询映射结果 -->
+    <resultMap id="transformAaRecordResultMap" type="org.springblade.im.finance.entity.TransformAaRecord">
+        <id column="id" property="id"/>
+        <result column="userId" property="userId"/>
+        <result column="destId" property="destId"/>
+        <result column="createTime" property="createTime"/>
+        <result column="amount" property="amount"/>
+    </resultMap>
+
+
+    <select id="selectTransformAaRecordPage" resultMap="transformAaRecordResultMap">
+        select * from im_transform_aa_record where is_deleted = 0
+    </select>
+
+    <select id="transformAaRecordDetail" resultType="java.util.Map">
+        select aar.*,u.headUrl,u.name from im_transform_aa_record aar
+                                               left join im_user u on u.id=aar.userId
+        where aar.destId= #{transId}
+    </select>
+
+</mapper>

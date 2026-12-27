@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="org.springblade.im.mapper.GroupWelcomeMapper">
+
+    <!-- 通用查询映射结果 -->
+    <resultMap id="groupWelcomeResultMap" type="org.springblade.im.group.entity.GroupWelcome">
+        <id column="id" property="id"/>
+        <result column="weclome" property="weclome"/>
+        <result column="sort" property="sort"/>
+        <result column="isused" property="isused"/>
+    </resultMap>
+
+
+    <select id="selectGroupWelcomePage" resultMap="groupWelcomeResultMap">
+        select * from im_group_welcome where is_deleted = 0
+    </select>
+
+</mapper>

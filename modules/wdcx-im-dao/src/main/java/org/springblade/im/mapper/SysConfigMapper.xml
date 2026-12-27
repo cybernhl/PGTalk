@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="org.springblade.im.mapper.SysConfigMapper">
+
+    <!-- 通用查询映射结果 -->
+    <resultMap id="BaseResultMap" type="org.springblade.im.operation.entity.SysConfig">
+        <id column="id" property="id" />
+        <result column="_key" property="key" />
+        <result column="_value" property="value" />
+        <result column="status" property="status" />
+        <result column="desc" property="desc" />
+        <result column="groupId" property="groupId" />
+        <result column="inputType" property="inputType" />
+        <result column="inputValue" property="inputValue" />
+    </resultMap>
+
+    <select id="getParam" resultType="java.lang.String">
+        select param_value from blade_param where param_key = #{paramKey}
+    </select>
+
+</mapper>

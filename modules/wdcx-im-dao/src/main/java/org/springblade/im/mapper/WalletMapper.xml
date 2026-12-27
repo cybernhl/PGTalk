@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="org.springblade.im.mapper.WalletMapper">
+
+    <!-- 通用查询映射结果 -->
+    <resultMap id="walletResultMap" type="org.springblade.im.finance.entity.Wallet">
+        <result column="id" property="id"/>
+        <result column="status" property="status"/>
+        <result column="userId" property="userId"/>
+        <result column="money" property="money"/>
+        <result column="live_money" property="liveMoney"/>
+        <result column="merchant_money" property="merchantMoney"/>
+        <result column="maxdraw" property="maxdraw"/>
+        <result column="frozen" property="frozen"/>
+        <result column="pt_money" property="ptMoney"/>
+    </resultMap>
+
+
+    <select id="selectWalletPage" resultMap="walletResultMap">
+        select * from im_wallet where is_deleted = 0
+    </select>
+    <select id="walletDetail" resultType="org.springblade.im.finance.vo.WalletVO">
+    SELECT
+	u.id AS userId,
+	b.nick_name AS businessName,
+	b.id AS businessId,
+	IFNULL( w.money, 0 ) AS money,
+    IFNULL( w.live_money, 0 ) AS live_money,
+    IFNULL( w.merchant_money, 0 ) AS merchant_money,
+    IFNULL( w.diamond, 0 ) AS diamond,
+    IFNULL( w.live_diamond, 0 ) AS live_diamond,
+    IFNULL( w.voice_diamond, 0 ) AS voice_diamond,
+    IFNULL( w.pt_money, 0) AS pt_money,
+	u.nickName
+    FROM
+	im_user AS u
+	LEFT JOIN im_wallet AS w ON w.userId = u.id
+	LEFT JOIN im_business AS b ON b.user_id = u.id
+	where u.id = #{userId}
+    </select>
+
+</mapper>

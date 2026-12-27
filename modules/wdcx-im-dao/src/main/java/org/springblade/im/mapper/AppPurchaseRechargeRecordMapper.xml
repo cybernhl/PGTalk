@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="org.springblade.im.mapper.AppPurchaseRechargeRecordMapper">
+
+    <!-- 通用查询映射结果 -->
+    <resultMap id="appPurchaseRechargeRecordResultMap" type="org.springblade.im.live.entity.AppPurchaseRechargeRecord">
+        <id column="id" property="id"/>
+        <result column="user_id" property="userId"/>
+        <result column="recharge_amount" property="rechargeAmount"/>
+        <result column="received_amount" property="receivedAmount"/>
+        <result column="transaction_id" property="transactionId"/>
+        <result column="status" property="status"/>
+        <result column="app_type" property="appType"/>
+        <result column="remark" property="remark"/>
+        <result column="create_time" property="createTime"/>
+        <result column="update_time" property="updateTime"/>
+    </resultMap>
+
+
+    <select id="selectAppPurchaseRechargeRecordPage" resultMap="appPurchaseRechargeRecordResultMap">
+        select * from im_app_purchase_recharge_record where is_deleted = 0
+    </select>
+
+</mapper>

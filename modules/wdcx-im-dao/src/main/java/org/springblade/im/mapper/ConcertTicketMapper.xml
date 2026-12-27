@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="org.springblade.im.mapper.ConcertTicketMapper">
+
+    <!-- 通用查询映射结果 -->
+    <resultMap id="concertTicketResultMap" type="org.springblade.im.activity.entity.ConcertTicket">
+        <id column="id" property="id"/>
+        <result column="activity_id" property="activityId"/>
+        <result column="ticket_name" property="ticketName"/>
+        <result column="ticket_type" property="ticketType"/>
+        <result column="price" property="price"/>
+        <result column="amount" property="amount"/>
+        <result column="remain_num" property="remainNum"/>
+        <result column="attention_desc" property="attentionDesc"/>
+        <result column="mail_service" property="mailService"/>
+        <result column="is_deleted" property="isDeleted"/>
+        <result column="create_time" property="createTime"/>
+        <result column="update_time" property="updateTime"/>
+    </resultMap>
+
+
+    <select id="selectConcertTicketPage" resultMap="concertTicketResultMap">
+        select * from im_concert_ticket
+    </select>
+
+
+    <select id="exportConcertTicket" resultType="org.springblade.im.excel.ConcertTicketExcelVo">
+        select * from im_concert_ticket
+        ${ew.customSqlSegment}
+    </select>
+
+    <select id="selectConcertTicketById" resultType="org.springblade.im.activity.vo.ConcertTicketVO">
+        SELECT
+        price,
+        ticket_type,
+        amount,
+        remain_num
+        FROM
+        `im_concert_ticket`
+        WHERE
+        activity_id = #{activityId}
+    </select>
+
+    <select id="selectBigConcertTicketList" resultType="org.springblade.im.activity.vo.ConcertTicketVO">
+        SELECT
+        ct.*,
+        cs.`schedule`
+        FROM
+        `im_concert_ticket`  ct
+        LEFT JOIN im_concert_activity ca ON ca.id = ct.activity_id
+        LEFT JOIN im_concert_schedule cs ON cs.id = ct.schedule_id
+        WHERE
+        ct.activity_id = #{activityId}
+        AND
+        ct.schedule_id = #{scheduleId}
+        AND
+        ct.is_deleted = 0
+    </select>
+
+    <select id="selectListBigConcertTicket" resultType="org.springblade.im.activity.vo.ConcertTicketVO">
+        SELECT
+        *
+        FROM
+        `im_concert_ticket`
+        WHERE
+        activity_id = #{activityId}
+        AND schedule_id=#{scheduleId}
+    </select>
+</mapper>

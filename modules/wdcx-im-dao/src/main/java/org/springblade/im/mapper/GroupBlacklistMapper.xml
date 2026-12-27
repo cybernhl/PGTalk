@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="org.springblade.im.mapper.GroupBlacklistMapper">
+
+    <!-- 通用查询映射结果 -->
+    <resultMap id="groupBlacklistResultMap" type="org.springblade.im.group.entity.GroupBlacklist">
+        <id column="id" property="id"/>
+        <result column="groupId" property="groupId"/>
+        <result column="userId" property="userId"/>
+        <result column="createTime" property="createTime"/>
+    </resultMap>
+
+
+    <select id="selectGroupBlacklistPage" resultType="org.springblade.im.group.vo.GroupBlacklistVO">
+        select b.*, g.name
+        from im_group_blacklist b
+                 left join im_group g on b.group_id = b.id
+    </select>
+
+    <select id="selectGroupBlacklist" resultType="java.util.Map">
+        select b.id,
+               b.group_id    as groupId,
+               b.user_id     as userId,
+               b.create_time as createTime,
+               g.name        as groupName,
+               g.headUrl
+        from im_group_blacklist b
+                 left join im_group g
+                           on b.group_id = g.id
+        where b.user_id = #{userId}
+    </select>
+</mapper>

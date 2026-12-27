@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="org.springblade.im.mapper.CreditCardConsumerDetailRecordMapper">
+
+    <!-- 通用查询映射结果 -->
+    <resultMap id="creditCardConsumerDetailRecordResultMap" type="org.springblade.creditcard.entity.CreditCardConsumerDetailRecord">
+        <id column="id" property="id"/>
+        <result column="user_id" property="userId"/>
+        <result column="amount" property="amount"/>
+        <result column="card_number" property="cardNumber"/>
+        <result column="auth_code" property="authCode"/>
+        <result column="order_no" property="orderNo"/>
+        <result column="transaction_desc" property="transactionDesc"/>
+        <result column="create_time" property="createTime"/>
+        <result column="update_time" property="updateTime"/>
+        <result column="trade_type" property="tradeType"/>
+        <result column="associate_id" property="associateId"/>
+    </resultMap>
+
+
+    <select id="selectCreditCardConsumerDetailRecordPage" resultMap="creditCardConsumerDetailRecordResultMap">
+        select * from im_credit_card_consumer_detail_record where is_deleted = 0
+    </select>
+
+
+    <select id="exportCreditCardConsumerDetailRecord" resultType="org.springblade.im.excel.CreditCardConsumerDetailRecordExcelVo">
+        select * from im_credit_card_consumer_detail_record
+        ${ew.customSqlSegment}
+    </select>
+
+
+</mapper>

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="org.springblade.im.store.mapper.ImUserMapper">
+
+    <select id="selectFriendList" resultType="java.util.Map">
+        select a.userId,
+               a.receiveTip,
+               a.role,
+               a.silence,
+               ext,
+               joinType,
+               IFNULL(a.markName, b.name) name,
+               b.id,
+               b.headUrl,
+               b.province,
+               b.city,
+               b.district,
+               b.sign
+        from im_group_member a
+                 INNER JOIN im_group g on g.id = a.groupId
+                 INNER JOIN im_user b on (a.userId = b.id)
+        where groupId = #{groupId}
+          and isAccept = 1
+        group by userId
+        ORDER BY rand()
+    </select>
+    <select id="selectFriendListByUserId" resultType="java.util.Map">
+        select a.userId,
+               a.receiveTip,
+               a.role,
+               a.silence,
+               ext,
+               joinType,
+               IFNULL(a.markName, b.name) name,
+               b.id,
+               b.headUrl,
+               b.province,
+               b.city,
+               b.district,
+               b.sign
+        from im_group_member a
+                 INNER JOIN im_group g on g.id = a.groupId
+                 INNER JOIN im_user b on (a.userId = b.id)
+        where groupId = #{groupId}
+          and a.userId = #{userId}
+          and isAccept = 1
+        group by userId
+        ORDER BY rand()
+    </select>
+
+</mapper>

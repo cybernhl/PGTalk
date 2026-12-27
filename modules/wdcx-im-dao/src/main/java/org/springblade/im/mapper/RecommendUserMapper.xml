@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="org.springblade.im.mapper.RecommendUserMapper">
+
+    <!-- 通用查询映射结果 -->
+    <resultMap id="recommendUserResultMap" type="org.springblade.im.feed.entity.RecommendUser">
+        <id column="id" property="id"/>
+        <result column="user_id" property="userId"/>
+        <result column="create_time" property="createTime"/>
+        <result column="update_time" property="updateTime"/>
+        <result column="operator" property="operator"/>
+        <result column="sequence" property="sequence"/>
+        <result column="status" property="status"/>
+        <result column="is_official_star" property="isOfficialStar"/>
+    </resultMap>
+
+
+    <select id="selectRecommendUserPage" resultType="org.springblade.im.feed.vo.RecommendUserVO">
+        select ru.*,u.nickName from im_recommend_user ru
+        left join im_user u on ru.user_id = u.id
+            ${ew.customSqlSegment}
+        order by ru.id desc
+    </select>
+
+    <select id="selectRecommendUserList" resultType="org.springblade.im.feed.vo.RecommendUserVO">
+        select ru.user_id, u.nickName, u.headUrl,u.sign,
+        IFNULL(f.is_subscribe,0) as is_subscribe, ru.is_official_star
+        from im_recommend_user ru
+        inner join im_user u on ru.user_id = u.id
+        left join im_feed_fans f on ru.user_id = f.feed_user_id and f.fans_user_id = #{userId}
+        where ru.status = 1 and ru.user_id not in
+        <foreach item="item" collection="userIdList" separator="," open="(" close=")" index="">
+            #{item}
+        </foreach>
+        order by ru.sequence,
+        u.createTime
+    </select>
+
+</mapper>

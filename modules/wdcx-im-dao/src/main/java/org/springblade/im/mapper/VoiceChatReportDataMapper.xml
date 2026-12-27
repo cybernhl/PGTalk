@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="org.springblade.im.mapper.VoiceChatReportDataMapper">
+
+    <!-- 通用查询映射结果 -->
+    <resultMap id="voiceChatReportDataResultMap" type="org.springblade.im.live.entity.VoiceChatReportData">
+        <id column="id" property="id"/>
+        <result column="total_income" property="totalIncome"/>
+        <result column="connect_count" property="connectCount"/>
+        <result column="total_count" property="totalCount"/>
+        <result column="fans_count" property="fansCount"/>
+        <result column="viewing_count" property="viewingCount"/>
+    </resultMap>
+
+
+    <select id="selectVoiceChatReportDataPage" resultType="org.springblade.im.live.vo.VoiceChatReportDataVO">
+        select d.id,
+               d.total_income,
+               d.user_id,
+               d.connect_count,
+               d.total_count,
+               d.fans_count,
+               d.viewing_count,
+               cu.is_recommend,
+               cu.user_status,
+               cu.signed_type,
+               cu.signed_company,
+               u.nickName
+        from im_voice_chat_report_data d
+                 left join im_voice_chat_user cu on d.user_id = cu.user_id
+                 left join im_user u on d.user_id = u.id
+        where total_income > 0
+        <if test="voiceChatReportData.userId != null">
+            and d.user_id = #{voiceChatReportData.userId}
+        </if>
+        <if test="voiceChatReportData.nickName != null and voiceChatReportData.nickName != ''">
+            and u.nickName like concat('%',${voiceChatReportData.nickName},'%')
+        </if>
+        <if test="voiceChatReportData.agentId != null and voiceChatReportData.agentId != ''">
+            and cu.agent_id = #{voiceChatReportData.agentId}
+        </if>
+        <if test="voiceChatReportData.signedType != null">
+            and cu.signed_type = #{voiceChatReportData.signedType}
+        </if>
+        <if test="voiceChatReportData.signedCompany != null and voiceChatReportData.signedCompany != ''">
+            and cu.signed_company like concat('%',${voiceChatReportData.signedCompany},'%')
+        </if>
+        <if test="voiceChatReportData.isRecommend != null">
+            and cu.is_recommend = #{voiceChatReportData.isRecommend}
+        </if>
+    </select>
+
+</mapper>

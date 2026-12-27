@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="org.springblade.im.mapper.SchoolStudentMailMapper">
+
+    <!-- 通用查询映射结果 -->
+    <resultMap id="schoolStudentMailResultMap" type="org.springblade.im.activity.entity.SchoolStudentMail">
+        <id column="id" property="id"/>
+        <result column="activity_id" property="activityId"/>
+        <result column="name" property="name"/>
+        <result column="student_id" property="studentId"/>
+        <result column="mail" property="mail"/>
+    </resultMap>
+
+
+    <select id="selectSchoolStudentMailPage" resultMap="schoolStudentMailResultMap">
+        select * from im_school_student_mail where is_deleted = 0
+    </select>
+
+
+    <select id="exportSchoolStudentMail" resultType="org.springblade.im.excel.SchoolStudentMailExcelVo">
+        select * from im_school_student_mail
+        ${ew.customSqlSegment}
+    </select>
+
+    <select id="selectStudentId" resultMap="schoolStudentMailResultMap">
+        select student_id from im_school_student_mail
+    </select>
+</mapper>

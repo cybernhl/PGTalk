@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="org.springblade.im.mapper.LiveIndexCustomizeContentMapper">
+
+    <!-- 通用查询映射结果 -->
+    <resultMap id="liveIndexCustomizeContentResultMap" type="org.springblade.im.live.entity.LiveIndexCustomizeContent">
+        <id column="id" property="id"/>
+        <result column="anchor_id" property="anchorId"/>
+        <result column="name" property="name"/>
+        <result column="avatar" property="avatar"/>
+        <result column="status" property="status"/>
+        <result column="model_type" property="modelType"/>
+        <result column="sort" property="sort"/>
+        <result column="sign" property="sign"/>
+        <result column="operator" property="operator"/>
+        <result column="create_time" property="createTime"/>
+        <result column="update_time" property="updateTime"/>
+    </resultMap>
+
+
+    <select id="selectLiveIndexCustomizeContentPage" resultMap="liveIndexCustomizeContentResultMap">
+        select * from im_live_index_customize_content where is_deleted = 0
+    </select>
+
+
+    <select id="exportLiveIndexCustomizeContent" resultType="org.springblade.im.excel.LiveIndexCustomizeContentExcelVo">
+        select * from im_live_index_customize_content
+        ${ew.customSqlSegment}
+    </select>
+
+
+</mapper>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="org.springblade.im.mapper.LiveModelMapper">
+
+    <!-- 通用查询映射结果 -->
+    <resultMap id="liveModelResultMap" type="org.springblade.im.live.entity.LiveModel">
+        <id column="id" property="id"/>
+        <result column="model_type" property="modelType"/>
+        <result column="content_sorting" property="contentSorting"/>
+        <result column="search_type" property="searchType"/>
+        <result column="operator" property="operator"/>
+        <result column="create_time" property="createTime"/>
+        <result column="update_time" property="updateTime"/>
+    </resultMap>
+
+
+    <select id="selectLiveModelPage" resultMap="liveModelResultMap">
+        select * from im_live_model where is_deleted = 0
+    </select>
+
+
+    <select id="exportLiveModel" resultType="org.springblade.im.excel.LiveModelExcelVo">
+        select * from im_live_model
+        ${ew.customSqlSegment}
+    </select>
+
+
+</mapper>

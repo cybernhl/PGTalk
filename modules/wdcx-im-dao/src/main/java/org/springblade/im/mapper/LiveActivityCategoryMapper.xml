@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="org.springblade.im.mapper.LiveActivityCategoryMapper">
+
+    <!-- 通用查询映射结果 -->
+    <resultMap id="liveActivityCategoryResultMap" type="org.springblade.im.live.entity.LiveActivityCategory">
+        <id column="id" property="id"/>
+        <result column="category_name" property="categoryName"/>
+        <result column="is_deleted" property="isDeleted"/>
+        <result column="operator" property="operator"/>
+        <result column="create_time" property="createTime"/>
+        <result column="update_time" property="updateTime"/>
+    </resultMap>
+
+
+    <select id="selectLiveActivityCategoryPage" resultMap="liveActivityCategoryResultMap">
+        select * from im_live_activity_category where is_deleted = 0
+    </select>
+
+
+    <select id="exportLiveActivityCategory" resultType="org.springblade.im.excel.LiveActivityCategoryExcelVo">
+        select * from im_live_activity_category
+        ${ew.customSqlSegment}
+    </select>
+
+
+</mapper>

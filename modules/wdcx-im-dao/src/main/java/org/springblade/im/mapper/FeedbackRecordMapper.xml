@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="org.springblade.im.mapper.FeedbackRecordMapper">
+
+    <!-- 通用查询映射结果 -->
+    <resultMap id="feedbackRecordResultMap" type="org.springblade.im.operation.entity.FeedbackRecord">
+        <id column="id" property="id"/>
+        <result column="user_id" property="userId"/>
+        <result column="name" property="name"/>
+        <result column="email" property="email"/>
+        <result column="device" property="device"/>
+        <result column="area" property="area"/>
+        <result column="phone" property="phone"/>
+        <result column="model" property="model"/>
+        <result column="version" property="version"/>
+        <result column="image" property="image"/>
+        <result column="description" property="description"/>
+        <result column="remark" property="remark"/>
+        <result column="type" property="type"/>
+        <result column="status" property="status"/>
+        <result column="source" property="source"/>
+        <result column="create_time" property="createTime"/>
+        <result column="update_time" property="updateTime"/>
+    </resultMap>
+
+
+    <select id="selectFeedbackRecordPage" resultMap="feedbackRecordResultMap">
+        select * from im_feedback_record where is_deleted = 0
+    </select>
+    <select id="exportFeedbackRecord" resultType="org.springblade.im.excel.AppFeedbackExcelVo">
+        select user_id, device, phone, model, version, image, description, type, create_time, source from im_feedback_record
+        ${ew.customSqlSegment}
+    </select>
+    <select id="exportTouristFeedbackRecord" resultType="org.springblade.im.excel.TouristFeedbackExcelVo">
+        SELECT name, email, device, phone, model, version, image, description, type, create_time, source FROM im_feedback_record
+        ${ew.customSqlSegment}
+    </select>
+
+</mapper>

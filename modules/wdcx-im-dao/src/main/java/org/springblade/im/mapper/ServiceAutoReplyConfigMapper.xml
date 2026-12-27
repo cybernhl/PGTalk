@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="org.springblade.im.mapper.ServiceAutoReplyConfigMapper">
+
+    <!-- 通用查询映射结果 -->
+    <resultMap id="serviceAutoReplyConfigResultMap" type="org.springblade.im.operation.entity.ServiceAutoReplyConfig">
+        <id column="id" property="id"/>
+        <result column="user_id" property="userId"/>
+        <result column="week" property="week"/>
+        <result column="start_time" property="startTime"/>
+        <result column="end_time" property="endTime"/>
+        <result column="content" property="content"/>
+        <result column="crate_time" property="createTime"/>
+        <result column="update_time" property="updateTime"/>
+    </resultMap>
+
+
+    <select id="selectServiceAutoReplyConfigPage" resultMap="serviceAutoReplyConfigResultMap">
+        select * from im_service_auto_reply_config where is_deleted = 0
+    </select>
+
+</mapper>

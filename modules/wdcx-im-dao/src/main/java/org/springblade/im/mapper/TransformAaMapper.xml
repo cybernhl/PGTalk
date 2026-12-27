@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="org.springblade.im.mapper.TransformAaMapper">
+
+    <!-- 通用查询映射结果 -->
+    <resultMap id="transformAaResultMap" type="org.springblade.im.finance.entity.TransformAa">
+        <id column="id" property="id"/>
+        <result column="userId" property="userId"/>
+        <result column="destId" property="destId"/>
+        <result column="destType" property="destType"/>
+        <result column="totalAmount" property="totalAmount"/>
+        <result column="counts" property="counts"/>
+        <result column="createTime" property="createTime"/>
+        <result column="updateTime" property="updateTime"/>
+        <result column="status" property="status"/>
+        <result column="msg" property="msg"/>
+    </resultMap>
+
+
+    <select id="selectTransformAaPage" resultMap="transformAaResultMap">
+        select * from im_transform_aa where is_deleted = 0
+    </select>
+
+</mapper>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="org.springblade.im.mapper.FriendRecommendMapper">
+
+    <!-- 通用查询映射结果 -->
+    <resultMap id="friendRecommendResultMap" type="org.springblade.im.friend.entity.FriendRecommend">
+        <id column="id" property="id"/>
+        <result column="activity_id" property="activityId"/>
+        <result column="friend_id" property="friendId"/>
+    </resultMap>
+
+
+    <select id="selectFriendRecommendPage" resultMap="friendRecommendResultMap">
+        select * from im_friend_recommend where is_deleted = 0
+    </select>
+
+</mapper>

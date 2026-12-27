@@ -1,0 +1,756 @@
+<!DOCTYPE html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1,minimum-scale=1,maximum-scale=1,user-scalable=no" />
+    <script src="../js/jquery-3.4.1.min.js"></script>
+    <script src="https://unpkg.com/callapp-lib@3.5.0/dist/index.umd.js"></script>
+    <script src="https://ssl.captcha.qq.com/TCaptcha.js"></script>
+    <!-- 引入 WeUI -->
+    <link rel="stylesheet" href="../js/weui.css" />
+    <title>註冊</title>
+    <style>
+        body {
+            width: 100%;
+            height: 100%;
+            background-color: rgba(245, 249, 252, 1);
+            background-image: url("../image/PGsignBGone.png");
+            background-repeat: no-repeat;
+            /*让图片进行缩放*/
+            background-size: 100% auto;
+        }
+
+        input:-ms-input-placeholder {
+            color: #CFCFCF;
+        }
+        /* Internet Explorer 10+ */
+
+        input::-webkit-input-placeholder {
+            color: #CFCFCF;
+        }
+        /* WebKit browsers */
+
+        input::-moz-placeholder {
+            color: #CFCFCF;
+        }
+        /* Mozilla Firefox 4 to 18 */
+
+        input:-moz-placeholder {
+            color: #CFCFCF;
+        }
+        /* Mozilla Firefox 19+ */
+
+        .divbg {
+            width: 90vw;
+            margin: 31vh auto 0 auto;
+            padding-bottom: 3vh;
+        }
+
+        .divtitle {
+            font-size: 17px;
+            line-height: 5.5vh;
+            text-align: center;
+            font-family: PingFang SC;
+            font-weight: 500;
+            color: rgba(51, 51, 51, 1);
+            padding-top: 1.5vh;
+        }
+
+        .fieldest {
+            margin: 0 auto;
+            border: 0;
+            width: 80vw;
+            height: 6.5vh;
+            display: flex;
+            margin-top: 0.5vh;
+            line-height: 1.41176471;
+            font-size: 15px;
+            overflow: hidden;
+            position: relative;
+            background: rgba(255, 255, 255, 1);
+            border: 1px solid rgba(204, 204, 204, 1);
+            border-radius: 4px;
+        }
+
+        .weui-cell_select-before .weui-cell__hd:before {
+            content: " ";
+            display: inline-block;
+            height: 2px;
+            width: 2px;
+            border-width: 2px 2px 0 0;
+            border-color: #333333;
+            border-style: solid;
+            -webkit-transform: rotate(135deg);
+            transform: rotate(135deg);
+            top: 58%;
+            right: 16px;
+        }
+
+        .weui-cell_select-before .weui-cell__hd:after {
+            border: none;
+        }
+
+        .codeInput {
+            width: 65%;
+            height: 100%;
+            background: rgba(255, 255, 255, 1);
+            border-radius: 4px;
+            border: none;
+            padding-left: 5%;
+            font-size: 13px;
+        }
+
+        .codeButton {
+            width: 25%;
+            height: 100%;
+            background: rgba(255, 255, 255, 1);
+            font-family: PingFang SC;
+            font-weight: 500;
+            border-radius: 4px;
+            border: none;
+            font-size: 13px;
+            color: #3F92FF;
+            /*display: none;*/
+        }
+
+        .codeButton2 {
+            width: 35%;
+            height: 100%;
+            background: rgba(255, 255, 255, 1);
+            font-family: PingFang SC;
+            font-weight: 500;
+            border-radius: 4px;
+            border: none;
+            font-size: 15px;
+            color: #3F92FF;
+        }
+
+        .codeButtonChange {
+            width: 35%;
+            height: 100%;
+            background: rgba(255, 255, 255, 1);
+            font-family: PingFang SC;
+            font-weight: 500;
+            border-radius: 4px;
+            border: none;
+            font-size: 15px;
+            color: #3F92FF;
+        }
+
+        .nameinput {
+            width: 100%;
+            height: 100%;
+            background: rgba(255, 255, 255, 1);
+            border-radius: 4px;
+            border: none;
+            padding-left: 5%;
+            font-size: 13px;
+            overflow: hidden;
+            white-space: nowrap;
+            text-overflow: ellipsis;
+        }
+
+        .downButton {
+            margin: 0;
+            border: 0;
+            width: 90vw;
+            height: 6.5vh;
+            display: flex;
+            margin-top: 6vh;
+            line-height: 1.41176471;
+            font-size: 15px;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .downButton2 {
+            margin: 0;
+            border: 0;
+            width: 90vw;
+            height: 6.5vh;
+            display: flex;
+            margin-top: 2vh;
+            line-height: 1.41176471;
+            font-size: 15px;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .sub {
+            width: 100%;
+            height: 100%;
+            background-color: #3F92FF;
+            box-shadow: 0px 12px 20px 0px rgba(255, 100, 58, 0.2);
+            border-radius: 4px;
+            border: none;
+            font-size: 19px;
+            font-family: PingFang SC;
+            font-weight: 500;
+            color: rgba(255, 255, 255, 1);
+        }
+
+        .sub2 {
+            width: 100%;
+            height: 100%;
+            background-color: #8AB7F2;
+            box-shadow: 0px 12px 20px 0px rgba(255, 100, 58, 0.2);
+            border-radius: 4px;
+            border: none;
+            font-size: 19px;
+            font-family: PingFang SC;
+            font-weight: 500;
+            color: rgba(255, 255, 255, 1);
+        }
+
+        .gotofeedback {
+            margin-top: 3vw;
+            width: 100%;
+            text-align: center;
+            color: #3F92FF;
+            padding-bottom: 3vw
+        }
+
+        .bottombg {
+            width: 100%;
+            /*height: 240px;*/
+            height: 64vw;
+            background-image: url("../image/buttomBG.png");
+            background-repeat: no-repeat;
+            /*让图片进行缩放*/
+            background-size: 100% auto;
+            position: fixed;
+            bottom: 0;
+            z-index: -1;
+        }
+        .weui-btn_primary{
+            background-color: #3F92FF !important;
+        }
+        .tipsBlock{
+            width: 40vw;
+            text-align: center;
+            height: 6.5vh;
+            line-height: 6.5vh;
+            color: #afafaf;
+        }
+        .verLine{
+            height: 3vh;
+            margin-top: 2vh;
+            border-left: 1px solid #eaeaea;
+            display: inline-block;
+        }
+        .weui-cells__title{
+            font-size: 12px;
+            margin-top: 10px;
+            padding-left: 20px;
+        }
+        .inputBlock{
+            width: 90vw;
+            /* height: 64vh; */
+            background: rgba(255, 255, 255, 1);
+            box-shadow: 0px 8px 30px 0px rgb(102 148 255 / 14%);
+            border-radius: 5px;
+            padding-bottom: 20px;
+        }
+        .eyeIcon{
+            width: 7vw;
+            height: 7vw;
+            display: block;
+            position: absolute;
+            right: 2vw;
+            top: 0;
+            bottom: 0;
+            margin: auto;
+        }
+
+        .showpwd{
+            background-image: url('../image/showpwd.png');
+            background-size: 100% 100%;
+        }
+        .hidepwd{
+            background-image: url('../image/hidenpwd.png');
+            background-size: 100% 100%;
+        }
+        .mask{
+            position: fixed;
+            top: 0px;
+            left: 0px;
+            bottom:0px;
+            right: 0px;
+            width: 100%;
+            height: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: rgb(181 181 181 / 88%);
+            z-index: 111;
+        }
+        .mask .confirm{
+            width: 70vw;
+            /*height: 70vw;*/
+            background-color: #ffffff;
+            border-radius: 15px;
+        }
+        .mask .confirm .tips{
+            text-align: center;
+            padding: 10vw 0;
+            font-size: 14px;
+        }
+        .mask .confirm .btn-box{
+            display: flex;
+            justify-content: space-around;
+            border-top: 1px solid rgb(60 60 67 / 25%);
+            text-align: center;
+            font-size: 15px
+            /*padding: 10px 0;*/
+        }
+        .mask .confirm .btn-box .cancel-btn{
+            padding: 10px 0;
+            width: 50%;
+        }
+        .mask .confirm .btn-box .submit-btn{
+            padding: 10px 0;
+            width: 50%;
+            color: #6694FF;
+            border-left: 1px solid rgb(60 60 67 / 25%);
+        }
+    </style>
+</head>
+
+<body>
+<div class="mask" id="_mask" style="display: none">
+    <div class="confirm">
+        <div class="tips">是否拉起鴿子PGTalk</div>
+        <div class="btn-box">
+            <div class="cancel-btn" id="cancel_mask">
+                取消
+            </div>
+            <div class="submit-btn" id="submit_mask">
+                確定
+            </div>
+        </div>
+    </div>
+</div>
+<!-- 使用 -->
+<div id="divbg" class="divbg">
+    <div class="inputBlock">
+        <div id="title" class="divtitle">
+            註冊賬號
+        </div>
+        <div class="weui-cells__title">電話號碼</div>
+        <div class="fieldest">
+            <div class="weui-cell weui-cell_select weui-cell_select-before" style="width:100%;background:rgba(255,255,255,1);border-radius:4px;">
+                <div class="weui-cell__hd">
+                    <a href="javascript:;" class="weui-select" id="showPicker" style="color:#333333;"></a>
+                </div>
+                <input class="weui-input codeInput" type="number" pattern="[0-9]*" id="phone" name="phone" placeholder="請輸入您的電話號碼">
+            </div>
+        </div>
+        <div class="weui-cells__title">驗證碼</div>
+        <div class="fieldest">
+            <input class="codeInput" type="number" id="code" name="code" placeholder="請輸入驗證碼">
+            <!-- <button class="codeButton2" id="TencentCaptcha" data-appid="2084444769" data-cbfn="callback">驗證</button> -->
+            <button class="codeButton" id="codeNoteButton" type="button">簡訊</button>
+            <#if isEnableOpenVoiceMessage>
+                <div class="verLine"></div>
+                <button class="codeButton" id="codeTelephoneButton" type="button">通話</button>
+            </#if>
+            <div id="_tipsBlock" style="display: none" class="tipsBlock"></div>
+        </div>
+        <div class="weui-cells__title">暱稱</div>
+        <div class="fieldest">
+            <input class="nameinput" id="nickName" name="code" placeholder="請設定暱稱（登錄後可修改）">
+        </div>
+        <div class="weui-cells__title">登錄密碼</div>
+        <div class="fieldest">
+            <input class="nameinput" id="password" name="code" type="password" placeholder="請設定登錄密碼（6-24位英文數字混合密碼）">
+            <i class="eyeIcon hidepwd" id="eyesLoginSwitch"></i>
+        </div>
+        <div class="weui-cells__title">錢包密碼（查看或使用PGP時需驗證錢包密碼）</div>
+        <div class="fieldest">
+            <input class="nameinput" id="password2" name="code" type="password" placeholder="請設定錢包密碼（6-24位英文數字混合密碼）">
+            <i class="eyeIcon hidepwd" id="eyesSaveSwitch"></i>
+        </div>
+    </div>
+    <div class="downButton">
+        <button class="sub" type="button" onclick="submitform()">註冊並下載</button>
+    </div>
+    <div class="downButton2">
+        <button class="sub2" type="button" onclick="gotodown()">已經是會員？</button>
+    </div>
+    <div class="gotofeedback" onclick="gotofeedback()">問題反饋</div>
+    <p id="referrer" hidden>${referrer}</p>
+</div>
+<div class="bottombg"></div>
+<script type="text/javascript">
+    function getQueryString(name) {
+        var reg = new RegExp("(^|&)" + name + "=([^&]*)(&|$)", "i");
+        var r = window.location.search.substr(1).match(reg);
+        if (r != null) return unescape(r[2]);
+        return null;
+    }
+    let paramData = {
+        userId: getQueryString('userId')
+    }
+
+    $("#showPicker").html("+886")
+    $("#showPicker").val('+886')
+    // var host = window.location.href.split('/w')[0] + '/wmsMobilePro';
+    var host = window.location.origin;
+    // var host = 'http://47.241.14.123/wmsMobilePro'
+    var referrer = document.getElementById("referrer").innerHTML; //window.location.href.split('referrer=')[1];
+    $('.sub').attr("disabled", true);
+    // console.log(host, referrer)
+    var time = 60
+    var ticket = ""
+    var rand = ""
+    //60S倒计时
+    function timer() {
+        if (time == 0) {
+            $("#_tipsBlock").css("display", "none")
+            $("#codeNoteButton").removeClass("codeButtonChange").addClass("codeButton");
+            $("#codeNoteButton").attr('disabled', false);
+            $("#codeNoteButton").css("display", "block");
+            $("#codeTelephoneButton").removeClass("codeButtonChange").addClass("codeButton");
+            $("#codeTelephoneButton").attr('disabled', false);
+            $("#codeTelephoneButton").css("display", "block");
+            $(".verLine").css("display", "block")
+            // $(".codeButton2").css("display", "block");
+            time = 60;
+            return;
+        } else {
+            $(".verLine").css("display", "none")
+            $("#codeNoteButton").attr('disabled', true);
+            $("#codeTelephoneButton").attr('disabled', true);
+            $("#codeNoteButton").css("display", "none");
+            $("#codeTelephoneButton").css("display", "none");
+            $("#_tipsBlock").css("display", "block")
+            $("#_tipsBlock").html("重新發送(" + time + ")");
+            time--;
+        }
+        setTimeout(function() {
+            timer()
+        }, 1000)
+    }
+
+    var CountryAndAreaCode = []
+    var CountryAndAreaCodeMap = []
+
+    function getInvitationCode() {
+        $.ajax({
+            type: "get",
+            dataType: "json",
+            url: host + "/pgTalk-operation/common/getArea",
+            // contentType: "application/json; charset=utf-8",
+            success: function(result) {
+                console.log(result)
+                CountryAndAreaCode = result.data
+                CountryAndAreaCode.forEach(element => {
+                    CountryAndAreaCodeMap.push({
+                        label: element.code + '（' + element.chineseName + '）',
+                        value: element.code,
+                        show: element.code,
+                    })
+                });
+            },
+            error: function(err) {
+                console.log(err)
+            }
+        });
+    }
+    getInvitationCode();
+    //通訊語音發送按鈕
+    $("#codeTelephoneButton").on("click",function(e){
+        var nationalCode = encodeURIComponent($("#showPicker").val());
+        $.ajax({
+            type: "POST",
+            url: host +
+                `/pgTalk-user/common/getVoice?country=` + nationalCode,
+            dataType: 'json',
+            success: function(result) {
+                console.log(result);
+                if(result.code == 1){
+                    if(result.data){
+                        getCode('1')
+                    }else{
+                        alert('該囯碼不支持通話，請選擇簡訊！')
+                    }
+                }else{
+                    alert('驗證失敗！')
+                }
+            },
+            error: function(err) {
+                alert("驗證失敗！");
+            }
+        });
+        e.stopPropagation()
+    })
+
+    //簡訊短信發送按鈕
+    $("#codeNoteButton").on("click",function(e){
+        getCode('0')
+        e.stopPropagation()
+    })
+    // url: host + "/app/user/shareReg",
+    function getCode(messageType) {
+
+        var nationalCode = encodeURIComponent($("#showPicker").val());
+
+        var phone = $("#phone").val();
+
+        if (phone == '') {
+            alert('手機號不能為空');
+            return;
+        }
+
+        $.ajax({
+            type: "POST",
+            url: host +
+                `/pgTalk-user/chat/getValidateNum?mobile=` + phone + `&nationalCode=` + nationalCode + `&type=0` +
+                `&ticket=` + ticket + `&rand=` + rand + `&messageType=` + messageType,
+            dataType: 'json',
+            // headers:{"Content-Type":"application/json", "Access-Control-Allow-Origin":"*"},
+            // contentType: "application/json;charset=utf-8",
+            //param: JSON.stringify(data),
+            success: function(result) {
+                if(result.code == 6){
+                    tencentCaptcha()
+                }else{
+                    if (result.code == 0) {
+                        time = 60
+                        timer();
+                        alert("發送成功！");
+                        $('.sub').attr("disabled", false);
+                        $("#codeButton").removeClass("codeButton").addClass("codeButtonChange");
+                    } else {
+                        alert(result.data);
+                    }
+                }
+            },
+            error: function(err) {
+                alert("發送失敗！");
+            }
+        });
+    }
+    initEyesSwitch()
+    function initEyesSwitch(){
+        $("#eyesLoginSwitch").on("click",function(){
+            let target = $(this);
+            let pwdinput = $("#password");
+            if(target.hasClass('hidepwd')){
+                target.removeClass('hidepwd');
+                target.addClass('showpwd');
+                pwdinput.attr("type","text");
+            }else if(target.hasClass('showpwd')){
+                target.removeClass('showpwd');
+                target.addClass('hidepwd');
+                pwdinput.attr("type","password");
+            }
+        })
+        $("#eyesSaveSwitch").on("click",function(){
+            let target = $(this);
+            let pwdinput = $("#password2");
+            if(target.hasClass('hidepwd')){
+                target.removeClass('hidepwd');
+                target.addClass('showpwd');
+                pwdinput.attr("type","text");
+            }else if(target.hasClass('showpwd')){
+                target.removeClass('showpwd');
+                target.addClass('hidepwd');
+                pwdinput.attr("type","password");
+            }
+        })
+    }
+
+    function tencentCaptcha(){
+        new TencentCaptcha(
+            '2084444769',
+            tencentCaptchaCallback,
+            {}
+        ).show();
+    }
+    function tencentCaptchaCallback(res){
+        console.log(res)
+        // res（用户主动关闭验证码）= {ret: 2, ticket: null}
+        // res（验证成功） = {ret: 0, ticket: "String", randstr: "String"}
+        if (res.ret === 0) {
+            ticket = res.ticket // 票据
+            rand = res.randstr
+
+            var nationalCode = encodeURIComponent($("#showPicker").val());
+
+            var phone = $("#phone").val();
+
+            if (phone == '') {
+                alert('手機號不能為空');
+                return;
+            }
+
+            $.ajax({
+                type: "POST",
+                url: host +
+                    `/pgTalk-user/chat/getValidateNum?mobile=` + phone + `&nationalCode=` + nationalCode + `&type=0` +
+                    `&ticket=` + ticket + `&rand=` + rand,
+                dataType: 'json',
+                // headers:{"Content-Type":"application/json", "Access-Control-Allow-Origin":"*"},
+                // contentType: "application/json;charset=utf-8",
+                //param: JSON.stringify(data),
+                success: function(result) {
+                    console.log(result);
+                    if (result.code == 0) {
+                        time = 60
+                        timer();
+                        alert("發送成功！");
+                        $('.sub').attr("disabled", false);
+                        $("#codeButton").removeClass("codeButton").addClass("codeButtonChange");
+                    } else {
+                        alert(result.data);
+                    }
+                    ticket = ""
+                    rand = ""
+                },
+                error: function(err) {
+                    alert("發送失敗！");
+                }
+            });
+        }
+    }
+
+    //url: host + "/app/user/shareReg",
+    function submitform() {
+
+        if ($("#phone").val() == '') {
+            alert('手機號不能為空');
+            return;
+        }
+
+        if ($("#nickName").val() == '') {
+            alert('暱稱不能為空');
+            return;
+        }
+
+        if ($("#password").val() == '') {
+            alert('密碼不能為空');
+            return;
+        }
+
+        if ($("#password").val().length <= 5) {
+            alert('密碼長度不能少於6位');
+            return;
+        }
+
+        if (!/^(?!\d+$)(?![A-Za-z]+$)[a-zA-Z0-9]{6,24}$/.test($("#password2").val())) {
+            alert('請設置6-24位英文數字混合的錢包密碼');
+            return;
+        }
+
+        var data = {
+            validateNum: $("#code").val(),
+            mobile: $("#phone").val(),
+            headUrl: "",
+            name: $("#nickName").val(),
+            pwd: $("#password").val(),
+            payPwd: $("#password2").val(),
+            referrer: referrer,
+            nationalCode: $("#showPicker").val()
+        }
+
+        $.ajax({
+            type: "POST",
+            url: host + "/pgTalk-user/loginAuth/registration",
+            // headers:{"Content-Type":"application/json", "Access-Control-Allow-Origin":"*"},
+            data: data,
+            contentType: "application/x-www-form-urlencoded; charset=utf-8",
+            success: function(result) {
+                // console.log(result);
+                if (result.code == 1) {
+                    alert("提交成功");
+                    gotodown();
+                } else {
+                    alert(result.data.info);
+                };
+            },
+            error: function(err) {
+                alert(err.msg);
+            }
+        });
+    }
+
+    function gotodown() {
+        // $.ajax({
+        //     type: "get",
+        //     dataType: "json",
+        //     url: host + "/pgTalk-operation/version/pgDownloadUrl",
+        //     success: function(result) {
+        //         window.location.href = result.data
+        //     },
+        //     error: function(err) {}
+        // });
+        window.location.href = host + '/pgTalk-operation/version/download/index'
+    }
+
+    function gotofeedback() {
+        window.location.href = host + '/pgTalk-operation/feedback/index'
+    }
+
+</script>
+<script type="text/javascript" class="picker js_show">
+    $('#showPicker').on('click', function() {
+        weui.picker(CountryAndAreaCodeMap, {
+            onChange: function(result) {
+                // console.log(result[0].show);
+            },
+            onConfirm: function(result) {
+                // console.log(result[0].show);
+                $("#showPicker").html(result[0].show)
+                $("#showPicker").val(result[0].value)
+            },
+            title: '選擇區號或國碼'
+        });
+        document.querySelector('#weui-picker-confirm').innerHTML = '確定'
+    });
+</script>
+<script type="text/javascript" src="../js/jweixin-1.0.0.js"></script>
+<script src="../js/weiui.min.js"></script>
+<script type="text/javascript">
+    let u = navigator.userAgent;
+    let isAndroid = u.indexOf('Android') > -1 || u.indexOf('Linux') > -1; //android终端或者uc浏览器
+    let isiOS = !!u.match(/\(i[^;]+;( U;)? CPU.+Mac OS X/); //ios终端
+    async function callApp(){
+        const options = {
+            scheme: {
+                protocol: 'pgtalkim'
+            },
+            intent: {
+                package: 'com.fbs.im.pgTalk',
+                scheme: 'pgtalkim'
+            },
+            timeout: '2000'
+        }
+        const callLib = new CallApp(options);
+        callLib.open({
+            path: 'frilife',
+            param: Object.assign({},paramData),//要传递的参数
+            callback(){
+                $("#_mask").hide();
+                console.log("沒有安裝PGTalk")
+            }
+        })
+    }
+    if (isiOS) {
+        callApp();
+    }else{
+        if(!sessionStorage.getItem("hasShowMask")){
+            $("#_mask").show();
+        }
+        sessionStorage.setItem("hasShowMask","true")
+    }
+    $("#cancel_mask").on("click",function(){
+        $("#_mask").hide();
+    })
+    $("#submit_mask").on("click",function(){
+        callApp();
+    })
+</script>
+</body>
+
+</html>

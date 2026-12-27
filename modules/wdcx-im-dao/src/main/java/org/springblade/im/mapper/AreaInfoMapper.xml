@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="org.springblade.im.mapper.AreaInfoMapper">
+
+    <!-- 通用查询映射结果 -->
+    <resultMap id="areaInfoResultMap" type="org.springblade.im.operation.entity.AreaInfo">
+        <id column="id" property="id"/>
+        <result column="chineseName" property="chineseName"/>
+        <result column="code" property="code"/>
+        <result column="land" property="land"/>
+        <result column="nationalName" property="nationalName"/>
+        <result column="createTime" property="createTime"/>
+    </resultMap>
+
+
+    <select id="selectAreaInfoPage" resultMap="areaInfoResultMap">
+        select * from buss_area_info where is_deleted = 0
+    </select>
+
+</mapper>

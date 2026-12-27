@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="org.springblade.im.mapper.LiveUserMapper">
+
+    <!-- 通用查询映射结果 -->
+    <resultMap id="liveUserResultMap" type="org.springblade.im.live.entity.LiveUser">
+        <id column="id" property="id"/>
+        <result column="user_id" property="userId"/>
+        <result column="user_name" property="userName"/>
+        <result column="introduction" property="introduction"/>
+        <result column="telephone" property="telephone"/>
+        <result column="create_time" property="createTime"/>
+        <result column="audit_status" property="auditStatus"/>
+        <result column="audit_time" property="auditTime"/>
+        <result column="operator" property="operator"/>
+        <result column="remark" property="remark"/>
+        <result column="agent_id" property="agentId"/>
+        <result column="is_show" property="isShow"/>
+    </resultMap>
+    <select id="selectAuthorList" resultType="org.springblade.im.live.vo.LiveUserVO">
+        select
+        u.nickName as user_name,
+        IFNULL(l.handling_fee, 0) as handling_fee,
+        r.user_status,
+        r.update_time,
+        r.operator,
+        r.room_type,
+        r.live_classify_id as liveClassifyId,
+        r.open_detect_yellow as openDetectYellow,
+        c.name as liveClassifyName,
+        l.*
+        from im_live_user l
+        left join im_live_room r on l.user_id = r.user_id
+        left join im_live_classify c on r.live_classify_id = c.id
+        left join im_user u on l.user_id = u.id
+        where audit_status = 1
+        <if test="liveUserDTO != null">
+            <if test="liveUserDTO.begTime != null and liveUserDTO.begTime != ''">
+                and l.create_time >= #{liveUserDTO.begTime}
+            </if>
+            <if test="liveUserDTO.endTime != null and liveUserDTO.endTime != ''">
+                and #{liveUserDTO.endTime} > l.create_time
+            </if>
+            <if test="liveUserDTO.userId != null">
+                and l.user_id = #{liveUserDTO.userId}
+            </if>
+            <if test="liveUserDTO.liveClassifyId != null and liveUserDTO.liveClassifyId > 0">
+                and r.live_classify_id = #{liveUserDTO.liveClassifyId}
+            </if>
+            <if test="liveUserDTO.userStatus != null">
+                and r.user_status = #{liveUserDTO.userStatus}
+            </if>
+            <if test="liveUserDTO.telephone != null">
+                and l.telephone like CONCAT(CONCAT('%',#{liveUserDTO.telephone},'%'))
+            </if>
+            <if test="liveUserDTO.id != null and liveUserDTO.id > 0">
+                and l.id = #{liveUserDTO.id}
+            </if>
+        </if>
+
+    </select>
+    <select id="selectLiveUserList" resultType="org.springblade.im.live.entity.LiveUser">
+        select u.nickName as user_name,IFNULL(live.handling_fee,0) as handling_fee, live.*
+        from im_live_user live
+        left join im_user u on live.user_id = u.id
+        <where>
+            <if test="liveUser != null">
+                <if test="liveUser.begTime != null and liveUser.begTime != ''">
+                    and live.create_time >= #{liveUser.begTime}
+                </if>
+                <if test="liveUser.endTime != null and liveUser.endTime != ''">
+                    and #{liveUser.endTime} > live.create_time
+                </if>
+                <if test="liveUser.userId != null">
+                    and live.user_id = #{liveUser.userId}
+                </if>
+                <if test="liveUser.auditStatus != null">
+                    and live.audit_status = #{liveUser.auditStatus}
+                </if>
+                <if test="liveUser.telephone != null and liveUser.telephone != ''">
+                    and live.telephone like concat(concat('%', #{liveUser.telephone}), '%')
+                </if>
+                <if test="liveUser.id != null">
+                    and live.id = #{liveUser.id}
+                </if>
+            </if>
+        </where>
+        order by live.id desc
+    </select>
+
+    <select id="selectLiveAgentUserList" resultType="org.springblade.im.live.vo.LiveUserVO">
+        SELECT
+            l.id,
+            l.user_id,
+            u.nickName AS user_name,
+            l.telephone,
+            l.create_time,
+            IFNULL( lr.open_minute, 0 ) as open_minute,
+            IFNULL( lr.consumption_money, 0 ) as consumption_money,
+            IFNULL( lr.consumption_diamond, 0 ) as consumption_diamond,
+            r.user_status,
+            r.live_status,
+            r.create_time AS last_open_time
+        FROM
+            im_live_user AS l
+                LEFT JOIN
+            im_live_room AS r
+            ON
+                l.user_id = r.user_id
+                LEFT JOIN
+            im_user AS u
+            ON
+                l.user_id = u.id
+                LEFT JOIN
+            (
+                SELECT
+                    user_id,
+                    sum(
+                        TIMESTAMPDIFF( MINUTE, create_time, finish_time )) AS open_minute,
+                    sum(consumption_money) AS consumption_money,
+                    sum(consumption_diamond) AS consumption_diamond
+                FROM
+                    im_live_room_record
+                <if test="incomeBegTime != null and incomeBegTime != '' and incomeEndTime != null and incomeEndTime != '' ">
+                    WHERE
+                    create_time BETWEEN #{incomeBegTime} AND #{incomeEndTime}
+                </if>
+                GROUP BY
+                    user_id
+            ) AS lr
+            ON
+                l.user_id = lr.user_id
+            ${ew.customSqlSegment}
+    </select>
+
+    <select id="selectAgentLiveUserList" resultType="org.springblade.im.live.entity.LiveUser">
+        select u.nickName as user_name,live.user_id
+        from im_live_user live
+        left join im_user u on live.user_id = u.id
+        where agent_id = #{agentId}
+        <if test="userId != null != ''">
+            and live.user_id = #{userId}
+        </if>
+        <if test="nickName != null and nickName != ''">
+            and u.nickName = #{nickName}
+        </if>
+    </select>
+
+    <select id="selectLiveUserId" resultType="org.springblade.im.live.vo.LiveUserVO">
+        SELECT
+        l.introduction,
+        u.nickName,
+        u.headUrl
+        FROM
+        im_live_user l
+        LEFT JOIN im_user u ON l.user_id = u.id
+        where
+        l.audit_status = 1
+        AND
+        u.isdelete = 0
+        AND
+        l.user_id = #{anchorId}
+    </select>
+</mapper>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="org.springblade.im.mapper.LiveAgentMapper">
+
+    <!-- 通用查询映射结果 -->
+    <resultMap id="liveAgentResultMap" type="org.springblade.im.live.entity.LiveAgent">
+        <id column="id" property="id"/>
+        <result column="user_id" property="userId"/>
+        <result column="contact_number" property="contactNumber"/>
+        <result column="email" property="email"/>
+        <result column="checkout_period" property="checkoutPeriod"/>
+        <result column="platform_commission" property="platformCommission"/>
+        <result column="bank_name" property="bankName"/>
+        <result column="bank_branch_name" property="bankBranchName"/>
+        <result column="payee" property="payee"/>
+        <result column="account" property="account"/>
+        <result column="status" property="status"/>
+        <result column="agent_type" property="agentType"/>
+        <result column="create_time" property="createTime"/>
+        <result column="update_time" property="updateTime"/>
+        <result column="operator" property="operator"/>
+        <result column="stores_count" property="storesCount"/>
+    </resultMap>
+
+
+    <select id="selectLiveAgentPage" resultMap="liveAgentResultMap">
+        select * from im_live_agent where is_deleted = 0
+    </select>
+
+</mapper>

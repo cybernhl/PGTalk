@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="org.springblade.im.mapper.VoiceChatBlackMapper">
+
+    <!-- 通用查询映射结果 -->
+    <resultMap id="voiceChatBlackResultMap" type="org.springblade.im.live.entity.VoiceChatBlack">
+        <id column="id" property="id"/>
+        <result column="user_id" property="userId"/>
+        <result column="voice_user_id" property="voiceUserId"/>
+        <result column="create_time" property="createTime"/>
+        <result column="update_time" property="updateTime"/>
+    </resultMap>
+
+    <select id="selectBlackList" resultType="org.springblade.im.live.vo.VoiceChatBlackVO">
+        select v.user_id, u.sign, u.nickName, u.headUrl, u.is_official_star
+        from im_voice_chat_black b
+                 inner join im_voice_chat_user v on b.voice_user_id = v.user_id
+                 inner join im_user u on v.user_id = u.id
+        where b.user_id = #{userId}
+    </select>
+
+</mapper>

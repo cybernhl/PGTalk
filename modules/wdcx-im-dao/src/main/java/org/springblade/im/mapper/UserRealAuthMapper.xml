@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="org.springblade.im.mapper.UserRealAuthMapper">
+
+    <!-- 通用查询映射结果 -->
+    <resultMap id="userRealAuthResultMap" type="org.springblade.im.user.entity.UserRealAuth">
+        <id column="id" property="id"/>
+        <result column="user_id" property="userId"/>
+        <result column="real_name" property="realName"/>
+        <result column="type" property="type"/>
+        <result column="contact_number" property="contactNumber"/>
+        <result column="card_no" property="cardNo"/>
+        <result column="front_url" property="frontUrl"/>
+        <result column="behind_url" property="behindUrl"/>
+        <result column="status" property="status"/>
+        <result column="remark" property="remark"/>
+        <result column="create_time" property="createTime"/>
+        <result column="update_time" property="updateTime"/>
+        <result column="operator" property="operator"/>
+        <result column="review_time" property="reviewTime"/>
+    </resultMap>
+
+
+    <select id="selectUserRealAuthPage" resultType="org.springblade.im.user.vo.UserRealAuthVO">
+		SELECT
+			ura.id,
+			ura.real_name,
+			ura.user_id,
+			ura.type,
+			ura.contact_number,
+			ura.card_no,
+			ura.front_url,
+			ura.behind_url,
+			ubc.card_no AS bank_card_no,
+			ubc.account,
+			ubc.bank_name,
+			ubc.bank_branch_name,
+			ubc.bank_url,
+			ura.`status`,
+			ura.remark,
+			ura.create_time,
+			ura.operator,
+			ura.review_time,
+			ura.nickName
+		FROM
+			( SELECT *, ( SELECT nickName FROM im_user WHERE id = user_Id ) AS nickName FROM im_user_real_auth ) ura
+				LEFT JOIN im_user_bank_card ubc ON ura.user_id = ubc.user_id
+        ${ew.customSqlSegment}
+    </select>
+
+    <select id="userRealAuthDetail" resultType="org.springblade.im.user.vo.UserRealAuthVO">
+        SELECT
+        ura.id,
+        ura.real_name,
+        ura.user_id,
+        ura.type,
+        ura.contact_number,
+        ura.card_no,
+        ura.front_url,
+        ura.behind_url,
+        ubc.card_no as bank_card_no,
+        ubc.account,
+        ubc.bank_name,
+        ubc.bank_branch_name,
+        ubc.bank_url,
+        ura.`status`,
+        ura.remark,
+        ura.create_time,
+        ura.operator,
+        ura.review_time,
+        u.nickName
+        FROM
+        im_user_real_auth AS ura
+        LEFT JOIN im_user AS u ON u.id = ura.user_id
+        LEFT JOIN im_user_bank_card AS ubc ON ubc.user_id = ura.user_id
+        ${ew.customSqlSegment}
+    </select>
+
+    <select id="exportUserRealAuth" resultType="org.springblade.im.excel.UserRealAuthExcelVo">
+        SELECT
+        ura.id,
+        ura.real_name,
+        ura.user_id,
+        ura.type,
+        ura.contact_number,
+        ura.card_no,
+        ura.front_url,
+        ura.behind_url,
+        ubc.card_no as bank_card_no,
+        ubc.account,
+        ubc.bank_name,
+        ubc.bank_branch_name,
+        ubc.bank_url,
+        ura.`status`,
+        ura.remark,
+        ura.create_time,
+        ura.operator,
+        ura.review_time,
+        u.nickName
+        FROM
+        im_user_real_auth AS ura
+        LEFT JOIN im_user AS u ON u.id = ura.user_id
+        LEFT JOIN im_user_bank_card AS ubc ON ubc.user_id = ura.user_id
+        ${ew.customSqlSegment}
+    </select>
+</mapper>

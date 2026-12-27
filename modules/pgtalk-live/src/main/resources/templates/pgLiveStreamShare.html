@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1,minimum-scale=1,maximum-scale=1,user-scalable=no" />
+    <title>${title}</title>
+    <meta name="description" content="${description}">
+    <link rel="shortcut icon" sizes="any" type="image/x-icon" href="${avatar?replace('http://','https://')}">
+    <link rel="apple-touch-icon-precomposed" href="${avatar?replace('http://','https://')}">
+    <meta property="og:image" content="${avatar?replace('http://','https://')}"/>
+    <meta property="og:url" content="${avatar?replace('http://','https://')}" />
+    <meta property="image" content="${avatar?replace('http://','https://')}">
+    <meta itemprop="image" content="${avatar?replace('http://','https://')}">
+    <style type="text/css">
+        .content{
+            position: absolute;
+            top: 0px;
+            bottom: 0px;
+            left: 0px;
+            right: 0px;
+            width: 100%;
+            height: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+        }
+        .tips-box{
+            margin-bottom: 20vh;
+        }
+        .tips-box .logo-s{
+            width: 19vw;
+            height: 19vw;
+        }
+        .tips-box .tips-info{
+            text-align: center;
+            color: #E6E6E6;
+            font-size: 13px;
+        }
+        .hiddenImg{
+            display: none;
+        }
+    </style>
+</head>
+<body>
+<div class="content">
+    <div class="tips-box">
+        <img src="${avatar?replace('http://','https://')}" class="hiddenImg">
+        <img src="../../image/g_pg_logo.png" class="logo-s">
+        <div class="tips-info">
+            loading...
+        </div>
+    </div>
+</div>
+</body>
+<script src="https://unpkg.com/callapp-lib@3.1.2/dist/index.umd.js"></script>
+<script src="https://lib.baomitu.com/jquery/3.6.0/jquery.min.js"></script>
+
+<script type="text/javascript">
+    var host = window.location.origin;
+    function gotodown() {
+        // $.ajax({
+        //     type: "get",
+        //     dataType: "json",
+        //     url: host + "/common/pgDownloadUrl",
+        //     success: function(result) {
+        //         window.location.href = result.data
+        //     },
+        //     error: function(err) {}
+        // });
+        window.location.href = host + '/pgTalk-operation/version/download/index'
+    }
+
+    var liveId = ${liveId}
+
+    function callApp(){
+        const options = {
+            scheme: {
+                protocol: 'pgtalkim'
+            },
+            intent: {
+                package: 'com.fbs.im.pgTalk',
+                scheme: 'pgtalkim'
+            },
+            timeout: '2000'
+        }
+        const callLib = new CallApp(options);
+        callLib.open({
+            path: 'live?liveId=' + liveId,
+            param: {
+
+            },//要传递的参数
+            callback(){
+                // window.location.href = 'https://meta.pgtalk.com/pgTalk-operation/version/download/index`
+                gotodown();
+            }
+        })
+    }
+    (function () {
+        callApp();
+    })()
+</script>
+</html>

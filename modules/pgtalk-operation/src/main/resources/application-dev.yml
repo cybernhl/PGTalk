@@ -1,0 +1,15 @@
+
+
+#数据源配置
+spring:
+  datasource:
+    url: ${blade.datasource.dev.url}
+    username: ${blade.datasource.dev.username}
+    password: ${blade.datasource.dev.password}
+  zipkin:
+    enabled: false
+
+pgtalk.application:
+    jzDownload: https://www.fubishi88.com/admin/test/app/h5/download.html
+    pgDownload: http://192.168.2.55/pgTalk-operation/version/download/index
+    ipAddressUrl: https://ip.cn/ip/${ipAddress}.html

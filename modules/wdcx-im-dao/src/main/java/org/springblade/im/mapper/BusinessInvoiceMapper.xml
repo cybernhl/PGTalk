@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="org.springblade.im.mapper.BusinessInvoiceMapper">
+
+    <!-- 通用查询映射结果 -->
+    <resultMap id="businessInvoiceResultMap" type="org.springblade.im.user.entity.BusinessInvoice">
+        <id column="id" property="id"/>
+        <result column="user_id" property="userId"/>
+        <result column="business_id" property="businessId"/>
+        <result column="customer_identifier" property="customerIdentifier"/>
+        <result column="customer_name" property="customerName"/>
+        <result column="customer_address" property="customerAddress"/>
+        <result column="customer_email" property="customerEmail"/>
+        <result column="create_time" property="createTime"/>
+        <result column="update_time" property="updateTime"/>
+    </resultMap>
+
+
+    <select id="selectBusinessInvoicePage" resultMap="businessInvoiceResultMap">
+        select * from im_business_invoice where is_deleted = 0
+    </select>
+
+
+    <select id="exportBusinessInvoice" resultType="org.springblade.im.excel.BusinessInvoiceExcelVo">
+        select * from im_business_invoice
+        ${ew.customSqlSegment}
+    </select>
+
+
+</mapper>

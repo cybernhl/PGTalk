@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="org.springblade.im.mapper.MovieSearchRecordMapper">
+
+    <!-- 通用查询映射结果 -->
+    <resultMap id="movieSearchRecordResultMap" type="org.springblade.im.movie.entity.MovieSearchRecord">
+        <id column="id" property="id"/>
+        <result column="user_id" property="userId"/>
+        <result column="keyword" property="keyword"/>
+        <result column="create_time" property="createTime"/>
+    </resultMap>
+
+
+    <select id="selectMovieSearchRecordPage" resultMap="movieSearchRecordResultMap">
+        select * from im_movie_search_record where is_deleted = 0
+    </select>
+
+
+    <select id="exportMovieSearchRecord" resultType="org.springblade.im.excel.MovieSearchRecordExcelVo">
+        select * from im_movie_search_record
+        ${ew.customSqlSegment}
+    </select>
+
+
+</mapper>

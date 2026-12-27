@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="org.springblade.im.mapper.LiveDetectYellowRecordMapper">
+
+    <!-- 通用查询映射结果 -->
+    <resultMap id="liveDetectYellowRecordResultMap" type="org.springblade.im.live.entity.LiveDetectYellowRecord">
+        <id column="id" property="id"/>
+        <result column="request_id" property="requestId"/>
+        <result column="anchor_id" property="anchorId"/>
+        <result column="screenshot" property="screenshot"/>
+        <result column="suggestion" property="suggestion"/>
+        <result column="status" property="status"/>
+        <result column="remark" property="remark"/>
+        <result column="record_id" property="recordId"/>
+        <result column="create_time" property="createTime"/>
+        <result column="update_time" property="updateTime"/>
+        <result column="operator" property="operator"/>
+        <result column="check_sum" property="checkSum"/>
+        <result column="scene" property="scene"/>
+    </resultMap>
+
+
+    <select id="selectLiveDetectYellowRecordPage" resultMap="liveDetectYellowRecordResultMap">
+        select * from im_live_detect_yellow_record where is_deleted = 0
+    </select>
+
+</mapper>

@@ -1,0 +1,348 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="org.springblade.im.mapper.WalletHistoryMapper">
+
+    <!-- 通用查询映射结果 -->
+    <resultMap id="walletHistoryResultMap" type="org.springblade.im.finance.entity.WalletHistory">
+        <result column="id" property="id"/>
+        <result column="userId" property="userId"/>
+        <result column="moneyType" property="moneyType"/>
+        <result column="amount" property="amount"/>
+        <result column="destType" property="destType"/>
+        <result column="destId" property="destId"/>
+        <result column="moneyDirect" property="moneyDirect"/>
+        <result column="content" property="content"/>
+        <result column="occurTime" property="occurTime"/>
+        <result column="formType" property="formType"/>
+        <result column="isdelete" property="isdelete"/>
+        <result column="wallet_type" property="walletType"/>
+        <result column="remark" property="remark"/>
+    </resultMap>
+
+
+    <select id="selectWalletHistoryPage" resultType="org.springblade.im.finance.vo.WalletHistoryVO">
+        SELECT wh.id,
+               wh.userId,
+               wh.moneyType,
+               wh.amount,
+               wh.destType,
+               wh.destId,
+               wh.moneyDirect,
+               wh.content,
+               wh.occurTime,
+               wh.formType,
+               wh.wallet_type,
+               wh.isdelete,
+               wh.remark,
+               CASE
+                   WHEN u.is_business = 1 THEN
+                       b.nick_name
+                   WHEN wh.destType = 2
+                       AND wh.moneyType = 5 THEN
+                       u.nickName
+                   WHEN wh.destType = 2
+                       AND wh.moneyType != 5 THEN
+                       g.NAME
+                   ELSE u.nickName
+                   END AS nickName
+        FROM im_wallet_history wh
+                 LEFT JOIN im_user u ON u.id = wh.destId
+                 LEFT JOIN im_group g ON g.id = wh.destId
+                 LEFT JOIN im_business b ON b.user_id = wh.destId
+            ${ew.customSqlSegment}
+    </select>
+    <select id="exportWalletHistory" resultType="org.springblade.im.excel.WalletHistoryExcelVo">
+        SELECT wh.id,
+               wh.userId,
+               wh.moneyType,
+               wh.amount,
+               wh.destType,
+               wh.destId,
+               wh.moneyDirect,
+               wh.content,
+               wh.occurTime,
+               wh.formType,
+               wh.wallet_type,
+               wh.isdelete,
+               wh.remark,
+               CASE
+                   WHEN u.is_business = 1 THEN
+                       b.nick_name
+                   WHEN wh.destType = 2
+                       AND wh.moneyType = 5 THEN
+                       u.nickName
+                   WHEN wh.destType = 2
+                       AND wh.moneyType != 5 THEN
+                       g.NAME
+                   ELSE u.nickName
+                   END AS nickName
+        FROM im_wallet_history wh
+                 LEFT JOIN im_user u ON u.id = wh.destId
+                 LEFT JOIN im_group g ON g.id = wh.destId
+                 LEFT JOIN im_business b ON b.user_id = wh.destId
+            ${ew.customSqlSegment}
+    </select>
+    <select id="selectListByTime" resultType="org.springblade.im.live.dto.VoiceUserIncomeDTO">
+        select userId, IFNULL(sum(amount), 0) as yesterdayIncome
+        from im_wallet_history
+        where moneyDirect = #{moneyDirect}
+          and wallet_type = #{walletType}
+          and occurTime >= #{begTime}
+          and #{endTime} > occurTime
+        GROUP BY userId
+    </select>
+    <select id="sumConsumptionMoney" resultType="java.util.Map">
+        SELECT userId, sum(total) AS total
+        FROM (SELECT userId, IFNULL(sum(amount), 0) AS total
+        FROM im_wallet_history
+        WHERE wallet_type = 0
+        AND moneyType IN (29, 38, 39, 44, 64, 78)
+        <if test="startTime != null and endTime != null">
+            AND occurTime BETWEEN #{startTime} AND #{endTime}
+        </if>
+        <if test="userIds != null and userIds.size() != 0">
+            and userId in
+            <foreach item="userId" collection="userIds" separator="," open="(" close=")" index="">
+                #{userId}
+            </foreach>
+        </if>
+        GROUP BY userId
+        UNION ALL
+        SELECT destId, IFNULL(sum(amount), 0) AS total
+        FROM im_wallet_history
+        WHERE wallet_type = 2
+        AND moneyType = 6
+        <if test="startTime != null and endTime != null">
+            AND occurTime BETWEEN #{startTime} AND #{endTime}
+        </if>
+        <if test="userIds != null and userIds.size() != 0">
+            and destId in
+            <foreach item="userId" collection="userIds" separator="," open="(" close=")" index="">
+                #{userId}
+            </foreach>
+        </if>
+        GROUP BY destId
+        UNION ALL
+        SELECT
+        user_id,
+        IFNUll(sum( price ), 0) AS total
+        FROM
+        im_user_prize_exchange_record
+        WHERE
+        `status` = 1
+        <if test="startTime != null and endTime != null">
+            AND complete_time BETWEEN FROM_UNIXTIME(#{startTime}/1000, '%Y-%m-%d %H:%i:%s') AND
+            FROM_UNIXTIME(#{endTime}/1000, '%Y-%m-%d %H:%i:%s')
+        </if>
+        <if test="userIds != null and userIds.size() != 0">
+            and user_id in
+            <foreach item="userId" collection="userIds" separator="," open="(" close=")" index="">
+                #{userId}
+            </foreach>
+        </if>
+        GROUP BY user_id) a
+        GROUP BY userId
+        HAVING sum(total) >= #{limit}
+    </select>
+    <select id="sumConsumptionMoneyTotal" resultType="java.math.BigDecimal">
+        SELECT IFNULL(sum(total), 0) AS total
+        FROM (SELECT sum(amount) AS total
+        FROM im_wallet_history
+        WHERE wallet_type = 0
+        AND moneyType IN (29, 38, 39, 44, 64, 78)
+        <if test="startTime != null and endTime != null">
+            AND occurTime BETWEEN #{startTime} AND #{endTime}
+        </if>
+        <if test="userIds != null and userIds.size() != 0">
+            and userId in
+            <foreach item="userId" collection="userIds" separator="," open="(" close=")" index="">
+                #{userId}
+            </foreach>
+        </if>
+        UNION ALL
+        SELECT sum(amount) AS total
+        FROM im_wallet_history
+        WHERE wallet_type = 2
+        AND moneyType = 6
+        <if test="startTime != null and endTime != null">
+            AND occurTime BETWEEN #{startTime} AND #{endTime}
+        </if>
+        <if test="userIds != null and userIds.size() != 0">
+            and destId in
+            <foreach item="userId" collection="userIds" separator="," open="(" close=")" index="">
+                #{userId}
+            </foreach>
+        </if>
+        UNION ALL
+        SELECT
+        IFNUll(sum( price ), 0) AS total
+        FROM
+        im_user_prize_exchange_record
+        WHERE
+        `status` = 1
+        <if test="startTime != null and endTime != null">
+            AND complete_time BETWEEN FROM_UNIXTIME(#{startTime}/1000, '%Y-%m-%d %H:%i:%s') AND
+            FROM_UNIXTIME(#{endTime}/1000, '%Y-%m-%d %H:%i:%s')
+        </if>
+        <if test="userIds != null and userIds.size() != 0">
+            and user_id in
+            <foreach item="userId" collection="userIds" separator="," open="(" close=")" index="">
+                #{userId}
+            </foreach>
+        </if>
+        ) a
+    </select>
+    <sql id="AgentWalletHistory">
+        select wh.*, b.nick_name
+        from im_business b
+                 inner join im_wallet_history wh on b.user_id = wh.userId
+                 left join im_user u on u.id = wh.destId
+            ${ew.customSqlSegment}
+    </sql>
+    <sql id="HavingCondition">
+        <choose>
+            <when
+                test="minRechargeAmount != null and minRechargeAmount > 0 and minConsumerAmount != null and minConsumerAmount > 0">
+                HAVING recharge_amount >= #{minRechargeAmount} and consumer_amount >= #{minConsumerAmount}
+            </when>
+            <otherwise>
+                <choose>
+                    <when test="minRechargeAmount != null and minRechargeAmount > 0">
+                        HAVING recharge_amount >= #{minRechargeAmount}
+                    </when>
+                    <otherwise>
+                        <choose>
+                            <when test="minConsumerAmount != null and minConsumerAmount > 0">
+                                HAVING consumer_amount >= #{minConsumerAmount}
+                            </when>
+                        </choose>
+                    </otherwise>
+                </choose>
+            </otherwise>
+        </choose>
+    </sql>
+    <select id="selectAgentWalletHistoryPage" resultType="org.springblade.im.finance.vo.WalletHistoryVO">
+        <include refid="AgentWalletHistory"/>
+    </select>
+    <select id="selectAgentWalletHistoryList" resultType="org.springblade.im.excel.WalletHistoryExcelVo">
+        <include refid="AgentWalletHistory"/>
+    </select>
+
+    <sql id="selectReport">
+        SELECT
+        userId,
+        createTime as registerTime,
+        recommandUserId,
+        sum(recharge_amount) AS recharge_amount,
+        sum(consumer_amount) AS consumer_amount
+        FROM (
+        SELECT
+        userId,
+        u.createTime,
+        u.recommandUserId,
+        sum(CASE WHEN moneyDirect = 1 THEN amount ELSE 0 END) as recharge_amount,
+        sum(CASE WHEN moneyDirect = - 1 THEN amount ELSE 0 END) as consumer_amount
+        FROM im_wallet_history h left join im_user u on u.id = h.userId
+        WHERE wallet_type = 0
+        <if test="moneyTypeList != null and moneyTypeList.size() != 0">
+            AND moneyType IN
+            <foreach item="moneyType" collection="moneyTypeList" separator="," open="(" close=")" index="">
+                #{moneyType}
+            </foreach>
+        </if>
+        <if test="excludeUserIdList != null and excludeUserIdList.size() != 0">
+            AND (u.recommandUserId NOT IN
+            <foreach item="recommandUserId" collection="excludeUserIdList" separator="," open="(" close=")" index="">
+                #{recommandUserId}
+            </foreach>
+            or u.recommandUserId is null
+            )
+        </if>
+        <if test="startTime != null and startTime != ''">
+            AND occurTime >= #{startTime}
+        </if>
+        <if test="endTime != null and endTime != ''">
+            AND #{endTime} > occurTime
+        </if>
+        <if test="registerStartTime != null and registerStartTime != ''">
+            AND u.createTime >= #{registerStartTime}
+        </if>
+        <if test="registerEndTime != null and registerEndTime != ''">
+            AND #{registerEndTime} > u.createTime
+        </if>
+        GROUP BY userId
+        UNION ALL
+        SELECT
+        destId,
+        u.createTime,
+        u.recommandUserId,
+        sum(CASE WHEN moneyDirect = 1 THEN amount ELSE 0 END) as recharge_amount,
+        sum(CASE WHEN moneyDirect = - 1 THEN amount ELSE 0 END) as consumer_amount
+        FROM im_wallet_history h left join im_user u on u.id = h.destId
+        WHERE wallet_type = 2
+        AND moneyType = 6
+        <if test="excludeUserIdList != null and excludeUserIdList.size() != 0">
+            AND (u.recommandUserId NOT IN
+            <foreach item="recommandUserId" collection="excludeUserIdList" separator="," open="(" close=")" index="">
+                #{recommandUserId}
+            </foreach>
+            or u.recommandUserId is null
+            )
+        </if>
+        <if test="startTime != null and startTime != ''">
+            AND occurTime >= #{startTime}
+        </if>
+        <if test="endTime != null and endTime != ''">
+            AND occurTime >= #{endTime}
+        </if>
+        <if test="registerStartTime != null and registerStartTime != ''">
+            AND u.createTime >= #{registerStartTime}
+        </if>
+        <if test="registerEndTime != null and registerEndTime != ''">
+            AND #{registerEndTime} > u.createTime
+        </if>
+        GROUP BY destId
+        UNION ALL
+        SELECT
+        user_id,
+        u.createTime as registerTime,
+        u.recommandUserId,
+        0 as recharge_amount,
+        IFNUll(sum(price), 0) AS consumer_amount
+        FROM im_user_prize_exchange_record r left join im_user u on u.id = r.user_id
+        WHERE r.`status` = 1
+        <if test="excludeUserIdList != null and excludeUserIdList.size() != 0">
+            AND (u.recommandUserId NOT IN
+            <foreach item="recommandUserId" collection="excludeUserIdList" separator="," open="(" close=")" index="">
+                #{recommandUserId}
+            </foreach>
+            or u.recommandUserId is null
+            )
+        </if>
+        <if test="startTime != null and startTime != ''">
+            AND complete_time >= FROM_UNIXTIME(#{startTime} / 1000,'%Y-%m-%d %H:%i:%s')
+        </if>
+        <if test="endTime != null and endTime != ''">
+            AND FROM_UNIXTIME(#{endTime} / 1000,'%Y-%m-%d %H:%i:%s') > complete_time
+        </if>
+        <if test="registerStartTime != null and registerStartTime != ''">
+            AND u.createTime >= #{registerStartTime}
+        </if>
+        <if test="registerEndTime != null and registerEndTime != ''">
+            AND #{registerEndTime} > u.createTime
+        </if>
+        GROUP BY user_id
+        ) a
+        GROUP BY userId
+        <include refid="HavingCondition"/>
+    </sql>
+
+    <select id="selectWalletHistoryReport" resultType="org.springblade.im.finance.vo.WalletHistoryReportVO">
+        <include refid="selectReport"/>
+    </select>
+
+    <select id="exportWalletHistoryReport" resultType="org.springblade.im.excel.WalletHistoryReportExcelVO">
+        <include refid="selectReport"/>
+    </select>
+
+</mapper>

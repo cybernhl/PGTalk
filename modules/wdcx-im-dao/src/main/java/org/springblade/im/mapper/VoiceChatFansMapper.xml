@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="org.springblade.im.mapper.VoiceChatFansMapper">
+
+    <!-- 通用查询映射结果 -->
+    <resultMap id="BaseResultMap" type="org.springblade.im.live.entity.VoiceChatFans">
+        <id column="id" property="id"/>
+        <result column="voice_chat_user_id" property="voiceChatUserId"/>
+        <result column="fans_user_id" property="fansUserId"/>
+        <result column="subscribe_time" property="subscribeTime"/>
+        <result column="is_subscribe" property="isSubscribe"/>
+    </resultMap>
+    <select id="getSubscribeList" resultType="org.springblade.im.live.vo.VoiceChatSubscribe">
+        select f.voice_chat_user_id as userId, u.headUrl, u.nickName, u.sign, u.is_official_star
+        from im_voice_chat_fans f
+                 inner join im_user u on f.voice_chat_user_id = u.id
+        where f.is_subscribe = 1
+          and f.voice_chat_user_id = #{fansUserId}
+        order by f.subscribe_time desc
+    </select>
+    <select id="selectFansList" resultType="java.util.Map">
+        select fans.fans_user_id as fansUserId, user.nickName as fansNickName, user.headUrl as fansHeadUrl, user.sign, user.is_official_star as isOfficialStar
+        from im_voice_chat_fans fans
+                 left join im_user user on fans.fans_user_id = user.id
+        where fans.voice_chat_user_id = #{voiceUserId}
+          and fans.is_subscribe = 1
+    </select>
+    <!--追踪我的-->
+    <select id="selectFansCount" resultType="java.lang.Integer">
+        select count(*)
+        from im_voice_chat_fans fans
+                 inner join im_voice_chat_user user on fans.fans_user_id = user.user_id
+                 LEFT JOIN im_voice_chat_black b on fans.fans_user_id = b.voice_user_id and b.user_id = #{userId}
+        where fans.is_subscribe = 1 and user.open_voice_chat = 1 and b.id IS NULL
+          and user.user_status = 1 and fans.voice_chat_user_id = #{userId}
+    </select>
+    <!--我追踪的-->
+    <select id="selectSubscribeCount" resultType="java.lang.Integer">
+        select count(*)
+        from im_voice_chat_fans fans
+                 inner join im_voice_chat_user user on fans.voice_chat_user_id = user.user_id
+                 LEFT JOIN im_voice_chat_black b on fans.voice_chat_user_id = b.voice_user_id and b.user_id = #{userId}
+        where fans.is_subscribe = 1 and user.open_voice_chat = 1  and b.id IS NULL
+          and user.user_status = 1 and fans.fans_user_id = #{userId}
+    </select>
+    <select id="selectVoiceFansCount" resultType="java.util.Map">
+        select voice_chat_user_id as userId, count(1) as fansCount
+        from im_voice_chat_fans
+        where is_subscribe = 1 and voice_chat_user_id in
+        <foreach collection="userIdList" index="index" item="item" open="(" separator="," close=")">
+            #{item}
+        </foreach>
+        GROUP BY voice_chat_user_id
+    </select>
+
+</mapper>

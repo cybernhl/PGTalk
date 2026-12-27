@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="org.springblade.im.mapper.MovieSetMapper">
+
+    <!-- 通用查询映射结果 -->
+    <resultMap id="movieSetResultMap" type="org.springblade.im.movie.entity.MovieSet">
+        <id column="id" property="id"/>
+        <result column="movie_id" property="movieId"/>
+        <result column="movie_set_title" property="movieSetTitle"/>
+        <result column="movie_set_cover" property="movieSetCover"/>
+        <result column="duration" property="duration"/>
+        <result column="movie_set_price" property="movieSetPrice"/>
+        <result column="movie_source" property="movieSource"/>
+        <result column="movie_set_url" property="movieSetUrl"/>
+        <result column="movie_set_source_url" property="movieSetSourceUrl"/>
+        <result column="create_time" property="createTime"/>
+        <result column="update_time" property="updateTime"/>
+        <result column="operator" property="operator"/>
+    </resultMap>
+
+
+    <select id="selectMovieSetPage" resultMap="movieSetResultMap">
+        select *
+        from im_movie_set
+    </select>
+
+
+    <select id="exportMovieSet" resultType="org.springblade.im.excel.MovieSetExcelVo">
+        select *
+        from im_movie_set ${ew.customSqlSegment}
+    </select>
+
+    <sql id="movieSet">
+        select s.*, r.id as buy_record_id, s.id IN (SELECT movie_set_id FROM `im_movie_praise` WHERE `user_id` = #{userId} and praise_type = 0 and status = 1 and movie_id = s.movie_id) as praise
+        from im_movie_set s
+        left join im_movie_buy_records r on s.movie_id = r.movie_id and s.episode_number = r.episode_number and r.status = 1 and r.user_id = #{userId}
+    </sql>
+
+    <select id="selectMovieSetList" resultType="org.springblade.im.movie.vo.MovieSetDetailVO">
+        <include refid="movieSet" />
+        where s.movie_id = #{movieId} and s.is_deleted = 0
+        order by s.episode_number,s.create_time,s.id
+    </select>
+    <select id="getMovieSetDetail" resultType="org.springblade.im.movie.vo.MovieSetDetailVO">
+        <include refid="movieSet" />
+        where s.movie_id = #{movieId} and s.is_deleted = 0
+        <if test="movieSetId != null">
+            and s.id = #{movieSetId}
+        </if>
+    </select>
+
+</mapper>

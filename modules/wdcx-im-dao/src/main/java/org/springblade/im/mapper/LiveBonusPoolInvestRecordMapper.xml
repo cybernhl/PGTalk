@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="org.springblade.im.mapper.LiveBonusPoolInvestRecordMapper">
+
+    <!-- 通用查询映射结果 -->
+    <resultMap id="liveBonusPoolInvestRecordResultMap" type="org.springblade.im.live.entity.LiveBonusPoolInvestRecord">
+        <id column="id" property="id"/>
+        <result column="user_id" property="userId"/>
+        <result column="amount" property="amount"/>
+        <result column="prize_type" property="prizeType"/>
+        <result column="repay_amount" property="repayAmount"/>
+        <result column="repay_multiple" property="repayMultiple"/>
+        <result column="create_time" property="createTime"/>
+        <result column="update_time" property="updateTime"/>
+    </resultMap>
+
+
+    <select id="selectLiveBonusPoolInvestRecordPage" resultMap="liveBonusPoolInvestRecordResultMap">
+        select * from im_live_bonus_pool_invest_record where is_deleted = 0
+    </select>
+
+
+    <select id="exportLiveBonusPoolInvestRecord" resultType="org.springblade.im.excel.LiveBonusPoolInvestRecordExcelVo">
+        select * from im_live_bonus_pool_invest_record
+        ${ew.customSqlSegment}
+    </select>
+
+
+</mapper>

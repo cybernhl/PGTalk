@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="org.springblade.im.mapper.ApplicationMapper">
+
+    <!-- 通用查询映射结果 -->
+    <resultMap id="applicationResultMap" type="org.springblade.im.third.entity.Application">
+        <id column="id" property="id"/>
+        <result column="name" property="name"/>
+        <result column="introduction" property="introduction"/>
+        <result column="open_type" property="openType"/>
+        <result column="app_type" property="appType"/>
+        <result column="biz_type" property="bizType"/>
+        <result column="status" property="status"/>
+        <result column="app_url" property="appUrl"/>
+        <result column="app_logo" property="appLogo"/>
+        <result column="operator" property="operator"/>
+        <result column="sort" property="sort"/>
+        <result column="carry_token" property="carryToken"/>
+        <result column="create_time" property="createTime"/>
+        <result column="update_time" property="updateTime"/>
+        <result column="extend_data" property="extendData"/>
+    </resultMap>
+
+
+    <select id="selectApplicationPage" resultMap="applicationResultMap">
+        select * from im_application where is_deleted = 0
+    </select>
+
+    <select id="selectApplicationEnable" resultType="java.util.Map">
+        select param_key as _key , param_value as _value from blade_param
+        where param_key = 'IsEnableApplication' or param_key = 'ApplicationMainLogo'
+    </select>
+
+    <update id="updateApplicationEnable">
+        update blade_param set param_value = #{value} where param_key = #{key}
+    </update>
+
+    <select id="selectApplicationList" resultMap="applicationResultMap">
+        select name,
+               introduction,
+               open_type,
+               app_url,
+               app_logo,
+               carry_token,
+               app_type,
+               extend_data
+        from im_application
+        where status = 1 and biz_type = #{type}
+        order by sort, create_time
+    </select>
+
+
+</mapper>

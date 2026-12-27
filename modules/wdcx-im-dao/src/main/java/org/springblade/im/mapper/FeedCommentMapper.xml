@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="org.springblade.im.mapper.FeedCommentMapper">
+
+    <!-- 通用查询映射结果 -->
+    <resultMap id="feedCommentResultMap" type="org.springblade.im.feed.entity.FeedComment">
+        <id column="id" property="id"/>
+        <result column="feed_id" property="feedId"/>
+        <result column="user_id" property="userId"/>
+        <result column="user_name" property="userName"/>
+        <result column="user_head_url" property="userHeadUrl"/>
+        <result column="reply_user_id" property="replyUserId"/>
+        <result column="reply_user_name" property="replyUserName"/>
+        <result column="reply_user_head_url" property="replyUserHeadUrl"/>
+        <result column="comment_text" property="commentText"/>
+        <result column="create_time" property="createTime"/>
+    </resultMap>
+
+
+    <select id="selectFeedCommentPage" resultMap="feedCommentResultMap">
+        select * from im_feed_comment where is_deleted = 0
+    </select>
+
+</mapper>
