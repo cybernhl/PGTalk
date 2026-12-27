@@ -1,0 +1,154 @@
+Starting a Gradle Daemon (subsequent builds will be faster)
+> Task :modules:blade-biz-common:processResources
+> Task :modules:blade-gateway-app:processResources
+> Task :modules:blade-core-launch:processResources
+> Task :modules:blade-starter-ribbon:processResources
+> Task :modules:blade-starter-jwt:processResources
+> Task :modules:blade-starter-metrics:processResources
+> Task :modules:blade-core-auto:compileJava FROM-CACHE
+> Task :modules:blade-core-auto:processResources
+> Task :modules:blade-core-auto:classes
+> Task :modules:blade-core-auto:jar
+> Task :modules:blade-core-launch:compileJava FROM-CACHE
+> Task :modules:blade-core-launch:classes
+> Task :modules:blade-starter-metrics:compileJava FROM-CACHE
+> Task :modules:blade-starter-metrics:classes
+> Task :modules:blade-starter-ribbon:compileJava FROM-CACHE
+> Task :modules:blade-starter-jwt:compileJava FROM-CACHE
+> Task :modules:blade-starter-jwt:classes
+> Task :modules:blade-starter-metrics:jar
+> Task :modules:blade-starter-ribbon:classes
+> Task :modules:blade-starter-jwt:jar
+> Task :modules:blade-core-launch:jar
+> Task :modules:blade-starter-ribbon:jar
+> Task :modules:blade-biz-common:compileJava FROM-CACHE
+> Task :modules:blade-biz-common:classes
+> Task :modules:blade-biz-common:jar
+> Task :modules:blade-gateway-app:compileJava FROM-CACHE
+> Task :modules:blade-gateway-app:classes
+
+> Task :modules:blade-gateway-app:runApp
+18:51:30,643 |-INFO in ch.qos.logback.classic.LoggerContext[logback] - Could NOT find resource [logback-test.xml]
+18:51:30,643 |-INFO in ch.qos.logback.classic.LoggerContext[logback] - Could NOT find resource [logback.groovy]
+18:51:30,643 |-INFO in ch.qos.logback.classic.LoggerContext[logback] - Found resource [logback.xml] at [file:/home/runner/work/PGTalk/PGTalk/modules/blade-gateway-app/build/resources/main/logback.xml]
+18:51:30,700 |-INFO in ch.qos.logback.classic.joran.action.ConfigurationAction - debug attribute not set
+18:51:30,703 |-INFO in ch.qos.logback.classic.joran.action.ConfigurationAction - Will scan for changes in [file:/home/runner/work/PGTalk/PGTalk/modules/blade-gateway-app/build/resources/main/logback.xml] 
+18:51:30,703 |-INFO in ch.qos.logback.classic.joran.action.ConfigurationAction - Setting ReconfigureOnChangeTask scanning period to 1 seconds
+18:51:30,704 |-INFO in ch.qos.logback.classic.joran.action.ContextNameAction - Setting logger context name as [logback]
+18:51:30,704 |-INFO in ch.qos.logback.core.joran.action.ConversionRuleAction - registering conversion word clr with class [org.springframework.boot.logging.logback.ColorConverter]
+18:51:30,704 |-INFO in ch.qos.logback.core.joran.action.ConversionRuleAction - registering conversion word wex with class [org.springframework.boot.logging.logback.WhitespaceThrowableProxyConverter]
+18:51:30,705 |-INFO in ch.qos.logback.core.joran.action.ConversionRuleAction - registering conversion word wEx with class [org.springframework.boot.logging.logback.ExtendedWhitespaceThrowableProxyConverter]
+18:51:30,707 |-INFO in ch.qos.logback.core.joran.action.AppenderAction - About to instantiate appender of type [ch.qos.logback.core.ConsoleAppender]
+18:51:30,711 |-INFO in ch.qos.logback.core.joran.action.AppenderAction - Naming appender as [console]
+18:51:30,749 |-INFO in ch.qos.logback.core.joran.action.AppenderAction - About to instantiate appender of type [ch.qos.logback.core.rolling.RollingFileAppender]
+18:51:30,751 |-INFO in ch.qos.logback.core.joran.action.AppenderAction - Naming appender as [accessInfoLog]
+18:51:30,766 |-INFO in c.q.l.core.rolling.TimeBasedRollingPolicy@1776957250 - Will use gz compression
+18:51:30,768 |-INFO in c.q.l.core.rolling.TimeBasedRollingPolicy@1776957250 - Will use the pattern logs/gateway/%d{yyyy-MM-dd}/gateway-info-%d{yyyy-MM-dd}.%i.log for the active file
+18:51:30,770 |-INFO in ch.qos.logback.core.rolling.SizeAndTimeBasedFNATP@4b952a2d - The date pattern is 'yyyy-MM-dd' from file name pattern 'logs/gateway/%d{yyyy-MM-dd}/gateway-info-%d{yyyy-MM-dd}.%i.log.gz'.
+18:51:30,770 |-INFO in ch.qos.logback.core.rolling.SizeAndTimeBasedFNATP@4b952a2d - Roll-over at midnight.
+18:51:30,773 |-INFO in ch.qos.logback.core.rolling.SizeAndTimeBasedFNATP@4b952a2d - Setting initial period to Sun Dec 27 18:51:30 UTC 2026
+18:51:30,773 |-WARN in ch.qos.logback.core.rolling.SizeAndTimeBasedFNATP@4b952a2d - SizeAndTimeBasedFNATP is deprecated. Use SizeAndTimeBasedRollingPolicy instead
+18:51:30,773 |-WARN in ch.qos.logback.core.rolling.SizeAndTimeBasedFNATP@4b952a2d - For more information see http://logback.qos.ch/manual/appenders.html#SizeAndTimeBasedRollingPolicy
+18:51:30,776 |-INFO in ch.qos.logback.core.rolling.RollingFileAppender[accessInfoLog] - Active log file name: logs/gateway/2026-12-27/gateway-info-2026-12-27.0.log
+18:51:30,776 |-INFO in ch.qos.logback.core.rolling.RollingFileAppender[accessInfoLog] - File property is set to [null]
+18:51:30,777 |-INFO in ch.qos.logback.core.joran.action.AppenderAction - About to instantiate appender of type [ch.qos.logback.core.rolling.RollingFileAppender]
+18:51:30,777 |-INFO in ch.qos.logback.core.joran.action.AppenderAction - Naming appender as [accessErrorLog]
+18:51:30,778 |-INFO in c.q.l.core.rolling.TimeBasedRollingPolicy@827966648 - Will use gz compression
+18:51:30,778 |-INFO in c.q.l.core.rolling.TimeBasedRollingPolicy@827966648 - Will use the pattern logs/gateway/%d{yyyy-MM-dd}/gateway-error-%d{yyyy-MM-dd}.%i.log for the active file
+18:51:30,779 |-INFO in ch.qos.logback.core.rolling.SizeAndTimeBasedFNATP@73846619 - The date pattern is 'yyyy-MM-dd' from file name pattern 'logs/gateway/%d{yyyy-MM-dd}/gateway-error-%d{yyyy-MM-dd}.%i.log.gz'.
+18:51:30,779 |-INFO in ch.qos.logback.core.rolling.SizeAndTimeBasedFNATP@73846619 - Roll-over at midnight.
+18:51:30,779 |-INFO in ch.qos.logback.core.rolling.SizeAndTimeBasedFNATP@73846619 - Setting initial period to Sun Dec 27 18:51:30 UTC 2026
+18:51:30,779 |-WARN in ch.qos.logback.core.rolling.SizeAndTimeBasedFNATP@73846619 - SizeAndTimeBasedFNATP is deprecated. Use SizeAndTimeBasedRollingPolicy instead
+18:51:30,779 |-WARN in ch.qos.logback.core.rolling.SizeAndTimeBasedFNATP@73846619 - For more information see http://logback.qos.ch/manual/appenders.html#SizeAndTimeBasedRollingPolicy
+18:51:30,780 |-INFO in ch.qos.logback.core.rolling.RollingFileAppender[accessErrorLog] - Active log file name: logs/gateway/2026-12-27/gateway-error-2026-12-27.0.log
+18:51:30,780 |-INFO in ch.qos.logback.core.rolling.RollingFileAppender[accessErrorLog] - File property is set to [null]
+18:51:30,780 |-INFO in ch.qos.logback.core.joran.action.AppenderAction - About to instantiate appender of type [ch.qos.logback.classic.AsyncAppender]
+18:51:30,782 |-INFO in ch.qos.logback.core.joran.action.AppenderAction - Naming appender as [infoAsync]
+18:51:30,782 |-INFO in ch.qos.logback.core.joran.action.AppenderRefAction - Attaching appender named [accessInfoLog] to ch.qos.logback.classic.AsyncAppender[infoAsync]
+18:51:30,782 |-INFO in ch.qos.logback.classic.AsyncAppender[infoAsync] - Attaching appender named [accessInfoLog] to AsyncAppender.
+18:51:30,782 |-INFO in ch.qos.logback.classic.AsyncAppender[infoAsync] - Setting discardingThreshold to 51
+18:51:30,782 |-INFO in ch.qos.logback.core.joran.action.AppenderAction - About to instantiate appender of type [ch.qos.logback.classic.AsyncAppender]
+18:51:30,782 |-INFO in ch.qos.logback.core.joran.action.AppenderAction - Naming appender as [errorAsync]
+18:51:30,782 |-INFO in ch.qos.logback.core.joran.action.AppenderRefAction - Attaching appender named [accessErrorLog] to ch.qos.logback.classic.AsyncAppender[errorAsync]
+18:51:30,782 |-INFO in ch.qos.logback.classic.AsyncAppender[errorAsync] - Attaching appender named [accessErrorLog] to AsyncAppender.
+18:51:30,782 |-INFO in ch.qos.logback.classic.AsyncAppender[errorAsync] - Setting discardingThreshold to 51
+18:51:30,783 |-INFO in ch.qos.logback.classic.joran.action.LoggerAction - Setting level of logger [reactor.netty.http.server.AccessLog] to INFO
+18:51:30,783 |-INFO in ch.qos.logback.classic.joran.action.LoggerAction - Setting additivity of logger [reactor.netty.http.server.AccessLog] to false
+18:51:30,783 |-INFO in ch.qos.logback.core.joran.action.AppenderRefAction - Attaching appender named [infoAsync] to Logger[reactor.netty.http.server.AccessLog]
+18:51:30,783 |-INFO in ch.qos.logback.classic.joran.action.LoggerAction - Setting level of logger [reactor.netty.http.server.AccessLog] to ERROR
+18:51:30,783 |-INFO in ch.qos.logback.classic.joran.action.LoggerAction - Setting additivity of logger [reactor.netty.http.server.AccessLog] to false
+18:51:30,783 |-INFO in ch.qos.logback.core.joran.action.AppenderRefAction - Attaching appender named [errorAsync] to Logger[reactor.netty.http.server.AccessLog]
+18:51:30,783 |-INFO in ch.qos.logback.classic.joran.action.RootLoggerAction - Setting level of ROOT logger to INFO
+18:51:30,783 |-INFO in ch.qos.logback.core.joran.action.AppenderRefAction - Attaching appender named [console] to Logger[ROOT]
+18:51:30,783 |-INFO in ch.qos.logback.core.joran.action.AppenderRefAction - Attaching appender named [infoAsync] to Logger[ROOT]
+18:51:30,783 |-INFO in ch.qos.logback.core.joran.action.AppenderRefAction - Attaching appender named [errorAsync] to Logger[ROOT]
+18:51:30,783 |-INFO in ch.qos.logback.classic.joran.action.ConfigurationAction - End of configuration.
+18:51:30,784 |-INFO in ch.qos.logback.classic.joran.JoranConfigurator@4bec1f0c - Registering current configuration as safe fallback point
+
+----启动中，读取到的环境变量:[dev]，jar地址:[/home/runner/work/PGTalk/PGTalk/modules/blade-gateway-app/build/classes/java/main/]----
+2026-12-27 18:51:31.271  INFO 4166 --- [kground-preinit] o.h.validator.internal.util.Version      : HV000001: Hibernate Validator 6.1.7.Final
+            ______  _             _       ___   ___
+            | ___ \| |           | |      \  \ /  /
+            | |_/ /| |  __ _   __| |  ___  \  V  /
+            | ___ \| | / _` | / _` | / _ \   > <
+            | |_/ /| || (_| || (_| ||  __/ /  .  \
+            \____/ |_| \__,_| \__,_| \___|/__/ \__\
+
+:: BladeX :: blade-gateway:dev :: Running SpringBoot 2.3.12.RELEASE :: 
+
+2026-12-27 18:51:31.812  INFO 4166 --- [           main] org.reflections.Reflections              : Reflections took 26 ms to scan 1 urls, producing 3 keys and 6 values 
+2026-12-27 18:51:31.836  INFO 4166 --- [           main] org.reflections.Reflections              : Reflections took 12 ms to scan 1 urls, producing 4 keys and 9 values 
+2026-12-27 18:51:31.851  INFO 4166 --- [           main] org.reflections.Reflections              : Reflections took 13 ms to scan 1 urls, producing 3 keys and 10 values 
+2026-12-27 18:51:31.966  INFO 4166 --- [           main] org.reflections.Reflections              : Reflections took 113 ms to scan 191 urls, producing 0 keys and 0 values 
+2026-12-27 18:51:31.980  INFO 4166 --- [           main] org.reflections.Reflections              : Reflections took 13 ms to scan 1 urls, producing 1 keys and 5 values 
+2026-12-27 18:51:31.997  INFO 4166 --- [           main] org.reflections.Reflections              : Reflections took 15 ms to scan 1 urls, producing 1 keys and 7 values 
+2026-12-27 18:51:32.013  INFO 4166 --- [           main] org.reflections.Reflections              : Reflections took 13 ms to scan 1 urls, producing 2 keys and 8 values 
+2026-12-27 18:51:32.092  INFO 4166 --- [           main] org.reflections.Reflections              : Reflections took 78 ms to scan 191 urls, producing 0 keys and 0 values 
+2026-12-27 18:51:32.731  WARN 4166 --- [           main] c.a.c.n.c.NacosPropertySourceBuilder     : Ignore the empty nacos configuration and get it based on dataId[blade.yaml] & group[DEFAULT_GROUP]
+2026-12-27 18:51:32.740  WARN 4166 --- [           main] c.a.c.n.c.NacosPropertySourceBuilder     : Ignore the empty nacos configuration and get it based on dataId[blade-dev.yaml] & group[DEFAULT_GROUP]
+2026-12-27 18:51:32.747  WARN 4166 --- [           main] c.a.c.n.c.NacosPropertySourceBuilder     : Ignore the empty nacos configuration and get it based on dataId[blade-gateway] & group[DEFAULT_GROUP]
+2026-12-27 18:51:32.753  WARN 4166 --- [           main] c.a.c.n.c.NacosPropertySourceBuilder     : Ignore the empty nacos configuration and get it based on dataId[blade-gateway.yaml] & group[DEFAULT_GROUP]
+2026-12-27 18:51:32.760  WARN 4166 --- [           main] c.a.c.n.c.NacosPropertySourceBuilder     : Ignore the empty nacos configuration and get it based on dataId[blade-gateway-dev.yaml] & group[DEFAULT_GROUP]
+2026-12-27 18:51:32.761  INFO 4166 --- [           main] b.c.PropertySourceBootstrapConfiguration : Located property source: [BootstrapPropertySource {name='bootstrapProperties-blade-gateway-dev.yaml,DEFAULT_GROUP'}, BootstrapPropertySource {name='bootstrapProperties-blade-gateway.yaml,DEFAULT_GROUP'}, BootstrapPropertySource {name='bootstrapProperties-blade-gateway,DEFAULT_GROUP'}, BootstrapPropertySource {name='bootstrapProperties-blade-dev.yaml,DEFAULT_GROUP'}, BootstrapPropertySource {name='bootstrapProperties-blade.yaml,DEFAULT_GROUP'}]
+2026-12-27 18:51:32.767  INFO 4166 --- [           main] o.s.gateway.GateWayApplication           : The following profiles are active: dev
+2026-12-27 18:51:33.481  INFO 4166 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode!
+2026-12-27 18:51:33.485  INFO 4166 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-12-27 18:51:33.516  INFO 4166 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 17ms. Found 0 Redis repository interfaces.
+2026-12-27 18:51:33.575  WARN 4166 --- [           main] o.s.boot.actuate.endpoint.EndpointId     : Endpoint ID 'service-registry' contains invalid characters, please migrate to a valid format.
+2026-12-27 18:51:33.590  WARN 4166 --- [           main] o.s.boot.actuate.endpoint.EndpointId     : Endpoint ID 'hystrix.stream' contains invalid characters, please migrate to a valid format.
+2026-12-27 18:51:33.706  INFO 4166 --- [           main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=0f791080-49ad-36b1-bca2-c1398a960920
+2026-12-27 18:51:33.727  INFO 4166 --- [           main] s.c.l.p.BladePropertySourcePostProcessor : BladePropertySourcePostProcessor init.
+2026-12-27 18:51:33.727  INFO 4166 --- [           main] s.c.l.p.BladePropertySourcePostProcessor : BladePropertySourcePostProcessor process @BladePropertySource bean.
+2026-12-27 18:51:33.755  WARN 4166 --- [           main] s.c.l.p.BladePropertySourcePostProcessor : Not found @BladePropertySource on spring bean class.
+2026-12-27 18:51:33.958  INFO 4166 --- [           main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration' of type [org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2026-12-27 18:51:33.960  INFO 4166 --- [           main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration$ReactiveLoadBalancerConfig' of type [org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration$ReactiveLoadBalancerConfig] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2026-12-27 18:51:33.962  INFO 4166 --- [           main] trationDelegate$BeanPostProcessorChecker : Bean 'deferringLoadBalancerExchangeFilterFunction' of type [org.springframework.cloud.client.loadbalancer.reactive.DeferringLoadBalancerExchangeFilterFunction] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2026-12-27 18:51:34.635  WARN 4166 --- [           main] c.n.c.sources.URLConfigurationSource     : No URLs will be polled as dynamic configuration sources.
+2026-12-27 18:51:34.636  INFO 4166 --- [           main] c.n.c.sources.URLConfigurationSource     : To enable URLs as dynamic configuration sources, define System property archaius.configurationSource.additionalUrls or make config.properties available on classpath.
+2026-12-27 18:51:34.641  WARN 4166 --- [           main] c.n.c.sources.URLConfigurationSource     : No URLs will be polled as dynamic configuration sources.
+2026-12-27 18:51:34.641  INFO 4166 --- [           main] c.n.c.sources.URLConfigurationSource     : To enable URLs as dynamic configuration sources, define System property archaius.configurationSource.additionalUrls or make config.properties available on classpath.
+2026-12-27 18:51:35.278  INFO 4166 --- [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [After]
+2026-12-27 18:51:35.278  INFO 4166 --- [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Before]
+2026-12-27 18:51:35.278  INFO 4166 --- [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Between]
+2026-12-27 18:51:35.278  INFO 4166 --- [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Cookie]
+2026-12-27 18:51:35.278  INFO 4166 --- [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Header]
+2026-12-27 18:51:35.278  INFO 4166 --- [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Host]
+2026-12-27 18:51:35.278  INFO 4166 --- [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Method]
+2026-12-27 18:51:35.278  INFO 4166 --- [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Path]
+2026-12-27 18:51:35.278  INFO 4166 --- [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Query]
+2026-12-27 18:51:35.278  INFO 4166 --- [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [ReadBody]
+2026-12-27 18:51:35.278  INFO 4166 --- [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [RemoteAddr]
+2026-12-27 18:51:35.278  INFO 4166 --- [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Weight]
+2026-12-27 18:51:35.278  INFO 4166 --- [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [CloudFoundryRouteService]
+2026-12-27 18:51:35.766  INFO 4166 --- [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 2 endpoint(s) beneath base path '/actuator'
+2026-12-27 18:51:35.855  INFO 4166 --- [           main] o.s.s.c.ThreadPoolTaskScheduler          : Initializing ExecutorService 'Nacos-Watch-Task-Scheduler'
+2026-12-27 18:51:35.881  INFO 4166 --- [           main] f.a.AutowiredAnnotationBeanPostProcessor : Inconsistent constructor declaration on bean with name 'org.springblade.core.launch.server.ServerInfo': single autowire-marked constructor flagged as optional - this constructor is effectively required since there is no default constructor to fall back to: public org.springblade.core.launch.server.ServerInfo(org.springframework.boot.autoconfigure.web.ServerProperties)
+2026-12-27 18:51:35.949  INFO 4166 --- [           main] o.s.s.c.ThreadPoolTaskScheduler          : Initializing ExecutorService 'taskScheduler'
+2026-12-27 18:51:36.078  INFO 4166 --- [           main] io.undertow                              : starting server: Undertow - 2.1.7.Final
+2026-12-27 18:51:36.089  INFO 4166 --- [           main] org.xnio                                 : XNIO version 3.8.0.Final
+2026-12-27 18:51:36.097  INFO 4166 --- [           main] org.xnio.nio                             : XNIO NIO Implementation Version 3.8.0.Final
+2026-12-27 18:51:36.200  INFO 4166 --- [           main] org.jboss.threads                        : JBoss Threads version 3.1.0.Final
+2026-12-27 18:51:36.264  INFO 4166 --- [           main] o.s.b.w.e.undertow.UndertowWebServer     : Undertow started on port(s) 18080 (http)
+2026-12-27 18:51:36.299  INFO 4166 --- [           main] c.a.c.n.registry.NacosServiceRegistry    : nacos registry, DEFAULT_GROUP blade-gateway 10.1.0.48:18080 register finished
+2026-12-27 18:51:36.303  INFO 4166 --- [           main] o.s.core.launch.StartEventListener       : ---[BLADE-GATEWAY]---启动完成，当前使用的端口:[18080]，环境变量:[dev]---
+2026-12-27 18:51:36.344  INFO 4166 --- [           main] o.s.gateway.GateWayApplication           : Started GateWayApplication in 5.423 seconds (JVM running for 5.866)

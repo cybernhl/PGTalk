@@ -1,0 +1,9 @@
+smoke target: http://127.0.0.1:18080
+GET  /actuator/health       -> 200 (application/vnd.spring-boot.actuator.v3+json) Spring Boot actuator health | {"status":"UP","components":{"discoveryComposite":{"status":"UP","components":{"discoveryClient":{"status":"UP","details":{"services":["blade-gateway"]}}}},"diskSpace":{"status":"UP","details":{"total
+GET  /actuator/info         -> 200 (application/vnd.spring-boot.actuator.v3+json) actuator info | {"version":"2.9.0.RELEASE","desc":"blade-gateway"}
+GET  /doc.html              -> 200 (text/html) Knife4j aggregation UI | <!DOCTYPE html><html lang=en><head><meta charset=utf-8><meta http-equiv=X-UA-Compatible content="IE=edge"><meta name=viewport content="width=device-width,initial-scale=1"><link rel=icon href=favicon.i
+GET  /swagger-resources     -> 404 (application/json) Knife4j aggregated resources | {"msg":"Failed to handle request [GET http://127.0.0.1:18080/swagger-resources]: 404 NOT_FOUND","code":404,"data":null}
+GET  /v2/api-docs           -> 404 (application/json) Swagger 2 api-docs | {"msg":"Failed to handle request [GET http://127.0.0.1:18080/v2/api-docs]: 404 NOT_FOUND","code":404,"data":null}
+GET  /                      -> 404 (application/json) root | {"msg":"Failed to handle request [GET http://127.0.0.1:18080/]: 404 NOT_FOUND","code":404,"data":null}
+NACOS instances blade-gateway-app -> 200 | {"name":"DEFAULT_GROUP@@blade-gateway-app","groupName":"DEFAULT_GROUP","clusters":"","cacheMillis":10000,"hosts":[],"lastRefTime":1798397498276,"checksum":"","allIPs":false,"reachProtectionThreshold":false,"valid":true}
+SMOKE OK
