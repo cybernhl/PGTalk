@@ -1,0 +1,1217 @@
+Starting a Gradle Daemon (subsequent builds will be faster)
+> Task :modules:blade-admin:processResources
+> Task :modules:blade-auth:processResources
+> Task :modules:blade-common:processResources
+> Task :modules:blade-biz-common:processResources
+> Task :modules:blade-core-cloud:processResources
+> Task :modules:blade-core-boot:processResources
+> Task :modules:blade-core-db:processResources
+> Task :modules:blade-core-context:processResources
+> Task :modules:blade-core-launch:processResources
+> Task :modules:blade-core-log4j2:processResources
+> Task :modules:blade-core-secure:processResources
+> Task :modules:blade-core-test:processResources
+> Task :modules:blade-core-tool:processResources
+> Task :modules:blade-desk:processResources
+> Task :modules:blade-desk-api:processResources
+> Task :modules:blade-dict-api:processResources
+> Task :modules:blade-develop:processResources
+> Task :modules:blade-flow:processResources
+> Task :modules:blade-flow-api:processResources
+> Task :modules:blade-gateway-admin:processResources
+> Task :modules:bank-sdk-mock-stub:compileJava
+> Task :modules:bank-sdk-mock-stub:processResources NO-SOURCE
+> Task :modules:bank-sdk-mock-stub:classes
+> Task :modules:blade-gateway-app:processResources
+> Task :modules:bank-sdk-mock-stub:jar
+> Task :modules:bank-sdk-mock-stub:assemble
+> Task :modules:blade-log:processResources
+> Task :modules:blade-core-auto:compileJava FROM-CACHE
+> Task :modules:blade-report:processResources
+> Task :modules:blade-core-auto:processResources
+> Task :modules:blade-core-auto:classes
+> Task :modules:blade-resource-api:processResources
+> Task :modules:blade-resource:processResources
+> Task :modules:blade-scope-api:processResources
+> Task :modules:blade-core-auto:jar
+> Task :modules:blade-starter-actuate:processResources
+> Task :modules:blade-starter-api-crypto:processResources
+> Task :modules:blade-core-launch:compileJava FROM-CACHE
+> Task :modules:blade-flow-design:processResources
+> Task :modules:blade-starter-metrics:compileJava FROM-CACHE
+> Task :modules:blade-starter-ribbon:compileJava FROM-CACHE
+> Task :modules:blade-starter-jwt:compileJava FROM-CACHE
+> Task :modules:blade-starter-prometheus:compileJava FROM-CACHE
+> Task :modules:blade-core-auto:assemble
+> Task :modules:blade-core-launch:classes
+> Task :modules:blade-common:compileJava FROM-CACHE
+> Task :modules:blade-core-launch:jar
+> Task :modules:blade-common:classes
+> Task :modules:blade-core-tool:compileJava FROM-CACHE
+> Task :modules:blade-common:jar
+> Task :modules:blade-biz-common:compileJava FROM-CACHE
+> Task :modules:blade-starter-auth:compileJava FROM-CACHE
+> Task :modules:blade-core-context:compileJava FROM-CACHE
+> Task :modules:blade-core-db:compileJava FROM-CACHE
+> Task :modules:blade-admin:compileJava FROM-CACHE
+> Task :modules:blade-admin:classes
+> Task :modules:blade-admin:jar
+> Task :modules:blade-admin:assemble
+> Task :modules:blade-starter-cache:compileJava FROM-CACHE
+> Task :modules:blade-starter-mybatis:compileJava FROM-CACHE
+> Task :modules:blade-starter-redis:compileJava FROM-CACHE
+> Task :modules:blade-starter-swagger:compileJava FROM-CACHE
+> Task :modules:blade-core-cloud:compileJava FROM-CACHE
+> Task :modules:blade-biz-common:classes
+> Task :modules:blade-biz-common:jar
+> Task :modules:blade-biz-common:assemble
+> Task :modules:blade-common:assemble
+> Task :modules:blade-starter-tenant:compileJava FROM-CACHE
+> Task :modules:blade-starter-social:compileJava FROM-CACHE
+> Task :modules:blade-core-secure:compileJava FROM-CACHE
+> Task :modules:blade-starter-trace:compileJava FROM-CACHE
+> Task :modules:blade-user-api:compileJava FROM-CACHE
+> Task :modules:blade-core-cloud:classes
+> Task :modules:blade-system-api:compileJava FROM-CACHE
+> Task :modules:blade-core-context:classes
+> Task :modules:blade-core-context:jar
+> Task :modules:blade-core-context:assemble
+> Task :modules:blade-core-db:classes
+> Task :modules:blade-core-db:jar
+> Task :modules:blade-core-db:assemble
+> Task :modules:blade-core-launch:assemble
+> Task :modules:blade-core-cloud:jar
+> Task :modules:blade-core-cloud:assemble
+> Task :modules:blade-core-secure:classes
+> Task :modules:blade-core-secure:jar
+> Task :modules:blade-core-secure:assemble
+> Task :modules:blade-core-log4j2:compileJava FROM-CACHE
+> Task :modules:blade-core-log4j2:classes
+> Task :modules:blade-core-log4j2:jar
+> Task :modules:blade-core-log4j2:assemble
+> Task :modules:blade-core-tool:classes
+> Task :modules:blade-core-test:compileJava FROM-CACHE
+> Task :modules:blade-core-test:classes
+> Task :modules:blade-core-test:jar
+> Task :modules:blade-core-test:assemble
+> Task :modules:wdcx-im-user-api:compileJava FROM-CACHE
+> Task :modules:blade-desk-api:compileJava FROM-CACHE
+> Task :modules:blade-starter-log:compileJava FROM-CACHE
+> Task :modules:blade-core-tool:jar
+> Task :modules:blade-core-tool:assemble
+> Task :modules:blade-dict-api:compileJava FROM-CACHE
+> Task :modules:blade-flow-api:compileJava FROM-CACHE
+> Task :modules:blade-starter-datascope:compileJava FROM-CACHE
+> Task :modules:blade-core-boot:compileJava FROM-CACHE
+> Task :modules:blade-core-boot:classes
+> Task :modules:blade-starter-api-crypto:compileJava FROM-CACHE
+> Task :modules:blade-core-boot:jar
+> Task :modules:blade-core-boot:assemble
+> Task :modules:blade-desk-api:classes
+> Task :modules:blade-auth:compileJava FROM-CACHE
+> Task :modules:blade-auth:classes
+> Task :modules:blade-auth:jar
+> Task :modules:blade-auth:assemble
+> Task :modules:blade-desk-api:jar
+> Task :modules:blade-desk-api:assemble
+> Task :modules:blade-dict-api:classes
+> Task :modules:blade-scope-api:compileJava FROM-CACHE
+> Task :modules:blade-dict-api:jar
+> Task :modules:blade-dict-api:assemble
+> Task :modules:blade-flow-api:classes
+> Task :modules:blade-flow-api:jar
+> Task :modules:blade-flow-api:assemble
+> Task :modules:blade-starter-develop:compileJava FROM-CACHE
+> Task :modules:blade-starter-oss:compileJava FROM-CACHE
+> Task :modules:blade-develop:compileJava FROM-CACHE
+> Task :modules:blade-develop:classes
+> Task :modules:blade-develop:jar
+> Task :modules:blade-develop:assemble
+> Task :modules:blade-desk:compileJava FROM-CACHE
+> Task :modules:blade-desk:classes
+> Task :modules:blade-desk:jar
+> Task :modules:blade-desk:assemble
+> Task :modules:blade-flow:compileJava FROM-CACHE
+> Task :modules:blade-flow:classes
+> Task :modules:blade-flow-design:compileJava FROM-CACHE
+> Task :modules:blade-flow-design:classes
+> Task :modules:blade-gateway-admin:compileJava FROM-CACHE
+> Task :modules:blade-gateway-admin:classes
+> Task :modules:blade-flow:jar
+> Task :modules:blade-flow:assemble
+> Task :modules:blade-gateway-admin:jar
+> Task :modules:blade-gateway-admin:assemble
+> Task :modules:blade-gateway-app:compileJava FROM-CACHE
+> Task :modules:blade-gateway-app:classes
+> Task :modules:blade-log:compileJava FROM-CACHE
+> Task :modules:blade-log:classes
+> Task :modules:blade-gateway-app:jar
+> Task :modules:blade-gateway-app:assemble
+> Task :modules:blade-starter-report:compileJava FROM-CACHE
+> Task :modules:blade-log:jar
+> Task :modules:blade-log:assemble
+> Task :modules:blade-scope-api:classes
+> Task :modules:blade-scope-api:jar
+> Task :modules:blade-scope-api:assemble
+> Task :modules:blade-starter-actuate:compileJava FROM-CACHE
+> Task :modules:blade-starter-actuate:classes
+> Task :modules:blade-starter-http:compileJava FROM-CACHE
+> Task :modules:blade-report:compileJava FROM-CACHE
+> Task :modules:blade-report:classes
+> Task :modules:blade-starter-actuate:jar
+> Task :modules:blade-starter-actuate:assemble
+> Task :modules:blade-starter-api-crypto:classes
+> Task :modules:blade-report:jar
+> Task :modules:blade-report:assemble
+> Task :modules:blade-starter-auth:processResources
+> Task :modules:blade-starter-auth:classes
+> Task :modules:blade-starter-api-crypto:jar
+> Task :modules:blade-starter-api-crypto:assemble
+> Task :modules:blade-starter-cache:processResources
+> Task :modules:blade-starter-cache:classes
+> Task :modules:blade-starter-auth:jar
+> Task :modules:blade-starter-auth:assemble
+> Task :modules:blade-starter-datascope:processResources
+> Task :modules:blade-starter-datascope:classes
+> Task :modules:blade-starter-cache:jar
+> Task :modules:blade-starter-cache:assemble
+> Task :modules:blade-starter-datascope:jar
+> Task :modules:blade-starter-datascope:assemble
+> Task :modules:blade-starter-ehcache:compileJava FROM-CACHE
+> Task :modules:blade-starter-develop:processResources
+> Task :modules:blade-starter-develop:classes
+> Task :modules:blade-starter-ehcache:processResources
+> Task :modules:blade-starter-ehcache:classes
+> Task :modules:blade-starter-sms:compileJava FROM-CACHE
+> Task :modules:blade-starter-ehcache:jar
+> Task :modules:blade-starter-ehcache:assemble
+> Task :modules:blade-starter-develop:jar
+> Task :modules:blade-starter-develop:assemble
+> Task :modules:blade-starter-http:processResources
+> Task :modules:blade-starter-http:classes
+> Task :modules:blade-starter-http:jar
+> Task :modules:blade-starter-http:assemble
+> Task :modules:blade-starter-jwt:processResources
+> Task :modules:blade-starter-jwt:classes
+> Task :modules:blade-starter-jwt:jar
+> Task :modules:blade-starter-jwt:assemble
+> Task :modules:blade-starter-excel:compileJava FROM-CACHE
+> Task :modules:blade-starter-log:processResources
+> Task :modules:blade-starter-log:classes
+> Task :modules:blade-resource-api:compileJava FROM-CACHE
+> Task :modules:blade-starter-excel:processResources
+> Task :modules:blade-resource-api:classes
+> Task :modules:blade-resource-api:jar
+> Task :modules:blade-resource-api:assemble
+> Task :modules:blade-starter-excel:classes
+> Task :modules:blade-starter-log:jar
+> Task :modules:blade-starter-log:assemble
+> Task :modules:blade-starter-excel:jar
+> Task :modules:blade-starter-excel:assemble
+> Task :modules:blade-starter-metrics:processResources
+> Task :modules:blade-starter-metrics:classes
+> Task :modules:blade-starter-metrics:jar
+> Task :modules:blade-starter-metrics:assemble
+> Task :modules:blade-starter-mybatis:processResources
+> Task :modules:blade-starter-mybatis:classes
+> Task :modules:blade-starter-mybatis:jar
+> Task :modules:blade-starter-mybatis:assemble
+> Task :modules:blade-resource:compileJava FROM-CACHE
+> Task :modules:blade-resource:classes
+> Task :modules:blade-starter-oss:processResources
+> Task :modules:blade-starter-oss:classes
+> Task :modules:blade-starter-mongo:compileJava FROM-CACHE
+> Task :modules:blade-resource:jar
+> Task :modules:blade-resource:assemble
+> Task :modules:blade-starter-mongo:processResources
+> Task :modules:blade-starter-mongo:classes
+> Task :modules:blade-starter-oss:jar
+> Task :modules:blade-starter-oss:assemble
+> Task :modules:blade-starter-prometheus:processResources
+> Task :modules:blade-starter-prometheus:classes
+> Task :modules:blade-starter-mongo:jar
+> Task :modules:blade-starter-mongo:assemble
+> Task :modules:blade-starter-redis:processResources
+> Task :modules:blade-starter-redis:classes
+> Task :modules:blade-starter-prometheus:jar
+> Task :modules:blade-starter-prometheus:assemble
+> Task :modules:blade-starter-report:processResources
+> Task :modules:blade-starter-report:classes
+> Task :modules:blade-starter-ribbon:processResources
+> Task :modules:blade-starter-ribbon:classes
+> Task :modules:blade-starter-report:jar
+> Task :modules:blade-starter-report:assemble
+> Task :modules:blade-starter-redis:jar
+> Task :modules:blade-starter-redis:assemble
+> Task :modules:blade-starter-ribbon:jar
+> Task :modules:blade-starter-ribbon:assemble
+> Task :modules:blade-starter-sms:processResources
+> Task :modules:blade-starter-sms:classes
+> Task :modules:blade-starter-swagger:processResources
+> Task :modules:blade-starter-swagger:classes
+> Task :modules:blade-starter-social:processResources
+> Task :modules:blade-starter-social:classes
+> Task :modules:blade-starter-swagger:jar
+> Task :modules:blade-starter-swagger:assemble
+> Task :modules:blade-starter-sms:jar
+> Task :modules:blade-starter-sms:assemble
+> Task :modules:blade-starter-social:jar
+> Task :modules:blade-starter-social:assemble
+> Task :modules:blade-starter-tenant:processResources
+> Task :modules:blade-starter-tenant:classes
+> Task :modules:blade-starter-trace:processResources
+> Task :modules:blade-starter-trace:classes
+> Task :modules:blade-starter-trace:jar
+> Task :modules:blade-starter-trace:assemble
+> Task :modules:blade-starter-tenant:jar
+> Task :modules:blade-starter-tenant:assemble
+> Task :modules:blade-flow-design:jar
+> Task :modules:blade-flow-design:assemble
+> Task :modules:blade-system-api:processResources
+> Task :modules:blade-system-api:classes
+> Task :modules:blade-swagger:compileJava FROM-CACHE
+> Task :modules:blade-system-api:jar
+> Task :modules:blade-system-api:assemble
+> Task :modules:blade-starter-transaction:compileJava FROM-CACHE
+> Task :modules:blade-starter-transaction:processResources
+> Task :modules:blade-starter-transaction:classes
+> Task :modules:blade-swagger:processResources
+> Task :modules:blade-swagger:classes
+> Task :modules:blade-starter-transaction:jar
+> Task :modules:blade-starter-transaction:assemble
+> Task :modules:blade-swagger:jar
+> Task :modules:blade-swagger:assemble
+> Task :modules:blade-user-api:processResources
+> Task :modules:blade-user-api:classes
+> Task :modules:blade-user-api:jar
+> Task :modules:blade-user-api:assemble
+> Task :modules:blade-system:compileJava FROM-CACHE
+> Task :modules:blade-turbine:compileJava FROM-CACHE
+> Task :modules:blade-turbine:processResources
+> Task :modules:blade-turbine:classes
+> Task :modules:blade-turbine:jar
+> Task :modules:blade-turbine:assemble
+> Task :modules:blade-system:processResources
+> Task :modules:blade-system:classes
+> Task :modules:blade-user:compileJava FROM-CACHE
+> Task :modules:blade-user:processResources
+> Task :modules:blade-user:classes
+> Task :modules:blade-system:jar
+> Task :modules:blade-system:assemble
+> Task :modules:blade-user:jar
+> Task :modules:blade-user:assemble
+> Task :modules:wdcx-im-coupon-api:compileJava FROM-CACHE
+> Task :modules:wdcx-im-activity-api:compileJava FROM-CACHE
+> Task :modules:wdcx-im-finance-api:compileJava FROM-CACHE
+> Task :modules:wdcx-im-operation-api:compileJava FROM-CACHE
+> Task :modules:blade-xxljob:processResources
+> Task :modules:wdcx-im-live-api:compileJava FROM-CACHE
+> Task :modules:wdcx-im-third-api:compileJava FROM-CACHE
+> Task :modules:wdcx-im-tool:compileJava FROM-CACHE
+> Task :modules:wdcx-im-creaitcard-api:compileJava FROM-CACHE
+> Task :modules:blade-xxljob-admin:compileJava FROM-CACHE
+> Task :modules:wdcx-im-feed-api:compileJava FROM-CACHE
+> Task :modules:wdcx-im-cache:compileJava FROM-CACHE
+> Task :modules:wdcx-im-friend-api:compileJava FROM-CACHE
+> Task :modules:wdcx-im-group-api:compileJava FROM-CACHE
+> Task :modules:wdcx-im-movie-api:compileJava FROM-CACHE
+> Task :modules:blade-xxljob-admin:processResources
+> Task :modules:blade-xxljob-admin:classes
+> Task :modules:wdcx-im-mq:compileJava FROM-CACHE
+> Task :modules:blade-xxljob:compileJava FROM-CACHE
+> Task :modules:blade-xxljob:classes
+> Task :modules:blade-xxljob:jar
+> Task :modules:blade-xxljob:assemble
+> Task :modules:pgtalk-common-starter:processResources
+> Task :modules:pgtalk-common-tool:processResources
+> Task :modules:pgtalk-coupon:processResources
+> Task :modules:pgtalk-activity:processResources
+> Task :modules:pgtalk-creditcard-starter:processResources
+> Task :modules:pgtalk-creditcard:processResources
+> Task :modules:pgtalk-feed:processResources
+> Task :modules:pgtalk-friend:processResources
+> Task :modules:pgtalk-group:processResources
+> Task :modules:pgtalk-finance:processResources
+> Task :modules:pgtalk-live:processResources
+> Task :modules:pgtalk-im-cache:compileJava FROM-CACHE
+> Task :modules:pgtalk-mongo-model:processResources
+> Task :modules:pgtalk-im-cache:processResources
+> Task :modules:pgtalk-im-cache:classes
+> Task :modules:pgtalk-movie:processResources
+> Task :modules:pgtalk-im-cache:jar
+> Task :modules:pgtalk-im-cache:assemble
+> Task :modules:wdcx-im-dao:compileJava FROM-CACHE
+> Task :modules:blade-xxljob-admin:jar
+> Task :modules:blade-xxljob-admin:assemble
+> Task :modules:pgtalk-third:processResources
+> Task :modules:pgtalk-operation:processResources
+> Task :modules:pgtalk-user:processResources
+> Task :modules:wdcx-im-push-api:compileJava FROM-CACHE
+> Task :modules:pgtalk-user-auth:processResources
+> Task :modules:wdcx-im-activity-api:processResources
+> Task :modules:wdcx-im-activity-api:classes
+> Task :modules:wdcx-im-activity-api:jar
+> Task :modules:wdcx-im-activity-api:assemble
+> Task :modules:pgtalk-mongo-model:compileJava FROM-CACHE
+> Task :modules:pgtalk-mongo-model:classes
+> Task :modules:wdcx-im-cache:processResources
+> Task :modules:wdcx-im-cache:classes
+> Task :modules:pgtalk-common-tool:compileJava FROM-CACHE
+> Task :modules:pgtalk-mongo-model:jar
+> Task :modules:pgtalk-common-tool:classes
+> Task :modules:pgtalk-common-tool:jar
+> Task :modules:pgtalk-common-tool:assemble
+> Task :modules:wdcx-im-cache:jar
+> Task :modules:pgtalk-mongo-model:assemble
+> Task :modules:wdcx-im-admin:processResources
+> Task :modules:wdcx-im-cache:assemble
+> Task :modules:pgtalk-user-auth:compileJava FROM-CACHE
+> Task :modules:pgtalk-user-auth:classes
+> Task :modules:pgtalk-common-starter:compileJava FROM-CACHE
+> Task :modules:pgtalk-user-auth:jar
+> Task :modules:pgtalk-common-starter:classes
+> Task :modules:wdcx-im-connection:compileJava FROM-CACHE
+> Task :modules:pgtalk-common-starter:jar
+> Task :modules:pgtalk-common-starter:assemble
+> Task :modules:pgtalk-feed:compileJava FROM-CACHE
+> Task :modules:pgtalk-feed:classes
+> Task :modules:pgtalk-coupon:compileJava FROM-CACHE
+> Task :modules:pgtalk-coupon:classes
+> Task :modules:pgtalk-feed:jar
+> Task :modules:pgtalk-feed:assemble
+> Task :modules:pgtalk-coupon:jar
+> Task :modules:pgtalk-coupon:assemble
+> Task :modules:pgtalk-activity:compileJava FROM-CACHE
+> Task :modules:pgtalk-activity:classes
+> Task :modules:pgtalk-friend:compileJava FROM-CACHE
+> Task :modules:pgtalk-friend:classes
+> Task :modules:pgtalk-activity:jar
+> Task :modules:pgtalk-activity:assemble
+> Task :modules:pgtalk-friend:jar
+> Task :modules:pgtalk-friend:assemble
+> Task :modules:pgtalk-group:compileJava FROM-CACHE
+> Task :modules:pgtalk-group:classes
+> Task :modules:pgtalk-group:jar
+> Task :modules:pgtalk-group:assemble
+> Task :modules:pgtalk-movie:compileJava FROM-CACHE
+> Task :modules:pgtalk-movie:classes
+> Task :modules:pgtalk-movie:jar
+> Task :modules:pgtalk-movie:assemble
+> Task :modules:pgtalk-operation:compileJava FROM-CACHE
+> Task :modules:pgtalk-operation:classes
+> Task :modules:pgtalk-live:compileJava FROM-CACHE
+> Task :modules:pgtalk-live:classes
+> Task :modules:pgtalk-operation:jar
+> Task :modules:pgtalk-operation:assemble
+> Task :modules:pgtalk-user-auth:assemble
+> Task :modules:pgtalk-user:compileJava FROM-CACHE
+> Task :modules:pgtalk-user:classes
+> Task :modules:wdcx-im-connection:processResources
+> Task :modules:wdcx-im-connection:classes
+> Task :modules:wdcx-im-connection:jar
+> Task :modules:wdcx-im-connection:assemble
+> Task :modules:wdcx-im-coupon-api:processResources
+> Task :modules:wdcx-im-coupon-api:classes
+> Task :modules:pgtalk-live:jar
+> Task :modules:pgtalk-live:assemble
+> Task :modules:wdcx-im-coupon-api:jar
+> Task :modules:wdcx-im-coupon-api:assemble
+> Task :modules:wdcx-im-creaitcard-api:processResources
+> Task :modules:wdcx-im-creaitcard-api:classes
+> Task :modules:wdcx-im-creaitcard-api:jar
+> Task :modules:wdcx-im-creaitcard-api:assemble
+> Task :modules:pgtalk-user:jar
+> Task :modules:pgtalk-user:assemble
+> Task :modules:wdcx-im-dispatcher-group:processResources
+> Task :modules:wdcx-im-dispatcher-p2p:processResources
+> Task :modules:wdcx-im-dispatcher-sys:processResources
+> Task :modules:wdcx-im-dispatcher-voice:processResources
+> Task :modules:wdcx-im-feed-api:processResources
+> Task :modules:wdcx-im-feed-api:classes
+> Task :modules:wdcx-im-feed-api:jar
+> Task :modules:wdcx-im-feed-api:assemble
+> Task :modules:wdcx-im-dispatcher-starter:compileJava FROM-CACHE
+> Task :modules:wdcx-im-finance-api:processResources
+> Task :modules:wdcx-im-dao:processResources
+> Task :modules:wdcx-im-dao:classes
+> Task :modules:wdcx-im-dispatcher-p2p:compileJava FROM-CACHE
+> Task :modules:wdcx-im-dispatcher-p2p:classes
+> Task :modules:wdcx-im-dispatcher-group:compileJava FROM-CACHE
+> Task :modules:wdcx-im-dispatcher-group:classes
+> Task :modules:wdcx-im-dispatcher-p2p:jar
+> Task :modules:wdcx-im-dispatcher-p2p:assemble
+> Task :modules:wdcx-im-dispatcher-group:jar
+> Task :modules:wdcx-im-dispatcher-group:assemble
+> Task :modules:wdcx-im-dao:jar
+> Task :modules:wdcx-im-dao:assemble
+> Task :modules:wdcx-im-dispatcher-starter:processResources
+> Task :modules:wdcx-im-dispatcher-starter:classes
+> Task :modules:wdcx-im-dispatcher-starter:jar
+> Task :modules:wdcx-im-dispatcher-starter:assemble
+> Task :modules:wdcx-im-finance-api:classes
+> Task :modules:wdcx-im-finance-api:jar
+> Task :modules:wdcx-im-finance-api:assemble
+> Task :modules:wdcx-im-dispatcher-voice:compileJava FROM-CACHE
+> Task :modules:wdcx-im-dispatcher-voice:classes
+> Task :modules:wdcx-im-dispatcher-sys:compileJava FROM-CACHE
+> Task :modules:wdcx-im-dispatcher-sys:classes
+> Task :modules:wdcx-im-friend-api:processResources
+> Task :modules:wdcx-im-friend-api:classes
+> Task :modules:wdcx-im-dispatcher-voice:jar
+> Task :modules:wdcx-im-dispatcher-voice:assemble
+> Task :modules:wdcx-im-dispatcher-sys:jar
+> Task :modules:wdcx-im-dispatcher-sys:assemble
+> Task :modules:wdcx-im-group-api:processResources
+> Task :modules:wdcx-im-group-api:classes
+> Task :modules:wdcx-im-friend-api:jar
+> Task :modules:wdcx-im-friend-api:assemble
+> Task :modules:wdcx-im-group-api:jar
+> Task :modules:wdcx-im-group-api:assemble
+> Task :modules:wdcx-im-live-api:processResources
+> Task :modules:wdcx-im-live-api:classes
+> Task :modules:wdcx-im-movie-api:processResources
+> Task :modules:wdcx-im-movie-api:classes
+> Task :modules:wdcx-im-mq:processResources
+> Task :modules:wdcx-im-mq:classes
+> Task :modules:wdcx-im-mq:jar
+> Task :modules:wdcx-im-mq:assemble
+> Task :modules:wdcx-im-movie-api:jar
+> Task :modules:wdcx-im-movie-api:assemble
+> Task :modules:wdcx-im-operation-api:processResources
+> Task :modules:wdcx-im-operation-api:classes
+> Task :modules:wdcx-im-operation-api:jar
+> Task :modules:wdcx-im-operation-api:assemble
+> Task :modules:wdcx-im-push-api:processResources
+> Task :modules:wdcx-im-push-api:classes
+> Task :modules:wdcx-im-push-api:jar
+> Task :modules:wdcx-im-push-api:assemble
+> Task :modules:wdcx-im-live-api:jar
+> Task :modules:wdcx-im-live-api:assemble
+> Task :modules:wdcx-im-third-api:processResources
+> Task :modules:wdcx-im-third-api:classes
+> Task :modules:wdcx-im-third-api:jar
+> Task :modules:wdcx-im-third-api:assemble
+> Task :modules:wdcx-im-tool:processResources
+> Task :modules:wdcx-im-tool:classes
+> Task :modules:wdcx-im-store:compileJava FROM-CACHE
+> Task :modules:wdcx-im-tool:jar
+> Task :modules:wdcx-im-tool:assemble
+> Task :modules:wdcx-im-store:processResources
+> Task :modules:wdcx-im-store:classes
+> Task :modules:wdcx-im-user-api:processResources
+> Task :modules:wdcx-im-store:jar
+> Task :modules:wdcx-im-store:assemble
+> Task :modules:wdcx-im-user-api:classes
+> Task :modules:bank-sdk-mock-stub:compileTestJava NO-SOURCE
+> Task :modules:bank-sdk-mock-stub:processTestResources NO-SOURCE
+> Task :modules:bank-sdk-mock-stub:testClasses UP-TO-DATE
+> Task :modules:blade-admin:compileTestJava NO-SOURCE
+> Task :modules:blade-admin:processTestResources NO-SOURCE
+> Task :modules:blade-admin:testClasses UP-TO-DATE
+> Task :modules:blade-auth:compileTestJava NO-SOURCE
+> Task :modules:blade-auth:processTestResources NO-SOURCE
+> Task :modules:blade-auth:testClasses UP-TO-DATE
+> Task :modules:blade-biz-common:compileTestJava NO-SOURCE
+> Task :modules:blade-biz-common:processTestResources NO-SOURCE
+> Task :modules:blade-biz-common:testClasses UP-TO-DATE
+> Task :modules:wdcx-im-push:compileJava FROM-CACHE
+> Task :modules:blade-common:compileTestJava NO-SOURCE
+> Task :modules:blade-common:processTestResources NO-SOURCE
+> Task :modules:blade-common:testClasses UP-TO-DATE
+> Task :modules:blade-core-auto:compileTestJava NO-SOURCE
+> Task :modules:blade-core-auto:processTestResources NO-SOURCE
+> Task :modules:blade-core-auto:testClasses UP-TO-DATE
+> Task :modules:blade-core-boot:compileTestJava NO-SOURCE
+> Task :modules:blade-core-boot:processTestResources NO-SOURCE
+> Task :modules:blade-core-boot:testClasses UP-TO-DATE
+> Task :modules:blade-core-cloud:compileTestJava NO-SOURCE
+> Task :modules:blade-core-cloud:processTestResources NO-SOURCE
+> Task :modules:blade-core-cloud:testClasses UP-TO-DATE
+> Task :modules:wdcx-im-user-api:jar
+> Task :modules:wdcx-im-user-api:assemble
+> Task :modules:blade-core-db:compileTestJava NO-SOURCE
+> Task :modules:blade-core-db:processTestResources NO-SOURCE
+> Task :modules:blade-core-db:testClasses UP-TO-DATE
+> Task :modules:blade-core-context:compileTestJava NO-SOURCE
+> Task :modules:blade-core-context:processTestResources NO-SOURCE
+> Task :modules:blade-core-context:testClasses UP-TO-DATE
+> Task :modules:blade-core-launch:compileTestJava NO-SOURCE
+> Task :modules:blade-core-launch:processTestResources NO-SOURCE
+> Task :modules:blade-core-launch:testClasses UP-TO-DATE
+> Task :modules:blade-core-log4j2:compileTestJava NO-SOURCE
+> Task :modules:blade-core-log4j2:processTestResources NO-SOURCE
+> Task :modules:blade-core-log4j2:testClasses UP-TO-DATE
+> Task :modules:wdcx-im-push:processResources
+> Task :modules:wdcx-im-push:classes
+> Task :modules:blade-core-secure:compileTestJava NO-SOURCE
+> Task :modules:blade-core-secure:processTestResources NO-SOURCE
+> Task :modules:blade-core-secure:testClasses UP-TO-DATE
+> Task :modules:blade-core-test:compileTestJava NO-SOURCE
+> Task :modules:blade-core-test:processTestResources NO-SOURCE
+> Task :modules:blade-core-tool:compileTestJava NO-SOURCE
+> Task :modules:blade-core-test:testClasses UP-TO-DATE
+> Task :modules:blade-core-tool:processTestResources NO-SOURCE
+> Task :modules:blade-core-tool:testClasses UP-TO-DATE
+> Task :modules:blade-desk-api:compileTestJava NO-SOURCE
+> Task :modules:blade-desk:compileTestJava NO-SOURCE
+> Task :modules:blade-desk-api:processTestResources NO-SOURCE
+> Task :modules:blade-desk:processTestResources NO-SOURCE
+> Task :modules:blade-desk-api:testClasses UP-TO-DATE
+> Task :modules:blade-desk:testClasses UP-TO-DATE
+> Task :modules:blade-dict-api:compileTestJava NO-SOURCE
+> Task :modules:blade-dict-api:processTestResources NO-SOURCE
+> Task :modules:blade-dict-api:testClasses UP-TO-DATE
+> Task :modules:blade-flow:compileTestJava NO-SOURCE
+> Task :modules:blade-flow:processTestResources NO-SOURCE
+> Task :modules:blade-flow:testClasses UP-TO-DATE
+> Task :modules:blade-flow-api:compileTestJava NO-SOURCE
+> Task :modules:blade-flow-api:processTestResources NO-SOURCE
+> Task :modules:blade-flow-api:testClasses UP-TO-DATE
+> Task :modules:blade-flow-design:compileTestJava NO-SOURCE
+> Task :modules:blade-flow-design:processTestResources NO-SOURCE
+> Task :modules:blade-flow-design:testClasses UP-TO-DATE
+> Task :modules:blade-gateway-admin:compileTestJava NO-SOURCE
+> Task :modules:blade-gateway-admin:processTestResources NO-SOURCE
+> Task :modules:blade-gateway-admin:testClasses UP-TO-DATE
+> Task :modules:blade-gateway-app:compileTestJava NO-SOURCE
+> Task :modules:blade-gateway-app:processTestResources NO-SOURCE
+> Task :modules:blade-gateway-app:testClasses UP-TO-DATE
+> Task :modules:blade-log:compileTestJava NO-SOURCE
+> Task :modules:blade-log:processTestResources NO-SOURCE
+> Task :modules:blade-log:testClasses UP-TO-DATE
+> Task :modules:blade-report:compileTestJava NO-SOURCE
+> Task :modules:blade-report:processTestResources NO-SOURCE
+> Task :modules:blade-report:testClasses UP-TO-DATE
+> Task :modules:wdcx-im-push:jar
+> Task :modules:wdcx-im-push:assemble
+> Task :modules:blade-resource:compileTestJava NO-SOURCE
+> Task :modules:blade-resource:processTestResources NO-SOURCE
+> Task :modules:blade-resource:testClasses UP-TO-DATE
+> Task :modules:blade-scope-api:compileTestJava NO-SOURCE
+> Task :modules:blade-scope-api:processTestResources NO-SOURCE
+> Task :modules:blade-scope-api:testClasses UP-TO-DATE
+> Task :modules:blade-resource-api:compileTestJava NO-SOURCE
+> Task :modules:blade-resource-api:processTestResources NO-SOURCE
+> Task :modules:blade-resource-api:testClasses UP-TO-DATE
+> Task :modules:blade-starter-api-crypto:compileTestJava NO-SOURCE
+> Task :modules:blade-starter-actuate:compileTestJava NO-SOURCE
+> Task :modules:blade-starter-api-crypto:processTestResources NO-SOURCE
+> Task :modules:blade-starter-api-crypto:testClasses UP-TO-DATE
+> Task :modules:blade-starter-actuate:processTestResources NO-SOURCE
+> Task :modules:blade-starter-actuate:testClasses UP-TO-DATE
+> Task :modules:blade-starter-auth:compileTestJava NO-SOURCE
+> Task :modules:blade-starter-auth:processTestResources NO-SOURCE
+> Task :modules:blade-starter-auth:testClasses UP-TO-DATE
+> Task :modules:blade-starter-cache:compileTestJava NO-SOURCE
+> Task :modules:blade-starter-datascope:compileTestJava NO-SOURCE
+> Task :modules:blade-starter-cache:processTestResources NO-SOURCE
+> Task :modules:blade-starter-datascope:processTestResources NO-SOURCE
+> Task :modules:blade-starter-cache:testClasses UP-TO-DATE
+> Task :modules:blade-starter-datascope:testClasses UP-TO-DATE
+> Task :modules:blade-starter-develop:compileTestJava NO-SOURCE
+> Task :modules:blade-starter-develop:processTestResources NO-SOURCE
+> Task :modules:blade-starter-develop:testClasses UP-TO-DATE
+> Task :modules:blade-starter-ehcache:compileTestJava NO-SOURCE
+> Task :modules:blade-starter-ehcache:processTestResources NO-SOURCE
+> Task :modules:blade-starter-ehcache:testClasses UP-TO-DATE
+> Task :modules:blade-starter-excel:compileTestJava NO-SOURCE
+> Task :modules:blade-starter-excel:processTestResources NO-SOURCE
+> Task :modules:blade-starter-excel:testClasses UP-TO-DATE
+> Task :modules:blade-develop:compileTestJava FROM-CACHE
+> Task :modules:blade-develop:processTestResources NO-SOURCE
+> Task :modules:blade-develop:testClasses UP-TO-DATE
+> Task :modules:blade-starter-jwt:compileTestJava NO-SOURCE
+> Task :modules:blade-starter-log:compileTestJava NO-SOURCE
+> Task :modules:blade-starter-jwt:processTestResources NO-SOURCE
+> Task :modules:blade-starter-jwt:testClasses UP-TO-DATE
+> Task :modules:blade-starter-log:processTestResources NO-SOURCE
+> Task :modules:blade-starter-log:testClasses UP-TO-DATE
+> Task :modules:blade-starter-metrics:compileTestJava NO-SOURCE
+> Task :modules:blade-starter-mongo:compileTestJava NO-SOURCE
+> Task :modules:blade-starter-metrics:processTestResources NO-SOURCE
+> Task :modules:blade-starter-metrics:testClasses UP-TO-DATE
+> Task :modules:blade-starter-mongo:processTestResources NO-SOURCE
+> Task :modules:blade-starter-mongo:testClasses UP-TO-DATE
+> Task :modules:blade-starter-oss:compileTestJava NO-SOURCE
+> Task :modules:blade-starter-oss:processTestResources NO-SOURCE
+> Task :modules:blade-starter-oss:testClasses UP-TO-DATE
+> Task :modules:blade-starter-mybatis:compileTestJava NO-SOURCE
+> Task :modules:blade-starter-mybatis:processTestResources NO-SOURCE
+> Task :modules:blade-starter-mybatis:testClasses UP-TO-DATE
+> Task :modules:blade-starter-prometheus:compileTestJava NO-SOURCE
+> Task :modules:blade-starter-redis:compileTestJava NO-SOURCE
+> Task :modules:blade-starter-redis:processTestResources NO-SOURCE
+> Task :modules:blade-starter-redis:testClasses UP-TO-DATE
+> Task :modules:blade-starter-report:compileTestJava NO-SOURCE
+> Task :modules:blade-starter-prometheus:processTestResources NO-SOURCE
+> Task :modules:blade-starter-prometheus:testClasses UP-TO-DATE
+> Task :modules:blade-starter-report:processTestResources NO-SOURCE
+> Task :modules:blade-starter-report:testClasses UP-TO-DATE
+> Task :modules:blade-starter-ribbon:compileTestJava NO-SOURCE
+> Task :modules:blade-starter-http:compileTestJava FROM-CACHE
+> Task :modules:blade-starter-ribbon:processTestResources NO-SOURCE
+> Task :modules:blade-starter-ribbon:testClasses UP-TO-DATE
+> Task :modules:blade-starter-http:processTestResources NO-SOURCE
+> Task :modules:blade-starter-http:testClasses UP-TO-DATE
+> Task :modules:blade-starter-social:compileTestJava NO-SOURCE
+> Task :modules:blade-starter-social:processTestResources NO-SOURCE
+> Task :modules:blade-starter-social:testClasses UP-TO-DATE
+> Task :modules:blade-starter-tenant:compileTestJava NO-SOURCE
+> Task :modules:blade-starter-tenant:processTestResources NO-SOURCE
+> Task :modules:blade-starter-tenant:testClasses UP-TO-DATE
+> Task :modules:blade-starter-sms:compileTestJava NO-SOURCE
+> Task :modules:blade-starter-swagger:compileTestJava NO-SOURCE
+> Task :modules:blade-starter-sms:processTestResources NO-SOURCE
+> Task :modules:blade-starter-sms:testClasses UP-TO-DATE
+> Task :modules:blade-starter-trace:compileTestJava NO-SOURCE
+> Task :modules:blade-starter-swagger:processTestResources NO-SOURCE
+> Task :modules:blade-starter-trace:processTestResources NO-SOURCE
+> Task :modules:blade-starter-swagger:testClasses UP-TO-DATE
+> Task :modules:blade-starter-trace:testClasses UP-TO-DATE
+> Task :modules:blade-starter-transaction:compileTestJava NO-SOURCE
+> Task :modules:blade-system:compileTestJava NO-SOURCE
+> Task :modules:blade-system:processTestResources NO-SOURCE
+> Task :modules:blade-system:testClasses UP-TO-DATE
+> Task :modules:blade-starter-transaction:processTestResources NO-SOURCE
+> Task :modules:blade-starter-transaction:testClasses UP-TO-DATE
+> Task :modules:blade-swagger:compileTestJava NO-SOURCE
+> Task :modules:blade-swagger:processTestResources NO-SOURCE
+> Task :modules:blade-turbine:compileTestJava NO-SOURCE
+> Task :modules:blade-swagger:testClasses UP-TO-DATE
+> Task :modules:blade-system-api:compileTestJava NO-SOURCE
+> Task :modules:blade-turbine:processTestResources NO-SOURCE
+> Task :modules:blade-turbine:testClasses UP-TO-DATE
+> Task :modules:blade-system-api:processTestResources NO-SOURCE
+> Task :modules:blade-system-api:testClasses UP-TO-DATE
+> Task :modules:blade-user:compileTestJava NO-SOURCE
+> Task :modules:blade-xxljob:compileTestJava NO-SOURCE
+> Task :modules:blade-user:processTestResources NO-SOURCE
+> Task :modules:blade-user:testClasses UP-TO-DATE
+> Task :modules:blade-user-api:compileTestJava NO-SOURCE
+> Task :modules:blade-xxljob:processTestResources NO-SOURCE
+> Task :modules:blade-xxljob:testClasses UP-TO-DATE
+> Task :modules:blade-user-api:processTestResources NO-SOURCE
+> Task :modules:blade-user-api:testClasses UP-TO-DATE
+> Task :modules:blade-xxljob-admin:compileTestJava NO-SOURCE
+> Task :modules:blade-xxljob-admin:processTestResources NO-SOURCE
+> Task :modules:blade-xxljob-admin:testClasses UP-TO-DATE
+> Task :modules:pgtalk-common-tool:compileTestJava FROM-CACHE
+> Task :modules:pgtalk-common-tool:processTestResources NO-SOURCE
+> Task :modules:pgtalk-common-tool:testClasses UP-TO-DATE
+> Task :modules:pgtalk-coupon:compileTestJava NO-SOURCE
+> Task :modules:pgtalk-coupon:processTestResources NO-SOURCE
+> Task :modules:pgtalk-coupon:testClasses UP-TO-DATE
+> Task :modules:pgtalk-creditcard:processTestResources NO-SOURCE
+> Task :modules:pgtalk-feed:compileTestJava NO-SOURCE
+> Task :modules:pgtalk-feed:processTestResources NO-SOURCE
+> Task :modules:pgtalk-feed:testClasses UP-TO-DATE
+> Task :modules:pgtalk-common-starter:compileTestJava FROM-CACHE
+> Task :modules:pgtalk-finance:processTestResources NO-SOURCE
+> Task :modules:pgtalk-common-starter:processTestResources NO-SOURCE
+> Task :modules:pgtalk-friend:compileTestJava NO-SOURCE
+> Task :modules:pgtalk-common-starter:testClasses UP-TO-DATE
+> Task :modules:pgtalk-friend:processTestResources NO-SOURCE
+> Task :modules:pgtalk-friend:testClasses UP-TO-DATE
+> Task :modules:pgtalk-im-cache:compileTestJava NO-SOURCE
+> Task :modules:pgtalk-im-cache:processTestResources NO-SOURCE
+> Task :modules:pgtalk-im-cache:testClasses UP-TO-DATE
+> Task :modules:pgtalk-activity:compileTestJava FROM-CACHE
+> Task :modules:pgtalk-activity:processTestResources NO-SOURCE
+> Task :modules:pgtalk-activity:testClasses UP-TO-DATE
+> Task :modules:pgtalk-mongo-model:compileTestJava NO-SOURCE
+> Task :modules:pgtalk-mongo-model:processTestResources NO-SOURCE
+> Task :modules:pgtalk-mongo-model:testClasses UP-TO-DATE
+> Task :modules:pgtalk-movie:compileTestJava NO-SOURCE
+> Task :modules:pgtalk-movie:processTestResources NO-SOURCE
+> Task :modules:pgtalk-movie:testClasses UP-TO-DATE
+> Task :modules:pgtalk-group:compileTestJava FROM-CACHE
+> Task :modules:pgtalk-group:processTestResources
+> Task :modules:pgtalk-group:testClasses
+> Task :modules:pgtalk-third:processTestResources NO-SOURCE
+> Task :modules:pgtalk-operation:compileTestJava FROM-CACHE
+> Task :modules:pgtalk-operation:processTestResources NO-SOURCE
+> Task :modules:pgtalk-operation:testClasses UP-TO-DATE
+> Task :modules:pgtalk-live:compileTestJava FROM-CACHE
+> Task :modules:pgtalk-live:processTestResources NO-SOURCE
+> Task :modules:pgtalk-live:testClasses UP-TO-DATE
+> Task :modules:wdcx-im-activity-api:compileTestJava NO-SOURCE
+> Task :modules:wdcx-im-activity-api:processTestResources NO-SOURCE
+> Task :modules:wdcx-im-activity-api:testClasses UP-TO-DATE
+> Task :modules:wdcx-im-admin:processTestResources
+> Task :modules:wdcx-im-cache:compileTestJava NO-SOURCE
+> Task :modules:wdcx-im-cache:processTestResources NO-SOURCE
+> Task :modules:wdcx-im-cache:testClasses UP-TO-DATE
+> Task :modules:pgtalk-user-auth:compileTestJava FROM-CACHE
+> Task :modules:pgtalk-user-auth:processTestResources NO-SOURCE
+> Task :modules:pgtalk-user-auth:testClasses UP-TO-DATE
+> Task :modules:wdcx-im-coupon-api:compileTestJava NO-SOURCE
+> Task :modules:wdcx-im-coupon-api:processTestResources NO-SOURCE
+> Task :modules:wdcx-im-coupon-api:testClasses UP-TO-DATE
+> Task :modules:wdcx-im-creaitcard-api:compileTestJava NO-SOURCE
+> Task :modules:wdcx-im-creaitcard-api:processTestResources NO-SOURCE
+> Task :modules:wdcx-im-creaitcard-api:testClasses UP-TO-DATE
+> Task :modules:wdcx-im-dao:compileTestJava NO-SOURCE
+> Task :modules:wdcx-im-dao:processTestResources NO-SOURCE
+> Task :modules:wdcx-im-dao:testClasses UP-TO-DATE
+> Task :modules:wdcx-im-dispatcher-group:compileTestJava NO-SOURCE
+> Task :modules:wdcx-im-dispatcher-group:processTestResources NO-SOURCE
+> Task :modules:wdcx-im-dispatcher-group:testClasses UP-TO-DATE
+> Task :modules:wdcx-im-dispatcher-p2p:compileTestJava NO-SOURCE
+> Task :modules:wdcx-im-dispatcher-p2p:processTestResources NO-SOURCE
+> Task :modules:wdcx-im-dispatcher-p2p:testClasses UP-TO-DATE
+> Task :modules:wdcx-im-dispatcher-starter:compileTestJava NO-SOURCE
+> Task :modules:wdcx-im-dispatcher-starter:processTestResources NO-SOURCE
+> Task :modules:wdcx-im-dispatcher-starter:testClasses UP-TO-DATE
+> Task :modules:wdcx-im-dispatcher-sys:compileTestJava NO-SOURCE
+> Task :modules:wdcx-im-dispatcher-sys:processTestResources NO-SOURCE
+> Task :modules:wdcx-im-dispatcher-sys:testClasses UP-TO-DATE
+> Task :modules:wdcx-im-dispatcher-voice:compileTestJava NO-SOURCE
+> Task :modules:wdcx-im-dispatcher-voice:processTestResources NO-SOURCE
+> Task :modules:wdcx-im-dispatcher-voice:testClasses UP-TO-DATE
+> Task :modules:wdcx-im-feed-api:compileTestJava NO-SOURCE
+> Task :modules:wdcx-im-feed-api:processTestResources NO-SOURCE
+> Task :modules:wdcx-im-feed-api:testClasses UP-TO-DATE
+> Task :modules:wdcx-im-finance-api:compileTestJava NO-SOURCE
+> Task :modules:wdcx-im-finance-api:processTestResources NO-SOURCE
+> Task :modules:wdcx-im-finance-api:testClasses UP-TO-DATE
+> Task :modules:wdcx-im-friend-api:compileTestJava NO-SOURCE
+> Task :modules:wdcx-im-friend-api:processTestResources NO-SOURCE
+> Task :modules:wdcx-im-friend-api:testClasses UP-TO-DATE
+> Task :modules:wdcx-im-group-api:compileTestJava NO-SOURCE
+> Task :modules:wdcx-im-group-api:processTestResources NO-SOURCE
+> Task :modules:wdcx-im-group-api:testClasses UP-TO-DATE
+> Task :modules:wdcx-im-live-api:compileTestJava NO-SOURCE
+> Task :modules:wdcx-im-live-api:processTestResources NO-SOURCE
+> Task :modules:wdcx-im-live-api:testClasses UP-TO-DATE
+> Task :modules:wdcx-im-movie-api:compileTestJava NO-SOURCE
+> Task :modules:pgtalk-user:compileTestJava FROM-CACHE
+> Task :modules:wdcx-im-movie-api:processTestResources NO-SOURCE
+> Task :modules:wdcx-im-movie-api:testClasses UP-TO-DATE
+> Task :modules:pgtalk-user:processTestResources NO-SOURCE
+> Task :modules:pgtalk-user:testClasses UP-TO-DATE
+> Task :modules:wdcx-im-connection:compileTestJava FROM-CACHE
+> Task :modules:wdcx-im-connection:processTestResources NO-SOURCE
+> Task :modules:wdcx-im-connection:testClasses UP-TO-DATE
+> Task :modules:wdcx-im-operation-api:compileTestJava NO-SOURCE
+> Task :modules:wdcx-im-mq:compileTestJava NO-SOURCE
+> Task :modules:wdcx-im-operation-api:processTestResources NO-SOURCE
+> Task :modules:wdcx-im-operation-api:testClasses UP-TO-DATE
+> Task :modules:wdcx-im-mq:processTestResources NO-SOURCE
+> Task :modules:wdcx-im-mq:testClasses UP-TO-DATE
+> Task :modules:wdcx-im-push-api:compileTestJava NO-SOURCE
+> Task :modules:wdcx-im-push-api:processTestResources NO-SOURCE
+> Task :modules:wdcx-im-push-api:testClasses UP-TO-DATE
+> Task :modules:wdcx-im-store:compileTestJava NO-SOURCE
+> Task :modules:wdcx-im-store:processTestResources NO-SOURCE
+> Task :modules:wdcx-im-store:testClasses UP-TO-DATE
+> Task :modules:wdcx-im-third-api:compileTestJava NO-SOURCE
+> Task :modules:wdcx-im-tool:compileTestJava NO-SOURCE
+> Task :modules:wdcx-im-tool:processTestResources NO-SOURCE
+> Task :modules:wdcx-im-tool:testClasses UP-TO-DATE
+> Task :modules:wdcx-im-user-api:compileTestJava NO-SOURCE
+> Task :modules:wdcx-im-user-api:processTestResources NO-SOURCE
+> Task :modules:wdcx-im-user-api:testClasses UP-TO-DATE
+> Task :modules:wdcx-im-third-api:processTestResources NO-SOURCE
+> Task :modules:wdcx-im-third-api:testClasses UP-TO-DATE
+> Task :modules:wdcx-im-push:compileTestJava FROM-CACHE
+> Task :modules:wdcx-im-push:processTestResources NO-SOURCE
+> Task :modules:wdcx-im-push:testClasses UP-TO-DATE
+> Task :modules:pgtalk-creditcard-starter:compileJava
+> Task :modules:pgtalk-creditcard-starter:classes
+> Task :modules:pgtalk-creditcard-starter:jar
+> Task :modules:pgtalk-creditcard-starter:assemble
+
+> Task :modules:pgtalk-finance:compileJava
+/home/runner/work/PGTalk/PGTalk/source/pgtalk-app-service/pgtalk-biz-service/pgtalk-app/pgtalk-finance/src/main/java/org/springblade/finance/utils/BarcodeUtil.java:17: warning: sun.misc.BASE64Encoder is internal proprietary API and may be removed in a future release
+import sun.misc.BASE64Encoder;
+               ^
+/home/runner/work/PGTalk/PGTalk/source/pgtalk-app-service/pgtalk-biz-service/pgtalk-app/pgtalk-finance/src/main/java/org/springblade/finance/model/dto/DiamondPurchaseRecordPageDTO.java:11: warning: Generating equals/hashCode implementation but without a call to superclass, even though this class does not extend java.lang.Object. If this is intentional, add '@EqualsAndHashCode(callSuper=false)' to your type.
+@Data
+^
+/home/runner/work/PGTalk/PGTalk/source/pgtalk-app-service/pgtalk-biz-service/pgtalk-app/pgtalk-finance/src/main/java/org/springblade/finance/utils/BarcodeUtil.java:17: warning: BASE64Encoder is internal proprietary API and may be removed in a future release
+import sun.misc.BASE64Encoder;
+               ^
+
+> Task :modules:pgtalk-creditcard:compileJava
+Note: /home/runner/work/PGTalk/PGTalk/source/pgtalk-app-service/pgtalk-biz-service/pgtalk-app/pgtalk-creditcard/src/main/java/org/springblade/creditcard/adapter/DeliveryCreditCardAdapter.java uses unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+
+> Task :modules:pgtalk-creditcard:classes
+> Task :modules:pgtalk-creditcard:jar
+> Task :modules:pgtalk-creditcard:assemble
+
+> Task :modules:pgtalk-third:compileJava
+/home/runner/work/PGTalk/PGTalk/source/pgtalk-app-service/pgtalk-biz-service/pgtalk-app/pgtalk-third/src/main/java/org/springblade/third/utils/RsaKeyHelper.java:3: warning: sun.misc.BASE64Decoder is internal proprietary API and may be removed in a future release
+import sun.misc.BASE64Decoder;
+               ^
+/home/runner/work/PGTalk/PGTalk/source/pgtalk-app-service/pgtalk-biz-service/pgtalk-app/pgtalk-third/src/main/java/org/springblade/third/utils/RsaKeyHelper.java:4: warning: sun.misc.BASE64Encoder is internal proprietary API and may be removed in a future release
+import sun.misc.BASE64Encoder;
+               ^
+/home/runner/work/PGTalk/PGTalk/source/pgtalk-app-service/pgtalk-biz-service/pgtalk-app/pgtalk-third/src/main/java/org/springblade/third/model/taxi/vo/TaxiOrderResultVO.java:16: warning: Generating equals/hashCode implementation but without a call to superclass, even though this class does not extend java.lang.Object. If this is intentional, add '@EqualsAndHashCode(callSuper=false)' to your type.
+@Data
+^
+/home/runner/work/PGTalk/PGTalk/source/pgtalk-app-service/pgtalk-biz-service/pgtalk-app/pgtalk-third/src/main/java/org/springblade/third/model/taxi/vo/TaxiExEstimatedResultVO.java:16: warning: Generating equals/hashCode implementation but without a call to superclass, even though this class does not extend java.lang.Object. If this is intentional, add '@EqualsAndHashCode(callSuper=false)' to your type.
+@Data
+^
+/home/runner/work/PGTalk/PGTalk/source/pgtalk-app-service/pgtalk-biz-service/pgtalk-app/pgtalk-third/src/main/java/org/springblade/third/model/lalamove/dto/LalaMoveOrderDTO.java:15: warning: Generating equals/hashCode implementation but without a call to superclass, even though this class does not extend java.lang.Object. If this is intentional, add '@EqualsAndHashCode(callSuper=false)' to your type.
+@Data
+^
+/home/runner/work/PGTalk/PGTalk/source/pgtalk-app-service/pgtalk-biz-service/pgtalk-app/pgtalk-third/src/main/java/org/springblade/third/model/taxi/dto/ExTaxiCallOrder.java:15: warning: Generating equals/hashCode implementation but without a call to superclass, even though this class does not extend java.lang.Object. If this is intentional, add '@EqualsAndHashCode(callSuper=false)' to your type.
+@Data
+^
+/home/runner/work/PGTalk/PGTalk/source/pgtalk-app-service/pgtalk-biz-service/pgtalk-app/pgtalk-third/src/main/java/org/springblade/third/model/taxi/vo/TaxiParamResultVO.java:15: warning: Generating equals/hashCode implementation but without a call to superclass, even though this class does not extend java.lang.Object. If this is intentional, add '@EqualsAndHashCode(callSuper=false)' to your type.
+@Data
+^
+/home/runner/work/PGTalk/PGTalk/source/pgtalk-app-service/pgtalk-biz-service/pgtalk-app/pgtalk-third/src/main/java/org/springblade/third/model/taxi/vo/TaxiCancelOrderResultVO.java:15: warning: Generating equals/hashCode implementation but without a call to superclass, even though this class does not extend java.lang.Object. If this is intentional, add '@EqualsAndHashCode(callSuper=false)' to your type.
+@Data
+^
+/home/runner/work/PGTalk/PGTalk/source/pgtalk-app-service/pgtalk-biz-service/pgtalk-app/pgtalk-third/src/main/java/org/springblade/third/model/taxi/vo/TaxiYellowEstimatedResultVO.java:15: warning: Generating equals/hashCode implementation but without a call to superclass, even though this class does not extend java.lang.Object. If this is intentional, add '@EqualsAndHashCode(callSuper=false)' to your type.
+@Data
+^
+/home/runner/work/PGTalk/PGTalk/source/pgtalk-app-service/pgtalk-biz-service/pgtalk-app/pgtalk-third/src/main/java/org/springblade/third/model/taxi/vo/TaxiVehiclesResultVO.java:16: warning: Generating equals/hashCode implementation but without a call to superclass, even though this class does not extend java.lang.Object. If this is intentional, add '@EqualsAndHashCode(callSuper=false)' to your type.
+@Data
+^
+/home/runner/work/PGTalk/PGTalk/source/pgtalk-app-service/pgtalk-biz-service/pgtalk-app/pgtalk-third/src/main/java/org/springblade/third/model/taxi/vo/TaxiOrderSrvListResultVO.java:16: warning: Generating equals/hashCode implementation but without a call to superclass, even though this class does not extend java.lang.Object. If this is intentional, add '@EqualsAndHashCode(callSuper=false)' to your type.
+@Data
+^
+/home/runner/work/PGTalk/PGTalk/source/pgtalk-app-service/pgtalk-biz-service/pgtalk-app/pgtalk-third/src/main/java/org/springblade/third/model/taxi/vo/TaxiAuthResultVO.java:15: warning: Generating equals/hashCode implementation but without a call to superclass, even though this class does not extend java.lang.Object. If this is intentional, add '@EqualsAndHashCode(callSuper=false)' to your type.
+@Data
+^
+/home/runner/work/PGTalk/PGTalk/source/pgtalk-app-service/pgtalk-biz-service/pgtalk-app/pgtalk-third/src/main/java/org/springblade/third/utils/RsaKeyHelper.java:3: warning: BASE64Decoder is internal proprietary API and may be removed in a future release
+import sun.misc.BASE64Decoder;
+               ^
+/home/runner/work/PGTalk/PGTalk/source/pgtalk-app-service/pgtalk-biz-service/pgtalk-app/pgtalk-third/src/main/java/org/springblade/third/utils/RsaKeyHelper.java:4: warning: BASE64Encoder is internal proprietary API and may be removed in a future release
+import sun.misc.BASE64Encoder;
+               ^
+/home/runner/work/PGTalk/PGTalk/source/pgtalk-app-service/pgtalk-biz-service/pgtalk-app/pgtalk-third/src/main/java/org/springblade/third/utils/RsaKeyHelper.java:3: warning: BASE64Decoder is internal proprietary API and may be removed in a future release
+import sun.misc.BASE64Decoder;
+               ^
+/home/runner/work/PGTalk/PGTalk/source/pgtalk-app-service/pgtalk-biz-service/pgtalk-app/pgtalk-third/src/main/java/org/springblade/third/utils/RsaKeyHelper.java:4: warning: BASE64Encoder is internal proprietary API and may be removed in a future release
+import sun.misc.BASE64Encoder;
+               ^
+/home/runner/work/PGTalk/PGTalk/source/pgtalk-app-service/pgtalk-biz-service/pgtalk-app/pgtalk-third/src/main/java/org/springblade/third/utils/RsaKeyHelper.java:3: warning: BASE64Decoder is internal proprietary API and may be removed in a future release
+import sun.misc.BASE64Decoder;
+               ^
+/home/runner/work/PGTalk/PGTalk/source/pgtalk-app-service/pgtalk-biz-service/pgtalk-app/pgtalk-third/src/main/java/org/springblade/third/utils/RsaKeyHelper.java:4: warning: BASE64Encoder is internal proprietary API and may be removed in a future release
+import sun.misc.BASE64Encoder;
+               ^
+
+> Task :modules:pgtalk-creditcard:compileTestJava
+> Task :modules:pgtalk-creditcard:testClasses
+> Task :modules:pgtalk-creditcard-starter:compileTestJava NO-SOURCE
+> Task :modules:pgtalk-creditcard-starter:processTestResources NO-SOURCE
+> Task :modules:pgtalk-creditcard-starter:testClasses UP-TO-DATE
+
+> Task :modules:pgtalk-finance:compileJava
+/home/runner/work/PGTalk/PGTalk/source/pgtalk-app-service/pgtalk-biz-service/pgtalk-app/pgtalk-finance/src/main/java/org/springblade/finance/utils/BarcodeUtil.java:17: warning: BASE64Encoder is internal proprietary API and may be removed in a future release
+import sun.misc.BASE64Encoder;
+               ^
+/home/runner/work/PGTalk/PGTalk/source/pgtalk-app-service/pgtalk-biz-service/pgtalk-app/pgtalk-finance/src/main/java/org/springblade/finance/utils/BarcodeUtil.java:17: warning: BASE64Encoder is internal proprietary API and may be removed in a future release
+import sun.misc.BASE64Encoder;
+               ^
+/home/runner/work/PGTalk/PGTalk/source/pgtalk-app-service/pgtalk-biz-service/pgtalk-app/pgtalk-finance/src/main/java/org/springblade/finance/utils/BarcodeUtil.java:17: warning: BASE64Encoder is internal proprietary API and may be removed in a future release
+import sun.misc.BASE64Encoder;
+               ^
+/home/runner/work/PGTalk/PGTalk/source/pgtalk-app-service/pgtalk-biz-service/pgtalk-app/pgtalk-finance/src/main/java/org/springblade/finance/utils/IosVerifyUtil.java:118: warning: BASE64Encoder is internal proprietary API and may be removed in a future release
+			s = new sun.misc.BASE64Encoder().encode(b);
+			                ^
+/home/runner/work/PGTalk/PGTalk/source/pgtalk-app-service/pgtalk-biz-service/pgtalk-app/pgtalk-finance/src/main/java/org/springblade/finance/utils/BarcodeUtil.java:69: warning: BASE64Encoder is internal proprietary API and may be removed in a future release
+        BASE64Encoder encoder = new BASE64Encoder();
+        ^
+/home/runner/work/PGTalk/PGTalk/source/pgtalk-app-service/pgtalk-biz-service/pgtalk-app/pgtalk-finance/src/main/java/org/springblade/finance/utils/BarcodeUtil.java:69: warning: BASE64Encoder is internal proprietary API and may be removed in a future release
+        BASE64Encoder encoder = new BASE64Encoder();
+                                    ^
+Note: /home/runner/work/PGTalk/PGTalk/source/pgtalk-app-service/pgtalk-biz-service/pgtalk-app/pgtalk-finance/src/main/java/org/springblade/finance/service/impl/LinePayApiServiceImpl.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Note: Some input files use unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+9 warnings
+
+> Task :modules:pgtalk-finance:classes
+
+> Task :modules:wdcx-im-admin:compileJava
+/home/runner/work/PGTalk/PGTalk/source/pgtalk-app-service/pgtalk-biz-service/wdcx-im-admin/src/main/java/org/springblade/im/util/QrCodeUtils.java:10: warning: sun.misc.BASE64Encoder is internal proprietary API and may be removed in a future release
+import sun.misc.BASE64Encoder;
+               ^
+/home/runner/work/PGTalk/PGTalk/source/pgtalk-app-service/pgtalk-biz-service/wdcx-im-admin/src/main/java/org/springblade/im/util/QrCodeUtils.java:10: warning: BASE64Encoder is internal proprietary API and may be removed in a future release
+import sun.misc.BASE64Encoder;
+               ^
+
+> Task :modules:pgtalk-finance:jar
+> Task :modules:pgtalk-finance:assemble
+
+> Task :modules:pgtalk-third:compileJava
+/home/runner/work/PGTalk/PGTalk/source/pgtalk-app-service/pgtalk-biz-service/pgtalk-app/pgtalk-third/src/main/java/org/springblade/third/utils/RsaKeyHelper.java:3: warning: BASE64Decoder is internal proprietary API and may be removed in a future release
+import sun.misc.BASE64Decoder;
+               ^
+/home/runner/work/PGTalk/PGTalk/source/pgtalk-app-service/pgtalk-biz-service/pgtalk-app/pgtalk-third/src/main/java/org/springblade/third/utils/RsaKeyHelper.java:4: warning: BASE64Encoder is internal proprietary API and may be removed in a future release
+import sun.misc.BASE64Encoder;
+               ^
+/home/runner/work/PGTalk/PGTalk/source/pgtalk-app-service/pgtalk-biz-service/pgtalk-app/pgtalk-third/src/main/java/org/springblade/third/utils/RsaKeyHelper.java:78: warning: BASE64Encoder is internal proprietary API and may be removed in a future release
+		return (new BASE64Encoder()).encodeBuffer(b);
+		            ^
+/home/runner/work/PGTalk/PGTalk/source/pgtalk-app-service/pgtalk-biz-service/pgtalk-app/pgtalk-third/src/main/java/org/springblade/third/utils/RsaKeyHelper.java:82: warning: BASE64Decoder is internal proprietary API and may be removed in a future release
+		return (new BASE64Decoder()).decodeBuffer(s);
+		            ^
+Note: /home/runner/work/PGTalk/PGTalk/source/pgtalk-app-service/pgtalk-biz-service/pgtalk-app/pgtalk-third/src/main/java/org/springblade/third/service/impl/PgStoreApiServiceImpl.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Note: Some input files use unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+22 warnings
+
+> Task :modules:pgtalk-third:classes
+> Task :modules:pgtalk-third:jar
+> Task :modules:pgtalk-third:assemble
+
+> Task :modules:pgtalk-finance:compileTestJava
+Note: /home/runner/work/PGTalk/PGTalk/source/pgtalk-app-service/pgtalk-biz-service/pgtalk-app/pgtalk-finance/src/test/java/LinePayTest.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :modules:pgtalk-finance:testClasses
+
+> Task :modules:wdcx-im-admin:compileJava
+/home/runner/work/PGTalk/PGTalk/source/pgtalk-app-service/pgtalk-biz-service/wdcx-im-admin/src/main/java/org/springblade/im/util/QrCodeUtils.java:10: warning: BASE64Encoder is internal proprietary API and may be removed in a future release
+import sun.misc.BASE64Encoder;
+               ^
+/home/runner/work/PGTalk/PGTalk/source/pgtalk-app-service/pgtalk-biz-service/wdcx-im-admin/src/main/java/org/springblade/im/util/QrCodeUtils.java:10: warning: BASE64Encoder is internal proprietary API and may be removed in a future release
+import sun.misc.BASE64Encoder;
+               ^
+/home/runner/work/PGTalk/PGTalk/source/pgtalk-app-service/pgtalk-biz-service/wdcx-im-admin/src/main/java/org/springblade/im/util/QrCodeUtils.java:10: warning: BASE64Encoder is internal proprietary API and may be removed in a future release
+import sun.misc.BASE64Encoder;
+               ^
+/home/runner/work/PGTalk/PGTalk/source/pgtalk-app-service/pgtalk-biz-service/wdcx-im-admin/src/main/java/org/springblade/im/util/QrCodeUtils.java:60: warning: BASE64Encoder is internal proprietary API and may be removed in a future release
+			BASE64Encoder encoder = new BASE64Encoder();
+			^
+/home/runner/work/PGTalk/PGTalk/source/pgtalk-app-service/pgtalk-biz-service/wdcx-im-admin/src/main/java/org/springblade/im/util/QrCodeUtils.java:60: warning: BASE64Encoder is internal proprietary API and may be removed in a future release
+			BASE64Encoder encoder = new BASE64Encoder();
+			                            ^
+
+> Task :modules:pgtalk-third:compileTestJava
+Note: /home/runner/work/PGTalk/PGTalk/source/pgtalk-app-service/pgtalk-biz-service/pgtalk-app/pgtalk-third/src/test/java/ThirdApiTest.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :modules:pgtalk-third:testClasses
+
+> Task :modules:wdcx-im-admin:compileJava
+/home/runner/work/PGTalk/PGTalk/source/pgtalk-app-service/pgtalk-biz-service/wdcx-im-admin/src/main/java/org/springblade/im/service/impl/UserRoleServiceImpl.java:59: warning: non-varargs call of varargs method with inexact argument type for last parameter;
+		return this.lambdaQuery().eq(UserRole::getUserId, userId).in(UserRole::getRoleId, ids).list();
+		                                                                                  ^
+  cast to Object for a varargs call
+  cast to Object[] for a non-varargs call and to suppress this warning
+/home/runner/work/PGTalk/PGTalk/source/pgtalk-app-service/pgtalk-biz-service/wdcx-im-admin/src/main/java/org/springblade/im/service/impl/CreditCardConsumerDetailRecordServiceImpl.java:76: warning: non-varargs call of varargs method with inexact argument type for last parameter;
+			.in(CreditCardConsumerDetailRecord::getTradeType, tradeTypes)
+			                                                  ^
+  cast to Object for a varargs call
+  cast to Object[] for a non-varargs call and to suppress this warning
+/home/runner/work/PGTalk/PGTalk/source/pgtalk-app-service/pgtalk-biz-service/wdcx-im-admin/src/main/java/org/springblade/im/service/impl/CreditCardConsumerDetailRecordServiceImpl.java:89: warning: non-varargs call of varargs method with inexact argument type for last parameter;
+			.in(CreditCardConsumerDetailRecord::getTradeType, tradeTypes)
+			                                                  ^
+  cast to Object for a varargs call
+  cast to Object[] for a non-varargs call and to suppress this warning
+/home/runner/work/PGTalk/PGTalk/source/pgtalk-app-service/pgtalk-biz-service/wdcx-im-admin/src/main/java/org/springblade/im/service/impl/CreditCardConsumerDetailRecordServiceImpl.java:90: warning: non-varargs call of varargs method with inexact argument type for last parameter;
+			.apply(stringJoiner.toString(), array)
+			                                ^
+  cast to Object for a varargs call
+  cast to Object[] for a non-varargs call and to suppress this warning
+Note: /home/runner/work/PGTalk/PGTalk/source/pgtalk-app-service/pgtalk-biz-service/wdcx-im-admin/src/main/java/org/springblade/im/controller/BusinessController.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Note: Some input files use unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+11 warnings
+
+> Task :modules:wdcx-im-admin:classes
+> Task :modules:wdcx-im-admin:jar FAILED
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/build-1798404432049.json
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':modules:wdcx-im-admin:jar'.
+> Entry META-INF/spring.factories is a duplicate but no duplicate handling strategy has been set. Please refer to https://docs.gradle.org/7.6.4/dsl/org.gradle.api.tasks.Copy.html#org.gradle.api.tasks.Copy:duplicatesStrategy for details.
+
+* Try:
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights.
+
+* Exception is:
+org.gradle.api.tasks.TaskExecutionException: Execution failed for task ':modules:wdcx-im-admin:jar'.
+	at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.lambda$executeIfValid$1(ExecuteActionsTaskExecuter.java:142)
+	at org.gradle.internal.Try$Failure.ifSuccessfulOrElse(Try.java:282)
+	at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.executeIfValid(ExecuteActionsTaskExecuter.java:140)
+	at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.execute(ExecuteActionsTaskExecuter.java:128)
+	at org.gradle.api.internal.tasks.execution.CleanupStaleOutputsExecuter.execute(CleanupStaleOutputsExecuter.java:77)
+	at org.gradle.api.internal.tasks.execution.FinalizePropertiesTaskExecuter.execute(FinalizePropertiesTaskExecuter.java:46)
+	at org.gradle.api.internal.tasks.execution.ResolveTaskExecutionModeExecuter.execute(ResolveTaskExecutionModeExecuter.java:51)
+	at org.gradle.api.internal.tasks.execution.SkipTaskWithNoActionsExecuter.execute(SkipTaskWithNoActionsExecuter.java:57)
+	at org.gradle.api.internal.tasks.execution.SkipOnlyIfTaskExecuter.execute(SkipOnlyIfTaskExecuter.java:57)
+	at org.gradle.api.internal.tasks.execution.CatchExceptionTaskExecuter.execute(CatchExceptionTaskExecuter.java:36)
+	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.executeTask(EventFiringTaskExecuter.java:77)
+	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.call(EventFiringTaskExecuter.java:55)
+	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.call(EventFiringTaskExecuter.java:52)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:204)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:199)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:66)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:59)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:157)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:59)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.call(DefaultBuildOperationRunner.java:53)
+	at org.gradle.internal.operations.DefaultBuildOperationExecutor.call(DefaultBuildOperationExecutor.java:73)
+	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter.execute(EventFiringTaskExecuter.java:52)
+	at org.gradle.execution.plan.LocalTaskNodeExecutor.execute(LocalTaskNodeExecutor.java:69)
+	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$InvokeNodeExecutorsAction.execute(DefaultTaskExecutionGraph.java:322)
+	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$InvokeNodeExecutorsAction.execute(DefaultTaskExecutionGraph.java:309)
+	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwareExecutionAction.execute(DefaultTaskExecutionGraph.java:302)
+	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwareExecutionAction.execute(DefaultTaskExecutionGraph.java:288)
+	at org.gradle.execution.plan.DefaultPlanExecutor$ExecutorWorker.execute(DefaultPlanExecutor.java:462)
+	at org.gradle.execution.plan.DefaultPlanExecutor$ExecutorWorker.run(DefaultPlanExecutor.java:379)
+	at org.gradle.internal.concurrent.ExecutorPolicy$CatchAndRecordFailures.onExecute(ExecutorPolicy.java:64)
+	at org.gradle.internal.concurrent.ManagedExecutorImpl$1.run(ManagedExecutorImpl.java:49)
+Caused by: org.gradle.api.InvalidUserCodeException: Entry META-INF/spring.factories is a duplicate but no duplicate handling strategy has been set. Please refer to https://docs.gradle.org/7.6.4/dsl/org.gradle.api.tasks.Copy.html#org.gradle.api.tasks.Copy:duplicatesStrategy for details.
+	at org.gradle.api.internal.file.copy.DuplicateHandlingCopyActionDecorator.failWithIncorrectDuplicatesStrategySetup(DuplicateHandlingCopyActionDecorator.java:72)
+	at org.gradle.api.internal.file.copy.DuplicateHandlingCopyActionDecorator.lambda$execute$0(DuplicateHandlingCopyActionDecorator.java:53)
+	at org.gradle.api.internal.file.copy.CopyFileVisitorImpl.processFile(CopyFileVisitorImpl.java:68)
+	at org.gradle.api.internal.file.copy.CopyFileVisitorImpl.visitFile(CopyFileVisitorImpl.java:52)
+	at org.gradle.api.internal.file.collections.DefaultDirectoryWalker$PathVisitor.visitFile(DefaultDirectoryWalker.java:115)
+	at org.gradle.api.internal.file.collections.DefaultDirectoryWalker$PathVisitor.visitFile(DefaultDirectoryWalker.java:68)
+	at org.gradle.api.internal.file.collections.DefaultDirectoryWalker.walkDir(DefaultDirectoryWalker.java:62)
+	at org.gradle.api.internal.file.collections.DirectoryFileTree.walkDir(DirectoryFileTree.java:148)
+	at org.gradle.api.internal.file.collections.DirectoryFileTree.visitFrom(DirectoryFileTree.java:126)
+	at org.gradle.api.internal.file.collections.DirectoryFileTree.visit(DirectoryFileTree.java:111)
+	at org.gradle.api.internal.file.collections.FileTreeAdapter.visit(FileTreeAdapter.java:96)
+	at org.gradle.api.internal.file.CompositeFileTree.visit(CompositeFileTree.java:102)
+	at org.gradle.api.internal.file.copy.CopySpecActionImpl.execute(CopySpecActionImpl.java:43)
+	at org.gradle.api.internal.file.copy.CopySpecActionImpl.execute(CopySpecActionImpl.java:25)
+	at org.gradle.api.internal.file.copy.DefaultCopySpec$DefaultCopySpecResolver.walk(DefaultCopySpec.java:779)
+	at org.gradle.api.internal.file.copy.DefaultCopySpec$DefaultCopySpecResolver.walk(DefaultCopySpec.java:781)
+	at org.gradle.api.internal.file.copy.DefaultCopySpec.walk(DefaultCopySpec.java:519)
+	at org.gradle.api.internal.file.copy.CopySpecBackedCopyActionProcessingStream.process(CopySpecBackedCopyActionProcessingStream.java:42)
+	at org.gradle.api.internal.file.copy.DuplicateHandlingCopyActionDecorator.lambda$execute$1(DuplicateHandlingCopyActionDecorator.java:47)
+	at org.gradle.api.internal.file.copy.NormalizingCopyActionDecorator.lambda$execute$1(NormalizingCopyActionDecorator.java:62)
+	at org.gradle.api.internal.file.archive.ZipCopyAction$1.execute(ZipCopyAction.java:87)
+	at org.gradle.api.internal.file.archive.ZipCopyAction$1.execute(ZipCopyAction.java:84)
+	at org.gradle.internal.IoActions.withResource(IoActions.java:77)
+	at org.gradle.api.internal.file.archive.ZipCopyAction.execute(ZipCopyAction.java:84)
+	at org.gradle.api.internal.file.copy.NormalizingCopyActionDecorator.execute(NormalizingCopyActionDecorator.java:61)
+	at org.gradle.api.internal.file.copy.DuplicateHandlingCopyActionDecorator.execute(DuplicateHandlingCopyActionDecorator.java:47)
+	at org.gradle.api.internal.file.copy.CopyActionExecuter.execute(CopyActionExecuter.java:47)
+	at org.gradle.api.tasks.AbstractCopyTask.copy(AbstractCopyTask.java:149)
+	at org.gradle.internal.reflect.JavaMethod.invoke(JavaMethod.java:125)
+	at org.gradle.api.internal.project.taskfactory.StandardTaskAction.doExecute(StandardTaskAction.java:58)
+	at org.gradle.api.internal.project.taskfactory.StandardTaskAction.execute(StandardTaskAction.java:51)
+	at org.gradle.api.internal.project.taskfactory.StandardTaskAction.execute(StandardTaskAction.java:29)
+	at org.gradle.api.internal.tasks.execution.TaskExecution$3.run(TaskExecution.java:236)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$1.execute(DefaultBuildOperationRunner.java:29)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$1.execute(DefaultBuildOperationRunner.java:26)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:66)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:59)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:157)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:59)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.run(DefaultBuildOperationRunner.java:47)
+	at org.gradle.internal.operations.DefaultBuildOperationExecutor.run(DefaultBuildOperationExecutor.java:68)
+	at org.gradle.api.internal.tasks.execution.TaskExecution.executeAction(TaskExecution.java:221)
+	at org.gradle.api.internal.tasks.execution.TaskExecution.executeActions(TaskExecution.java:204)
+	at org.gradle.api.internal.tasks.execution.TaskExecution.executeWithPreviousOutputFiles(TaskExecution.java:187)
+	at org.gradle.api.internal.tasks.execution.TaskExecution.execute(TaskExecution.java:165)
+	at org.gradle.internal.execution.steps.ExecuteStep.executeInternal(ExecuteStep.java:89)
+	at org.gradle.internal.execution.steps.ExecuteStep.access$000(ExecuteStep.java:40)
+	at org.gradle.internal.execution.steps.ExecuteStep$1.call(ExecuteStep.java:53)
+	at org.gradle.internal.execution.steps.ExecuteStep$1.call(ExecuteStep.java:50)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:204)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:199)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:66)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:59)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:157)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:59)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.call(DefaultBuildOperationRunner.java:53)
+	at org.gradle.internal.operations.DefaultBuildOperationExecutor.call(DefaultBuildOperationExecutor.java:73)
+	at org.gradle.internal.execution.steps.ExecuteStep.execute(ExecuteStep.java:50)
+	at org.gradle.internal.execution.steps.ExecuteStep.execute(ExecuteStep.java:40)
+	at org.gradle.internal.execution.steps.RemovePreviousOutputsStep.execute(RemovePreviousOutputsStep.java:68)
+	at org.gradle.internal.execution.steps.RemovePreviousOutputsStep.execute(RemovePreviousOutputsStep.java:38)
+	at org.gradle.internal.execution.steps.CancelExecutionStep.execute(CancelExecutionStep.java:41)
+	at org.gradle.internal.execution.steps.TimeoutStep.executeWithoutTimeout(TimeoutStep.java:74)
+	at org.gradle.internal.execution.steps.TimeoutStep.execute(TimeoutStep.java:55)
+	at org.gradle.internal.execution.steps.CreateOutputsStep.execute(CreateOutputsStep.java:51)
+	at org.gradle.internal.execution.steps.CreateOutputsStep.execute(CreateOutputsStep.java:29)
+	at org.gradle.internal.execution.steps.CaptureStateAfterExecutionStep.executeDelegateBroadcastingChanges(CaptureStateAfterExecutionStep.java:124)
+	at org.gradle.internal.execution.steps.CaptureStateAfterExecutionStep.execute(CaptureStateAfterExecutionStep.java:80)
+	at org.gradle.internal.execution.steps.CaptureStateAfterExecutionStep.execute(CaptureStateAfterExecutionStep.java:58)
+	at org.gradle.internal.execution.steps.ResolveInputChangesStep.execute(ResolveInputChangesStep.java:48)
+	at org.gradle.internal.execution.steps.ResolveInputChangesStep.execute(ResolveInputChangesStep.java:36)
+	at org.gradle.internal.execution.steps.BuildCacheStep.executeWithoutCache(BuildCacheStep.java:181)
+	at org.gradle.internal.execution.steps.BuildCacheStep.lambda$execute$1(BuildCacheStep.java:71)
+	at org.gradle.internal.Either$Right.fold(Either.java:175)
+	at org.gradle.internal.execution.caching.CachingState.fold(CachingState.java:59)
+	at org.gradle.internal.execution.steps.BuildCacheStep.execute(BuildCacheStep.java:69)
+	at org.gradle.internal.execution.steps.BuildCacheStep.execute(BuildCacheStep.java:47)
+	at org.gradle.internal.execution.steps.StoreExecutionStateStep.execute(StoreExecutionStateStep.java:36)
+	at org.gradle.internal.execution.steps.StoreExecutionStateStep.execute(StoreExecutionStateStep.java:25)
+	at org.gradle.internal.execution.steps.RecordOutputsStep.execute(RecordOutputsStep.java:36)
+	at org.gradle.internal.execution.steps.RecordOutputsStep.execute(RecordOutputsStep.java:22)
+	at org.gradle.internal.execution.steps.SkipUpToDateStep.executeBecause(SkipUpToDateStep.java:110)
+	at org.gradle.internal.execution.steps.SkipUpToDateStep.lambda$execute$2(SkipUpToDateStep.java:56)
+	at org.gradle.internal.execution.steps.SkipUpToDateStep.execute(SkipUpToDateStep.java:56)
+	at org.gradle.internal.execution.steps.SkipUpToDateStep.execute(SkipUpToDateStep.java:38)
+	at org.gradle.internal.execution.steps.ResolveChangesStep.execute(ResolveChangesStep.java:73)
+	at org.gradle.internal.execution.steps.ResolveChangesStep.execute(ResolveChangesStep.java:44)
+	at org.gradle.internal.execution.steps.legacy.MarkSnapshottingInputsFinishedStep.execute(MarkSnapshottingInputsFinishedStep.java:37)
+	at org.gradle.internal.execution.steps.legacy.MarkSnapshottingInputsFinishedStep.execute(MarkSnapshottingInputsFinishedStep.java:27)
+	at org.gradle.internal.execution.steps.ResolveCachingStateStep.execute(ResolveCachingStateStep.java:89)
+	at org.gradle.internal.execution.steps.ResolveCachingStateStep.execute(ResolveCachingStateStep.java:50)
+	at org.gradle.internal.execution.steps.ValidateStep.execute(ValidateStep.java:102)
+	at org.gradle.internal.execution.steps.ValidateStep.execute(ValidateStep.java:57)
+	at org.gradle.internal.execution.steps.CaptureStateBeforeExecutionStep.execute(CaptureStateBeforeExecutionStep.java:76)
+	at org.gradle.internal.execution.steps.CaptureStateBeforeExecutionStep.execute(CaptureStateBeforeExecutionStep.java:50)
+	at org.gradle.internal.execution.steps.SkipEmptyWorkStep.executeWithNoEmptySources(SkipEmptyWorkStep.java:254)
+	at org.gradle.internal.execution.steps.SkipEmptyWorkStep.executeWithNoEmptySources(SkipEmptyWorkStep.java:209)
+	at org.gradle.internal.execution.steps.SkipEmptyWorkStep.execute(SkipEmptyWorkStep.java:88)
+	at org.gradle.internal.execution.steps.SkipEmptyWorkStep.execute(SkipEmptyWorkStep.java:56)
+	at org.gradle.internal.execution.steps.RemoveUntrackedExecutionStateStep.execute(RemoveUntrackedExecutionStateStep.java:32)
+	at org.gradle.internal.execution.steps.RemoveUntrackedExecutionStateStep.execute(RemoveUntrackedExecutionStateStep.java:21)
+	at org.gradle.internal.execution.steps.legacy.MarkSnapshottingInputsStartedStep.execute(MarkSnapshottingInputsStartedStep.java:38)
+	at org.gradle.internal.execution.steps.LoadPreviousExecutionStateStep.execute(LoadPreviousExecutionStateStep.java:43)
+	at org.gradle.internal.execution.steps.LoadPreviousExecutionStateStep.execute(LoadPreviousExecutionStateStep.java:31)
+	at org.gradle.internal.execution.steps.AssignWorkspaceStep.lambda$execute$0(AssignWorkspaceStep.java:40)
+	at org.gradle.api.internal.tasks.execution.TaskExecution$4.withWorkspace(TaskExecution.java:281)
+	at org.gradle.internal.execution.steps.AssignWorkspaceStep.execute(AssignWorkspaceStep.java:40)
+	at org.gradle.internal.execution.steps.AssignWorkspaceStep.execute(AssignWorkspaceStep.java:30)
+	at org.gradle.internal.execution.steps.IdentityCacheStep.execute(IdentityCacheStep.java:37)
+	at org.gradle.internal.execution.steps.IdentityCacheStep.execute(IdentityCacheStep.java:27)
+	at org.gradle.internal.execution.steps.IdentifyStep.execute(IdentifyStep.java:44)
+	at org.gradle.internal.execution.steps.IdentifyStep.execute(IdentifyStep.java:33)
+	at org.gradle.internal.execution.impl.DefaultExecutionEngine$1.execute(DefaultExecutionEngine.java:76)
+	at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.executeIfValid(ExecuteActionsTaskExecuter.java:139)
+	at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.execute(ExecuteActionsTaskExecuter.java:128)
+	at org.gradle.api.internal.tasks.execution.CleanupStaleOutputsExecuter.execute(CleanupStaleOutputsExecuter.java:77)
+	at org.gradle.api.internal.tasks.execution.FinalizePropertiesTaskExecuter.execute(FinalizePropertiesTaskExecuter.java:46)
+	at org.gradle.api.internal.tasks.execution.ResolveTaskExecutionModeExecuter.execute(ResolveTaskExecutionModeExecuter.java:51)
+	at org.gradle.api.internal.tasks.execution.SkipTaskWithNoActionsExecuter.execute(SkipTaskWithNoActionsExecuter.java:57)
+	at org.gradle.api.internal.tasks.execution.SkipOnlyIfTaskExecuter.execute(SkipOnlyIfTaskExecuter.java:57)
+	at org.gradle.api.internal.tasks.execution.CatchExceptionTaskExecuter.execute(CatchExceptionTaskExecuter.java:36)
+	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.executeTask(EventFiringTaskExecuter.java:77)
+	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.call(EventFiringTaskExecuter.java:55)
+	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.call(EventFiringTaskExecuter.java:52)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:204)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:199)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:66)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:59)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:157)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:59)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.call(DefaultBuildOperationRunner.java:53)
+	at org.gradle.internal.operations.DefaultBuildOperationExecutor.call(DefaultBuildOperationExecutor.java:73)
+	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter.execute(EventFiringTaskExecuter.java:52)
+	at org.gradle.execution.plan.LocalTaskNodeExecutor.execute(LocalTaskNodeExecutor.java:69)
+	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$InvokeNodeExecutorsAction.execute(DefaultTaskExecutionGraph.java:322)
+	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$InvokeNodeExecutorsAction.execute(DefaultTaskExecutionGraph.java:309)
+	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwareExecutionAction.execute(DefaultTaskExecutionGraph.java:302)
+	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwareExecutionAction.execute(DefaultTaskExecutionGraph.java:288)
+	at org.gradle.execution.plan.DefaultPlanExecutor$ExecutorWorker.execute(DefaultPlanExecutor.java:462)
+	at org.gradle.execution.plan.DefaultPlanExecutor$ExecutorWorker.run(DefaultPlanExecutor.java:379)
+	at org.gradle.internal.concurrent.ExecutorPolicy$CatchAndRecordFailures.onExecute(ExecutorPolicy.java:64)
+	at org.gradle.internal.concurrent.ManagedExecutorImpl$1.run(ManagedExecutorImpl.java:49)
+
+
+* Get more help at https://help.gradle.org
+
+BUILD FAILED in 34s
+334 actionable tasks: 222 executed, 112 from cache
