@@ -1,0 +1,3 @@
+2026-12-27 19:52:26.080  INFO 5047 --- [           main] o.s.b.w.e.undertow.UndertowWebServer     : Undertow started on port(s) 18080 (http)
+2026-12-27 19:52:26.106  INFO 5047 --- [           main] c.a.c.n.registry.NacosServiceRegistry    : nacos registry, DEFAULT_GROUP blade-desk 10.1.0.150:18080 register finished
+2026-12-27 19:52:26.433  INFO 5047 --- [           main] org.springblade.desk.DeskApplication     : Started DeskApplication in 11.431 seconds (JVM running for 11.882)
