@@ -1,0 +1,2 @@
+2026-12-27 20:24:30.962  INFO [pgTalk-live,,,] 4307 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 18080 (http) with context path ''
+2026-12-27 20:24:30.985  INFO [pgTalk-live,,,] 4307 --- [           main] c.a.c.n.registry.NacosServiceRegistry    : nacos registry, DEFAULT_GROUP pgTalk-live 10.0.129.248:18080 register finished
