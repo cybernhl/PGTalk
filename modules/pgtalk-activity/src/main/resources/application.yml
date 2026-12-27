@@ -1,0 +1,42 @@
+#服务器端口
+server:
+  port: 8088
+
+#数据源配置
+spring:
+  freemarker:
+    charset: UTF-8
+    request-context-attribute: request
+    settings:
+      number_format: 0.##########
+    suffix: .html
+    templateLoaderPath: classpath:/templates/
+  messages:
+    basename: messages
+  mail:
+    host: ${email.host}
+    username: ${email.username}
+    password: ${email.password}
+    port: ${email.port}
+    properties:
+      mail:
+        debug: false
+        smtp:
+          timeout: 10000
+          auth: true
+          socketFactory:
+            class: javax.net.ssl.SSLSocketFactory
+          starttls:
+            enable: true
+            required: true
+
+#mybatis-plus配置
+mybatis-plus:
+  mapper-locations: classpath:org/springblade/**/mapper/*Mapper.xml
+  #实体扫描，多个package用逗号或者分号分隔
+  typeAliasesPackage: org.springblade.**.entity
+
+#swagger扫描路径配置
+swagger:
+  base-packages:
+    - org.springblade
