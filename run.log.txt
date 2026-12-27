@@ -1,0 +1,286 @@
+> Task :modules:blade-core-cloud:processResources
+> Task :modules:blade-biz-common:processResources
+> Task :modules:blade-core-boot:processResources
+> Task :modules:blade-core-db:processResources
+> Task :modules:blade-core-context:processResources
+> Task :modules:blade-core-launch:processResources
+> Task :modules:blade-starter-auth:processResources
+> Task :modules:blade-starter-cache:processResources
+> Task :modules:blade-core-secure:processResources
+> Task :modules:blade-starter-jwt:processResources
+> Task :modules:blade-core-tool:processResources
+> Task :modules:blade-starter-metrics:processResources
+> Task :modules:blade-starter-log:processResources
+> Task :modules:blade-starter-mybatis:processResources
+> Task :modules:blade-starter-ribbon:processResources
+> Task :modules:blade-starter-tenant:processResources
+> Task :modules:blade-starter-redis:processResources
+> Task :modules:pgtalk-im-cache:processResources
+> Task :modules:wdcx-im-cache:processResources
+> Task :modules:wdcx-im-dispatcher-starter:processResources
+> Task :modules:wdcx-im-tool:processResources
+> Task :modules:wdcx-im-dispatcher-sys:processResources
+> Task :modules:wdcx-im-user-api:processResources
+> Task :modules:wdcx-im-mq:compileJava
+> Task :modules:wdcx-im-mq:processResources
+> Task :modules:wdcx-im-mq:classes
+> Task :modules:wdcx-im-mq:jar
+> Task :modules:blade-core-auto:compileJava
+> Task :modules:blade-core-auto:processResources
+> Task :modules:blade-core-auto:classes
+> Task :modules:blade-core-auto:jar
+
+> Task :modules:blade-core-launch:compileJava
+warning: unknown enum constant javax.annotation.meta.When.MAYBE
+  reason: class file for javax.annotation.meta.When not found
+warning: unknown enum constant When.MAYBE
+  reason: class file for javax.annotation.meta.When not found
+warning: unknown enum constant When.MAYBE
+  reason: class file for javax.annotation.meta.When not found
+warning: unknown enum constant When.MAYBE
+  reason: class file for javax.annotation.meta.When not found
+warning: unknown enum constant When.MAYBE
+  reason: class file for javax.annotation.meta.When not found
+5 warnings
+
+> Task :modules:blade-starter-metrics:compileJava
+> Task :modules:blade-starter-metrics:classes
+> Task :modules:blade-starter-metrics:jar
+
+> Task :modules:blade-starter-ribbon:compileJava
+warning: unknown enum constant DataSourceType.GAUGE
+  reason: class file for com.netflix.servo.annotations.DataSourceType not found
+warning: unknown enum constant DataSourceType.INFORMATIONAL
+Note: /home/runner/work/PGTalk/PGTalk/source/pgtalk-tool-service/blade-starter-ribbon/src/main/java/org/springblade/core/ribbon/utils/BeanUtil.java uses unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+2 warnings
+
+> Task :modules:blade-starter-jwt:compileJava
+> Task :modules:blade-core-launch:classes
+> Task :modules:blade-core-launch:jar
+> Task :modules:blade-starter-jwt:classes
+> Task :modules:blade-starter-jwt:jar
+> Task :modules:blade-starter-ribbon:classes
+> Task :modules:blade-starter-ribbon:jar
+> Task :modules:blade-biz-common:compileJava
+> Task :modules:blade-biz-common:classes
+> Task :modules:blade-biz-common:jar
+
+> Task :modules:blade-core-tool:compileJava
+Note: /home/runner/work/PGTalk/PGTalk/source/pgtalk-tool-service/blade-core-tool/src/main/java/org/springblade/core/tool/beans/BladeBeanCopier.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Note: Some input files use unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+
+> Task :modules:blade-core-context:compileJava
+> Task :modules:blade-core-context:classes
+> Task :modules:blade-core-context:jar
+> Task :modules:blade-core-tool:classes
+> Task :modules:blade-core-tool:jar
+> Task :modules:blade-starter-auth:compileJava
+
+> Task :modules:blade-starter-redis:compileJava
+/home/runner/work/PGTalk/PGTalk/source/pgtalk-tool-service/blade-starter-redis/src/main/java/org/springblade/core/redis/cache/BladeStringRedis.java:212: warning: non-varargs call of varargs method with inexact argument type for last parameter;
+		valueOps.multiSet(CollectionUtil.toMap(keysValues));
+		                                       ^
+  cast to Object for a varargs call
+  cast to Object[] for a non-varargs call and to suppress this warning
+/home/runner/work/PGTalk/PGTalk/source/pgtalk-tool-service/blade-starter-redis/src/main/java/org/springblade/core/redis/cache/BladeStringRedis.java:433: warning: non-varargs call of varargs method with inexact argument type for last parameter;
+		return hashOps.delete(key, fields);
+		                           ^
+  cast to Object for a varargs call
+  cast to Object[] for a non-varargs call and to suppress this warning
+/home/runner/work/PGTalk/PGTalk/source/pgtalk-tool-service/blade-starter-redis/src/main/java/org/springblade/core/redis/cache/BladeStringRedis.java:679: warning: non-varargs call of varargs method with inexact argument type for last parameter;
+		return setOps.remove(key, members);
+		                          ^
+  cast to Object for a varargs call
+  cast to Object[] for a non-varargs call and to suppress this warning
+/home/runner/work/PGTalk/PGTalk/source/pgtalk-tool-service/blade-starter-redis/src/main/java/org/springblade/core/redis/cache/BladeStringRedis.java:809: warning: non-varargs call of varargs method with inexact argument type for last parameter;
+		return zSetOps.remove(key, members);
+		                           ^
+  cast to Object for a varargs call
+  cast to Object[] for a non-varargs call and to suppress this warning
+Note: /home/runner/work/PGTalk/PGTalk/source/pgtalk-tool-service/blade-starter-redis/src/main/java/org/springblade/core/redis/config/BladeRedisCacheAutoConfiguration.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+4 warnings
+
+> Task :modules:wdcx-im-tool:compileJava
+
+> Task :modules:blade-starter-cache:compileJava
+Note: /home/runner/work/PGTalk/PGTalk/source/pgtalk-tool-service/blade-starter-cache/src/main/java/org/springblade/core/cache/utils/CacheUtil.java uses unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+
+> Task :modules:blade-core-db:compileJava
+> Task :modules:blade-core-db:classes
+> Task :modules:blade-core-db:jar
+> Task :modules:blade-starter-auth:classes
+> Task :modules:blade-starter-auth:jar
+> Task :modules:blade-starter-cache:classes
+> Task :modules:blade-starter-cache:jar
+> Task :modules:blade-starter-redis:classes
+> Task :modules:blade-starter-redis:jar
+
+> Task :modules:blade-core-secure:compileJava
+Note: /home/runner/work/PGTalk/PGTalk/source/pgtalk-tool-service/blade-core-secure/src/main/java/org/springblade/core/secure/handler/BladePermissionHandler.java uses unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+
+> Task :modules:blade-core-secure:classes
+> Task :modules:blade-core-secure:jar
+> Task :modules:wdcx-im-tool:classes
+> Task :modules:wdcx-im-tool:jar
+
+> Task :modules:blade-starter-mybatis:compileJava
+Note: /home/runner/work/PGTalk/PGTalk/source/pgtalk-tool-service/blade-starter-mybatis/src/main/java/org/springblade/core/mp/service/impl/BladeServiceImpl.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :modules:blade-starter-mybatis:classes
+> Task :modules:blade-starter-mybatis:jar
+
+> Task :modules:blade-core-cloud:compileJava
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Note: /home/runner/work/PGTalk/PGTalk/source/pgtalk-tool-service/blade-core-cloud/src/main/java/org/springblade/core/cloud/sentinel/BladeFeignSentinel.java uses unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+
+> Task :modules:blade-starter-tenant:compileJava
+> Task :modules:blade-starter-tenant:classes
+> Task :modules:blade-starter-tenant:jar
+> Task :modules:blade-core-cloud:classes
+> Task :modules:blade-core-cloud:jar
+> Task :modules:pgtalk-im-cache:compileJava
+> Task :modules:pgtalk-im-cache:classes
+> Task :modules:pgtalk-im-cache:jar
+
+> Task :modules:blade-starter-log:compileJava
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Note: Some input files use unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+
+> Task :modules:blade-starter-log:classes
+> Task :modules:blade-starter-log:jar
+> Task :modules:wdcx-im-user-api:compileJava
+> Task :modules:wdcx-im-user-api:classes
+> Task :modules:wdcx-im-user-api:jar
+
+> Task :modules:blade-core-boot:compileJava
+Note: /home/runner/work/PGTalk/PGTalk/source/pgtalk-tool-service/blade-core-boot/src/main/java/org/springblade/core/boot/request/XssHtmlFilter.java uses unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+
+> Task :modules:blade-core-boot:classes
+> Task :modules:blade-core-boot:jar
+
+> Task :modules:wdcx-im-cache:compileJava
+Note: /home/runner/work/PGTalk/PGTalk/source/pgtalk-app-service/pgtalk-commom/wdcx-im-cache/src/main/java/org/springblade/common/cache/msg/MsgManager.java uses unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+
+> Task :modules:wdcx-im-cache:classes
+> Task :modules:wdcx-im-cache:jar
+> Task :modules:wdcx-im-dispatcher-starter:compileJava
+> Task :modules:wdcx-im-dispatcher-starter:classes
+> Task :modules:wdcx-im-dispatcher-starter:jar
+> Task :modules:wdcx-im-dispatcher-sys:compileJava
+> Task :modules:wdcx-im-dispatcher-sys:classes
+
+> Task :modules:wdcx-im-dispatcher-sys:runApp
+----启动中，读取到的环境变量:[dev]，jar地址:[/home/runner/work/PGTalk/PGTalk/modules/wdcx-im-dispatcher-sys/build/classes/java/main/]----
+2026-12-27 19:29:12.740  INFO 4984 --- [kground-preinit] o.h.validator.internal.util.Version      : HV000001: Hibernate Validator 6.1.7.Final
+2026-12-27 19:29:13.211  WARN 4984 --- [kground-preinit] o.s.h.c.j.Jackson2ObjectMapperBuilder    : For Jackson Kotlin classes support please add "com.fasterxml.jackson.module:jackson-module-kotlin" to the classpath
+            ______  _             _       ___   ___
+            | ___ \| |           | |      \  \ /  /
+            | |_/ /| |  __ _   __| |  ___  \  V  /
+            | ___ \| | / _` | / _` | / _ \   > <
+            | |_/ /| || (_| || (_| ||  __/ /  .  \
+            \____/ |_| \__,_| \__,_| \___|/__/ \__\
+
+:: BladeX :: pgTalk-dispatcher-sys:dev :: Running SpringBoot 2.3.12.RELEASE :: 
+
+2026-12-27 19:29:13.467  INFO 4984 --- [           main] org.reflections.Reflections              : Reflections took 60 ms to scan 1 urls, producing 3 keys and 6 values 
+2026-12-27 19:29:13.516  INFO 4984 --- [           main] org.reflections.Reflections              : Reflections took 28 ms to scan 1 urls, producing 4 keys and 9 values 
+2026-12-27 19:29:13.530  INFO 4984 --- [           main] org.reflections.Reflections              : Reflections took 12 ms to scan 1 urls, producing 3 keys and 10 values 
+2026-12-27 19:29:13.643  INFO 4984 --- [           main] org.reflections.Reflections              : Reflections took 111 ms to scan 281 urls, producing 0 keys and 0 values 
+2026-12-27 19:29:13.653  INFO 4984 --- [           main] org.reflections.Reflections              : Reflections took 9 ms to scan 1 urls, producing 1 keys and 5 values 
+2026-12-27 19:29:13.664  INFO 4984 --- [           main] org.reflections.Reflections              : Reflections took 9 ms to scan 1 urls, producing 1 keys and 7 values 
+2026-12-27 19:29:13.675  INFO 4984 --- [           main] org.reflections.Reflections              : Reflections took 9 ms to scan 1 urls, producing 2 keys and 8 values 
+2026-12-27 19:29:13.770  INFO 4984 --- [           main] org.reflections.Reflections              : Reflections took 93 ms to scan 281 urls, producing 0 keys and 0 values 
+2026-12-27 19:29:14.439  WARN 4984 --- [           main] c.a.c.n.c.NacosPropertySourceBuilder     : Ignore the empty nacos configuration and get it based on dataId[blade.yaml] & group[DEFAULT_GROUP]
+2026-12-27 19:29:14.446  WARN 4984 --- [           main] c.a.c.n.c.NacosPropertySourceBuilder     : Ignore the empty nacos configuration and get it based on dataId[blade-dev.yaml] & group[DEFAULT_GROUP]
+2026-12-27 19:29:14.454  WARN 4984 --- [           main] c.a.c.n.c.NacosPropertySourceBuilder     : Ignore the empty nacos configuration and get it based on dataId[pgTalk-dispatcher-sys] & group[DEFAULT_GROUP]
+2026-12-27 19:29:14.459  WARN 4984 --- [           main] c.a.c.n.c.NacosPropertySourceBuilder     : Ignore the empty nacos configuration and get it based on dataId[pgTalk-dispatcher-sys.yaml] & group[DEFAULT_GROUP]
+2026-12-27 19:29:14.465  WARN 4984 --- [           main] c.a.c.n.c.NacosPropertySourceBuilder     : Ignore the empty nacos configuration and get it based on dataId[pgTalk-dispatcher-sys-dev.yaml] & group[DEFAULT_GROUP]
+2026-12-27 19:29:14.466  INFO 4984 --- [           main] b.c.PropertySourceBootstrapConfiguration : Located property source: [BootstrapPropertySource {name='bootstrapProperties-pgTalk-dispatcher-sys-dev.yaml,DEFAULT_GROUP'}, BootstrapPropertySource {name='bootstrapProperties-pgTalk-dispatcher-sys.yaml,DEFAULT_GROUP'}, BootstrapPropertySource {name='bootstrapProperties-pgTalk-dispatcher-sys,DEFAULT_GROUP'}, BootstrapPropertySource {name='bootstrapProperties-blade-dev.yaml,DEFAULT_GROUP'}, BootstrapPropertySource {name='bootstrapProperties-blade.yaml,DEFAULT_GROUP'}]
+2026-12-27 19:29:14.491  INFO 4984 --- [           main] o.s.i.d.DispatcherSysApplication         : The following profiles are active: dev
+2026-12-27 19:29:15.336  WARN 4984 --- [           main] o.s.boot.actuate.endpoint.EndpointId     : Endpoint ID 'dynamic-tp' contains invalid characters, please migrate to a valid format.
+2026-12-27 19:29:15.527  INFO 4984 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode!
+2026-12-27 19:29:15.529  INFO 4984 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-12-27 19:29:15.548  INFO 4984 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 7ms. Found 0 Redis repository interfaces.
+2026-12-27 19:29:15.602  WARN 4984 --- [           main] o.s.boot.actuate.endpoint.EndpointId     : Endpoint ID 'service-registry' contains invalid characters, please migrate to a valid format.
+2026-12-27 19:29:15.677  WARN 4984 --- [           main] o.m.s.mapper.ClassPathMapperScanner      : No MyBatis mapper was found in '[org.springblade.im.dispatcher]' package. Please check your configuration.
+2026-12-27 19:29:15.804  INFO 4984 --- [           main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=b4e326dc-af5b-33e5-b29c-fc4455d74c4a
+2026-12-27 19:29:15.809  INFO 4984 --- [           main] s.c.l.p.BladePropertySourcePostProcessor : BladePropertySourcePostProcessor init.
+2026-12-27 19:29:15.809  INFO 4984 --- [           main] s.c.l.p.BladePropertySourcePostProcessor : BladePropertySourcePostProcessor process @BladePropertySource bean.
+2026-12-27 19:29:17.102  WARN 4984 --- [           main] io.undertow.websockets.jsr               : UT026010: Buffer pool was not set on WebSocketDeploymentInfo, the default pool will be used
+2026-12-27 19:29:17.133  INFO 4984 --- [           main] io.undertow.servlet                      : Initializing Spring embedded WebApplicationContext
+2026-12-27 19:29:17.133  INFO 4984 --- [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2624 ms
+2026-12-27 19:29:17.365  WARN 4984 --- [           main] c.n.c.sources.URLConfigurationSource     : No URLs will be polled as dynamic configuration sources.
+2026-12-27 19:29:17.365  INFO 4984 --- [           main] c.n.c.sources.URLConfigurationSource     : To enable URLs as dynamic configuration sources, define System property archaius.configurationSource.additionalUrls or make config.properties available on classpath.
+2026-12-27 19:29:17.378  INFO 4984 --- [           main] c.netflix.config.DynamicPropertyFactory  : DynamicPropertyFactory is initialized with configuration sources: com.netflix.config.ConcurrentCompositeConfiguration@625f5712
+2026-12-27 19:29:18.461  INFO 4984 --- [           main] c.a.d.s.b.a.DruidDataSourceAutoConfigure : Init DruidDataSource
+2026-12-27 19:29:18.908  INFO 4984 --- [           main] com.alibaba.druid.pool.DruidDataSource   : {dataSource-1} inited
+2026-12-27 19:29:19.092  WARN 4984 --- [           main] c.n.c.sources.URLConfigurationSource     : No URLs will be polled as dynamic configuration sources.
+2026-12-27 19:29:19.092  INFO 4984 --- [           main] c.n.c.sources.URLConfigurationSource     : To enable URLs as dynamic configuration sources, define System property archaius.configurationSource.additionalUrls or make config.properties available on classpath.
+2026-12-27 19:29:19.513  INFO 4984 --- [           main] o.s.s.concurrent.ThreadPoolTaskExecutor  : Initializing ExecutorService 'applicationTaskExecutor'
+2026-12-27 19:29:19.605  INFO 4984 --- [           main] c.a.c.s.SentinelWebAutoConfiguration     : [Sentinel Starter] register SentinelWebInterceptor with urlPatterns: [/**].
+2026-12-27 19:29:19.623  INFO 4984 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{ /error, produces [text/html]}" onto org.springblade.core.log.error.BladeErrorController#errorHtml(HttpServletRequest, HttpServletResponse)
+2026-12-27 19:29:19.624  INFO 4984 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{ /error}" onto org.springblade.core.log.error.BladeErrorController#error(HttpServletRequest)
+2026-12-27 19:29:19.819  INFO 4984 --- [           main] o.s.s.c.ThreadPoolTaskScheduler          : Initializing ExecutorService 'Nacos-Watch-Task-Scheduler'
+2026-12-27 19:29:20.357  INFO 4984 --- [           main] com.dtp.core.support.DtpBannerPrinter    : 
+|  __ \                            (_) |__   __|   
+| |  | |_   _ _ __   __ _ _ __ ___  _  ___| |_ __  
+| |  | | | | | '_ \ / _` | '_ ` _ \| |/ __| | '_ \ 
+| |__| | |_| | | | | (_| | | | | | | | (__| | |_) |
+|_____/ \__, |_| |_|\__,_|_| |_| |_|_|\___|_| .__/ 
+         __/ |                              | |    
+        |___/                               |_|    
+ :: Dynamic Thread Pool :: 
+2026-12-27 19:29:20.817  INFO 4984 --- [           main] o.s.c.b.config.BladeRetryConfiguration   : configServerRetryInterceptor: Changing backOffOptions to initial: 1000, multiplier: 1.2, maxInterval: 5000
+2026-12-27 19:29:20.983  INFO 4984 --- [           main] o.s.core.log.logger.BladeLogger          : pgTalk-dispatcher-sys: BladeLogger init success!
+2026-12-27 19:29:21.404  INFO 4984 --- [           main] o.s.s.c.ThreadPoolTaskScheduler          : Initializing ExecutorService 'taskScheduler'
+2026-12-27 19:29:21.610  INFO 4984 --- [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 2 endpoint(s) beneath base path '/actuator'
+2026-12-27 19:29:21.854  INFO 4984 --- [           main] io.undertow                              : starting server: Undertow - 2.1.7.Final
+2026-12-27 19:29:21.865  INFO 4984 --- [           main] org.xnio                                 : XNIO version 3.8.0.Final
+2026-12-27 19:29:21.873  INFO 4984 --- [           main] org.xnio.nio                             : XNIO NIO Implementation Version 3.8.0.Final
+2026-12-27 19:29:21.906  INFO 4984 --- [           main] org.jboss.threads                        : JBoss Threads version 3.1.0.Final
+2026-12-27 19:29:21.962  INFO 4984 --- [           main] o.s.b.w.e.undertow.UndertowWebServer     : Undertow started on port(s) 18080 (http)
+2026-12-27 19:29:21.983  INFO 4984 --- [           main] c.a.c.n.registry.NacosServiceRegistry    : nacos registry, DEFAULT_GROUP pgTalk-dispatcher-sys 10.1.0.229:18080 register finished
+2026-12-27 19:29:22.000  INFO 4984 --- [   async-task-1] o.s.core.launch.StartEventListener       : ---[PGTALK-DISPATCHER-SYS]---启动完成，当前使用的端口:[18080]，环境变量:[dev]---
+2026-12-27 19:29:22.258  INFO 4984 --- [  XNIO-1 task-1] io.undertow.servlet                      : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-27 19:29:22.258  INFO 4984 --- [  XNIO-1 task-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-27 19:29:22.286  INFO 4984 --- [  XNIO-1 task-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 27 ms
+2026-12-27 19:29:22.332  INFO 4984 --- [           main] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [127.0.0.1:5672]
+INFO: Sentinel log output type is: file
+INFO: Sentinel log charset is: utf-8
+INFO: Sentinel log base directory is: /home/runner/logs/csp/
+INFO: Sentinel log name use pid is: false
+2026-12-27 19:29:22.434  INFO 4984 --- [           main] o.s.a.r.c.CachingConnectionFactory       : Created new connection: rabbitConnectionFactory#5b80b41d:0/SimpleConnection@56d4481f [delegate=amqp://guest@127.0.0.1:5672/, localPort= 40870]
+2026-12-27 19:29:22.441  INFO 4984 --- [           main] o.s.amqp.rabbit.core.RabbitAdmin         : Auto-declaring a non-durable or auto-delete Exchange (direct.msg.from_sys) durable:false, auto-delete:false. It will be deleted by the broker if it shuts down, and can be redeclared by closing and reopening the connection.
+2026-12-27 19:29:22.441  INFO 4984 --- [           main] o.s.amqp.rabbit.core.RabbitAdmin         : Auto-declaring a non-durable or auto-delete Exchange (im_exchange_online_msg) durable:false, auto-delete:false. It will be deleted by the broker if it shuts down, and can be redeclared by closing and reopening the connection.
+2026-12-27 19:29:22.441  INFO 4984 --- [           main] o.s.amqp.rabbit.core.RabbitAdmin         : Auto-declaring a non-durable or auto-delete Exchange (im_exchange_offline_msg) durable:false, auto-delete:false. It will be deleted by the broker if it shuts down, and can be redeclared by closing and reopening the connection.
+2026-12-27 19:29:22.441  INFO 4984 --- [           main] o.s.amqp.rabbit.core.RabbitAdmin         : Auto-declaring a non-durable or auto-delete Exchange (im_exchange_notice) durable:false, auto-delete:false. It will be deleted by the broker if it shuts down, and can be redeclared by closing and reopening the connection.
+2026-12-27 19:29:22.441  INFO 4984 --- [           main] o.s.amqp.rabbit.core.RabbitAdmin         : Auto-declaring a non-durable or auto-delete Exchange (im_exchange_sync_msg_confirm_from_client) durable:false, auto-delete:false. It will be deleted by the broker if it shuts down, and can be redeclared by closing and reopening the connection.
+2026-12-27 19:29:22.441  INFO 4984 --- [           main] o.s.amqp.rabbit.core.RabbitAdmin         : Auto-declaring a non-durable, auto-delete, or exclusive Queue (msg.from_sys) durable:false, auto-delete:false, exclusive:false. It will be redeclared if the broker stops and is restarted while the connection factory is alive, but all messages will be lost.
+2026-12-27 19:29:22.441  INFO 4984 --- [           main] o.s.amqp.rabbit.core.RabbitAdmin         : Auto-declaring a non-durable, auto-delete, or exclusive Queue (im_queue_online_msg) durable:false, auto-delete:false, exclusive:false. It will be redeclared if the broker stops and is restarted while the connection factory is alive, but all messages will be lost.
+2026-12-27 19:29:22.441  INFO 4984 --- [           main] o.s.amqp.rabbit.core.RabbitAdmin         : Auto-declaring a non-durable, auto-delete, or exclusive Queue (im_queue_offline_msg) durable:false, auto-delete:false, exclusive:false. It will be redeclared if the broker stops and is restarted while the connection factory is alive, but all messages will be lost.
+2026-12-27 19:29:22.441  INFO 4984 --- [           main] o.s.amqp.rabbit.core.RabbitAdmin         : Auto-declaring a non-durable, auto-delete, or exclusive Queue (im_queue_notice) durable:false, auto-delete:false, exclusive:false. It will be redeclared if the broker stops and is restarted while the connection factory is alive, but all messages will be lost.
+2026-12-27 19:29:22.442  INFO 4984 --- [           main] o.s.amqp.rabbit.core.RabbitAdmin         : Auto-declaring a non-durable, auto-delete, or exclusive Queue (im_queue_sync_msg_confirm_from_client) durable:false, auto-delete:false, exclusive:false. It will be redeclared if the broker stops and is restarted while the connection factory is alive, but all messages will be lost.
+2026-12-27 19:29:22.799  INFO 4984 --- [           main] o.s.i.d.DispatcherSysApplication         : Started DispatcherSysApplication in 10.773 seconds (JVM running for 11.229)
+2026-12-27 19:29:22.865  INFO 4984 --- [           main] com.dtp.core.DtpRegistry                 : DtpRegistry initialization end, remote dtpExecutors: [], local dtpExecutors: []
+2026-12-27 19:29:22.865  WARN 4984 --- [           main] com.dtp.core.DtpRegistry                 : DtpRegistry initialization end, no notify platforms configured.
+2026-12-27 19:29:23.182  WARN 4984 --- [  XNIO-1 task-2] o.s.web.servlet.PageNotFound             : No mapping for GET /doc.html
+2026-12-27 19:29:23.185 ERROR 4984 --- [  XNIO-1 task-2] o.s.c.log.error.RestExceptionTranslator  : 404没找到请求:No handler found for GET /doc.html
+2026-12-27 19:29:23.203  WARN 4984 --- [  XNIO-1 task-1] o.s.web.servlet.PageNotFound             : No mapping for GET /swagger-resources
+2026-12-27 19:29:23.204 ERROR 4984 --- [  XNIO-1 task-1] o.s.c.log.error.RestExceptionTranslator  : 404没找到请求:No handler found for GET /swagger-resources
+2026-12-27 19:29:23.208  WARN 4984 --- [  XNIO-1 task-1] o.s.web.servlet.PageNotFound             : No mapping for GET /v2/api-docs
+2026-12-27 19:29:23.208 ERROR 4984 --- [  XNIO-1 task-1] o.s.c.log.error.RestExceptionTranslator  : 404没找到请求:No handler found for GET /v2/api-docs
+2026-12-27 19:29:23.214  WARN 4984 --- [  XNIO-1 task-1] o.s.web.servlet.PageNotFound             : No mapping for GET /
+2026-12-27 19:29:23.215 ERROR 4984 --- [  XNIO-1 task-1] o.s.c.log.error.RestExceptionTranslator  : 404没找到请求:No handler found for GET /
