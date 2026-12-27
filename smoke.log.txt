@@ -1,0 +1,9 @@
+smoke target: http://127.0.0.1:18080
+GET  /actuator/health       -> 200 (application/vnd.spring-boot.actuator.v3+json) Spring Boot actuator health | {"status":"UP","components":{"db":{"status":"UP","details":{"database":"MySQL","validationQuery":"isValid()"}},"discoveryComposite":{"status":"UP","components":{"discoveryClient":{"status":"UP","detai
+GET  /actuator/info         -> 200 (application/vnd.spring-boot.actuator.v3+json) actuator info | {"version":"2.9.0.RELEASE","desc":"pgTalk-store"}
+GET  /doc.html              -> 404 (application/json) Knife4j aggregation UI | {"code":404,"success":false,"data":{},"msg":"No handler found for GET /doc.html"}
+GET  /swagger-resources     -> 404 (application/json) Knife4j aggregated resources | {"code":404,"success":false,"data":{},"msg":"No handler found for GET /swagger-resources"}
+GET  /v2/api-docs           -> 404 (application/json) Swagger 2 api-docs | {"code":404,"success":false,"data":{},"msg":"No handler found for GET /v2/api-docs"}
+GET  /                      -> 404 (application/json) root | {"code":404,"success":false,"data":{},"msg":"No handler found for GET /"}
+NACOS instances wdcx-im-store  -> 200 | {"name":"DEFAULT_GROUP@@wdcx-im-store","groupName":"DEFAULT_GROUP","clusters":"","cacheMillis":10000,"hosts":[],"lastRefTime":1798399750949,"checksum":"","allIPs":false,"reachProtectionThreshold":false,"valid":true}
+SMOKE OK
