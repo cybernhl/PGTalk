@@ -1,0 +1,13 @@
+{
+ "included": [
+  "blade-core-auto",
+  "wdcx-im-mq",
+  "blade-starter-ehcache",
+  "blade-core-launch",
+  "blade-starter-jwt",
+  "blade-starter-metrics",
+  "blade-starter-ribbon"
+ ],
+ "blocked": {},
+ "excluded_files": {}
+}
