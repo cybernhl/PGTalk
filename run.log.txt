@@ -1,0 +1,647 @@
+Starting a Gradle Daemon (subsequent builds will be faster)
+> Task :modules:blade-common:processResources
+> Task :modules:blade-core-boot:processResources
+> Task :modules:blade-core-cloud:processResources
+> Task :modules:blade-core-db:processResources
+> Task :modules:blade-core-context:processResources
+> Task :modules:blade-core-launch:processResources
+> Task :modules:blade-core-secure:processResources
+> Task :modules:blade-dict-api:processResources
+> Task :modules:blade-resource-api:processResources
+> Task :modules:blade-core-tool:processResources
+> Task :modules:blade-starter-cache:processResources
+> Task :modules:blade-resource:processResources
+> Task :modules:blade-starter-auth:processResources
+> Task :modules:blade-starter-http:processResources
+> Task :modules:blade-starter-jwt:processResources
+> Task :modules:blade-starter-metrics:processResources
+> Task :modules:blade-starter-oss:processResources
+> Task :modules:blade-starter-mybatis:processResources
+> Task :modules:blade-starter-log:processResources
+> Task :modules:blade-starter-ribbon:processResources
+> Task :modules:blade-starter-swagger:processResources
+> Task :modules:blade-starter-sms:processResources
+> Task :modules:blade-starter-redis:processResources
+> Task :modules:blade-starter-tenant:processResources
+> Task :modules:blade-core-auto:compileJava FROM-CACHE
+> Task :modules:blade-core-auto:processResources
+> Task :modules:blade-core-auto:classes
+> Task :modules:blade-core-auto:jar
+> Task :modules:blade-starter-jwt:compileJava FROM-CACHE
+> Task :modules:blade-starter-metrics:compileJava FROM-CACHE
+> Task :modules:blade-starter-jwt:classes
+> Task :modules:blade-starter-metrics:classes
+> Task :modules:blade-core-launch:compileJava FROM-CACHE
+> Task :modules:blade-starter-jwt:jar
+> Task :modules:blade-core-launch:classes
+> Task :modules:blade-starter-metrics:jar
+> Task :modules:blade-starter-ribbon:compileJava FROM-CACHE
+> Task :modules:blade-starter-ribbon:classes
+> Task :modules:blade-starter-ribbon:jar
+> Task :modules:blade-core-launch:jar
+> Task :modules:blade-common:compileJava FROM-CACHE
+> Task :modules:blade-common:classes
+> Task :modules:blade-common:jar
+> Task :modules:blade-core-tool:compileJava FROM-CACHE
+> Task :modules:blade-starter-auth:compileJava FROM-CACHE
+> Task :modules:blade-core-db:compileJava FROM-CACHE
+> Task :modules:blade-core-context:compileJava FROM-CACHE
+> Task :modules:blade-starter-redis:compileJava FROM-CACHE
+> Task :modules:blade-core-context:classes
+> Task :modules:blade-core-context:jar
+> Task :modules:blade-core-db:classes
+> Task :modules:blade-core-db:jar
+> Task :modules:blade-core-tool:classes
+> Task :modules:blade-starter-cache:compileJava FROM-CACHE
+> Task :modules:blade-starter-mybatis:compileJava FROM-CACHE
+> Task :modules:blade-core-tool:jar
+> Task :modules:blade-core-secure:compileJava FROM-CACHE
+> Task :modules:blade-core-secure:classes
+> Task :modules:blade-core-secure:jar
+> Task :modules:blade-starter-http:compileJava FROM-CACHE
+> Task :modules:blade-core-cloud:compileJava FROM-CACHE
+> Task :modules:blade-starter-tenant:compileJava FROM-CACHE
+> Task :modules:blade-core-cloud:classes
+> Task :modules:blade-core-cloud:jar
+> Task :modules:blade-starter-log:compileJava FROM-CACHE
+> Task :modules:blade-dict-api:compileJava FROM-CACHE
+> Task :modules:blade-dict-api:classes
+> Task :modules:blade-starter-sms:compileJava FROM-CACHE
+> Task :modules:blade-starter-oss:compileJava FROM-CACHE
+> Task :modules:blade-dict-api:jar
+> Task :modules:blade-starter-auth:classes
+> Task :modules:blade-starter-auth:jar
+> Task :modules:blade-starter-cache:classes
+> Task :modules:blade-starter-cache:jar
+> Task :modules:blade-starter-http:classes
+> Task :modules:blade-starter-http:jar
+> Task :modules:blade-starter-log:classes
+> Task :modules:blade-starter-swagger:compileJava FROM-CACHE
+> Task :modules:blade-resource-api:compileJava FROM-CACHE
+> Task :modules:blade-resource-api:classes
+> Task :modules:blade-starter-mybatis:classes
+> Task :modules:blade-starter-log:jar
+> Task :modules:blade-starter-oss:classes
+> Task :modules:blade-resource-api:jar
+> Task :modules:blade-starter-redis:classes
+> Task :modules:blade-core-boot:compileJava FROM-CACHE
+> Task :modules:blade-core-boot:classes
+> Task :modules:blade-starter-oss:jar
+> Task :modules:blade-starter-mybatis:jar
+> Task :modules:blade-starter-sms:classes
+> Task :modules:blade-starter-redis:jar
+> Task :modules:blade-starter-swagger:classes
+> Task :modules:blade-starter-sms:jar
+> Task :modules:blade-starter-tenant:classes
+> Task :modules:blade-core-boot:jar
+> Task :modules:blade-starter-swagger:jar
+> Task :modules:blade-starter-tenant:jar
+> Task :modules:blade-resource:compileJava FROM-CACHE
+> Task :modules:blade-resource:classes
+
+> Task :modules:blade-resource:runApp
+----启动中，读取到的环境变量:[dev]，jar地址:[/home/runner/work/PGTalk/PGTalk/modules/blade-resource/build/classes/java/main/]----
+2026-12-27 18:51:26.985  INFO 4382 --- [kground-preinit] o.h.validator.internal.util.Version      : HV000001: Hibernate Validator 6.1.7.Final
+2026-12-27 18:51:27.509  WARN 4382 --- [kground-preinit] o.s.h.c.j.Jackson2ObjectMapperBuilder    : For Jackson Kotlin classes support please add "com.fasterxml.jackson.module:jackson-module-kotlin" to the classpath
+                   ______  _             _       ___   ___
+                   | ___ \| |           | |      \  \ /  /
+                   | |_/ /| |  __ _   __| |  ___  \  V  /
+                   | ___ \| | / _` | / _` | / _ \   > <
+                   | |_/ /| || (_| || (_| ||  __/ /  .  \
+                   \____/ |_| \__,_| \__,_| \___|/__/ \__\
+
+:: BladeX 2.9.0.RELEASE :: blade-resource:dev :: Running SpringBoot 2.3.12.RELEASE :: 
+
+2026-12-27 18:51:27.805  INFO 4382 --- [           main] org.reflections.Reflections              : Reflections took 54 ms to scan 1 urls, producing 3 keys and 6 values 
+2026-12-27 18:51:27.849  INFO 4382 --- [           main] org.reflections.Reflections              : Reflections took 21 ms to scan 1 urls, producing 4 keys and 9 values 
+2026-12-27 18:51:27.866  INFO 4382 --- [           main] org.reflections.Reflections              : Reflections took 15 ms to scan 1 urls, producing 3 keys and 10 values 
+2026-12-27 18:51:27.961  INFO 4382 --- [           main] org.reflections.Reflections              : Reflections took 93 ms to scan 299 urls, producing 0 keys and 0 values 
+2026-12-27 18:51:27.971  INFO 4382 --- [           main] org.reflections.Reflections              : Reflections took 9 ms to scan 1 urls, producing 1 keys and 5 values 
+2026-12-27 18:51:27.983  INFO 4382 --- [           main] org.reflections.Reflections              : Reflections took 10 ms to scan 1 urls, producing 1 keys and 7 values 
+2026-12-27 18:51:27.993  INFO 4382 --- [           main] org.reflections.Reflections              : Reflections took 8 ms to scan 1 urls, producing 2 keys and 8 values 
+2026-12-27 18:51:28.065  INFO 4382 --- [           main] org.reflections.Reflections              : Reflections took 69 ms to scan 299 urls, producing 0 keys and 0 values 
+2026-12-27 18:51:28.824  WARN 4382 --- [           main] c.a.c.n.c.NacosPropertySourceBuilder     : Ignore the empty nacos configuration and get it based on dataId[blade.yaml] & group[DEFAULT_GROUP]
+2026-12-27 18:51:28.845  WARN 4382 --- [           main] c.a.c.n.c.NacosPropertySourceBuilder     : Ignore the empty nacos configuration and get it based on dataId[blade-dev.yaml] & group[DEFAULT_GROUP]
+2026-12-27 18:51:28.857  WARN 4382 --- [           main] c.a.c.n.c.NacosPropertySourceBuilder     : Ignore the empty nacos configuration and get it based on dataId[blade-resource] & group[DEFAULT_GROUP]
+2026-12-27 18:51:28.865  WARN 4382 --- [           main] c.a.c.n.c.NacosPropertySourceBuilder     : Ignore the empty nacos configuration and get it based on dataId[blade-resource.yaml] & group[DEFAULT_GROUP]
+2026-12-27 18:51:28.871  WARN 4382 --- [           main] c.a.c.n.c.NacosPropertySourceBuilder     : Ignore the empty nacos configuration and get it based on dataId[blade-resource-dev.yaml] & group[DEFAULT_GROUP]
+2026-12-27 18:51:28.872  INFO 4382 --- [           main] b.c.PropertySourceBootstrapConfiguration : Located property source: [BootstrapPropertySource {name='bootstrapProperties-blade-resource-dev.yaml,DEFAULT_GROUP'}, BootstrapPropertySource {name='bootstrapProperties-blade-resource.yaml,DEFAULT_GROUP'}, BootstrapPropertySource {name='bootstrapProperties-blade-resource,DEFAULT_GROUP'}, BootstrapPropertySource {name='bootstrapProperties-blade-dev.yaml,DEFAULT_GROUP'}, BootstrapPropertySource {name='bootstrapProperties-blade.yaml,DEFAULT_GROUP'}]
+2026-12-27 18:51:28.897  INFO 4382 --- [           main] o.s.resource.ResourceApplication         : The following profiles are active: dev
+2026-12-27 18:51:29.016  WARN 4382 --- [           main] o.s.c.c.u.SpringFactoryImportSelector    : More than one implementation of @EnableCircuitBreaker (now relying on @Conditionals to pick one): [com.alibaba.cloud.sentinel.custom.SentinelCircuitBreakerConfiguration, org.springframework.cloud.netflix.hystrix.HystrixCircuitBreakerConfiguration]
+2026-12-27 18:51:30.319  INFO 4382 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode!
+2026-12-27 18:51:30.322  INFO 4382 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-12-27 18:51:30.349  INFO 4382 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 13ms. Found 0 Redis repository interfaces.
+2026-12-27 18:51:30.429  WARN 4382 --- [           main] o.s.boot.actuate.endpoint.EndpointId     : Endpoint ID 'service-registry' contains invalid characters, please migrate to a valid format.
+2026-12-27 18:51:30.449  WARN 4382 --- [           main] o.s.boot.actuate.endpoint.EndpointId     : Endpoint ID 'hystrix.stream' contains invalid characters, please migrate to a valid format.
+2026-12-27 18:51:30.548  WARN 4382 --- [           main] o.m.s.mapper.ClassPathMapperScanner      : No MyBatis mapper was found in '[org.springblade.resource]' package. Please check your configuration.
+2026-12-27 18:51:30.675  INFO 4382 --- [           main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=c3081edd-fdcb-3160-be28-fe0cc0e38764
+2026-12-27 18:51:30.681  INFO 4382 --- [           main] s.c.l.p.BladePropertySourcePostProcessor : BladePropertySourcePostProcessor init.
+2026-12-27 18:51:30.684  INFO 4382 --- [           main] s.c.l.p.BladePropertySourcePostProcessor : BladePropertySourcePostProcessor process @BladePropertySource bean.
+2026-12-27 18:51:32.175  WARN 4382 --- [           main] io.undertow.websockets.jsr               : UT026010: Buffer pool was not set on WebSocketDeploymentInfo, the default pool will be used
+2026-12-27 18:51:32.203  INFO 4382 --- [           main] io.undertow.servlet                      : Initializing Spring embedded WebApplicationContext
+2026-12-27 18:51:32.204  INFO 4382 --- [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 3282 ms
+2026-12-27 18:51:32.386  WARN 4382 --- [           main] c.n.c.sources.URLConfigurationSource     : No URLs will be polled as dynamic configuration sources.
+2026-12-27 18:51:32.386  INFO 4382 --- [           main] c.n.c.sources.URLConfigurationSource     : To enable URLs as dynamic configuration sources, define System property archaius.configurationSource.additionalUrls or make config.properties available on classpath.
+2026-12-27 18:51:32.396  INFO 4382 --- [           main] c.netflix.config.DynamicPropertyFactory  : DynamicPropertyFactory is initialized with configuration sources: com.netflix.config.ConcurrentCompositeConfiguration@53564a4c
+2026-12-27 18:51:32.808  INFO 4382 --- [           main] c.a.d.s.b.a.DruidDataSourceAutoConfigure : Init DruidDataSource
+2026-12-27 18:51:33.271  INFO 4382 --- [           main] com.alibaba.druid.pool.DruidDataSource   : {dataSource-1} inited
+2026-12-27 18:51:35.127  INFO 4382 --- [           main] c.a.c.s.SentinelWebAutoConfiguration     : [Sentinel Starter] register SentinelWebInterceptor with urlPatterns: [/**].
+2026-12-27 18:51:35.166  INFO 4382 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{GET /attach/page}" onto org.springblade.resource.controller.AttachController#page(AttachVO, Query)
+2026-12-27 18:51:35.166  INFO 4382 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{POST /attach/submit}" onto org.springblade.resource.controller.AttachController#submit(Attach)
+2026-12-27 18:51:35.166  INFO 4382 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{GET /attach/detail}" onto org.springblade.resource.controller.AttachController#detail(Attach)
+2026-12-27 18:51:35.166  INFO 4382 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{POST /attach/remove}" onto org.springblade.resource.controller.AttachController#remove(String)
+2026-12-27 18:51:35.166  INFO 4382 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{POST /attach/update}" onto org.springblade.resource.controller.AttachController#update(Attach)
+2026-12-27 18:51:35.166  INFO 4382 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{GET /attach/list}" onto org.springblade.resource.controller.AttachController#list(Attach, Query)
+2026-12-27 18:51:35.166  INFO 4382 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{POST /attach/save}" onto org.springblade.resource.controller.AttachController#save(Attach)
+2026-12-27 18:51:35.166  INFO 4382 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{GET /oss/page}" onto org.springblade.resource.controller.OssController#page(OssVO, Query)
+2026-12-27 18:51:35.166  INFO 4382 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{POST /oss/submit}" onto org.springblade.resource.controller.OssController#submit(Oss)
+2026-12-27 18:51:35.166  INFO 4382 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{GET /oss/detail}" onto org.springblade.resource.controller.OssController#detail(Oss)
+2026-12-27 18:51:35.166  INFO 4382 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{POST /oss/remove}" onto org.springblade.resource.controller.OssController#remove(String)
+2026-12-27 18:51:35.166  INFO 4382 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{POST /oss/update}" onto org.springblade.resource.controller.OssController#update(Oss)
+2026-12-27 18:51:35.166  INFO 4382 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{GET /oss/list}" onto org.springblade.resource.controller.OssController#list(Oss, Query)
+2026-12-27 18:51:35.167  INFO 4382 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{POST /oss/save}" onto org.springblade.resource.controller.OssController#save(Oss)
+2026-12-27 18:51:35.167  INFO 4382 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{POST /oss/enable}" onto org.springblade.resource.controller.OssController#enable(Long)
+2026-12-27 18:51:35.167  INFO 4382 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{GET /sms/page}" onto org.springblade.resource.controller.SmsController#page(SmsVO, Query)
+2026-12-27 18:51:35.167  INFO 4382 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{POST /sms/submit}" onto org.springblade.resource.controller.SmsController#submit(Sms)
+2026-12-27 18:51:35.167  INFO 4382 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{GET /sms/detail}" onto org.springblade.resource.controller.SmsController#detail(Sms)
+2026-12-27 18:51:35.167  INFO 4382 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{POST /sms/remove}" onto org.springblade.resource.controller.SmsController#remove(String)
+2026-12-27 18:51:35.167  INFO 4382 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{POST /sms/update}" onto org.springblade.resource.controller.SmsController#update(Sms)
+2026-12-27 18:51:35.167  INFO 4382 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{GET /sms/list}" onto org.springblade.resource.controller.SmsController#list(Sms, Query)
+2026-12-27 18:51:35.167  INFO 4382 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{POST /sms/save}" onto org.springblade.resource.controller.SmsController#save(Sms)
+2026-12-27 18:51:35.167  INFO 4382 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{POST /sms/enable}" onto org.springblade.resource.controller.SmsController#enable(Long)
+2026-12-27 18:51:35.167  INFO 4382 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{POST /oss/endpoint/copy-file}" onto org.springblade.resource.endpoint.OssEndpoint#copyFile(String, String, String)
+2026-12-27 18:51:35.167  INFO 4382 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{POST /oss/endpoint/make-bucket}" onto org.springblade.resource.endpoint.OssEndpoint#makeBucket(String)
+2026-12-27 18:51:35.167  INFO 4382 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{POST /oss/endpoint/remove-bucket}" onto org.springblade.resource.endpoint.OssEndpoint#removeBucket(String)
+2026-12-27 18:51:35.167  INFO 4382 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{GET /oss/endpoint/stat-file}" onto org.springblade.resource.endpoint.OssEndpoint#statFile(String)
+2026-12-27 18:51:35.167  INFO 4382 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{GET /oss/endpoint/file-link}" onto org.springblade.resource.endpoint.OssEndpoint#fileLink(String)
+2026-12-27 18:51:35.167  INFO 4382 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{POST /oss/endpoint/put-file-by-name}" onto org.springblade.resource.endpoint.OssEndpoint#putFile(String, MultipartFile)
+2026-12-27 18:51:35.167  INFO 4382 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{POST /oss/endpoint/put-file}" onto org.springblade.resource.endpoint.OssEndpoint#putFile(MultipartFile)
+2026-12-27 18:51:35.167  INFO 4382 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{POST /oss/endpoint/put-file-attach-by-name}" onto org.springblade.resource.endpoint.OssEndpoint#putFileAttach(String, MultipartFile)
+2026-12-27 18:51:35.167  INFO 4382 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{POST /oss/endpoint/put-file-attach}" onto org.springblade.resource.endpoint.OssEndpoint#putFileAttach(MultipartFile)
+2026-12-27 18:51:35.167  INFO 4382 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{POST /oss/endpoint/remove-file}" onto org.springblade.resource.endpoint.OssEndpoint#removeFile(String)
+2026-12-27 18:51:35.168  INFO 4382 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{POST /oss/endpoint/remove-files}" onto org.springblade.resource.endpoint.OssEndpoint#removeFiles(String)
+2026-12-27 18:51:35.168  INFO 4382 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{POST /oss/endpoint/upload-app}" onto org.springblade.resource.endpoint.OssEndpoint#uploadApp(String, MultipartFile)
+2026-12-27 18:51:35.168  INFO 4382 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{GET /oss/endpoint/file-path}" onto org.springblade.resource.endpoint.OssEndpoint#filePath(String)
+2026-12-27 18:51:35.168  INFO 4382 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{POST /sms/endpoint/send-message}" onto org.springblade.resource.endpoint.SmsEndpoint#sendMessage(String, String, String)
+2026-12-27 18:51:35.168  INFO 4382 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{POST /sms/endpoint/send-validate}" onto org.springblade.resource.endpoint.SmsEndpoint#sendValidate(String)
+2026-12-27 18:51:35.168  INFO 4382 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{POST /sms/endpoint/validate-message}" onto org.springblade.resource.endpoint.SmsEndpoint#validateMessage(SmsCode)
+2026-12-27 18:51:35.168  INFO 4382 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{POST /sms/endpoint/send-order}" onto org.springblade.resource.endpoint.SmsEndpoint#sendOrder(String)
+2026-12-27 18:51:35.168  INFO 4382 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{POST /sms/endpoint/send-notice}" onto org.springblade.resource.endpoint.SmsEndpoint#sendNotice(String)
+2026-12-27 18:51:35.168  INFO 4382 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{POST /sms/endpoint/send-meeting}" onto org.springblade.resource.endpoint.SmsEndpoint#sendMeeting(String)
+2026-12-27 18:51:35.168  INFO 4382 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{POST /client/put-file, consumes [multipart/form-data]}" onto org.springblade.resource.feign.OssClient#putFile(String, MultipartFile)
+2026-12-27 18:51:35.168  INFO 4382 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{POST /client/send-message}" onto org.springblade.resource.feign.SmsClient#sendMessage(String, String, String)
+2026-12-27 18:51:35.168  INFO 4382 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{POST /client/send-validate}" onto org.springblade.resource.feign.SmsClient#sendValidate(String, String)
+2026-12-27 18:51:35.168  INFO 4382 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{POST /client/validate-message}" onto org.springblade.resource.feign.SmsClient#validateMessage(String, String, String, String)
+2026-12-27 18:51:35.168  INFO 4382 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{POST /client/send-validate-code}" onto org.springblade.resource.feign.SmsClient#sendValidateCode(String, String, String)
+2026-12-27 18:51:35.169  INFO 4382 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{ /swagger-resources/configuration/ui}" onto springfox.documentation.swagger.web.ApiResourceController#uiConfiguration()
+2026-12-27 18:51:35.169  INFO 4382 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{ /swagger-resources}" onto springfox.documentation.swagger.web.ApiResourceController#swaggerResources()
+2026-12-27 18:51:35.169  INFO 4382 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{ /swagger-resources/configuration/security}" onto springfox.documentation.swagger.web.ApiResourceController#securityConfiguration()
+2026-12-27 18:51:35.169  INFO 4382 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{ /error, produces [text/html]}" onto org.springframework.boot.autoconfigure.web.servlet.error.BasicErrorController#errorHtml(HttpServletRequest, HttpServletResponse)
+2026-12-27 18:51:35.169  INFO 4382 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{ /error}" onto org.springframework.boot.autoconfigure.web.servlet.error.BasicErrorController#error(HttpServletRequest)
+2026-12-27 18:51:35.590  INFO 4382 --- [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 2 endpoint(s) beneath base path '/actuator'
+2026-12-27 18:51:35.747  WARN 4382 --- [           main] c.n.c.sources.URLConfigurationSource     : No URLs will be polled as dynamic configuration sources.
+2026-12-27 18:51:35.747  INFO 4382 --- [           main] c.n.c.sources.URLConfigurationSource     : To enable URLs as dynamic configuration sources, define System property archaius.configurationSource.additionalUrls or make config.properties available on classpath.
+2026-12-27 18:51:35.938  INFO 4382 --- [           main] o.s.s.concurrent.ThreadPoolTaskExecutor  : Initializing ExecutorService 'applicationTaskExecutor'
+2026-12-27 18:51:36.191  INFO 4382 --- [           main] o.s.s.c.ThreadPoolTaskScheduler          : Initializing ExecutorService 'Nacos-Watch-Task-Scheduler'
+2026-12-27 18:51:36.579  INFO 4382 --- [           main] o.s.c.b.config.BladeRetryConfiguration   : configServerRetryInterceptor: Changing backOffOptions to initial: 1000, multiplier: 1.2, maxInterval: 5000
+2026-12-27 18:51:36.815  INFO 4382 --- [           main] o.s.core.log.logger.BladeLogger          : blade-resource: BladeLogger init success!
+2026-12-27 18:51:37.001  INFO 4382 --- [           main] o.s.c.openfeign.FeignClientFactoryBean   : For 'blade-log' URL not provided. Will try picking an instance via load-balancing.
+2026-12-27 18:51:37.102  INFO 4382 --- [           main] pertySourcedRequestMappingHandlerMapping : Mapped URL path [/v2/api-docs] onto method [springfox.documentation.swagger2.web.Swagger2ControllerWebMvc#getDocumentation(String, HttpServletRequest)]
+2026-12-27 18:51:37.444  INFO 4382 --- [           main] o.s.s.c.ThreadPoolTaskScheduler          : Initializing ExecutorService 'taskScheduler'
+2026-12-27 18:51:37.763  INFO 4382 --- [           main] io.undertow                              : starting server: Undertow - 2.1.7.Final
+2026-12-27 18:51:37.775  INFO 4382 --- [           main] org.xnio                                 : XNIO version 3.8.0.Final
+2026-12-27 18:51:37.785  INFO 4382 --- [           main] org.xnio.nio                             : XNIO NIO Implementation Version 3.8.0.Final
+2026-12-27 18:51:37.816  INFO 4382 --- [           main] org.jboss.threads                        : JBoss Threads version 3.1.0.Final
+2026-12-27 18:51:37.866  INFO 4382 --- [           main] o.s.b.w.e.undertow.UndertowWebServer     : Undertow started on port(s) 18080 (http)
+2026-12-27 18:51:37.887  INFO 4382 --- [           main] c.a.c.n.registry.NacosServiceRegistry    : nacos registry, DEFAULT_GROUP blade-resource 10.1.0.80:18080 register finished
+2026-12-27 18:51:37.897  INFO 4382 --- [           main] d.s.w.p.DocumentationPluginsBootstrapper : Documentation plugins bootstrapped
+2026-12-27 18:51:37.904  INFO 4382 --- [           main] d.s.w.p.DocumentationPluginsBootstrapper : Found 1 custom documentation plugin(s)
+2026-12-27 18:51:37.907  INFO 4382 --- [   async-task-1] o.s.core.launch.StartEventListener       : ---[BLADE-RESOURCE]---启动完成，当前使用的端口:[18080]，环境变量:[dev]---
+2026-12-27 18:51:37.953  INFO 4382 --- [           main] s.d.s.w.s.ApiListingReferenceScanner     : Scanning for api listing references
+2026-12-27 18:51:38.229  INFO 4382 --- [           main] .d.s.w.r.o.CachingOperationNameGenerator : Generating unique operation named: putFileUsingPOST_1
+2026-12-27 18:51:38.235  INFO 4382 --- [           main] .d.s.w.r.o.CachingOperationNameGenerator : Generating unique operation named: putFileUsingPOST_2
+2026-12-27 18:51:38.239  INFO 4382 --- [           main] .d.s.w.r.o.CachingOperationNameGenerator : Generating unique operation named: putFileAttachUsingPOST_1
+2026-12-27 18:51:38.266  INFO 4382 --- [           main] .d.s.w.r.o.CachingOperationNameGenerator : Generating unique operation named: sendMessageUsingPOST_1
+2026-12-27 18:51:38.271  INFO 4382 --- [           main] .d.s.w.r.o.CachingOperationNameGenerator : Generating unique operation named: sendValidateUsingPOST_1
+2026-12-27 18:51:38.275  INFO 4382 --- [           main] .d.s.w.r.o.CachingOperationNameGenerator : Generating unique operation named: validateMessageUsingPOST_1
+2026-12-27 18:51:38.305  INFO 4382 --- [           main] o.s.resource.ResourceApplication         : Started ResourceApplication in 12.078 seconds (JVM running for 12.621)
+2026-12-27 18:51:39.706  INFO 4382 --- [  XNIO-1 task-1] io.undertow.servlet                      : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-27 18:51:39.706  INFO 4382 --- [  XNIO-1 task-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-27 18:51:39.735  INFO 4382 --- [  XNIO-1 task-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 29 ms
+INFO: Sentinel log output type is: file
+INFO: Sentinel log charset is: utf-8
+INFO: Sentinel log base directory is: /home/runner/logs/csp/
+INFO: Sentinel log name use pid is: false
+2026-12-27 18:51:40.722 ERROR 4382 --- [  XNIO-1 task-1] o.s.core.log.error.BladeErrorAttributes  : URL:/doc.html error status:404
+2026-12-27 18:51:40.748 ERROR 4382 --- [  XNIO-1 task-1] o.s.c.l.e.BladeRestExceptionTranslator   : 服务器异常
+
+java.lang.UnsupportedOperationException: null
+	at org.springframework.cglib.beans.BeanMap.remove(BeanMap.java:239)
+	at org.springframework.boot.web.servlet.error.DefaultErrorAttributes.getErrorAttributes(DefaultErrorAttributes.java:115)
+	at org.springframework.boot.autoconfigure.web.servlet.error.AbstractErrorController.getErrorAttributes(AbstractErrorController.java:89)
+	at org.springframework.boot.autoconfigure.web.servlet.error.BasicErrorController.error(BasicErrorController.java:105)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:190)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:138)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:105)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:878)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:792)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1040)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:943)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1006)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:898)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:497)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:883)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:584)
+	at io.undertow.servlet.handlers.ServletHandler.handleRequest(ServletHandler.java:74)
+	at io.undertow.servlet.handlers.FilterHandler$FilterChainImpl.doFilter(FilterHandler.java:129)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:119)
+	at io.undertow.servlet.core.ManagedFilter.doFilter(ManagedFilter.java:61)
+	at io.undertow.servlet.handlers.FilterHandler$FilterChainImpl.doFilter(FilterHandler.java:131)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:103)
+	at io.undertow.servlet.core.ManagedFilter.doFilter(ManagedFilter.java:61)
+	at io.undertow.servlet.handlers.FilterHandler$FilterChainImpl.doFilter(FilterHandler.java:131)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:103)
+	at io.undertow.servlet.core.ManagedFilter.doFilter(ManagedFilter.java:61)
+	at io.undertow.servlet.handlers.FilterHandler$FilterChainImpl.doFilter(FilterHandler.java:131)
+	at io.undertow.servlet.handlers.FilterHandler.handleRequest(FilterHandler.java:84)
+	at io.undertow.servlet.handlers.security.ServletSecurityRoleHandler.handleRequest(ServletSecurityRoleHandler.java:62)
+	at io.undertow.servlet.handlers.ServletChain$1.handleRequest(ServletChain.java:68)
+	at io.undertow.servlet.handlers.ServletDispatchingHandler.handleRequest(ServletDispatchingHandler.java:36)
+	at io.undertow.servlet.handlers.RedirectDirHandler.handleRequest(RedirectDirHandler.java:68)
+	at io.undertow.server.handlers.PredicateHandler.handleRequest(PredicateHandler.java:43)
+	at io.undertow.server.handlers.PredicateHandler.handleRequest(PredicateHandler.java:43)
+	at io.undertow.servlet.handlers.ServletInitialHandler.dispatchRequest(ServletInitialHandler.java:251)
+	at io.undertow.servlet.handlers.ServletInitialHandler.dispatchToPath(ServletInitialHandler.java:186)
+	at io.undertow.servlet.spec.RequestDispatcherImpl.error(RequestDispatcherImpl.java:501)
+	at io.undertow.servlet.spec.RequestDispatcherImpl.error(RequestDispatcherImpl.java:419)
+	at io.undertow.servlet.spec.HttpServletResponseImpl.doErrorDispatch(HttpServletResponseImpl.java:202)
+	at io.undertow.servlet.handlers.ServletInitialHandler.handleFirstRequest(ServletInitialHandler.java:276)
+	at io.undertow.servlet.handlers.ServletInitialHandler.access$100(ServletInitialHandler.java:78)
+	at io.undertow.servlet.handlers.ServletInitialHandler$2.call(ServletInitialHandler.java:133)
+	at io.undertow.servlet.handlers.ServletInitialHandler$2.call(ServletInitialHandler.java:130)
+	at io.undertow.servlet.core.ServletRequestContextThreadSetupAction$1.call(ServletRequestContextThreadSetupAction.java:48)
+	at io.undertow.servlet.core.ContextClassLoaderSetupAction$1.call(ContextClassLoaderSetupAction.java:43)
+	at io.undertow.servlet.handlers.ServletInitialHandler.dispatchRequest(ServletInitialHandler.java:249)
+	at io.undertow.servlet.handlers.ServletInitialHandler.access$000(ServletInitialHandler.java:78)
+	at io.undertow.servlet.handlers.ServletInitialHandler$1.handleRequest(ServletInitialHandler.java:99)
+	at io.undertow.server.Connectors.executeRootHandler(Connectors.java:390)
+	at io.undertow.server.HttpServerExchange$1.run(HttpServerExchange.java:836)
+	at org.jboss.threads.ContextClassLoaderSavingRunnable.run(ContextClassLoaderSavingRunnable.java:35)
+	at org.jboss.threads.EnhancedQueueExecutor.safeRun(EnhancedQueueExecutor.java:2019)
+	at org.jboss.threads.EnhancedQueueExecutor$ThreadBody.doRunTask(EnhancedQueueExecutor.java:1558)
+	at org.jboss.threads.EnhancedQueueExecutor$ThreadBody.run(EnhancedQueueExecutor.java:1449)
+	at java.lang.Thread.run(Thread.java:750)
+
+java.io.IOException: UT010029: Stream is closed
+	at io.undertow.servlet.spec.ServletInputStreamImpl.read(ServletInputStreamImpl.java:169)
+	at sun.nio.cs.StreamDecoder.readBytes(StreamDecoder.java:284)
+	at sun.nio.cs.StreamDecoder.implRead(StreamDecoder.java:326)
+	at sun.nio.cs.StreamDecoder.read(StreamDecoder.java:178)
+	at java.io.InputStreamReader.read(InputStreamReader.java:184)
+	at java.io.BufferedReader.fill(BufferedReader.java:161)
+	at java.io.BufferedReader.readLine(BufferedReader.java:324)
+	at java.io.BufferedReader.readLine(BufferedReader.java:389)
+	at org.springblade.core.tool.utils.WebUtil.getRequestBody(WebUtil.java:253)
+	at org.springblade.core.tool.utils.WebUtil.getRequestContent(WebUtil.java:293)
+	at org.springblade.core.log.utils.LogAbstractUtil.addRequestInfoToLog(LogAbstractUtil.java:49)
+	at org.springblade.core.log.publisher.ErrorLogPublisher.publishEvent(ErrorLogPublisher.java:57)
+	at org.springblade.core.log.error.BladeRestExceptionTranslator.handleError(BladeRestExceptionTranslator.java:72)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:190)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:138)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:105)
+	at org.springframework.web.servlet.mvc.method.annotation.ExceptionHandlerExceptionResolver.doResolveHandlerMethodException(ExceptionHandlerExceptionResolver.java:407)
+	at org.springframework.web.servlet.handler.AbstractHandlerMethodExceptionResolver.doResolveException(AbstractHandlerMethodExceptionResolver.java:61)
+	at org.springframework.web.servlet.handler.AbstractHandlerExceptionResolver.resolveException(AbstractHandlerExceptionResolver.java:141)
+	at org.springframework.web.servlet.handler.HandlerExceptionResolverComposite.resolveException(HandlerExceptionResolverComposite.java:80)
+	at org.springframework.web.servlet.DispatcherServlet.processHandlerException(DispatcherServlet.java:1300)
+	at org.springframework.web.servlet.DispatcherServlet.processDispatchResult(DispatcherServlet.java:1111)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1057)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:943)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1006)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:898)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:497)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:883)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:584)
+	at io.undertow.servlet.handlers.ServletHandler.handleRequest(ServletHandler.java:74)
+	at io.undertow.servlet.handlers.FilterHandler$FilterChainImpl.doFilter(FilterHandler.java:129)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:119)
+	at io.undertow.servlet.core.ManagedFilter.doFilter(ManagedFilter.java:61)
+	at io.undertow.servlet.handlers.FilterHandler$FilterChainImpl.doFilter(FilterHandler.java:131)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:103)
+	at io.undertow.servlet.core.ManagedFilter.doFilter(ManagedFilter.java:61)
+	at io.undertow.servlet.handlers.FilterHandler$FilterChainImpl.doFilter(FilterHandler.java:131)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:103)
+	at io.undertow.servlet.core.ManagedFilter.doFilter(ManagedFilter.java:61)
+	at io.undertow.servlet.handlers.FilterHandler$FilterChainImpl.doFilter(FilterHandler.java:131)
+	at io.undertow.servlet.handlers.FilterHandler.handleRequest(FilterHandler.java:84)
+	at io.undertow.servlet.handlers.security.ServletSecurityRoleHandler.handleRequest(ServletSecurityRoleHandler.java:62)
+	at io.undertow.servlet.handlers.ServletChain$1.handleRequest(ServletChain.java:68)
+	at io.undertow.servlet.handlers.ServletDispatchingHandler.handleRequest(ServletDispatchingHandler.java:36)
+	at io.undertow.servlet.handlers.RedirectDirHandler.handleRequest(RedirectDirHandler.java:68)
+	at io.undertow.server.handlers.PredicateHandler.handleRequest(PredicateHandler.java:43)
+	at io.undertow.server.handlers.PredicateHandler.handleRequest(PredicateHandler.java:43)
+	at io.undertow.servlet.handlers.ServletInitialHandler.dispatchRequest(ServletInitialHandler.java:251)
+	at io.undertow.servlet.handlers.ServletInitialHandler.dispatchToPath(ServletInitialHandler.java:186)
+	at io.undertow.servlet.spec.RequestDispatcherImpl.error(RequestDispatcherImpl.java:501)
+	at io.undertow.servlet.spec.RequestDispatcherImpl.error(RequestDispatcherImpl.java:419)
+	at io.undertow.servlet.spec.HttpServletResponseImpl.doErrorDispatch(HttpServletResponseImpl.java:202)
+	at io.undertow.servlet.handlers.ServletInitialHandler.handleFirstRequest(ServletInitialHandler.java:276)
+	at io.undertow.servlet.handlers.ServletInitialHandler.access$100(ServletInitialHandler.java:78)
+	at io.undertow.servlet.handlers.ServletInitialHandler$2.call(ServletInitialHandler.java:133)
+	at io.undertow.servlet.handlers.ServletInitialHandler$2.call(ServletInitialHandler.java:130)
+	at io.undertow.servlet.core.ServletRequestContextThreadSetupAction$1.call(ServletRequestContextThreadSetupAction.java:48)
+	at io.undertow.servlet.core.ContextClassLoaderSetupAction$1.call(ContextClassLoaderSetupAction.java:43)
+	at io.undertow.servlet.handlers.ServletInitialHandler.dispatchRequest(ServletInitialHandler.java:249)
+	at io.undertow.servlet.handlers.ServletInitialHandler.access$000(ServletInitialHandler.java:78)
+	at io.undertow.servlet.handlers.ServletInitialHandler$1.handleRequest(ServletInitialHandler.java:99)
+	at io.undertow.server.Connectors.executeRootHandler(Connectors.java:390)
+	at io.undertow.server.HttpServerExchange$1.run(HttpServerExchange.java:836)
+	at org.jboss.threads.ContextClassLoaderSavingRunnable.run(ContextClassLoaderSavingRunnable.java:35)
+	at org.jboss.threads.EnhancedQueueExecutor.safeRun(EnhancedQueueExecutor.java:2019)
+	at org.jboss.threads.EnhancedQueueExecutor$ThreadBody.doRunTask(EnhancedQueueExecutor.java:1558)
+	at org.jboss.threads.EnhancedQueueExecutor$ThreadBody.run(EnhancedQueueExecutor.java:1449)
+	at java.lang.Thread.run(Thread.java:750)
+2026-12-27 18:51:40.948 ERROR 4382 --- [  XNIO-1 task-1] o.s.c.l.e.BladeRestExceptionTranslator   : 服务器异常
+
+java.io.IOException: Connection reset by peer
+	at sun.nio.ch.FileDispatcherImpl.writev0(Native Method)
+	at sun.nio.ch.SocketDispatcher.writev(SocketDispatcher.java:51)
+	at sun.nio.ch.IOUtil.write(IOUtil.java:148)
+	at sun.nio.ch.SocketChannelImpl.write(SocketChannelImpl.java:503)
+	at org.xnio.nio.NioSocketConduit.write(NioSocketConduit.java:162)
+	at io.undertow.server.protocol.http.HttpResponseConduit.write(HttpResponseConduit.java:655)
+	at org.xnio.conduits.AbstractStreamSinkConduit.write(AbstractStreamSinkConduit.java:55)
+	at org.xnio.conduits.ConduitStreamSinkChannel.write(ConduitStreamSinkChannel.java:158)
+	at io.undertow.channels.DetachableStreamSinkChannel.write(DetachableStreamSinkChannel.java:179)
+	at io.undertow.server.HttpServerExchange$WriteDispatchChannel.write(HttpServerExchange.java:2082)
+	at org.xnio.channels.Channels.writeBlocking(Channels.java:202)
+	at io.undertow.servlet.spec.ServletOutputStreamImpl.writeTooLargeForBuffer(ServletOutputStreamImpl.java:199)
+	at io.undertow.servlet.spec.ServletOutputStreamImpl.write(ServletOutputStreamImpl.java:147)
+	at com.fasterxml.jackson.core.json.UTF8JsonGenerator._flushBuffer(UTF8JsonGenerator.java:2177)
+	at com.fasterxml.jackson.core.json.UTF8JsonGenerator.writeRaw(UTF8JsonGenerator.java:695)
+	at com.fasterxml.jackson.core.json.UTF8JsonGenerator.writeRaw(UTF8JsonGenerator.java:667)
+	at com.fasterxml.jackson.core.base.GeneratorBase.writeRawValue(GeneratorBase.java:327)
+	at com.fasterxml.jackson.databind.ser.std.RawSerializer.serialize(RawSerializer.java:31)
+	at com.fasterxml.jackson.databind.ser.std.JsonValueSerializer.serialize(JsonValueSerializer.java:253)
+	at com.fasterxml.jackson.databind.ser.DefaultSerializerProvider._serialize(DefaultSerializerProvider.java:480)
+	at com.fasterxml.jackson.databind.ser.DefaultSerializerProvider.serializeValue(DefaultSerializerProvider.java:319)
+	at com.fasterxml.jackson.databind.ObjectWriter$Prefetch.serialize(ObjectWriter.java:1514)
+	at com.fasterxml.jackson.databind.ObjectWriter.writeValue(ObjectWriter.java:1006)
+	at org.springblade.core.tool.jackson.AbstractReadWriteJackson2HttpMessageConverter.writeInternal(AbstractReadWriteJackson2HttpMessageConverter.java:116)
+	at org.springblade.core.tool.jackson.MappingApiJackson2HttpMessageConverter.writeInternal(MappingApiJackson2HttpMessageConverter.java:73)
+	at org.springframework.http.converter.AbstractGenericHttpMessageConverter.write(AbstractGenericHttpMessageConverter.java:104)
+	at org.springframework.web.servlet.mvc.method.annotation.AbstractMessageConverterMethodProcessor.writeWithMessageConverters(AbstractMessageConverterMethodProcessor.java:277)
+	at org.springframework.web.servlet.mvc.method.annotation.HttpEntityMethodProcessor.handleReturnValue(HttpEntityMethodProcessor.java:219)
+	at org.springframework.web.method.support.HandlerMethodReturnValueHandlerComposite.handleReturnValue(HandlerMethodReturnValueHandlerComposite.java:82)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:123)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:878)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:792)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1040)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:943)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1006)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:898)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:497)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:883)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:584)
+	at io.undertow.servlet.handlers.ServletHandler.handleRequest(ServletHandler.java:74)
+	at io.undertow.servlet.handlers.FilterHandler$FilterChainImpl.doFilter(FilterHandler.java:129)
+	at org.springblade.core.log.filter.LogTraceFilter.doFilter(LogTraceFilter.java:39)
+	at io.undertow.servlet.core.ManagedFilter.doFilter(ManagedFilter.java:61)
+	at io.undertow.servlet.handlers.FilterHandler$FilterChainImpl.doFilter(FilterHandler.java:131)
+	at org.springblade.core.boot.request.BladeRequestFilter.doFilter(BladeRequestFilter.java:58)
+	at io.undertow.servlet.core.ManagedFilter.doFilter(ManagedFilter.java:61)
+	at io.undertow.servlet.handlers.FilterHandler$FilterChainImpl.doFilter(FilterHandler.java:131)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:119)
+	at io.undertow.servlet.core.ManagedFilter.doFilter(ManagedFilter.java:61)
+	at io.undertow.servlet.handlers.FilterHandler$FilterChainImpl.doFilter(FilterHandler.java:131)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:119)
+	at io.undertow.servlet.core.ManagedFilter.doFilter(ManagedFilter.java:61)
+	at io.undertow.servlet.handlers.FilterHandler$FilterChainImpl.doFilter(FilterHandler.java:131)
+	at org.springframework.boot.actuate.metrics.web.servlet.WebMvcMetricsFilter.doFilterInternal(WebMvcMetricsFilter.java:97)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:119)
+	at io.undertow.servlet.core.ManagedFilter.doFilter(ManagedFilter.java:61)
+	at io.undertow.servlet.handlers.FilterHandler$FilterChainImpl.doFilter(FilterHandler.java:131)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:119)
+	at io.undertow.servlet.core.ManagedFilter.doFilter(ManagedFilter.java:61)
+	at io.undertow.servlet.handlers.FilterHandler$FilterChainImpl.doFilter(FilterHandler.java:131)
+	at io.undertow.servlet.handlers.FilterHandler.handleRequest(FilterHandler.java:84)
+	at io.undertow.servlet.handlers.security.ServletSecurityRoleHandler.handleRequest(ServletSecurityRoleHandler.java:62)
+	at io.undertow.servlet.handlers.ServletChain$1.handleRequest(ServletChain.java:68)
+	at io.undertow.servlet.handlers.ServletDispatchingHandler.handleRequest(ServletDispatchingHandler.java:36)
+	at io.undertow.servlet.handlers.RedirectDirHandler.handleRequest(RedirectDirHandler.java:68)
+	at io.undertow.servlet.handlers.security.SSLInformationAssociationHandler.handleRequest(SSLInformationAssociationHandler.java:111)
+	at io.undertow.servlet.handlers.security.ServletAuthenticationCallHandler.handleRequest(ServletAuthenticationCallHandler.java:57)
+	at io.undertow.server.handlers.PredicateHandler.handleRequest(PredicateHandler.java:43)
+	at io.undertow.security.handlers.AbstractConfidentialityHandler.handleRequest(AbstractConfidentialityHandler.java:46)
+	at io.undertow.servlet.handlers.security.ServletConfidentialityConstraintHandler.handleRequest(ServletConfidentialityConstraintHandler.java:64)
+	at io.undertow.security.handlers.AuthenticationMechanismsHandler.handleRequest(AuthenticationMechanismsHandler.java:60)
+	at io.undertow.servlet.handlers.security.CachedAuthenticatedSessionHandler.handleRequest(CachedAuthenticatedSessionHandler.java:77)
+	at io.undertow.security.handlers.AbstractSecurityContextAssociationHandler.handleRequest(AbstractSecurityContextAssociationHandler.java:43)
+	at io.undertow.server.handlers.PredicateHandler.handleRequest(PredicateHandler.java:43)
+	at io.undertow.server.handlers.PredicateHandler.handleRequest(PredicateHandler.java:43)
+	at io.undertow.servlet.handlers.ServletInitialHandler.handleFirstRequest(ServletInitialHandler.java:269)
+	at io.undertow.servletjava.io.IOException: UT010029: Stream is closed
+	at io.undertow.servlet.spec.ServletInputStreamImpl.read(ServletInputStreamImpl.java:169)
+	at sun.nio.cs.StreamDecoder.readBytes(StreamDecoder.java:284)
+	at sun.nio.cs.StreamDecoder.implRead(StreamDecoder.java:326)
+	at sun.nio.cs.StreamDecoder.read(StreamDecoder.java:178)
+	at java.io.InputStreamReader.read(InputStreamReader.java:184)
+	at java.io.BufferedReader.fill(BufferedReader.java:161)
+	at java.io.BufferedReader.readLine(BufferedReader.java:324)
+	at java.io.BufferedReader.readLine(BufferedReader.java:389)
+	at org.springblade.core.tool.utils.WebUtil.getRequestBody(WebUtil.java:253)
+	at org.springblade.core.tool.utils.WebUtil.getRequestContent(WebUtil.java:293)
+	at org.springblade.core.log.utils.LogAbstractUtil.addRequestInfoToLog(LogAbstractUtil.java:49)
+	at org.springblade.core.log.publisher.ErrorLogPublisher.publishEvent(ErrorLogPublisher.java:57)
+	at org.springblade.core.log.error.BladeRestExceptionTranslator.handleError(BladeRestExceptionTranslator.java:72)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:190)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:138)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:105)
+	at org.springframework.web.servlet.mvc.method.annotation.ExceptionHandlerExceptionResolver.doResolveHandlerMethodException(ExceptionHandlerExceptionResolver.java:407)
+	at org.springframework.web.servlet.handler.AbstractHandlerMethodExceptionResolver.doResolveException(AbstractHandlerMethodExceptionResolver.java:61)
+	at org.springframework.web.servlet.handler.AbstractHandlerExceptionResolver.resolveException(AbstractHandlerExceptionResolver.java:141)
+	at org.springframework.web.servlet.handler.HandlerExceptionResolverComposite.resolveException(HandlerExceptionResolverComposite.java:80)
+	at org.springframework.web.servlet.DispatcherServlet.processHandlerException(DispatcherServlet.java:1300)
+	at org.springframework.web.servlet.DispatcherServlet.processDispatchResult(DispatcherServlet.java:1111)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1057)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:943)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1006)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:898)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:497)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:883)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:584)
+	at io.undertow.servlet.handlers.ServletHandler.handleRequest(ServletHandler.java:74)
+	at io.undertow.servlet.handlers.FilterHandler$FilterChainImpl.doFilter(FilterHandler.java:129)
+	at org.springblade.core.log.filter.LogTraceFilter.doFilter(LogTraceFilter.java:39)
+	at io.undertow.servlet.core.ManagedFilter.doFilter(ManagedFilter.java:61)
+	at io.undertow.servlet.handlers.FilterHandler$FilterChainImpl.doFilter(FilterHandler.java:131)
+	at org.springblade.core.boot.request.BladeRequestFilter.doFilter(BladeRequestFilter.java:58)
+	at io.undertow.servlet.core.ManagedFilter.doFilter(ManagedFilter.java:61)
+	at io.undertow.servlet.handlers.FilterHandler$FilterChainImpl.doFilter(FilterHandler.java:131)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:119)
+	at io.undertow.servlet.core.ManagedFilter.doFilter(ManagedFilter.java:61)
+	at io.undertow.servlet.handlers.FilterHandler$FilterChainImpl.doFilter(FilterHandler.java:131)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:119)
+	at io.undertow.servlet.core.ManagedFilter.doFilter(ManagedFilter.java:61)
+	at io.undertow.servlet.handlers.FilterHandler$FilterChainImpl.doFilter(FilterHandler.java:131)
+	at org.springframework.boot.actuate.metrics.web.servlet.WebMvcMetricsFilter.doFilterInternal(WebMvcMetricsFilter.java:97)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:119)
+	at io.undertow.servlet.core.ManagedFilter.doFilter(ManagedFilter.java:61)
+	at io.undertow.servlet.handlers.FilterHandler$FilterChainImpl.doFilter(FilterHandler.java:131)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:119)
+	at io.undertow.servlet.core.ManagedFilter.doFilter(ManagedFilter.java:61)
+	at io.undertow.servlet.handlers.FilterHandler$FilterChainImpl.doFilter(FilterHandler.java:131)
+	at io.undertow.servlet.handlers.FilterHandler.handleRequest(FilterHandler.java:84)
+	at io.undertow.servlet.handlers.security.ServletSecurityRoleHandler.handleRequest(ServletSecurityRoleHandler.java:62)
+	at io.undertow.servlet.handlers.ServletChain$1.handleRequest(ServletChain.java:68)
+	at io.undertow.servlet.handlers.ServletDispatchingHandler.handleRequest(ServletDispatchingHandler.java:36)
+	at io.undertow.servlet.handlers.RedirectDirHandler.handleRequest(RedirectDirHandler.java:68)
+	at io.undertow.servlet.handlers.security.SSLInformationAssociationHandler.handleRequest(SSLInformationAssociationHandler.java:111)
+	at io.undertow.servlet.handlers.security.ServletAuthenticationCallHandler.handleRequest(ServletAuthenticationCallHandler.java:57)
+	at io.undertow.server.handlers.PredicateHandler.handleRequest(PredicateHandler.java:43)
+	at io.undertow.security.handlers.AbstractConfidentialityHandler.handleRequest(AbstractConfidentialityHandler.java:46)
+	at io.undertow.servlet.handlers.security.ServletConfidentialityConstraintHandler.handleRequest(ServletConfidentialityConstraintHandler.java:64)
+	at io.undertow.security.handlers.AuthenticationMechanismsHandler.handleRequest(AuthenticationMechanismsHandler.java:60)
+	at io.undertow.servlet.handlers.security.CachedAuthenticatedSessionHandler.handleRequest(CachedAuthenticatedSessionHandler.java:77)
+	at io.undertow.security.handlers.AbstractSecurityContextAssociationHandler.handleRequest(AbstractSecurityContextAssociationHandler.java:43)
+.handlers.ServletInitialHandler.access$100(ServletInitialHandler.java:78)
+	at io.undertow.servlet.handlers.ServletInitialHandler$2.call(ServletInitialHandler.java:133)
+	at io.undertow.servlet.handlers.ServletInitialHandler$2.call(ServletInitialHandler.java:130)
+	at io.undertow.servlet.core.ServletRequestContextThreadSetupAction$1.call(ServletRequestContextThreadSetupAction.java:48)
+	at io.undertow.servlet.core.ContextClassLoaderSetupAction$1.call(ContextClassLoaderSetupAction.java:43)
+	at io.undertow.servlet.handlers.ServletInitialHandler.dispatchRequest(ServletInitialHandler.java:249)
+	at io.undertow.servlet.handlers.ServletInitialHandler.access$000(ServletInitialHandler.java:78)
+	at io.undertow.servlet.handlers.ServletInitialHandler$1.handleRequest(ServletInitialHandler.java:99)
+	at io.undertow.server.Connectors.executeRootHandler(Connectors.java:390)
+	at io.undertow.server.HttpServerExchange$1.run(HttpServerExchange.java:836)
+	at org.jboss.threads.ContextClassLoaderSavingRunnable.run(ContextClassLoaderSavingRunnable.java:35)
+	at org.jboss.threads.EnhancedQueueExecutor.safeRun(EnhancedQueueExecutor.java:2019)
+	at org.jboss.threads.EnhancedQueueExecutor$ThreadBody.doRunTask(EnhancedQueueExecutor.java:1558)
+	at io.undertow.server.handlers.PredicateHandler.handleRequest(PredicateHandler.java:43)
+	at org.jboss.threads.EnhancedQueueExecutor$ThreadBody.run(EnhancedQueueExecutor.java:1449)
+	at java.lang.Thread.run(Thread.java:750)
+
+	at io.undertow.server.handlers.PredicateHandler.handleRequest(PredicateHandler.java:43)
+	at io.undertow.servlet.handlers.ServletInitialHandler.handleFirstRequest(ServletInitialHandler.java:269)
+	at io.undertow.servlet.handlers.ServletInitialHandler.access$100(ServletInitialHandler.java:78)
+	at io.undertow.servlet.handlers.ServletInitialHandler$2.call(ServletInitialHandler.java:133)
+	at io.undertow.servlet.handlers.ServletInitialHandler$2.call(ServletInitialHandler.java:130)
+	at io.undertow.servlet.core.ServletRequestContextThreadSetupAction$1.call(ServletRequestContextThreadSetupAction.java:48)
+	at io.undertow.servlet.core.ContextClassLoaderSetupAction$1.call(ContextClassLoaderSetupAction.java:43)
+	at io.undertow.servlet.handlers.ServletInitialHandler.dispatchRequest(ServletInitialHandler.java:249)
+	at io.undertow.servlet.handlers.ServletInitialHandler.access$000(ServletInitialHandler.java:78)
+	at io.undertow.servlet.handlers.ServletInitialHandler$1.handleRequest(ServletInitialHandler.java:99)
+	at io.undertow.server.Connectors.executeRootHandler(Connectors.java:390)
+	at io.undertow.server.HttpServerExchange$1.run(HttpServerExchange.java:836)
+	at org.jboss.threads.ContextClassLoaderSavingRunnable.run(ContextClassLoaderSavingRunnable.java:35)
+	at org.jboss.threads.EnhancedQueueExecutor.safeRun(EnhancedQueueExecutor.java:2019)
+	at org.jboss.threads.EnhancedQueueExecutor$ThreadBody.doRunTask(EnhancedQueueExecutor.java:1558)
+	at org.jboss.threads.EnhancedQueueExecutor$ThreadBody.run(EnhancedQueueExecutor.java:1449)
+	at java.lang.Thread.run(Thread.java:750)
+2026-12-27 18:51:40.965  WARN 4382 --- [  XNIO-1 task-1] .m.m.a.ExceptionHandlerExceptionResolver : Failure in @ExceptionHandler org.springblade.core.log.error.BladeRestExceptionTranslator#handleError(Throwable)
+
+java.io.IOException: UT010029: Stream is closed
+	at io.undertow.servlet.spec.ServletOutputStreamImpl.write(ServletOutputStreamImpl.java:138)
+	at com.fasterxml.jackson.core.json.UTF8JsonGenerator._flushBuffer(UTF8JsonGenerator.java:2177)
+	at com.fasterxml.jackson.core.json.UTF8JsonGenerator.flush(UTF8JsonGenerator.java:1190)
+	at com.fasterxml.jackson.databind.ObjectWriter.writeValue(ObjectWriter.java:1008)
+	at org.springblade.core.tool.jackson.AbstractReadWriteJackson2HttpMessageConverter.writeInternal(AbstractReadWriteJackson2HttpMessageConverter.java:116)
+	at org.springblade.core.tool.jackson.MappingApiJackson2HttpMessageConverter.writeInternal(MappingApiJackson2HttpMessageConverter.java:73)
+	at org.springframework.http.converter.AbstractGenericHttpMessageConverter.write(AbstractGenericHttpMessageConverter.java:104)
+	at org.springframework.web.servlet.mvc.method.annotation.AbstractMessageConverterMethodProcessor.writeWithMessageConverters(AbstractMessageConverterMethodProcessor.java:277)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestResponseBodyMethodProcessor.handleReturnValue(RequestResponseBodyMethodProcessor.java:181)
+	at org.springframework.web.method.support.HandlerMethodReturnValueHandlerComposite.handleReturnValue(HandlerMethodReturnValueHandlerComposite.java:82)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:123)
+	at org.springframework.web.servlet.mvc.method.annotation.ExceptionHandlerExceptionResolver.doResolveHandlerMethodException(ExceptionHandlerExceptionResolver.java:407)
+	at org.springframework.web.servlet.handler.AbstractHandlerMethodExceptionResolver.doResolveException(AbstractHandlerMethodExceptionResolver.java:61)
+	at org.springframework.web.servlet.handler.AbstractHandlerExceptionResolver.resolveException(AbstractHandlerExceptionResolver.java:141)
+	at org.springframework.web.servlet.handler.HandlerExceptionResolverComposite.resolveException(HandlerExceptionResolverComposite.java:80)
+	at org.springframework.web.servlet.DispatcherServlet.processHandlerException(DispatcherServlet.java:1300)
+	at org.springframework.web.servlet.DispatcherServlet.processDispatchResult(DispatcherServlet.java:1111)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1057)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:943)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1006)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:898)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:497)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:883)
+	at javax.servlet.http.HttpServlet.service(HttpServlet.java:584)
+	at io.undertow.servlet.handlers.ServletHandler.handleRequest(ServletHandler.java:74)
+	at io.undertow.servlet.handlers.FilterHandler$FilterChainImpl.doFilter(FilterHandler.java:129)
+	at org.springblade.core.log.filter.LogTraceFilter.doFilter(LogTraceFilter.java:39)
+	at io.undertow.servlet.core.ManagedFilter.doFilter(ManagedFilter.java:61)
+	at io.undertow.servlet.handlers.FilterHandler$FilterChainImpl.doFilter(FilterHandler.java:131)
+	at org.springblade.core.boot.request.BladeRequestFilter.doFilter(BladeRequestFilter.java:58)
+	at io.undertow.servlet.core.ManagedFilter.doFilter(ManagedFilter.java:61)
+	at io.undertow.servlet.handlers.FilterHandler$FilterChainImpl.doFilter(FilterHandler.java:131)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:119)
+	at io.undertow.servlet.core.ManagedFilter.doFilter(ManagedFilter.java:61)
+	at io.undertow.servlet.handlers.FilterHandler$FilterChainImpl.doFilter(FilterHandler.java:131)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:119)
+	at io.undertow.servlet.core.ManagedFilter.doFilter(ManagedFilter.java:61)
+	at io.undertow.servlet.handlers.FilterHandler$FilterChainImpl.doFilter(FilterHandler.java:131)
+	at org.springframework.boot.actuate.metrics.web.servlet.WebMvcMetricsFilter.doFilterInternal(WebMvcMetricsFilter.java:97)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:119)
+	at io.undertow.servlet.core.ManagedFilter.doFilter(ManagedFilter.java:61)
+	at io.undertow.servlet.handlers.FilterHandler$FilterChainImpl.doFilter(FilterHandler.java:131)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:119)
+	at io.undertow.servlet.core.ManagedFilter.doFilter(ManagedFilter.java:61)
+	at io.undertow.servlet.handlers.FilterHandler$FilterChainImpl.doFilter(FilterHandler.java:131)
+	at io.undertow.servlet.handlers.FilterHandler.handleRequest(FilterHandler.java:84)
+	at io.undertow.servlet.handlers.security.ServletSecurityRoleHandler.handleRequest(ServletSecurityRoleHandler.java:62)
+	at io.undertow.servlet.handlers.ServletChain$1.handleRequest(ServletChain.java:68)
+	at io.undertow.servlet.handlers.ServletDispatchingHandler.handleRequest(ServletDispatchingHandler.java:36)
+	at io.undertow.servlet.handlers.RedirectDirHandler.handleRequest(RedirectDirHandler.java:68)
+	at io.undertow.servlet.handlers.security.SSLInformationAssociationHandler.handleRequest(SSLInformationAssociationHandler.java:111)
+	at io.undertow.servlet.handlers.security.ServletAuthenticationCallHandler.handleRequest(ServletAuthenticationCallHandler.java:57)
+	at io.undertow.server.handlers.PredicateHandler.handleRequest(PredicateHandler.java:43)
+	at io.undertow.security.handlers.AbstractConfidentialityHandler.handleRequest(AbstractConfidentialityHandler.java:46)
+	at io.undertow.servlet.handlers.security.ServletConfidentialityConstraintHandler.handleRequest(ServletConfidentialityConstraintHandler.java:64)
+	at io.undertow.security.handlers.AuthenticationMechanismsHandler.handleRequest(AuthenticationMechanismsHandler.java:60)
+	at io.undertow.servlet.handlers.security.CachedAuthenticatedSessionHandler.handleRequest(CachedAuthenticatedSessionHandler.java:77)
+	at io.undertow.security.handlers.AbstractSecurityContextAssociationHandler.handleRequest(AbstractSecurityContextAssociationHandler.java:43)
+	at io.undertow.server.handlers.PredicateHandler.handleRequest(PredicateHandler.java:43)
+	at io.undertow.server.handlers.PredicateHandler.handleRequest(PredicateHandler.java:43)
+	at io.undertow.servlet.handlers.ServletInitialHandler.handleFirstRequest(ServletInitialHandler.java:269)
+	at io.undertow.servlet.handlers.ServletInitialHandler.access$100(ServletInitialHandler.java:78)
+	at io.undertow.servlet.handlers.ServletInitialHandler$2.call(ServletInitialHandler.java:133)
+	at io.undertow.servlet.handlers.ServletInitialHandler$2.call(ServletInitialHandler.java:130)
+	at io.undertow.servlet.core.ServletRequestContextThreadSetupAction$1.call(ServletRequestContextThreadSetupAction.java:48)
+	at io.undertow.servlet.core.ContextClassLoaderSetupAction$1.call(ContextClassLoaderSetupAction.java:43)
+	at io.undertow.servlet.handlers.ServletInitialHandler.dispatchRequest(ServletInitialHandler.java:249)
+	at io.undertow.servlet.handlers.ServletInitialHandler.access$000(ServletInitialHandler.java:78)
+	at io.undertow.servlet.handlers.ServletInitialHandler$1.handleRequest(ServletInitialHandler.java:99)
+	at io.undertow.server.Connectors.executeRootHandler(Connectors.java:390)
+	at io.undertow.server.HttpServerExchange$1.run(HttpServerExchange.java:836)
+	at org.jboss.threads.ContextClassLoaderSavingRunnable.run(ContextClassLoaderSavingRunnable.java:35)
+	at org.jboss.threads.EnhancedQueueExecutor.safeRun(EnhancedQueueExecutor.java:2019)
+	at org.jboss.threads.EnhancedQueueExecutor$ThreadBody.doRunTask(EnhancedQueueExecutor.java:1558)
+	at org.jboss.threads.EnhancedQueueExecutor$ThreadBody.run(EnhancedQueueExecutor.java:1449)
+	at java.lang.Thread.run(Thread.java:750)
+
+2026-12-27 18:51:40.977  WARN 4382 --- [  XNIO-1 task-1] o.s.web.servlet.PageNotFound             : No mapping for GET /
+2026-12-27 18:51:40.978 ERROR 4382 --- [  XNIO-1 task-1] o.s.c.log.error.RestExceptionTranslator  : 404没找到请求:No handler found for GET /
