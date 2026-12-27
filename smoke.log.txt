@@ -1,0 +1,9 @@
+smoke target: http://127.0.0.1:18000
+GET  /actuator/health       -> 200 (application/vnd.spring-boot.actuator.v3+json) Spring Boot actuator health | {"status":"UP","components":{},"details":{}}
+GET  /actuator/info         -> 200 (application/vnd.spring-boot.actuator.v3+json) actuator info | {"version":"2.9.0.RELEASE","desc":"blade-swagger"}
+GET  /doc.html              -> 200 (text/html) Knife4j aggregation UI | <!DOCTYPE html><html lang=en><head><meta charset=utf-8><meta http-equiv=X-UA-Compatible content="IE=edge"><meta name=viewport content="width=device-width,initial-scale=1"><link rel=icon href=favicon.i
+GET  /swagger-resources     -> 200 (application/json) Knife4j aggregated resources | [{"name":"工作台模块","header":"04b1f4d6e46e9cbd3c0c9ee6ef5485d0","location":"/blade-desk/v2/api-docs","swaggerVersion":"2.0","debug":true,"routeProxy":true,"local":false},{"name":"群组模块","header":"d04dc2fd
+GET  /v2/api-docs           -> 404 (application/json) Swagger 2 api-docs | {"timestamp":"2026-12-27 21:17:53","status":404,"error":"Not Found","message":"","path":"/v2/api-docs"}
+GET  /                      -> 404 (application/json) root | {"timestamp":"2026-12-27 21:17:53","status":404,"error":"Not Found","message":"","path":"/"}
+NACOS instances blade-swagger  -> 200 | {"name":"DEFAULT_GROUP@@blade-swagger","groupName":"DEFAULT_GROUP","clusters":"","cacheMillis":10000,"hosts":[{"ip":"10.1.0.152","port":18000,"weight":1.0,"healthy":true,"enabled":true,"ephemeral":true,"clusterName":"DEFAULT","serviceName":"DEFAULT_GROUP@@blade-swagger","metadata":{"preserved.regist
+SMOKE OK
