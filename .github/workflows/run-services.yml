@@ -1,4 +1,4 @@
-name: run-services-batch2-im
+name: run-services-wdcx-im-push
 
 on:
   push:
@@ -21,27 +21,9 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - module: wdcx-im-dispatcher-group
-            port: 18080
-            extra: "--spring.dynamic.tp.enabled=true --spring.dynamic.tp.executors[0].thread-pool-name=asyncTaskExecutor --spring.dynamic.tp.executors[0].core-pool-size=2 --spring.dynamic.tp.executors[0].maximum-pool-size=4 --spring.dynamic.tp.executors[0].queue-capacity=100"
-          - module: wdcx-im-dispatcher-p2p
-            port: 18080
-            extra: ""
-          - module: wdcx-im-dispatcher-sys
-            port: 18080
-            extra: ""
-          - module: wdcx-im-dispatcher-voice
-            port: 18080
-            extra: ""
-          - module: wdcx-im-connection
-            port: 18080
-            extra: "--spring.dynamic.tp.enabled=true --spring.dynamic.tp.executors[0].thread-pool-name=asyncTaskExecutor --spring.dynamic.tp.executors[0].core-pool-size=2 --spring.dynamic.tp.executors[0].maximum-pool-size=4 --spring.dynamic.tp.executors[0].queue-capacity=100 --blade.lock.enabled=true --blade.lock.address=redis://127.0.0.1:6379"
           - module: wdcx-im-push
             port: 18080
-            extra: "--airship.app-key=dummy --airship.master-secret=dummy --jpush.app-key=dummyappkey1234567890abc --jpush.master-secret=dummymastersecret1234567 --aliyun.push.app-id=1 --aliyun.push.access-key-id=dummy --aliyun.push.secret-key=dummy --aliyun.push.workspace-id=dummy --apns.credential=dummy --apns.password=dummy --apns.topic=dummy --apns.production=false --pushserver.app-key=dummy --pushserver.request-url=http://127.0.0.1:9/ --airship.enable=false --jpush.enable=false --aliyun.push.enable=false --apns.enable=false --pushserver.enable=false"
-          - module: wdcx-im-store
-            port: 18080
-            extra: ""
+            extra: "--airship.app-key=dummy --airship.master-secret=dummy --jpush.app-key=dummyappkey1234567890abc --jpush.master-secret=dummymastersecret1234567 --aliyun.push.app-id=1 --aliyun.push.access-key-id=dummy --aliyun.push.secret-key=dummy --aliyun.push.workspace-id=dummy --apns.credential=dummy --apns.password=dummy --apns.topic=dummy --apns.production=false --pushserver.app-key=dummy --pushserver.request-url=http://127.0.0.1:9/ --airship.enable=false --jpush.enable=false --aliyun.push.enable=false --apns.enable=false --pushserver.enable=false --aliyun.enable=false"
     services:
       nacos:
         image: nacos/nacos-server:v2.0.3

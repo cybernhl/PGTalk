@@ -313,7 +313,8 @@
    "--jpush.enable=false",
    "--aliyun.push.enable=false",
    "--apns.enable=false",
-   "--pushserver.enable=false"
+   "--pushserver.enable=false",
+   "--aliyun.enable=false"
   ]
  },
  {
