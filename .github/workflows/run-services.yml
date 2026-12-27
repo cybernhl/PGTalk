@@ -86,6 +86,7 @@ jobs:
           ARGS="$ARGS --spring.rabbitmq.host=127.0.0.1 --spring.rabbitmq.port=5672 --spring.rabbitmq.username=guest --spring.rabbitmq.password=guest"
           ARGS="$ARGS --spring.data.mongodb.uri=mongodb://127.0.0.1:27017/pgtalk"
           ARGS="$ARGS --spring.zipkin.base-url=http://127.0.0.1:9411 --spring.zipkin.enabled=false"
+          gradle :modules:${{ matrix.module }}:dependencyInsight --dependency org.springframework.boot:spring-boot --configuration runtimeClasspath --console=plain > deps.txt 2>&1 || true
           gradle :modules:${{ matrix.module }}:runApp --console=plain --args="$ARGS ${{ matrix.extra }}" > run.log 2>&1 &
           echo $! > run.pid
           ok=""
@@ -112,7 +113,7 @@ jobs:
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git checkout --orphan ci-run-${{ matrix.module }}
           git rm -rf . >/dev/null 2>&1 || true
-          for f in run.log smoke.log result.txt started.txt; do mv $f $f.txt 2>/dev/null || echo "missing $f" > $f.txt; done
+          for f in run.log smoke.log result.txt started.txt deps.txt; do mv $f $f.txt 2>/dev/null || echo "missing $f" > $f.txt; done
           git add *.txt
           git commit -m "ci run evidence ${{ matrix.module }} ${{ github.sha }}"
           git push -f origin ci-run-${{ matrix.module }}
