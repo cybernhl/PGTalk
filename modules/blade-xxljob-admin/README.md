@@ -1,0 +1,22 @@
+# blade-xxljob-admin
+
+Shadow subproject 對應原 Maven module `pgtalk-admin-service/blade-ops/blade-xxljob-admin`（org.springblade:blade-xxljob-admin:2.9.0.RELEASE）。
+
+## 這一層做什麼（依名稱/package 推斷）
+
+排程任務（XXL-Job）、管理後台
+
+- Java 檔：61 個
+- 主要 package：`com.xxl.job.admin`、`com.xxl.job.admin.controller`、`com.xxl.job.admin.core`、`com.xxl.job.admin.dao`、`com.xxl.job.admin.service`
+- Spring Boot 入口：`JobAdminApplication`
+- 內部依賴：`blade-common`、`blade-core-cloud`、`blade-core-launch`、`blade-starter-metrics`
+
+原碼在 `source/pgtalk-admin-service/blade-ops/blade-xxljob-admin/`（唯讀），本目錄只有 Gradle 投影設定，sourceSets 指回原碼。dependency 由 `tools/generate_shadow.py` 照原 pom 繼承鏈翻譯，版本照原 POM/BOM 鎖定。
+
+## 因疑似含 secret 未進公開 repo 的檔案
+
+- `doc/nacos/blade-xxljob-admin-dev.yaml`
+- `src/main/resources/i18n/message_en.properties`
+
+（原檔仍在交付壓縮檔中；run 階段需以本機設定補回。）
+

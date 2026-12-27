@@ -35,7 +35,17 @@
   "blade-starter-sms",
   "blade-starter-social",
   "blade-starter-swagger",
-  "pgtalk-im-cache"
+  "pgtalk-im-cache",
+  "blade-core-secure",
+  "blade-flow-api",
+  "blade-starter-datascope",
+  "blade-starter-log",
+  "blade-starter-report",
+  "blade-starter-tenant",
+  "blade-starter-transaction",
+  "blade-swagger",
+  "blade-turbine",
+  "blade-xxljob-admin"
  ],
  "blocked": {},
  "excluded_files": {
@@ -53,6 +63,10 @@
   ],
   "blade-starter-develop": [
    "src/main/resources/templates/code.properties"
+  ],
+  "blade-xxljob-admin": [
+   "doc/nacos/blade-xxljob-admin-dev.yaml",
+   "src/main/resources/i18n/message_en.properties"
   ]
  }
 }
