@@ -1,0 +1,344 @@
+Starting a Gradle Daemon (subsequent builds will be faster)
+> Task :modules:blade-common:processResources
+> Task :modules:blade-biz-common:processResources
+> Task :modules:blade-core-cloud:processResources
+> Task :modules:blade-core-db:processResources
+> Task :modules:blade-core-context:processResources
+> Task :modules:blade-core-launch:processResources
+> Task :modules:blade-resource-api:processResources
+> Task :modules:blade-core-tool:processResources
+> Task :modules:blade-starter-auth:processResources
+> Task :modules:blade-starter-cache:processResources
+> Task :modules:blade-starter-http:processResources
+> Task :modules:blade-starter-metrics:processResources
+> Task :modules:blade-starter-jwt:processResources
+> Task :modules:blade-starter-ribbon:processResources
+> Task :modules:blade-starter-redis:processResources
+> Task :modules:blade-starter-mybatis:processResources
+> Task :modules:blade-starter-sms:processResources
+> Task :modules:blade-system-api:processResources
+> Task :modules:blade-starter-tenant:processResources
+> Task :modules:wdcx-im-coupon-api:processResources
+> Task :modules:blade-xxljob:processResources
+> Task :modules:wdcx-im-activity-api:processResources
+> Task :modules:wdcx-im-finance-api:processResources
+> Task :modules:wdcx-im-operation-api:processResources
+> Task :modules:wdcx-im-live-api:processResources
+> Task :modules:wdcx-im-user-api:processResources
+> Task :modules:wdcx-im-third-api:processResources
+> Task :modules:blade-core-auto:compileJava FROM-CACHE
+> Task :modules:blade-core-auto:processResources
+> Task :modules:blade-core-auto:classes
+> Task :modules:blade-core-auto:jar
+> Task :modules:blade-starter-ribbon:compileJava FROM-CACHE
+> Task :modules:blade-starter-ribbon:classes
+> Task :modules:blade-starter-metrics:compileJava FROM-CACHE
+> Task :modules:blade-starter-metrics:classes
+> Task :modules:blade-starter-jwt:compileJava FROM-CACHE
+> Task :modules:blade-core-launch:compileJava FROM-CACHE
+> Task :modules:blade-starter-ribbon:jar
+> Task :modules:blade-core-launch:classes
+> Task :modules:blade-core-launch:jar
+> Task :modules:blade-starter-jwt:classes
+> Task :modules:blade-starter-jwt:jar
+> Task :modules:blade-starter-metrics:jar
+> Task :modules:blade-common:compileJava FROM-CACHE
+> Task :modules:blade-common:classes
+> Task :modules:blade-biz-common:compileJava FROM-CACHE
+> Task :modules:blade-biz-common:classes
+> Task :modules:blade-common:jar
+> Task :modules:blade-biz-common:jar
+> Task :modules:blade-core-tool:compileJava FROM-CACHE
+> Task :modules:blade-core-tool:classes
+> Task :modules:blade-core-tool:jar
+> Task :modules:blade-starter-auth:compileJava FROM-CACHE
+> Task :modules:blade-starter-http:compileJava FROM-CACHE
+> Task :modules:blade-core-db:compileJava FROM-CACHE
+> Task :modules:blade-core-db:classes
+> Task :modules:blade-core-context:compileJava FROM-CACHE
+> Task :modules:blade-core-db:jar
+> Task :modules:blade-core-context:classes
+> Task :modules:blade-core-context:jar
+> Task :modules:blade-starter-cache:compileJava FROM-CACHE
+> Task :modules:blade-starter-auth:classes
+> Task :modules:blade-starter-auth:jar
+> Task :modules:blade-starter-cache:classes
+> Task :modules:blade-starter-cache:jar
+> Task :modules:blade-starter-http:classes
+> Task :modules:blade-starter-mybatis:compileJava FROM-CACHE
+> Task :modules:blade-starter-http:jar
+> Task :modules:blade-starter-mybatis:classes
+> Task :modules:blade-starter-redis:compileJava FROM-CACHE
+> Task :modules:blade-starter-mybatis:jar
+> Task :modules:blade-starter-redis:classes
+> Task :modules:blade-starter-redis:jar
+> Task :modules:blade-core-cloud:compileJava FROM-CACHE
+> Task :modules:blade-starter-tenant:compileJava FROM-CACHE
+> Task :modules:blade-starter-tenant:classes
+> Task :modules:blade-core-cloud:classes
+> Task :modules:blade-starter-tenant:jar
+> Task :modules:blade-starter-sms:compileJava FROM-CACHE
+> Task :modules:blade-core-cloud:jar
+> Task :modules:blade-starter-sms:classes
+> Task :modules:blade-starter-sms:jar
+> Task :modules:blade-system-api:compileJava FROM-CACHE
+> Task :modules:blade-system-api:classes
+> Task :modules:blade-system-api:jar
+> Task :modules:blade-resource-api:compileJava FROM-CACHE
+> Task :modules:blade-resource-api:classes
+> Task :modules:blade-resource-api:jar
+> Task :modules:wdcx-im-coupon-api:compileJava FROM-CACHE
+> Task :modules:wdcx-im-activity-api:compileJava FROM-CACHE
+> Task :modules:wdcx-im-finance-api:compileJava FROM-CACHE
+> Task :modules:wdcx-im-operation-api:compileJava FROM-CACHE
+> Task :modules:wdcx-im-activity-api:classes
+> Task :modules:wdcx-im-third-api:compileJava FROM-CACHE
+> Task :modules:wdcx-im-coupon-api:classes
+> Task :modules:wdcx-im-live-api:compileJava FROM-CACHE
+> Task :modules:wdcx-im-finance-api:classes
+> Task :modules:wdcx-im-coupon-api:jar
+> Task :modules:wdcx-im-live-api:classes
+> Task :modules:wdcx-im-user-api:compileJava FROM-CACHE
+> Task :modules:wdcx-im-activity-api:jar
+> Task :modules:wdcx-im-operation-api:classes
+> Task :modules:wdcx-im-finance-api:jar
+> Task :modules:wdcx-im-third-api:classes
+> Task :modules:wdcx-im-operation-api:jar
+> Task :modules:wdcx-im-user-api:classes
+> Task :modules:wdcx-im-third-api:jar
+> Task :modules:wdcx-im-live-api:jar
+> Task :modules:wdcx-im-user-api:jar
+> Task :modules:blade-xxljob:compileJava FROM-CACHE
+> Task :modules:blade-xxljob:classes
+
+> Task :modules:blade-xxljob:runApp
+----启动中，读取到的环境变量:[dev]，jar地址:[/home/runner/work/PGTalk/PGTalk/modules/blade-xxljob/build/classes/java/main/]----
+2026-12-27 18:51:44.266  INFO 4469 --- [kground-preinit] o.h.validator.internal.util.Version      : HV000001: Hibernate Validator 6.1.7.Final
+2026-12-27 18:51:44.690  WARN 4469 --- [kground-preinit] o.s.h.c.j.Jackson2ObjectMapperBuilder    : For Jackson Kotlin classes support please add "com.fasterxml.jackson.module:jackson-module-kotlin" to the classpath
+                   ______  _             _       ___   ___
+                   | ___ \| |           | |      \  \ /  /
+                   | |_/ /| |  __ _   __| |  ___  \  V  /
+                   | ___ \| | / _` | / _` | / _ \   > <
+                   | |_/ /| || (_| || (_| ||  __/ /  .  \
+                   \____/ |_| \__,_| \__,_| \___|/__/ \__\
+
+:: BladeX 2.9.0.RELEASE :: blade-xxljob:dev :: Running SpringBoot 2.3.12.RELEASE :: 
+
+2026-12-27 18:51:45.095  INFO 4469 --- [           main] org.reflections.Reflections              : Reflections took 43 ms to scan 1 urls, producing 3 keys and 6 values 
+2026-12-27 18:51:45.131  INFO 4469 --- [           main] org.reflections.Reflections              : Reflections took 9 ms to scan 1 urls, producing 4 keys and 9 values 
+2026-12-27 18:51:45.141  INFO 4469 --- [           main] org.reflections.Reflections              : Reflections took 8 ms to scan 1 urls, producing 3 keys and 10 values 
+2026-12-27 18:51:45.197  INFO 4469 --- [           main] org.reflections.Reflections              : Reflections took 49 ms to scan 269 urls, producing 0 keys and 0 values 
+2026-12-27 18:51:45.203  INFO 4469 --- [           main] org.reflections.Reflections              : Reflections took 4 ms to scan 1 urls, producing 1 keys and 5 values 
+2026-12-27 18:51:45.209  INFO 4469 --- [           main] org.reflections.Reflections              : Reflections took 4 ms to scan 1 urls, producing 1 keys and 7 values 
+2026-12-27 18:51:45.216  INFO 4469 --- [           main] org.reflections.Reflections              : Reflections took 4 ms to scan 1 urls, producing 2 keys and 8 values 
+2026-12-27 18:51:45.261  INFO 4469 --- [           main] org.reflections.Reflections              : Reflections took 42 ms to scan 269 urls, producing 0 keys and 0 values 
+2026-12-27 18:51:45.960  WARN 4469 --- [           main] c.a.c.n.c.NacosPropertySourceBuilder     : Ignore the empty nacos configuration and get it based on dataId[blade.yaml] & group[DEFAULT_GROUP]
+2026-12-27 18:51:45.970  WARN 4469 --- [           main] c.a.c.n.c.NacosPropertySourceBuilder     : Ignore the empty nacos configuration and get it based on dataId[blade-dev.yaml] & group[DEFAULT_GROUP]
+2026-12-27 18:51:45.976  WARN 4469 --- [           main] c.a.c.n.c.NacosPropertySourceBuilder     : Ignore the empty nacos configuration and get it based on dataId[blade-xxljob] & group[DEFAULT_GROUP]
+2026-12-27 18:51:45.981  WARN 4469 --- [           main] c.a.c.n.c.NacosPropertySourceBuilder     : Ignore the empty nacos configuration and get it based on dataId[blade-xxljob.yaml] & group[DEFAULT_GROUP]
+2026-12-27 18:51:45.985  WARN 4469 --- [           main] c.a.c.n.c.NacosPropertySourceBuilder     : Ignore the empty nacos configuration and get it based on dataId[blade-xxljob-dev.yaml] & group[DEFAULT_GROUP]
+2026-12-27 18:51:45.986  INFO 4469 --- [           main] b.c.PropertySourceBootstrapConfiguration : Located property source: [BootstrapPropertySource {name='bootstrapProperties-blade-xxljob-dev.yaml,DEFAULT_GROUP'}, BootstrapPropertySource {name='bootstrapProperties-blade-xxljob.yaml,DEFAULT_GROUP'}, BootstrapPropertySource {name='bootstrapProperties-blade-xxljob,DEFAULT_GROUP'}, BootstrapPropertySource {name='bootstrapProperties-blade-dev.yaml,DEFAULT_GROUP'}, BootstrapPropertySource {name='bootstrapProperties-blade.yaml,DEFAULT_GROUP'}]
+2026-12-27 18:51:46.004  INFO 4469 --- [           main] o.s.job.executor.JobApplication          : The following profiles are active: dev
+2026-12-27 18:51:46.068  WARN 4469 --- [           main] o.s.c.c.u.SpringFactoryImportSelector    : More than one implementation of @EnableCircuitBreaker (now relying on @Conditionals to pick one): [com.alibaba.cloud.sentinel.custom.SentinelCircuitBreakerConfiguration, org.springframework.cloud.netflix.hystrix.HystrixCircuitBreakerConfiguration]
+2026-12-27 18:51:47.071  INFO 4469 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode!
+2026-12-27 18:51:47.075  INFO 4469 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-12-27 18:51:47.095  INFO 4469 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 6ms. Found 0 Redis repository interfaces.
+2026-12-27 18:51:47.155  WARN 4469 --- [           main] o.s.boot.actuate.endpoint.EndpointId     : Endpoint ID 'service-registry' contains invalid characters, please migrate to a valid format.
+2026-12-27 18:51:47.169  WARN 4469 --- [           main] o.s.boot.actuate.endpoint.EndpointId     : Endpoint ID 'hystrix.stream' contains invalid characters, please migrate to a valid format.
+2026-12-27 18:51:47.247  WARN 4469 --- [           main] o.m.s.mapper.ClassPathMapperScanner      : No MyBatis mapper was found in '[org.springblade.job.executor]' package. Please check your configuration.
+2026-12-27 18:51:47.342  INFO 4469 --- [           main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=545cb860-98d7-30a4-867a-92c2f2d3e454
+2026-12-27 18:51:47.349  INFO 4469 --- [           main] s.c.l.p.BladePropertySourcePostProcessor : BladePropertySourcePostProcessor init.
+2026-12-27 18:51:47.351  INFO 4469 --- [           main] s.c.l.p.BladePropertySourcePostProcessor : BladePropertySourcePostProcessor process @BladePropertySource bean.
+2026-12-27 18:51:47.943  INFO 4469 --- [           main] trationDelegate$BeanPostProcessorChecker : Bean 'spring.cloud.sentinel-com.alibaba.cloud.sentinel.SentinelProperties' of type [com.alibaba.cloud.sentinel.SentinelProperties] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2026-12-27 18:51:47.995  INFO 4469 --- [           main] trationDelegate$BeanPostProcessorChecker : Bean 'com.alibaba.cloud.sentinel.custom.SentinelAutoConfiguration' of type [com.alibaba.cloud.sentinel.custom.SentinelAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2026-12-27 18:51:48.162  WARN 4469 --- [           main] io.undertow.websockets.jsr               : UT026010: Buffer pool was not set on WebSocketDeploymentInfo, the default pool will be used
+2026-12-27 18:51:48.177  INFO 4469 --- [           main] io.undertow.servlet                      : Initializing Spring embedded WebApplicationContext
+2026-12-27 18:51:48.177  INFO 4469 --- [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2154 ms
+2026-12-27 18:51:48.402  WARN 4469 --- [           main] c.n.c.sources.URLConfigurationSource     : No URLs will be polled as dynamic configuration sources.
+2026-12-27 18:51:48.402  INFO 4469 --- [           main] c.n.c.sources.URLConfigurationSource     : To enable URLs as dynamic configuration sources, define System property archaius.configurationSource.additionalUrls or make config.properties available on classpath.
+2026-12-27 18:51:48.412  INFO 4469 --- [           main] c.netflix.config.DynamicPropertyFactory  : DynamicPropertyFactory is initialized with configuration sources: com.netflix.config.ConcurrentCompositeConfiguration@23ea3853
+2026-12-27 18:51:48.974  INFO 4469 --- [           main] o.s.c.openfeign.FeignClientFactoryBean   : For 'pgTalk-admin' URL not provided. Will try picking an instance via load-balancing.
+2026-12-27 18:51:49.029  INFO 4469 --- [           main] o.s.c.openfeign.FeignClientFactoryBean   : For 'blade-resource' URL not provided. Will try picking an instance via load-balancing.
+2026-12-27 18:51:49.040  INFO 4469 --- [           main] o.s.c.openfeign.FeignClientFactoryBean   : For 'pgTalk-admin' URL not provided. Will try picking an instance via load-balancing.
+2026-12-27 18:51:49.046  INFO 4469 --- [           main] o.s.c.openfeign.FeignClientFactoryBean   : For 'pgTalk-admin' URL not provided. Will try picking an instance via load-balancing.
+2026-12-27 18:51:49.051  INFO 4469 --- [           main] o.s.c.openfeign.FeignClientFactoryBean   : For 'pgTalk-admin' URL not provided. Will try picking an instance via load-balancing.
+2026-12-27 18:51:49.058  INFO 4469 --- [           main] o.s.c.openfeign.FeignClientFactoryBean   : For 'pgTalk-admin' URL not provided. Will try picking an instance via load-balancing.
+2026-12-27 18:51:49.064  INFO 4469 --- [           main] o.s.c.openfeign.FeignClientFactoryBean   : For 'pgTalk-admin' URL not provided. Will try picking an instance via load-balancing.
+2026-12-27 18:51:49.070  INFO 4469 --- [           main] o.s.c.openfeign.FeignClientFactoryBean   : For 'pgTalk-admin' URL not provided. Will try picking an instance via load-balancing.
+2026-12-27 18:51:49.083  INFO 4469 --- [           main] o.s.c.openfeign.FeignClientFactoryBean   : For 'pgTalk-admin' URL not provided. Will try picking an instance via load-balancing.
+2026-12-27 18:51:49.086  INFO 4469 --- [           main] o.s.c.openfeign.FeignClientFactoryBean   : For 'pgTalk-admin' URL not provided. Will try picking an instance via load-balancing.
+2026-12-27 18:51:49.101  INFO 4469 --- [           main] o.s.c.openfeign.FeignClientFactoryBean   : For 'pgTalk-user' URL not provided. Will try picking an instance via load-balancing.
+2026-12-27 18:51:49.116  INFO 4469 --- [           main] o.s.c.openfeign.FeignClientFactoryBean   : For 'pgTalk-finance' URL not provided. Will try picking an instance via load-balancing.
+2026-12-27 18:51:49.120  INFO 4469 --- [           main] o.s.c.openfeign.FeignClientFactoryBean   : For 'pgTalk-finance' URL not provided. Will try picking an instance via load-balancing.
+2026-12-27 18:51:49.136  INFO 4469 --- [           main] o.s.c.openfeign.FeignClientFactoryBean   : For 'pgTalk-live' URL not provided. Will try picking an instance via load-balancing.
+2026-12-27 18:51:49.144  INFO 4469 --- [           main] o.s.c.openfeign.FeignClientFactoryBean   : For 'pgTalk-admin' URL not provided. Will try picking an instance via load-balancing.
+2026-12-27 18:51:49.153  INFO 4469 --- [           main] o.s.c.openfeign.FeignClientFactoryBean   : For 'pgTalk-admin' URL not provided. Will try picking an instance via load-balancing.
+2026-12-27 18:51:49.158  INFO 4469 --- [           main] o.s.c.openfeign.FeignClientFactoryBean   : For 'pgTalk-admin' URL not provided. Will try picking an instance via load-balancing.
+2026-12-27 18:51:49.162  INFO 4469 --- [           main] o.s.c.openfeign.FeignClientFactoryBean   : For 'pgTalk-admin' URL not provided. Will try picking an instance via load-balancing.
+2026-12-27 18:51:49.167  INFO 4469 --- [           main] o.s.c.openfeign.FeignClientFactoryBean   : For 'pgTalk-admin' URL not provided. Will try picking an instance via load-balancing.
+2026-12-27 18:51:49.170  INFO 4469 --- [           main] o.s.c.openfeign.FeignClientFactoryBean   : For 'pgTalk-admin' URL not provided. Will try picking an instance via load-balancing.
+2026-12-27 18:51:49.183  INFO 4469 --- [           main] o.s.c.openfeign.FeignClientFactoryBean   : For 'pgTalk-third' URL not provided. Will try picking an instance via load-balancing.
+2026-12-27 18:51:49.197  INFO 4469 --- [           main] o.s.c.openfeign.FeignClientFactoryBean   : For 'pgTalk-activity' URL not provided. Will try picking an instance via load-balancing.
+2026-12-27 18:51:49.206  INFO 4469 --- [           main] o.s.c.openfeign.FeignClientFactoryBean   : For 'pgTalk-admin' URL not provided. Will try picking an instance via load-balancing.
+2026-12-27 18:51:49.210  INFO 4469 --- [           main] o.s.c.openfeign.FeignClientFactoryBean   : For 'pgTalk-user' URL not provided. Will try picking an instance via load-balancing.
+2026-12-27 18:51:49.227  INFO 4469 --- [           main] o.s.c.openfeign.FeignClientFactoryBean   : For 'pgTalk-activity' URL not provided. Will try picking an instance via load-balancing.
+2026-12-27 18:51:49.250  INFO 4469 --- [           main] o.s.c.openfeign.FeignClientFactoryBean   : For 'pgTalk-coupon' URL not provided. Will try picking an instance via load-balancing.
+2026-12-27 18:51:49.261  INFO 4469 --- [           main] o.s.job.executor.config.XxlJobConfig     : >>>>>>>>>>> xxl-job config init.
+2026-12-27 18:51:49.267  INFO 4469 --- [           main] o.s.job.executor.config.XxlJobConfig     : 执行器注册ip==10.0.129.225
+2026-12-27 18:51:49.275  INFO 4469 --- [           main] c.xxl.job.core.executor.XxlJobExecutor   : >>>>>>>>>>> xxl-job register jobhandler success, name:activityPushJobHandler, jobHandler:com.xxl.job.core.handler.impl.MethodJobHandler@1bed61d2[class org.springblade.job.executor.jobhandler.ImPGTalkJob#activityPushJobHandler]
+2026-12-27 18:51:49.275  INFO 4469 --- [           main] c.xxl.job.core.executor.XxlJobExecutor   : >>>>>>>>>>> xxl-job register jobhandler success, name:withdrawJobHandler, jobHandler:com.xxl.job.core.handler.impl.MethodJobHandler@8a11a19[class org.springblade.job.executor.jobhandler.ImPGTalkJob#withdrawJobHandler]
+2026-12-27 18:51:49.275  INFO 4469 --- [           main] c.xxl.job.core.executor.XxlJobExecutor   : >>>>>>>>>>> xxl-job register jobhandler success, name:statisticsHoldingCurrencyJobHandler, jobHandler:com.xxl.job.core.handler.impl.MethodJobHandler@47393345[class org.springblade.job.executor.jobhandler.ImPGTalkJob#statisticsHoldingCurrencyJobHandler]
+2026-12-27 18:51:49.275  INFO 4469 --- [           main] c.xxl.job.core.executor.XxlJobExecutor   : >>>>>>>>>>> xxl-job register jobhandler success, name:holdingCurrencyCashBackJobHandler, jobHandler:com.xxl.job.core.handler.impl.MethodJobHandler@5b16e486[class org.springblade.job.executor.jobhandler.ImPGTalkJob#holdingCurrencyCashBackJobHandler]
+2026-12-27 18:51:49.276  INFO 4469 --- [           main] c.xxl.job.core.executor.XxlJobExecutor   : >>>>>>>>>>> xxl-job register jobhandler success, name:grantHoldingCurrencyRebatesJobHandler, jobHandler:com.xxl.job.core.handler.impl.MethodJobHandler@2b85edc7[class org.springblade.job.executor.jobhandler.ImPGTalkJob#grantHoldingCurrencyRebates]
+2026-12-27 18:51:49.276  INFO 4469 --- [           main] c.xxl.job.core.executor.XxlJobExecutor   : >>>>>>>>>>> xxl-job register jobhandler success, name:batchBillPlease, jobHandler:com.xxl.job.core.handler.impl.MethodJobHandler@2bf45b7c[class org.springblade.job.executor.jobhandler.ImPGTalkJob#batchBillPlease]
+2026-12-27 18:51:49.276  INFO 4469 --- [           main] c.xxl.job.core.executor.XxlJobExecutor   : >>>>>>>>>>> xxl-job register jobhandler success, name:statistics, jobHandler:com.xxl.job.core.handler.impl.MethodJobHandler@2559f65c[class org.springblade.job.executor.jobhandler.ImPGTalkJob#statistics]
+2026-12-27 18:51:49.276  INFO 4469 --- [           main] c.xxl.job.core.executor.XxlJobExecutor   : >>>>>>>>>>> xxl-job register jobhandler success, name:cancelRemittanceOrder, jobHandler:com.xxl.job.core.handler.impl.MethodJobHandler@490704a5[class org.springblade.job.executor.jobhandler.ImPGTalkJob#cancelRemittanceOrder]
+2026-12-27 18:51:49.276  INFO 4469 --- [           main] c.xxl.job.core.executor.XxlJobExecutor   : >>>>>>>>>>> xxl-job register jobhandler success, name:officialAnnouncementMessage, jobHandler:com.xxl.job.core.handler.impl.MethodJobHandler@4d682397[class org.springblade.job.executor.jobhandler.ImPGTalkJob#officialAnnouncementMessage]
+2026-12-27 18:51:49.276  INFO 4469 --- [           main] c.xxl.job.core.executor.XxlJobExecutor   : >>>>>>>>>>> xxl-job register jobhandler success, name:rabbitMonitorHandler, jobHandler:com.xxl.job.core.handler.impl.MethodJobHandler@444ebefd[class org.springblade.job.executor.jobhandler.ImPGTalkJob#rabbitMonitorHandler]
+2026-12-27 18:51:49.276  INFO 4469 --- [           main] c.xxl.job.core.executor.XxlJobExecutor   : >>>>>>>>>>> xxl-job register jobhandler success, name:taxiTransactionCallback, jobHandler:com.xxl.job.core.handler.impl.MethodJobHandler@2ecf4b3e[class org.springblade.job.executor.jobhandler.ImPGTalkJob#taxiTransactionCallback]
+2026-12-27 18:51:49.276  INFO 4469 --- [           main] c.xxl.job.core.executor.XxlJobExecutor   : >>>>>>>>>>> xxl-job register jobhandler success, name:taxiTransactionSettlement, jobHandler:com.xxl.job.core.handler.impl.MethodJobHandler@5f1c406e[class org.springblade.job.executor.jobhandler.ImPGTalkJob#taxiTransactionSettlement]
+2026-12-27 18:51:49.276  INFO 4469 --- [           main] c.xxl.job.core.executor.XxlJobExecutor   : >>>>>>>>>>> xxl-job register jobhandler success, name:voiceYesterdayIncome, jobHandler:com.xxl.job.core.handler.impl.MethodJobHandler@5364b481[class org.springblade.job.executor.jobhandler.ImPGTalkJob#voiceYesterdayIncome]
+2026-12-27 18:51:49.276  INFO 4469 --- [           main] c.xxl.job.core.executor.XxlJobExecutor   : >>>>>>>>>>> xxl-job register jobhandler success, name:taxiCancelExpiredOrder, jobHandler:com.xxl.job.core.handler.impl.MethodJobHandler@62ec4146[class org.springblade.job.executor.jobhandler.ImPGTalkJob#taxiCancelExpiredOrder]
+2026-12-27 18:51:49.276  INFO 4469 --- [           main] c.xxl.job.core.executor.XxlJobExecutor   : >>>>>>>>>>> xxl-job register jobhandler success, name:pgPayCancelExpiredOrder, jobHandler:com.xxl.job.core.handler.impl.MethodJobHandler@362e709e[class org.springblade.job.executor.jobhandler.ImPGTalkJob#pgPayCancelExpiredOrder]
+2026-12-27 18:51:49.277  INFO 4469 --- [           main] c.xxl.job.core.executor.XxlJobExecutor   : >>>>>>>>>>> xxl-job register jobhandler success, name:sendAppointmentBroadcastMessage, jobHandler:com.xxl.job.core.handler.impl.MethodJobHandler@b0c4905[class org.springblade.job.executor.jobhandler.ImPGTalkJob#sendAppointmentBroadcastMessage]
+2026-12-27 18:51:49.277  INFO 4469 --- [           main] c.xxl.job.core.executor.XxlJobExecutor   : >>>>>>>>>>> xxl-job register jobhandler success, name:sendAlert, jobHandler:com.xxl.job.core.handler.impl.MethodJobHandler@7d3a2459[class org.springblade.job.executor.jobhandler.ImPGTalkJob#sendAlert]
+2026-12-27 18:51:49.277  INFO 4469 --- [           main] c.xxl.job.core.executor.XxlJobExecutor   : >>>>>>>>>>> xxl-job register jobhandler success, name:checkAndReturnRed, jobHandler:com.xxl.job.core.handler.impl.MethodJobHandler@7d5cbcc9[class org.springblade.job.executor.jobhandler.ImPGTalkJob#checkAndReturnRed]
+2026-12-27 18:51:49.277  INFO 4469 --- [           main] c.xxl.job.core.executor.XxlJobExecutor   : >>>>>>>>>>> xxl-job register jobhandler success, name:aaTransReturn, jobHandler:com.xxl.job.core.handler.impl.MethodJobHandler@3833897c[class org.springblade.job.executor.jobhandler.ImPGTalkJob#aaTransReturn]
+2026-12-27 18:51:49.277  INFO 4469 --- [           main] c.xxl.job.core.executor.XxlJobExecutor   : >>>>>>>>>>> xxl-job register jobhandler success, name:transReturn, jobHandler:com.xxl.job.core.handler.impl.MethodJobHandler@519eab1e[class org.springblade.job.executor.jobhandler.ImPGTalkJob#transReturn]
+2026-12-27 18:51:49.277  INFO 4469 --- [           main] c.xxl.job.core.executor.XxlJobExecutor   : >>>>>>>>>>> xxl-job register jobhandler success, name:updateAchievementValue, jobHandler:com.xxl.job.core.handler.impl.MethodJobHandler@7d2a4598[class org.springblade.job.executor.jobhandler.ImPGTalkJob#updateAchievementValue]
+2026-12-27 18:51:49.277  INFO 4469 --- [           main] c.xxl.job.core.executor.XxlJobExecutor   : >>>>>>>>>>> xxl-job register jobhandler success, name:processingConsumptionAward, jobHandler:com.xxl.job.core.handler.impl.MethodJobHandler@65880400[class org.springblade.job.executor.jobhandler.ImPGTalkJob#processingConsumptionAward]
+2026-12-27 18:51:49.278  INFO 4469 --- [           main] c.xxl.job.core.executor.XxlJobExecutor   : >>>>>>>>>>> xxl-job register jobhandler success, name:settlementPopularizeReward, jobHandler:com.xxl.job.core.handler.impl.MethodJobHandler@415419a4[class org.springblade.job.executor.jobhandler.ImPGTalkJob#settlementPopularizeReward]
+2026-12-27 18:51:49.278  INFO 4469 --- [           main] c.xxl.job.core.executor.XxlJobExecutor   : >>>>>>>>>>> xxl-job register jobhandler success, name:giveOutRewards, jobHandler:com.xxl.job.core.handler.impl.MethodJobHandler@65b69ccb[class org.springblade.job.executor.jobhandler.ImPGTalkJob#giveOutRewards]
+2026-12-27 18:51:49.278  INFO 4469 --- [           main] c.xxl.job.core.executor.XxlJobExecutor   : >>>>>>>>>>> xxl-job register jobhandler success, name:automaticLiveSettlement, jobHandler:com.xxl.job.core.handler.impl.MethodJobHandler@4a9f0360[class org.springblade.job.executor.jobhandler.ImPGTalkJob#automaticLiveSettlement]
+2026-12-27 18:51:49.278  INFO 4469 --- [           main] c.xxl.job.core.executor.XxlJobExecutor   : >>>>>>>>>>> xxl-job register jobhandler success, name:automaticVoiceChatSettlement, jobHandler:com.xxl.job.core.handler.impl.MethodJobHandler@6f12b637[class org.springblade.job.executor.jobhandler.ImPGTalkJob#automaticVoiceChatSettlement]
+2026-12-27 18:51:49.278  INFO 4469 --- [           main] c.xxl.job.core.executor.XxlJobExecutor   : >>>>>>>>>>> xxl-job register jobhandler success, name:automaticAgentLiveSettlement, jobHandler:com.xxl.job.core.handler.impl.MethodJobHandler@eea0b48[class org.springblade.job.executor.jobhandler.ImPGTalkJob#automaticAgentLiveSettlement]
+2026-12-27 18:51:49.278  INFO 4469 --- [           main] c.xxl.job.core.executor.XxlJobExecutor   : >>>>>>>>>>> xxl-job register jobhandler success, name:automaticBusinessAgentSettlement, jobHandler:com.xxl.job.core.handler.impl.MethodJobHandler@5feb8e9a[class org.springblade.job.executor.jobhandler.ImPGTalkJob#automaticBusinessAgentSettlement]
+2026-12-27 18:51:49.278  INFO 4469 --- [           main] c.xxl.job.core.executor.XxlJobExecutor   : >>>>>>>>>>> xxl-job register jobhandler success, name:cancelExpiredRemittanceOrder, jobHandler:com.xxl.job.core.handler.impl.MethodJobHandler@6d5d1204[class org.springblade.job.executor.jobhandler.ImPGTalkJob#cancelExpiredRemittanceOrder]
+2026-12-27 18:51:49.278  INFO 4469 --- [           main] c.xxl.job.core.executor.XxlJobExecutor   : >>>>>>>>>>> xxl-job register jobhandler success, name:automaticGenerateSettlement, jobHandler:com.xxl.job.core.handler.impl.MethodJobHandler@1784a296[class org.springblade.job.executor.jobhandler.ImPGTalkJob#automaticGenerateSettlement]
+2026-12-27 18:51:49.279  INFO 4469 --- [           main] c.xxl.job.core.executor.XxlJobExecutor   : >>>>>>>>>>> xxl-job register jobhandler success, name:creditCardTransactionSettlement, jobHandler:com.xxl.job.core.handler.impl.MethodJobHandler@49ea4b65[class org.springblade.job.executor.jobhandler.ImPGTalkJob#creditCardTransactionSettlement]
+2026-12-27 18:51:49.279  INFO 4469 --- [           main] c.xxl.job.core.executor.XxlJobExecutor   : >>>>>>>>>>> xxl-job register jobhandler success, name:processCreditCardRefund, jobHandler:com.xxl.job.core.handler.impl.MethodJobHandler@4af6839c[class org.springblade.job.executor.jobhandler.ImPGTalkJob#processCreditCardRefund]
+2026-12-27 18:51:49.279  INFO 4469 --- [           main] c.xxl.job.core.executor.XxlJobExecutor   : >>>>>>>>>>> xxl-job register jobhandler success, name:creditCardTransactionSettlementRepair, jobHandler:com.xxl.job.core.handler.impl.MethodJobHandler@4f3e65f4[class org.springblade.job.executor.jobhandler.ImPGTalkJob#creditCardTransactionSettlementRepair]
+2026-12-27 18:51:49.279  INFO 4469 --- [           main] c.xxl.job.core.executor.XxlJobExecutor   : >>>>>>>>>>> xxl-job register jobhandler success, name:generateInvoiceAfterRemittanceRecharge, jobHandler:com.xxl.job.core.handler.impl.MethodJobHandler@7d1cfe97[class org.springblade.job.executor.jobhandler.ImPGTalkJob#generateInvoiceAfterRemittanceRecharge]
+2026-12-27 18:51:49.279  INFO 4469 --- [           main] c.xxl.job.core.executor.XxlJobExecutor   : >>>>>>>>>>> xxl-job register jobhandler success, name:pullAgoraLiveHistoryMessage, jobHandler:com.xxl.job.core.handler.impl.MethodJobHandler@66b62332[class org.springblade.job.executor.jobhandler.ImPGTalkJob#pullAgoraLiveHistoryMessage]
+2026-12-27 18:51:49.279  INFO 4469 --- [           main] c.xxl.job.core.executor.XxlJobExecutor   : >>>>>>>>>>> xxl-job register jobhandler success, name:updateDispatchQuery, jobHandler:com.xxl.job.core.handler.impl.MethodJobHandler@1822a61b[class org.springblade.job.executor.jobhandler.ImPGTalkJob#updateDispatchQuery]
+2026-12-27 18:51:49.279  INFO 4469 --- [           main] c.xxl.job.core.executor.XxlJobExecutor   : >>>>>>>>>>> xxl-job register jobhandler success, name:newYearRedEnvelopesClear, jobHandler:com.xxl.job.core.handler.impl.MethodJobHandler@240f712e[class org.springblade.job.executor.jobhandler.ImPGTalkJob#newYearRedEnvelopesClear]
+2026-12-27 18:51:49.279  INFO 4469 --- [           main] c.xxl.job.core.executor.XxlJobExecutor   : >>>>>>>>>>> xxl-job register jobhandler success, name:handlingExpiredConcertTickets, jobHandler:com.xxl.job.core.handler.impl.MethodJobHandler@3e7ddb7e[class org.springblade.job.executor.jobhandler.ImPGTalkJob#handlingExpiredConcertTickets]
+2026-12-27 18:51:49.279  INFO 4469 --- [           main] c.xxl.job.core.executor.XxlJobExecutor   : >>>>>>>>>>> xxl-job register jobhandler success, name:handlingExpiredAdvert, jobHandler:com.xxl.job.core.handler.impl.MethodJobHandler@6905d030[class org.springblade.job.executor.jobhandler.ImPGTalkJob#handlingExpiredAdvert]
+2026-12-27 18:51:49.279  INFO 4469 --- [           main] c.xxl.job.core.executor.XxlJobExecutor   : >>>>>>>>>>> xxl-job register jobhandler success, name:handlingExpiredBigConcertActivity, jobHandler:com.xxl.job.core.handler.impl.MethodJobHandler@641ab175[class org.springblade.job.executor.jobhandler.ImPGTalkJob#handlingExpiredBigConcertActivity]
+2026-12-27 18:51:49.279  INFO 4469 --- [           main] c.xxl.job.core.executor.XxlJobExecutor   : >>>>>>>>>>> xxl-job register jobhandler success, name:handlingExpiredConcertActivity, jobHandler:com.xxl.job.core.handler.impl.MethodJobHandler@3bc33ad9[class org.springblade.job.executor.jobhandler.ImPGTalkJob#handlingExpiredConcertActivity]
+2026-12-27 18:51:49.280  INFO 4469 --- [           main] c.xxl.job.core.executor.XxlJobExecutor   : >>>>>>>>>>> xxl-job register jobhandler success, name:updateRandomUserInfo, jobHandler:com.xxl.job.core.handler.impl.MethodJobHandler@6b35b0f4[class org.springblade.job.executor.jobhandler.ImPGTalkJob#updateRandomUserInfo]
+2026-12-27 18:51:49.280  INFO 4469 --- [           main] c.xxl.job.core.executor.XxlJobExecutor   : >>>>>>>>>>> xxl-job register jobhandler success, name:handlingExpiredConcertOrder, jobHandler:com.xxl.job.core.handler.impl.MethodJobHandler@2cf669f2[class org.springblade.job.executor.jobhandler.ImPGTalkJob#handlingExpiredConcertOrder]
+2026-12-27 18:51:49.282  INFO 4469 --- [           main] c.xxl.job.core.executor.XxlJobExecutor   : >>>>>>>>>>> xxl-job register jobhandler success, name:updateGameActivityWorkPlan, jobHandler:com.xxl.job.core.handler.impl.MethodJobHandler@1dd6e400[class org.springblade.job.executor.jobhandler.ImPGTalkJob#updateGameActivityWorkPlan]
+2026-12-27 18:51:49.283  INFO 4469 --- [           main] c.xxl.job.core.executor.XxlJobExecutor   : >>>>>>>>>>> xxl-job register jobhandler success, name:handlingExpiredCouponCampaigns, jobHandler:com.xxl.job.core.handler.impl.MethodJobHandler@3fe11091[class org.springblade.job.executor.jobhandler.PGTalkCouponJob#handlingExpiredCouponCampaigns]
+2026-12-27 18:51:49.283  INFO 4469 --- [           main] c.xxl.job.core.executor.XxlJobExecutor   : >>>>>>>>>>> xxl-job register jobhandler success, name:handlingExpiredCouponTemplate, jobHandler:com.xxl.job.core.handler.impl.MethodJobHandler@7995a589[class org.springblade.job.executor.jobhandler.PGTalkCouponJob#handlingExpiredCouponTemplate]
+2026-12-27 18:51:49.283  INFO 4469 --- [           main] c.xxl.job.core.executor.XxlJobExecutor   : >>>>>>>>>>> xxl-job register jobhandler success, name:handlingExpiredCoupons, jobHandler:com.xxl.job.core.handler.impl.MethodJobHandler@66b3eab0[class org.springblade.job.executor.jobhandler.PGTalkCouponJob#handlingExpiredConcertTickets]
+2026-12-27 18:51:49.283  INFO 4469 --- [           main] c.xxl.job.core.executor.XxlJobExecutor   : >>>>>>>>>>> xxl-job register jobhandler success, name:shardingJobHandler, jobHandler:com.xxl.job.core.handler.impl.MethodJobHandler@4c6fe482[class org.springblade.job.executor.jobhandler.SampleXxlJob#shardingJobHandler]
+2026-12-27 18:51:49.283  INFO 4469 --- [           main] c.xxl.job.core.executor.XxlJobExecutor   : >>>>>>>>>>> xxl-job register jobhandler success, name:httpJobHandler, jobHandler:com.xxl.job.core.handler.impl.MethodJobHandler@7bbd0006[class org.springblade.job.executor.jobhandler.SampleXxlJob#httpJobHandler]
+2026-12-27 18:51:49.283  INFO 4469 --- [           main] c.xxl.job.core.executor.XxlJobExecutor   : >>>>>>>>>>> xxl-job register jobhandler success, name:commandJobHandler, jobHandler:com.xxl.job.core.handler.impl.MethodJobHandler@2fd05b15[class org.springblade.job.executor.jobhandler.SampleXxlJob#commandJobHandler]
+2026-12-27 18:51:49.283  INFO 4469 --- [           main] c.xxl.job.core.executor.XxlJobExecutor   : >>>>>>>>>>> xxl-job register jobhandler success, name:demoJobHandler, jobHandler:com.xxl.job.core.handler.impl.MethodJobHandler@564fc235[class org.springblade.job.executor.jobhandler.SampleXxlJob#demoJobHandler]
+2026-12-27 18:51:49.283  INFO 4469 --- [           main] c.xxl.job.core.executor.XxlJobExecutor   : >>>>>>>>>>> xxl-job register jobhandler success, name:demoJobHandler2, jobHandler:com.xxl.job.core.handler.impl.MethodJobHandler@65b7678a[class org.springblade.job.executor.jobhandler.SampleXxlJob#demoJobHandler2]
+2026-12-27 18:51:49.286  INFO 4469 --- [           main] o.s.c.openfeign.FeignClientFactoryBean   : For 'blade-resource' URL not provided. Will try picking an instance via load-balancing.
+2026-12-27 18:51:49.310  INFO 4469 --- [           main] o.s.c.openfeign.FeignClientFactoryBean   : For 'blade-system' URL not provided. Will try picking an instance via load-balancing.
+2026-12-27 18:51:49.329  INFO 4469 --- [           main] o.s.c.openfeign.FeignClientFactoryBean   : For 'pgTalk-activity' URL not provided. Will try picking an instance via load-balancing.
+2026-12-27 18:51:49.337  INFO 4469 --- [           main] o.s.c.openfeign.FeignClientFactoryBean   : For 'pgTalk-finance' URL not provided. Will try picking an instance via load-balancing.
+2026-12-27 18:51:49.345  INFO 4469 --- [           main] o.s.c.openfeign.FeignClientFactoryBean   : For 'pgTalk-finance' URL not provided. Will try picking an instance via load-balancing.
+2026-12-27 18:51:49.349  INFO 4469 --- [           main] o.s.c.openfeign.FeignClientFactoryBean   : For 'pgTalk-finance' URL not provided. Will try picking an instance via load-balancing.
+2026-12-27 18:51:49.371  INFO 4469 --- [           main] o.s.c.openfeign.FeignClientFactoryBean   : For 'pgTalk-finance' URL not provided. Will try picking an instance via load-balancing.
+2026-12-27 18:51:49.376  INFO 4469 --- [           main] o.s.c.openfeign.FeignClientFactoryBean   : For 'pgTalk-finance' URL not provided. Will try picking an instance via load-balancing.
+2026-12-27 18:51:49.383  INFO 4469 --- [           main] o.s.c.openfeign.FeignClientFactoryBean   : For 'pgTalk-live' URL not provided. Will try picking an instance via load-balancing.
+2026-12-27 18:51:49.403  INFO 4469 --- [           main] o.s.c.openfeign.FeignClientFactoryBean   : For 'pgTalk-operation' URL not provided. Will try picking an instance via load-balancing.
+2026-12-27 18:51:49.406  INFO 4469 --- [           main] o.s.c.openfeign.FeignClientFactoryBean   : For 'pgTalk-operation' URL not provided. Will try picking an instance via load-balancing.
+2026-12-27 18:51:49.410  INFO 4469 --- [           main] o.s.c.openfeign.FeignClientFactoryBean   : For 'pgTalk-third' URL not provided. Will try picking an instance via load-balancing.
+2026-12-27 18:51:49.418  INFO 4469 --- [           main] o.s.c.openfeign.FeignClientFactoryBean   : For 'pgTalk-third' URL not provided. Will try picking an instance via load-balancing.
+2026-12-27 18:51:49.422  INFO 4469 --- [           main] o.s.c.openfeign.FeignClientFactoryBean   : For 'pgTalk-third' URL not provided. Will try picking an instance via load-balancing.
+2026-12-27 18:51:49.429  INFO 4469 --- [           main] o.s.c.openfeign.FeignClientFactoryBean   : For 'pgTalk-user' URL not provided. Will try picking an instance via load-balancing.
+2026-12-27 18:51:49.434  INFO 4469 --- [           main] o.s.c.openfeign.FeignClientFactoryBean   : For 'pgTalk-user' URL not provided. Will try picking an instance via load-balancing.
+2026-12-27 18:51:49.437  INFO 4469 --- [           main] o.s.c.openfeign.FeignClientFactoryBean   : For 'pgTalk-user' URL not provided. Will try picking an instance via load-balancing.
+2026-12-27 18:51:49.441  INFO 4469 --- [           main] o.s.c.openfeign.FeignClientFactoryBean   : For 'pgTalk-admin' URL not provided. Will try picking an instance via load-balancing.
+2026-12-27 18:51:49.464  WARN 4469 --- [           main] c.n.c.sources.URLConfigurationSource     : No URLs will be polled as dynamic configuration sources.
+2026-12-27 18:51:49.464  INFO 4469 --- [           main] c.n.c.sources.URLConfigurationSource     : To enable URLs as dynamic configuration sources, define System property archaius.configurationSource.additionalUrls or make config.properties available on classpath.
+2026-12-27 18:51:49.488  INFO 4469 --- [           main] o.s.s.concurrent.ThreadPoolTaskExecutor  : Initializing ExecutorService 'applicationTaskExecutor'
+2026-12-27 18:51:49.644  INFO 4469 --- [           main] c.a.c.s.SentinelWebAutoConfiguration     : [Sentinel Starter] register SentinelWebInterceptor with urlPatterns: [/**].
+2026-12-27 18:51:49.665  INFO 4469 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{GET /test/testRequest}" onto org.springblade.job.executor.controller.TestController#testRequest(String)
+2026-12-27 18:51:49.666  INFO 4469 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{ /error, produces [text/html]}" onto org.springframework.boot.autoconfigure.web.servlet.error.BasicErrorController#errorHtml(HttpServletRequest, HttpServletResponse)
+2026-12-27 18:51:49.666  INFO 4469 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{ /error}" onto org.springframework.boot.autoconfigure.web.servlet.error.BasicErrorController#error(HttpServletRequest)
+2026-12-27 18:51:49.805  INFO 4469 --- [           main] com.alibaba.nacos.client.naming          : initializer namespace from System Property : null
+2026-12-27 18:51:49.806  INFO 4469 --- [           main] com.alibaba.nacos.client.naming          : initializer namespace from System Environment :null
+2026-12-27 18:51:49.807  INFO 4469 --- [           main] com.alibaba.nacos.client.naming          : initializer namespace from System Property :null
+2026-12-27 18:51:49.828  INFO 4469 --- [           main] com.alibaba.nacos.common.remote.client   : [RpcClientFactory] create a new rpc client of 7281f1a1-2758-4457-b07b-b33c251917e0
+2026-12-27 18:51:49.829  INFO 4469 --- [           main] com.alibaba.nacos.common.remote.client   : [7281f1a1-2758-4457-b07b-b33c251917e0]RpcClient init label, labels={module=naming, source=sdk}
+2026-12-27 18:51:49.832  INFO 4469 --- [           main] com.alibaba.nacos.common.remote.client   : [7281f1a1-2758-4457-b07b-b33c251917e0]RpcClient init, ServerListFactory =com.alibaba.nacos.client.naming.core.ServerListManager
+2026-12-27 18:51:49.832  INFO 4469 --- [           main] com.alibaba.nacos.common.remote.client   : [7281f1a1-2758-4457-b07b-b33c251917e0]Registry connection listener to current client:com.alibaba.nacos.client.naming.remote.gprc.redo.NamingGrpcRedoService
+2026-12-27 18:51:49.833  INFO 4469 --- [           main] com.alibaba.nacos.common.remote.client   : [7281f1a1-2758-4457-b07b-b33c251917e0]Register server push request handler:com.alibaba.nacos.client.naming.remote.gprc.NamingPushRequestHandler
+2026-12-27 18:51:49.833  INFO 4469 --- [           main] com.alibaba.nacos.common.remote.client   : [7281f1a1-2758-4457-b07b-b33c251917e0] Try to connect to server on start up, server: {serverIp='127.0.0.1', server main port=8848}
+2026-12-27 18:51:49.962  INFO 4469 --- [           main] com.alibaba.nacos.common.remote.client   : [7281f1a1-2758-4457-b07b-b33c251917e0] Success to connect to server [127.0.0.1:8848] on start up,connectionId=1798397509846_172.18.0.1_34004
+2026-12-27 18:51:49.962  INFO 4469 --- [           main] com.alibaba.nacos.common.remote.client   : [7281f1a1-2758-4457-b07b-b33c251917e0]Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$ConnectResetRequestHandler
+2026-12-27 18:51:49.963  INFO 4469 --- [t.remote.worker] com.alibaba.nacos.common.remote.client   : [7281f1a1-2758-4457-b07b-b33c251917e0]Notify connected event to listeners.
+2026-12-27 18:51:49.963  INFO 4469 --- [           main] com.alibaba.nacos.common.remote.client   : [7281f1a1-2758-4457-b07b-b33c251917e0]Register server push request handler:com.alibaba.nacos.common.remote.client.RpcClient$4
+2026-12-27 18:51:49.963  INFO 4469 --- [t.remote.worker] com.alibaba.nacos.client.naming          : Grpc connection connect
+2026-12-27 18:51:49.973  INFO 4469 --- [           main] c.a.d.s.b.a.DruidDataSourceAutoConfigure : Init DruidDataSource
+2026-12-27 18:51:50.206  INFO 4469 --- [           main] com.alibaba.druid.pool.DruidDataSource   : {dataSource-1} inited
+2026-12-27 18:51:50.284  INFO 4469 --- [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 2 endpoint(s) beneath base path '/actuator'
+2026-12-27 18:51:50.315  INFO 4469 --- [           main] o.s.s.c.ThreadPoolTaskScheduler          : Initializing ExecutorService 'Nacos-Watch-Task-Scheduler'
+2026-12-27 18:51:50.793  INFO 4469 --- [           main] f.a.AutowiredAnnotationBeanPostProcessor : Inconsistent constructor declaration on bean with name 'org.springblade.core.launch.server.ServerInfo': single autowire-marked constructor flagged as optional - this constructor is effectively required since there is no default constructor to fall back to: public org.springblade.core.launch.server.ServerInfo(org.springframework.boot.autoconfigure.web.ServerProperties)
+2026-12-27 18:51:51.032  INFO 4469 --- [           main] c.x.r.r.provider.XxlRpcProviderFactory   : >>>>>>>>>>> xxl-rpc, provider factory add service success. serviceKey = com.xxl.job.core.biz.ExecutorBiz, serviceBean = class com.xxl.job.core.biz.impl.ExecutorBizImpl
+2026-12-27 18:51:51.119  INFO 4469 --- [           main] com.alibaba.nacos.client.naming          : init new ips(0) service: DEFAULT_GROUP@@blade-xxljob@@DEFAULT -> []
+2026-12-27 18:51:51.132  INFO 4469 --- [      Thread-20] com.xxl.rpc.remoting.net.Server          : >>>>>>>>>>> xxl-rpc remoting server start success, nettype = com.xxl.rpc.remoting.net.impl.netty_http.server.NettyHttpServer, port = 7018
+2026-12-27 18:51:51.134  INFO 4469 --- [           main] com.alibaba.nacos.client.naming          : current ips:(0) service: DEFAULT_GROUP@@blade-xxljob@@DEFAULT -> []
+2026-12-27 18:51:51.149 ERROR 4469 --- [rRegistryThread] c.xxl.job.core.util.XxlJobRemotingUtil   : Connection refused (Connection refused)
+
+java.net.ConnectException: Connection refused (Connection refused)
+	at java.net.PlainSocketImpl.socketConnect(Native Method)
+	at java.net.AbstractPlainSocketImpl.doConnect(AbstractPlainSocketImpl.java:350)
+	at java.net.AbstractPlainSocketImpl.connectToAddress(AbstractPlainSocketImpl.java:206)
+	at java.net.AbstractPlainSocketImpl.connect(AbstractPlainSocketImpl.java:188)
+	at java.net.SocksSocketImpl.connect(SocksSocketImpl.java:405)
+	at java.net.Socket.connect(Socket.java:607)
+	at sun.net.NetworkClient.doConnect(NetworkClient.java:175)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:473)
+	at sun.net.www.http.HttpClient.openServer(HttpClient.java:568)
+	at sun.net.www.http.HttpClient.<init>(HttpClient.java:254)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:349)
+	at sun.net.www.http.HttpClient.New(HttpClient.java:367)
+	at sun.net.www.protocol.http.HttpURLConnection.getNewHttpClient(HttpURLConnection.java:1248)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect0(HttpURLConnection.java:1182)
+	at sun.net.www.protocol.http.HttpURLConnection.plainConnect(HttpURLConnection.java:1076)
+	at sun.net.www.protocol.http.HttpURLConnection.connect(HttpURLConnection.java:1010)
+	at com.xxl.job.core.util.XxlJobRemotingUtil.postBody(XxlJobRemotingUtil.java:94)
+	at com.xxl.job.core.biz.client.AdminBizClient.registry(AdminBizClient.java:41)
+	at com.xxl.job.core.thread.ExecutorRegistryThread$1.run(ExecutorRegistryThread.java:48)
+	at java.lang.Thread.run(Thread.java:750)
+
+2026-12-27 18:51:51.151  INFO 4469 --- [rRegistryThread] c.x.j.c.thread.ExecutorRegistryThread    : >>>>>>>>>>> xxl-job registry fail, registryParam:RegistryParam{registryGroup='EXECUTOR', registryKey='blade-xxljob', registryValue='10.0.129.225:7018'}, registryResult:ReturnT [code=500, msg=xxl-rpc remoting error(Connection refused (Connection refused)), for url : http://127.0.0.1:7009/xxl-job-admin/api/registry, content=null]
+2026-12-27 18:51:51.153  INFO 4469 --- [           main] io.undertow                              : starting server: Undertow - 2.1.7.Final
+2026-12-27 18:51:51.165  INFO 4469 --- [           main] org.xnio                                 : XNIO version 3.8.0.Final
+2026-12-27 18:51:51.174  INFO 4469 --- [           main] org.xnio.nio                             : XNIO NIO Implementation Version 3.8.0.Final
+2026-12-27 18:51:51.207  INFO 4469 --- [           main] org.jboss.threads                        : JBoss Threads version 3.1.0.Final
+2026-12-27 18:51:51.253  INFO 4469 --- [           main] o.s.b.w.e.undertow.UndertowWebServer     : Undertow started on port(s) 18080 (http)
+2026-12-27 18:51:51.257  INFO 4469 --- [           main] com.alibaba.nacos.client.naming          : [REGISTER-SERVICE] public registering service blade-xxljob with instance Instance{instanceId='null', ip='10.0.129.225', port=18080, weight=1.0, healthy=true, enabled=true, ephemeral=true, clusterName='DEFAULT', serviceName='null', metadata={preserved.register.source=SPRING_CLOUD}}
+2026-12-27 18:51:51.279  INFO 4469 --- [           main] c.a.c.n.registry.NacosServiceRegistry    : nacos registry, DEFAULT_GROUP blade-xxljob 10.0.129.225:18080 register finished
+2026-12-27 18:51:51.283  INFO 4469 --- [           main] o.s.core.launch.StartEventListener       : ---[BLADE-XXLJOB]---启动完成，当前使用的端口:[18080]，环境变量:[dev]---
+2026-12-27 18:51:51.298  INFO 4469 --- [           main] o.s.job.executor.JobApplication          : Started JobApplication in 7.323 seconds (JVM running for 7.743)
+2026-12-27 18:51:51.303  INFO 4469 --- [           main] c.a.n.client.config.impl.ClientWorker    : [config_rpc_client] [subscribe] blade-xxljob+DEFAULT_GROUP
+2026-12-27 18:51:51.304  INFO 4469 --- [           main] c.a.nacos.client.config.impl.CacheData   : [config_rpc_client] [add-listener] ok, tenant=, dataId=blade-xxljob, group=DEFAULT_GROUP, cnt=1
+2026-12-27 18:51:51.305  INFO 4469 --- [           main] c.a.n.client.config.impl.ClientWorker    : [config_rpc_client] [subscribe] blade-xxljob.yaml+DEFAULT_GROUP
+2026-12-27 18:51:51.305  INFO 4469 --- [           main] c.a.nacos.client.config.impl.CacheData   : [config_rpc_client] [add-listener] ok, tenant=, dataId=blade-xxljob.yaml, group=DEFAULT_GROUP, cnt=1
+2026-12-27 18:51:51.305  INFO 4469 --- [           main] c.a.n.client.config.impl.ClientWorker    : [config_rpc_client] [subscribe] blade.yaml+DEFAULT_GROUP
+2026-12-27 18:51:51.305  INFO 4469 --- [           main] c.a.nacos.client.config.impl.CacheData   : [config_rpc_client] [add-listener] ok, tenant=, dataId=blade.yaml, group=DEFAULT_GROUP, cnt=1
+2026-12-27 18:51:51.305  INFO 4469 --- [           main] c.a.n.client.config.impl.ClientWorker    : [config_rpc_client] [subscribe] blade-dev.yaml+DEFAULT_GROUP
+2026-12-27 18:51:51.306  INFO 4469 --- [           main] c.a.nacos.client.config.impl.CacheData   : [config_rpc_client] [add-listener] ok, tenant=, dataId=blade-dev.yaml, group=DEFAULT_GROUP, cnt=1
+2026-12-27 18:51:51.306  INFO 4469 --- [           main] c.a.n.client.config.impl.ClientWorker    : [config_rpc_client] [subscribe] blade-xxljob-dev.yaml+DEFAULT_GROUP
+2026-12-27 18:51:51.306  INFO 4469 --- [           main] c.a.nacos.client.config.impl.CacheData   : [config_rpc_client] [add-listener] ok, tenant=, dataId=blade-xxljob-dev.yaml, group=DEFAULT_GROUP, cnt=1
+2026-12-27 18:51:51.665  INFO 4469 --- [ient-executor-9] com.alibaba.nacos.common.remote.client   : [7281f1a1-2758-4457-b07b-b33c251917e0]receive server push request,request=NotifySubscriberRequest,requestId=1
+2026-12-27 18:51:51.666  INFO 4469 --- [ient-executor-9] com.alibaba.nacos.client.naming          : init new ips(1) service: DEFAULT_GROUP@@blade-xxljob -> [{"ip":"10.0.129.225","port":18080,"weight":1.0,"healthy":true,"enabled":true,"ephemeral":true,"clusterName":"DEFAULT","serviceName":"DEFAULT_GROUP@@blade-xxljob","metadata":{"preserved.register.source":"SPRING_CLOUD"},"ipDeleteTimeout":30000,"instanceHeartBeatInterval":5000,"instanceHeartBeatTimeOut":15000}]
+2026-12-27 18:51:51.667  INFO 4469 --- [ient-executor-9] com.alibaba.nacos.client.naming          : current ips:(1) service: DEFAULT_GROUP@@blade-xxljob -> [{"ip":"10.0.129.225","port":18080,"weight":1.0,"healthy":true,"enabled":true,"ephemeral":true,"clusterName":"DEFAULT","serviceName":"DEFAULT_GROUP@@blade-xxljob","metadata":{"preserved.register.source":"SPRING_CLOUD"},"ipDeleteTimeout":30000,"instanceHeartBeatInterval":5000,"instanceHeartBeatTimeOut":15000}]
+2026-12-27 18:51:51.667  INFO 4469 --- [ient-executor-9] com.alibaba.nacos.common.remote.client   : [7281f1a1-2758-4457-b07b-b33c251917e0]ack server push request,request=NotifySubscriberRequest,requestId=1
+2026-12-27 18:51:52.087  INFO 4469 --- [aming.updater.0] com.alibaba.nacos.client.naming          : new ips(1) service: DEFAULT_GROUP@@blade-xxljob@@DEFAULT -> [{"ip":"10.0.129.225","port":18080,"weight":1.0,"healthy":true,"enabled":true,"ephemeral":true,"clusterName":"DEFAULT","serviceName":"DEFAULT_GROUP@@blade-xxljob","metadata":{"preserved.register.source":"SPRING_CLOUD"},"ipDeleteTimeout":30000,"instanceHeartBeatInterval":5000,"instanceHeartBeatTimeOut":15000}]
+2026-12-27 18:51:52.088  INFO 4469 --- [aming.updater.0] com.alibaba.nacos.client.naming          : current ips:(1) service: DEFAULT_GROUP@@blade-xxljob@@DEFAULT -> [{"ip":"10.0.129.225","port":18080,"weight":1.0,"healthy":true,"enabled":true,"ephemeral":true,"clusterName":"DEFAULT","serviceName":"DEFAULT_GROUP@@blade-xxljob","metadata":{"preserved.register.source":"SPRING_CLOUD"},"ipDeleteTimeout":30000,"instanceHeartBeatInterval":5000,"instanceHeartBeatTimeOut":15000}]
+2026-12-27 18:51:55.784  INFO 4469 --- [  XNIO-1 task-1] io.undertow.servlet                      : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-27 18:51:55.784  INFO 4469 --- [  XNIO-1 task-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-27 18:51:55.792  INFO 4469 --- [  XNIO-1 task-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 8 ms
+INFO: Sentinel log output type is: file
+INFO: Sentinel log charset is: utf-8
+INFO: Sentinel log base directory is: /home/runner/logs/csp/
+INFO: Sentinel log name use pid is: false
