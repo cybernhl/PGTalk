@@ -1,0 +1,477 @@
+> Task :modules:blade-biz-common:processResources
+> Task :modules:blade-core-boot:processResources
+> Task :modules:blade-core-cloud:processResources
+> Task :modules:blade-core-db:processResources
+> Task :modules:blade-core-context:processResources
+> Task :modules:blade-core-launch:processResources
+> Task :modules:blade-starter-auth:processResources
+> Task :modules:blade-core-tool:processResources
+> Task :modules:blade-core-secure:processResources
+> Task :modules:blade-starter-cache:processResources
+> Task :modules:blade-starter-jwt:processResources
+> Task :modules:blade-starter-metrics:processResources
+> Task :modules:blade-starter-mybatis:processResources
+> Task :modules:blade-starter-redis:processResources
+> Task :modules:blade-starter-ribbon:processResources
+> Task :modules:pgtalk-im-cache:processResources
+> Task :modules:blade-starter-log:processResources
+> Task :modules:blade-starter-tenant:processResources
+> Task :modules:wdcx-im-cache:processResources
+> Task :modules:wdcx-im-connection:processResources
+> Task :modules:wdcx-im-tool:processResources
+> Task :modules:wdcx-im-user-api:processResources
+> Task :modules:wdcx-im-mq:compileJava
+> Task :modules:wdcx-im-mq:processResources
+> Task :modules:wdcx-im-mq:classes
+> Task :modules:wdcx-im-mq:jar
+> Task :modules:blade-core-auto:compileJava
+> Task :modules:blade-core-auto:processResources
+> Task :modules:blade-core-auto:classes
+> Task :modules:blade-core-auto:jar
+
+> Task :modules:blade-core-launch:compileJava
+warning: unknown enum constant javax.annotation.meta.When.MAYBE
+  reason: class file for javax.annotation.meta.When not found
+warning: unknown enum constant When.MAYBE
+  reason: class file for javax.annotation.meta.When not found
+warning: unknown enum constant When.MAYBE
+  reason: class file for javax.annotation.meta.When not found
+warning: unknown enum constant When.MAYBE
+  reason: class file for javax.annotation.meta.When not found
+warning: unknown enum constant When.MAYBE
+  reason: class file for javax.annotation.meta.When not found
+5 warnings
+
+> Task :modules:blade-starter-jwt:compileJava
+> Task :modules:blade-starter-jwt:classes
+> Task :modules:blade-starter-jwt:jar
+
+> Task :modules:blade-starter-ribbon:compileJava
+warning: unknown enum constant DataSourceType.GAUGE
+  reason: class file for com.netflix.servo.annotations.DataSourceType not found
+warning: unknown enum constant DataSourceType.INFORMATIONAL
+Note: /home/runner/work/PGTalk/PGTalk/source/pgtalk-tool-service/blade-starter-ribbon/src/main/java/org/springblade/core/ribbon/utils/BeanUtil.java uses unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+2 warnings
+
+> Task :modules:blade-starter-metrics:compileJava
+> Task :modules:blade-starter-metrics:classes
+> Task :modules:blade-starter-metrics:jar
+> Task :modules:blade-core-launch:classes
+> Task :modules:blade-core-launch:jar
+> Task :modules:blade-starter-ribbon:classes
+> Task :modules:blade-starter-ribbon:jar
+> Task :modules:blade-biz-common:compileJava
+> Task :modules:blade-biz-common:classes
+> Task :modules:blade-biz-common:jar
+
+> Task :modules:blade-core-tool:compileJava
+Note: /home/runner/work/PGTalk/PGTalk/source/pgtalk-tool-service/blade-core-tool/src/main/java/org/springblade/core/tool/beans/BladeBeanCopier.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Note: Some input files use unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+
+> Task :modules:blade-core-context:compileJava
+> Task :modules:blade-core-context:classes
+> Task :modules:blade-core-context:jar
+> Task :modules:blade-core-tool:classes
+> Task :modules:blade-core-tool:jar
+> Task :modules:blade-starter-auth:compileJava
+
+> Task :modules:blade-starter-redis:compileJava
+/home/runner/work/PGTalk/PGTalk/source/pgtalk-tool-service/blade-starter-redis/src/main/java/org/springblade/core/redis/cache/BladeStringRedis.java:212: warning: non-varargs call of varargs method with inexact argument type for last parameter;
+		valueOps.multiSet(CollectionUtil.toMap(keysValues));
+		                                       ^
+  cast to Object for a varargs call
+  cast to Object[] for a non-varargs call and to suppress this warning
+/home/runner/work/PGTalk/PGTalk/source/pgtalk-tool-service/blade-starter-redis/src/main/java/org/springblade/core/redis/cache/BladeStringRedis.java:433: warning: non-varargs call of varargs method with inexact argument type for last parameter;
+		return hashOps.delete(key, fields);
+		                           ^
+  cast to Object for a varargs call
+  cast to Object[] for a non-varargs call and to suppress this warning
+/home/runner/work/PGTalk/PGTalk/source/pgtalk-tool-service/blade-starter-redis/src/main/java/org/springblade/core/redis/cache/BladeStringRedis.java:679: warning: non-varargs call of varargs method with inexact argument type for last parameter;
+		return setOps.remove(key, members);
+		                          ^
+  cast to Object for a varargs call
+  cast to Object[] for a non-varargs call and to suppress this warning
+/home/runner/work/PGTalk/PGTalk/source/pgtalk-tool-service/blade-starter-redis/src/main/java/org/springblade/core/redis/cache/BladeStringRedis.java:809: warning: non-varargs call of varargs method with inexact argument type for last parameter;
+		return zSetOps.remove(key, members);
+		                           ^
+  cast to Object for a varargs call
+  cast to Object[] for a non-varargs call and to suppress this warning
+Note: /home/runner/work/PGTalk/PGTalk/source/pgtalk-tool-service/blade-starter-redis/src/main/java/org/springblade/core/redis/config/BladeRedisCacheAutoConfiguration.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+4 warnings
+
+> Task :modules:wdcx-im-tool:compileJava
+> Task :modules:blade-core-db:compileJava
+> Task :modules:blade-core-db:classes
+> Task :modules:blade-core-db:jar
+> Task :modules:blade-starter-auth:classes
+> Task :modules:blade-starter-auth:jar
+> Task :modules:blade-starter-redis:classes
+> Task :modules:blade-starter-redis:jar
+
+> Task :modules:blade-starter-cache:compileJava
+Note: /home/runner/work/PGTalk/PGTalk/source/pgtalk-tool-service/blade-starter-cache/src/main/java/org/springblade/core/cache/utils/CacheUtil.java uses unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+
+> Task :modules:blade-starter-mybatis:compileJava
+Note: /home/runner/work/PGTalk/PGTalk/source/pgtalk-tool-service/blade-starter-mybatis/src/main/java/org/springblade/core/mp/service/impl/BladeServiceImpl.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :modules:blade-starter-cache:classes
+> Task :modules:blade-starter-cache:jar
+> Task :modules:blade-starter-mybatis:classes
+> Task :modules:blade-starter-mybatis:jar
+
+> Task :modules:blade-core-secure:compileJava
+Note: /home/runner/work/PGTalk/PGTalk/source/pgtalk-tool-service/blade-core-secure/src/main/java/org/springblade/core/secure/handler/BladePermissionHandler.java uses unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+
+> Task :modules:blade-core-secure:classes
+> Task :modules:blade-core-secure:jar
+> Task :modules:wdcx-im-tool:classes
+> Task :modules:wdcx-im-tool:jar
+
+> Task :modules:blade-core-cloud:compileJava
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Note: /home/runner/work/PGTalk/PGTalk/source/pgtalk-tool-service/blade-core-cloud/src/main/java/org/springblade/core/cloud/sentinel/BladeFeignSentinel.java uses unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+
+> Task :modules:blade-starter-tenant:compileJava
+> Task :modules:blade-starter-tenant:classes
+> Task :modules:blade-starter-tenant:jar
+> Task :modules:pgtalk-im-cache:compileJava
+> Task :modules:pgtalk-im-cache:classes
+> Task :modules:pgtalk-im-cache:jar
+> Task :modules:blade-core-cloud:classes
+> Task :modules:blade-core-cloud:jar
+> Task :modules:wdcx-im-user-api:compileJava
+> Task :modules:wdcx-im-user-api:classes
+> Task :modules:wdcx-im-user-api:jar
+
+> Task :modules:blade-starter-log:compileJava
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Note: Some input files use unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+
+> Task :modules:blade-starter-log:classes
+> Task :modules:blade-starter-log:jar
+
+> Task :modules:blade-core-boot:compileJava
+Note: /home/runner/work/PGTalk/PGTalk/source/pgtalk-tool-service/blade-core-boot/src/main/java/org/springblade/core/boot/request/XssHtmlFilter.java uses unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+
+> Task :modules:blade-core-boot:classes
+> Task :modules:blade-core-boot:jar
+
+> Task :modules:wdcx-im-cache:compileJava
+Note: /home/runner/work/PGTalk/PGTalk/source/pgtalk-app-service/pgtalk-commom/wdcx-im-cache/src/main/java/org/springblade/common/cache/msg/MsgManager.java uses unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+
+> Task :modules:wdcx-im-cache:classes
+> Task :modules:wdcx-im-cache:jar
+
+> Task :modules:wdcx-im-connection:compileJava
+Note: /home/runner/work/PGTalk/PGTalk/source/pgtalk-im-service/wdcx-im-connection/src/main/java/org/springblade/im/connnection/util/JwtUtils.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+
+> Task :modules:wdcx-im-connection:classes
+
+> Task :modules:wdcx-im-connection:runApp
+----启动中，读取到的环境变量:[dev]，jar地址:[/home/runner/work/PGTalk/PGTalk/modules/wdcx-im-connection/build/classes/java/main/]----
+2026-12-27 19:29:32.402  INFO 4535 --- [kground-preinit] o.h.validator.internal.util.Version      : HV000001: Hibernate Validator 6.1.7.Final
+2026-12-27 19:29:32.888  WARN 4535 --- [kground-preinit] o.s.h.c.j.Jackson2ObjectMapperBuilder    : For Jackson Kotlin classes support please add "com.fasterxml.jackson.module:jackson-module-kotlin" to the classpath
+            ______  _             _       ___   ___
+            | ___ \| |           | |      \  \ /  /
+            | |_/ /| |  __ _   __| |  ___  \  V  /
+            | ___ \| | / _` | / _` | / _ \   > <
+            | |_/ /| || (_| || (_| ||  __/ /  .  \
+            \____/ |_| \__,_| \__,_| \___|/__/ \__\
+
+:: BladeX :: pgTalk-connect:dev :: Running SpringBoot 2.3.12.RELEASE :: 
+
+2026-12-27 19:29:33.181  INFO 4535 --- [           main] org.reflections.Reflections              : Reflections took 52 ms to scan 1 urls, producing 3 keys and 6 values 
+2026-12-27 19:29:33.227  INFO 4535 --- [           main] org.reflections.Reflections              : Reflections took 24 ms to scan 1 urls, producing 4 keys and 9 values 
+2026-12-27 19:29:33.251  INFO 4535 --- [           main] org.reflections.Reflections              : Reflections took 20 ms to scan 1 urls, producing 3 keys and 10 values 
+2026-12-27 19:29:33.380  INFO 4535 --- [           main] org.reflections.Reflections              : Reflections took 125 ms to scan 287 urls, producing 0 keys and 0 values 
+2026-12-27 19:29:33.387  INFO 4535 --- [           main] org.reflections.Reflections              : Reflections took 6 ms to scan 1 urls, producing 1 keys and 5 values 
+2026-12-27 19:29:33.394  INFO 4535 --- [           main] org.reflections.Reflections              : Reflections took 5 ms to scan 1 urls, producing 1 keys and 7 values 
+2026-12-27 19:29:33.404  INFO 4535 --- [           main] org.reflections.Reflections              : Reflections took 7 ms to scan 1 urls, producing 2 keys and 8 values 
+2026-12-27 19:29:33.471  INFO 4535 --- [           main] org.reflections.Reflections              : Reflections took 65 ms to scan 287 urls, producing 0 keys and 0 values 
+2026-12-27 19:29:34.164  WARN 4535 --- [           main] c.a.c.n.c.NacosPropertySourceBuilder     : Ignore the empty nacos configuration and get it based on dataId[blade.yaml] & group[DEFAULT_GROUP]
+2026-12-27 19:29:34.173  WARN 4535 --- [           main] c.a.c.n.c.NacosPropertySourceBuilder     : Ignore the empty nacos configuration and get it based on dataId[blade-dev.yaml] & group[DEFAULT_GROUP]
+2026-12-27 19:29:34.181  WARN 4535 --- [           main] c.a.c.n.c.NacosPropertySourceBuilder     : Ignore the empty nacos configuration and get it based on dataId[pgTalk-connect] & group[DEFAULT_GROUP]
+2026-12-27 19:29:34.186  WARN 4535 --- [           main] c.a.c.n.c.NacosPropertySourceBuilder     : Ignore the empty nacos configuration and get it based on dataId[pgTalk-connect.yaml] & group[DEFAULT_GROUP]
+2026-12-27 19:29:34.191  WARN 4535 --- [           main] c.a.c.n.c.NacosPropertySourceBuilder     : Ignore the empty nacos configuration and get it based on dataId[pgTalk-connect-dev.yaml] & group[DEFAULT_GROUP]
+2026-12-27 19:29:34.192  INFO 4535 --- [           main] b.c.PropertySourceBootstrapConfiguration : Located property source: [BootstrapPropertySource {name='bootstrapProperties-pgTalk-connect-dev.yaml,DEFAULT_GROUP'}, BootstrapPropertySource {name='bootstrapProperties-pgTalk-connect.yaml,DEFAULT_GROUP'}, BootstrapPropertySource {name='bootstrapProperties-pgTalk-connect,DEFAULT_GROUP'}, BootstrapPropertySource {name='bootstrapProperties-blade-dev.yaml,DEFAULT_GROUP'}, BootstrapPropertySource {name='bootstrapProperties-blade.yaml,DEFAULT_GROUP'}]
+2026-12-27 19:29:34.215  INFO 4535 --- [           main] o.s.im.connnection.ConnectApplication    : The following profiles are active: dev
+2026-12-27 19:29:35.294  WARN 4535 --- [           main] o.s.boot.actuate.endpoint.EndpointId     : Endpoint ID 'dynamic-tp' contains invalid characters, please migrate to a valid format.
+2026-12-27 19:29:35.540  INFO 4535 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode!
+2026-12-27 19:29:35.543  INFO 4535 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-12-27 19:29:35.567  INFO 4535 --- [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 13ms. Found 0 Redis repository interfaces.
+2026-12-27 19:29:35.642  WARN 4535 --- [           main] o.s.boot.actuate.endpoint.EndpointId     : Endpoint ID 'service-registry' contains invalid characters, please migrate to a valid format.
+2026-12-27 19:29:35.741  WARN 4535 --- [           main] o.m.s.mapper.ClassPathMapperScanner      : No MyBatis mapper was found in '[org.springblade.im.connnection]' package. Please check your configuration.
+2026-12-27 19:29:35.866  INFO 4535 --- [           main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=d8196ea9-fee2-3e95-8e7e-3160703a9a37
+2026-12-27 19:29:35.872  INFO 4535 --- [           main] s.c.l.p.BladePropertySourcePostProcessor : BladePropertySourcePostProcessor init.
+2026-12-27 19:29:35.872  INFO 4535 --- [           main] s.c.l.p.BladePropertySourcePostProcessor : BladePropertySourcePostProcessor process @BladePropertySource bean.
+2026-12-27 19:29:37.839  WARN 4535 --- [           main] io.undertow.websockets.jsr               : UT026010: Buffer pool was not set on WebSocketDeploymentInfo, the default pool will be used
+2026-12-27 19:29:37.860  INFO 4535 --- [           main] io.undertow.servlet                      : Initializing Spring embedded WebApplicationContext
+2026-12-27 19:29:37.861  INFO 4535 --- [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 3621 ms
+2026-12-27 19:29:38.058  WARN 4535 --- [           main] c.n.c.sources.URLConfigurationSource     : No URLs will be polled as dynamic configuration sources.
+2026-12-27 19:29:38.058  INFO 4535 --- [           main] c.n.c.sources.URLConfigurationSource     : To enable URLs as dynamic configuration sources, define System property archaius.configurationSource.additionalUrls or make config.properties available on classpath.
+2026-12-27 19:29:38.071  INFO 4535 --- [           main] c.netflix.config.DynamicPropertyFactory  : DynamicPropertyFactory is initialized with configuration sources: com.netflix.config.ConcurrentCompositeConfiguration@3abdc11d
+2026-12-27 19:29:38.511  INFO 4535 --- [           main] o.s.i.c.service.chat.ClientMapService    : 共清除了0个客户端
+2026-12-27 19:29:38.511  INFO 4535 --- [           main] o.s.i.c.service.chat.ClientMapService    : 共清除了0个在线状态
+2026-12-27 19:29:38.511  INFO 4535 --- [           main] c.c.socketio.SocketIOServer              : Session store / pubsub factory used: MemoryStoreFactory (local session store only)
+2026-12-27 19:29:38.539  INFO 4535 --- [ntLoopGroup-5-1] c.c.socketio.SocketIOServer              : SocketIO server started at port: 9092
+2026-12-27 19:29:38.539  INFO 4535 --- [           main] o.s.im.connnection.ConnectApplication    : chatserver init....
+2026-12-27 19:29:38.632  INFO 4535 --- [           main] c.a.d.s.b.a.DruidDataSourceAutoConfigure : Init DruidDataSource
+2026-12-27 19:29:39.098  INFO 4535 --- [           main] com.alibaba.druid.pool.DruidDataSource   : {dataSource-1} inited
+2026-12-27 19:29:39.626  INFO 4535 --- [           main] com.dtp.core.DtpRegistry                 : DynamicTp register dtpExecutor, source: beanPostProcessor, executor: DtpMainProp(dtpName=asyncTaskExecutor, corePoolSize=2, maxPoolSize=4, keepAliveTime=30, queueType=VariableLinkedBlockingQueue, queueCapacity=100, rejectType=AbortPolicy, allowCoreThreadTimeOut=false)
+2026-12-27 19:29:39.772  INFO 4535 --- [           main] org.redisson.Version                     : Redisson 3.11.6
+2026-12-27 19:29:39.877  INFO 4535 --- [sson-netty-7-11] o.r.c.pool.MasterPubSubConnectionPool    : 1 connections initialized for 127.0.0.1/127.0.0.1:6379
+2026-12-27 19:29:39.877  INFO 4535 --- [sson-netty-7-13] o.r.c.pool.MasterConnectionPool          : 5 connections initialized for 127.0.0.1/127.0.0.1:6379
+2026-12-27 19:29:39.922  INFO 4535 --- [           main] c.c.s.a.SpringAnnotationScanner          : messageEvent bean listeners added
+2026-12-27 19:29:40.070  WARN 4535 --- [           main] c.n.c.sources.URLConfigurationSource     : No URLs will be polled as dynamic configuration sources.
+2026-12-27 19:29:40.071  INFO 4535 --- [           main] c.n.c.sources.URLConfigurationSource     : To enable URLs as dynamic configuration sources, define System property archaius.configurationSource.additionalUrls or make config.properties available on classpath.
+2026-12-27 19:29:40.619  INFO 4535 --- [           main] c.a.c.s.SentinelWebAutoConfiguration     : [Sentinel Starter] register SentinelWebInterceptor with urlPatterns: [/**].
+2026-12-27 19:29:40.650  INFO 4535 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{GET /refreshOfflineReadMsg}" onto org.springblade.im.connnection.controller.OfflineController#refreshOfflineReadMsg()
+2026-12-27 19:29:40.650  INFO 4535 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{GET /cleanOfflineMsgList}" onto org.springblade.im.connnection.controller.OfflineController#cleanOfflineMsgList(Integer, Integer)
+2026-12-27 19:29:40.650  INFO 4535 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{GET /cleanOfflineMsgByUserId}" onto org.springblade.im.connnection.controller.OfflineController#cleanOfflineMsgList(Integer, Long)
+2026-12-27 19:29:40.651  INFO 4535 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{GET /offlineMsgListCount}" onto org.springblade.im.connnection.controller.OfflineController#offlineMsgListCount()
+2026-12-27 19:29:40.651  INFO 4535 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{GET /scanOfflineMsgList}" onto org.springblade.im.connnection.controller.OfflineController#scanOfflineMsgList()
+2026-12-27 19:29:40.651  INFO 4535 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{ /error, produces [text/html]}" onto org.springblade.core.log.error.BladeErrorController#errorHtml(HttpServletRequest, HttpServletResponse)
+2026-12-27 19:29:40.651  INFO 4535 --- [           main] .c.c.v.BladeRequestMappingHandlerMapping : Mapped "{ /error}" onto org.springblade.core.log.error.BladeErrorController#error(HttpServletRequest)
+2026-12-27 19:29:40.861  INFO 4535 --- [           main] o.s.s.c.ThreadPoolTaskScheduler          : Initializing ExecutorService 'Nacos-Watch-Task-Scheduler'
+2026-12-27 19:29:41.421  INFO 4535 --- [           main] com.dtp.core.support.DtpBannerPrinter    : 
+|  __ \                            (_) |__   __|   
+| |  | |_   _ _ __   __ _ _ __ ___  _  ___| |_ __  
+| |  | | | | | '_ \ / _` | '_ ` _ \| |/ __| | '_ \ 
+| |__| | |_| | | | | (_| | | | | | | | (__| | |_) |
+|_____/ \__, |_| |_|\__,_|_| |_| |_|_|\___|_| .__/ 
+         __/ |                              | |    
+        |___/                               |_|    
+ :: Dynamic Thread Pool :: 
+2026-12-27 19:29:41.827  INFO 4535 --- [           main] o.s.c.b.config.BladeRetryConfiguration   : configServerRetryInterceptor: Changing backOffOptions to initial: 1000, multiplier: 1.2, maxInterval: 5000
+2026-12-27 19:29:42.020  INFO 4535 --- [           main] o.s.core.log.logger.BladeLogger          : pgTalk-connect: BladeLogger init success!
+2026-12-27 19:29:42.130  INFO 4535 --- [           main] o.s.c.openfeign.FeignClientFactoryBean   : For 'blade-log' URL not provided. Will try picking an instance via load-balancing.
+2026-12-27 19:29:42.663  INFO 4535 --- [           main] o.s.s.c.ThreadPoolTaskScheduler          : Initializing ExecutorService 'taskScheduler'
+2026-12-27 19:29:42.859  INFO 4535 --- [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 2 endpoint(s) beneath base path '/actuator'
+2026-12-27 19:29:43.084  INFO 4535 --- [           main] io.undertow                              : starting server: Undertow - 2.1.7.Final
+2026-12-27 19:29:43.097  INFO 4535 --- [           main] org.xnio                                 : XNIO version 3.8.0.Final
+2026-12-27 19:29:43.106  INFO 4535 --- [           main] org.xnio.nio                             : XNIO NIO Implementation Version 3.8.0.Final
+2026-12-27 19:29:43.136  INFO 4535 --- [           main] org.jboss.threads                        : JBoss Threads version 3.1.0.Final
+2026-12-27 19:29:43.182  INFO 4535 --- [           main] o.s.b.w.e.undertow.UndertowWebServer     : Undertow started on port(s) 18080 (http)
+2026-12-27 19:29:43.203  INFO 4535 --- [           main] c.a.c.n.registry.NacosServiceRegistry    : nacos registry, DEFAULT_GROUP pgTalk-connect 10.1.0.138:18080 register finished
+2026-12-27 19:29:43.221  INFO 4535 --- [sync-scheduler1] o.s.core.launch.StartEventListener       : ---[PGTALK-CONNECT]---启动完成，当前使用的端口:[18080]，环境变量:[dev]---
+2026-12-27 19:29:43.288  INFO 4535 --- [           main] o.s.im.connnection.ConnectApplication    : Started ConnectApplication in 11.588 seconds (JVM running for 12.05)
+2026-12-27 19:29:43.324  INFO 4535 --- [           main] com.dtp.core.DtpRegistry                 : DtpRegistry initialization end, remote dtpExecutors: [asyncTaskExecutor], local dtpExecutors: []
+2026-12-27 19:29:43.324  WARN 4535 --- [           main] com.dtp.core.DtpRegistry                 : DtpRegistry initialization end, no notify platforms configured.
+2026-12-27 19:29:43.327  INFO 4535 --- [           main] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [127.0.0.1:5672]
+2026-12-27 19:29:43.660  INFO 4535 --- [           main] o.s.a.r.c.CachingConnectionFactory       : Created new connection: rabbitConnectionFactory#3f919230:0/SimpleConnection@139e291e [delegate=amqp://guest@127.0.0.1:5672/, localPort= 56574]
+2026-12-27 19:29:43.665  INFO 4535 --- [           main] o.s.amqp.rabbit.core.RabbitAdmin         : Auto-declaring a non-durable or auto-delete Exchange (im_exchange_msg_to_client_10.1.0.138_9092) durable:false, auto-delete:false. It will be deleted by the broker if it shuts down, and can be redeclared by closing and reopening the connection.
+2026-12-27 19:29:43.665  INFO 4535 --- [           main] o.s.amqp.rabbit.core.RabbitAdmin         : Auto-declaring a non-durable or auto-delete Exchange (im_exchange_msg_to_web_10.1.0.138_9092) durable:false, auto-delete:false. It will be deleted by the broker if it shuts down, and can be redeclared by closing and reopening the connection.
+2026-12-27 19:29:43.665  INFO 4535 --- [           main] o.s.amqp.rabbit.core.RabbitAdmin         : Auto-declaring a non-durable or auto-delete Exchange (default_dead_letter_exchange) durable:false, auto-delete:false. It will be deleted by the broker if it shuts down, and can be redeclared by closing and reopening the connection.
+2026-12-27 19:29:43.665  INFO 4535 --- [           main] o.s.amqp.rabbit.core.RabbitAdmin         : Auto-declaring a non-durable or auto-delete Exchange (im_exchange_msg_retry_10.1.0.138_9092) durable:false, auto-delete:false. It will be deleted by the broker if it shuts down, and can be redeclared by closing and reopening the connection.
+2026-12-27 19:29:43.665  INFO 4535 --- [           main] o.s.amqp.rabbit.core.RabbitAdmin         : Auto-declaring a non-durable or auto-delete Exchange (im_exchange_msg_retry_web_10.1.0.138_9092) durable:false, auto-delete:false. It will be deleted by the broker if it shuts down, and can be redeclared by closing and reopening the connection.
+2026-12-27 19:29:43.665  INFO 4535 --- [           main] o.s.amqp.rabbit.core.RabbitAdmin         : Auto-declaring a non-durable or auto-delete Exchange (im_exchange_sync_msg_notify_mobile_10.1.0.138_9092) durable:false, auto-delete:false. It will be deleted by the broker if it shuts down, and can be redeclared by closing and reopening the connection.
+2026-12-27 19:29:43.665  INFO 4535 --- [           main] o.s.amqp.rabbit.core.RabbitAdmin         : Auto-declaring a non-durable or auto-delete Exchange (im_exchange_sync_msg_notify_web_10.1.0.138_9092) durable:false, auto-delete:false. It will be deleted by the broker if it shuts down, and can be redeclared by closing and reopening the connection.
+2026-12-27 19:29:43.665  INFO 4535 --- [           main] o.s.amqp.rabbit.core.RabbitAdmin         : Auto-declaring a non-durable or auto-delete Exchange (im_exchange_sync_msg_confirm_from_client) durable:false, auto-delete:false. It will be deleted by the broker if it shuts down, and can be redeclared by closing and reopening the connection.
+2026-12-27 19:29:43.665  INFO 4535 --- [           main] o.s.amqp.rabbit.core.RabbitAdmin         : Auto-declaring a non-durable, auto-delete, or exclusive Queue (im_queue_msg_to_client_10.1.0.138_9092) durable:false, auto-delete:false, exclusive:false. It will be redeclared if the broker stops and is restarted while the connection factory is alive, but all messages will be lost.
+2026-12-27 19:29:43.665  INFO 4535 --- [           main] o.s.amqp.rabbit.core.RabbitAdmin         : Auto-declaring a non-durable, auto-delete, or exclusive Queue (im_queue_msg_to_web_10.1.0.138_9092) durable:false, auto-delete:false, exclusive:false. It will be redeclared if the broker stops and is restarted while the connection factory is alive, but all messages will be lost.
+2026-12-27 19:29:43.665  INFO 4535 --- [           main] o.s.amqp.rabbit.core.RabbitAdmin         : Auto-declaring a non-durable, auto-delete, or exclusive Queue (default_dead_letter_queue) durable:false, auto-delete:false, exclusive:false. It will be redeclared if the broker stops and is restarted while the connection factory is alive, but all messages will be lost.
+2026-12-27 19:29:43.665  INFO 4535 --- [           main] o.s.amqp.rabbit.core.RabbitAdmin         : Auto-declaring a non-durable, auto-delete, or exclusive Queue (im_queue_msg_retry_10.1.0.138_9092) durable:false, auto-delete:false, exclusive:false. It will be redeclared if the broker stops and is restarted while the connection factory is alive, but all messages will be lost.
+2026-12-27 19:29:43.665  INFO 4535 --- [           main] o.s.amqp.rabbit.core.RabbitAdmin         : Auto-declaring a non-durable, auto-delete, or exclusive Queue (im_queue_msg_retry_web_10.1.0.138_9092) durable:false, auto-delete:false, exclusive:false. It will be redeclared if the broker stops and is restarted while the connection factory is alive, but all messages will be lost.
+2026-12-27 19:29:43.665  INFO 4535 --- [           main] o.s.amqp.rabbit.core.RabbitAdmin         : Auto-declaring a non-durable, auto-delete, or exclusive Queue (im_queue_sync_msg_notify_mobile_10.1.0.138_9092) durable:false, auto-delete:false, exclusive:false. It will be redeclared if the broker stops and is restarted while the connection factory is alive, but all messages will be lost.
+2026-12-27 19:29:43.665  INFO 4535 --- [           main] o.s.amqp.rabbit.core.RabbitAdmin         : Auto-declaring a non-durable, auto-delete, or exclusive Queue (im_queue_sync_msg_notify_web_10.1.0.138_9092) durable:false, auto-delete:false, exclusive:false. It will be redeclared if the broker stops and is restarted while the connection factory is alive, but all messages will be lost.
+2026-12-27 19:29:43.666  INFO 4535 --- [           main] o.s.amqp.rabbit.core.RabbitAdmin         : Auto-declaring a non-durable, auto-delete, or exclusive Queue (im_queue_sync_msg_confirm_from_client) durable:false, auto-delete:false, exclusive:false. It will be redeclared if the broker stops and is restarted while the connection factory is alive, but all messages will be lost.
+2026-12-27 19:29:43.698 ERROR 4535 --- [ 127.0.0.1:5672] o.s.a.r.c.CachingConnectionFactory       : Channel shutdown: channel error; protocol method: #method<channel.close>(reply-code=406, reply-text=PRECONDITION_FAILED - unknown exchange type 'x-delayed-message', class-id=40, method-id=10)
+2026-12-27 19:29:44.702  INFO 4535 --- [           main] o.s.amqp.rabbit.core.RabbitAdmin         : Auto-declaring a non-durable or auto-delete Exchange (im_exchange_msg_to_client_10.1.0.138_9092) durable:false, auto-delete:false. It will be deleted by the broker if it shuts down, and can be redeclared by closing and reopening the connection.
+2026-12-27 19:29:44.703  INFO 4535 --- [           main] o.s.amqp.rabbit.core.RabbitAdmin         : Auto-declaring a non-durable or auto-delete Exchange (im_exchange_msg_to_web_10.1.0.138_9092) durable:false, auto-delete:false. It will be deleted by the broker if it shuts down, and can be redeclared by closing and reopening the connection.
+2026-12-27 19:29:44.703  INFO 4535 --- [           main] o.s.amqp.rabbit.core.RabbitAdmin         : Auto-declaring a non-durable or auto-delete Exchange (default_dead_letter_exchange) durable:false, auto-delete:false. It will be deleted by the broker if it shuts down, and can be redeclared by closing and reopening the connection.
+2026-12-27 19:29:44.703  INFO 4535 --- [           main] o.s.amqp.rabbit.core.RabbitAdmin         : Auto-declaring a non-durable or auto-delete Exchange (im_exchange_msg_retry_10.1.0.138_9092) durable:false, auto-delete:false. It will be deleted by the broker if it shuts down, and can be redeclared by closing and reopening the connection.
+2026-12-27 19:29:44.703  INFO 4535 --- [           main] o.s.amqp.rabbit.core.RabbitAdmin         : Auto-declaring a non-durable or auto-delete Exchange (im_exchange_msg_retry_web_10.1.0.138_9092) durable:false, auto-delete:false. It will be deleted by the broker if it shuts down, and can be redeclared by closing and reopening the connection.
+2026-12-27 19:29:44.703  INFO 4535 --- [           main] o.s.amqp.rabbit.core.RabbitAdmin         : Auto-declaring a non-durable or auto-delete Exchange (im_exchange_sync_msg_notify_mobile_10.1.0.138_9092) durable:false, auto-delete:false. It will be deleted by the broker if it shuts down, and can be redeclared by closing and reopening the connection.
+2026-12-27 19:29:44.703  INFO 4535 --- [           main] o.s.amqp.rabbit.core.RabbitAdmin         : Auto-declaring a non-durable or auto-delete Exchange (im_exchange_sync_msg_notify_web_10.1.0.138_9092) durable:false, auto-delete:false. It will be deleted by the broker if it shuts down, and can be redeclared by closing and reopening the connection.
+2026-12-27 19:29:44.703  INFO 4535 --- [           main] o.s.amqp.rabbit.core.RabbitAdmin         : Auto-declaring a non-durable or auto-delete Exchange (im_exchange_sync_msg_confirm_from_client) durable:false, auto-delete:false. It will be deleted by the broker if it shuts down, and can be redeclared by closing and reopening the connection.
+2026-12-27 19:29:44.703  INFO 4535 --- [           main] o.s.amqp.rabbit.core.RabbitAdmin         : Auto-declaring a non-durable, auto-delete, or exclusive Queue (im_queue_msg_to_client_10.1.0.138_9092) durable:false, auto-delete:false, exclusive:false. It will be redeclared if the broker stops and is restarted while the connection factory is alive, but all messages will be lost.
+2026-12-27 19:29:44.703  INFO 4535 --- [           main] o.s.amqp.rabbit.core.RabbitAdmin         : Auto-declaring a non-durable, auto-delete, or exclusive Queue (im_queue_msg_to_web_10.1.0.138_9092) durable:false, auto-delete:false, exclusive:false. It will be redeclared if the broker stops and is restarted while the connection factory is alive, but all messages will be lost.
+2026-12-27 19:29:44.703  INFO 4535 --- [           main] o.s.amqp.rabbit.core.RabbitAdmin         : Auto-declaring a non-durable, auto-delete, or exclusive Queue (default_dead_letter_queue) durable:false, auto-delete:false, exclusive:false. It will be redeclared if the broker stops and is restarted while the connection factory is alive, but all messages will be lost.
+2026-12-27 19:29:44.703  INFO 4535 --- [           main] o.s.amqp.rabbit.core.RabbitAdmin         : Auto-declaring a non-durable, auto-delete, or exclusive Queue (im_queue_msg_retry_10.1.0.138_9092) durable:false, auto-delete:false, exclusive:false. It will be redeclared if the broker stops and is restarted while the connection factory is alive, but all messages will be lost.
+2026-12-27 19:29:44.703  INFO 4535 --- [           main] o.s.amqp.rabbit.core.RabbitAdmin         : Auto-declaring a non-durable, auto-delete, or exclusive Queue (im_queue_msg_retry_web_10.1.0.138_9092) durable:false, auto-delete:false, exclusive:false. It will be redeclared if the broker stops and is restarted while the connection factory is alive, but all messages will be lost.
+2026-12-27 19:29:44.703  INFO 4535 --- [           main] o.s.amqp.rabbit.core.RabbitAdmin         : Auto-declaring a non-durable, auto-delete, or exclusive Queue (im_queue_sync_msg_notify_mobile_10.1.0.138_9092) durable:false, auto-delete:false, exclusive:false. It will be redeclared if the broker stops and is restarted while the connection factory is alive, but all messages will be lost.
+2026-12-27 19:29:44.703  INFO 4535 --- [           main] o.s.amqp.rabbit.core.RabbitAdmin         : Auto-declaring a non-durable, auto-delete, or exclusive Queue (im_queue_sync_msg_notify_web_10.1.0.138_9092) durable:false, auto-delete:false, exclusive:false. It will be redeclared if the broker stops and is restarted while the connection factory is alive, but all messages will be lost.
+2026-12-27 19:29:44.703  INFO 4535 --- [           main] o.s.amqp.rabbit.core.RabbitAdmin         : Auto-declaring a non-durable, auto-delete, or exclusive Queue (im_queue_sync_msg_confirm_from_client) durable:false, auto-delete:false, exclusive:false. It will be redeclared if the broker stops and is restarted while the connection factory is alive, but all messages will be lost.
+2026-12-27 19:29:44.708 ERROR 4535 --- [ 127.0.0.1:5672] o.s.a.r.c.CachingConnectionFactory       : Channel shutdown: channel error; protocol method: #method<channel.close>(reply-code=406, reply-text=PRECONDITION_FAILED - unknown exchange type 'x-delayed-message', class-id=40, method-id=10)
+2026-12-27 19:29:45.266  INFO 4535 --- [  XNIO-1 task-1] io.undertow.servlet                      : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-27 19:29:45.266  INFO 4535 --- [  XNIO-1 task-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-27 19:29:45.286  INFO 4535 --- [  XNIO-1 task-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 20 ms
+INFO: Sentinel log output type is: file
+INFO: Sentinel log charset is: utf-8
+INFO: Sentinel log base directory is: /home/runner/logs/csp/
+INFO: Sentinel log name use pid is: false
+2026-12-27 19:29:46.710  INFO 4535 --- [           main] o.s.amqp.rabbit.core.RabbitAdmin         : Auto-declaring a non-durable or auto-delete Exchange (im_exchange_msg_to_client_10.1.0.138_9092) durable:false, auto-delete:false. It will be deleted by the broker if it shuts down, and can be redeclared by closing and reopening the connection.
+2026-12-27 19:29:46.710  INFO 4535 --- [           main] o.s.amqp.rabbit.core.RabbitAdmin         : Auto-declaring a non-durable or auto-delete Exchange (im_exchange_msg_to_web_10.1.0.138_9092) durable:false, auto-delete:false. It will be deleted by the broker if it shuts down, and can be redeclared by closing and reopening the connection.
+2026-12-27 19:29:46.710  INFO 4535 --- [           main] o.s.amqp.rabbit.core.RabbitAdmin         : Auto-declaring a non-durable or auto-delete Exchange (default_dead_letter_exchange) durable:false, auto-delete:false. It will be deleted by the broker if it shuts down, and can be redeclared by closing and reopening the connection.
+2026-12-27 19:29:46.710  INFO 4535 --- [           main] o.s.amqp.rabbit.core.RabbitAdmin         : Auto-declaring a non-durable or auto-delete Exchange (im_exchange_msg_retry_10.1.0.138_9092) durable:false, auto-delete:false. It will be deleted by the broker if it shuts down, and can be redeclared by closing and reopening the connection.
+2026-12-27 19:29:46.710  INFO 4535 --- [           main] o.s.amqp.rabbit.core.RabbitAdmin         : Auto-declaring a non-durable or auto-delete Exchange (im_exchange_msg_retry_web_10.1.0.138_9092) durable:false, auto-delete:false. It will be deleted by the broker if it shuts down, and can be redeclared by closing and reopening the connection.
+2026-12-27 19:29:46.710  INFO 4535 --- [           main] o.s.amqp.rabbit.core.RabbitAdmin         : Auto-declaring a non-durable or auto-delete Exchange (im_exchange_sync_msg_notify_mobile_10.1.0.138_9092) durable:false, auto-delete:false. It will be deleted by the broker if it shuts down, and can be redeclared by closing and reopening the connection.
+2026-12-27 19:29:46.710  INFO 4535 --- [           main] o.s.amqp.rabbit.core.RabbitAdmin         : Auto-declaring a non-durable or auto-delete Exchange (im_exchange_sync_msg_notify_web_10.1.0.138_9092) durable:false, auto-delete:false. It will be deleted by the broker if it shuts down, and can be redeclared by closing and reopening the connection.
+2026-12-27 19:29:46.710  INFO 4535 --- [           main] o.s.amqp.rabbit.core.RabbitAdmin         : Auto-declaring a non-durable or auto-delete Exchange (im_exchange_sync_msg_confirm_from_client) durable:false, auto-delete:false. It will be deleted by the broker if it shuts down, and can be redeclared by closing and reopening the connection.
+2026-12-27 19:29:46.710  INFO 4535 --- [           main] o.s.amqp.rabbit.core.RabbitAdmin         : Auto-declaring a non-durable, auto-delete, or exclusive Queue (im_queue_msg_to_client_10.1.0.138_9092) durable:false, auto-delete:false, exclusive:false. It will be redeclared if the broker stops and is restarted while the connection factory is alive, but all messages will be lost.
+2026-12-27 19:29:46.710  INFO 4535 --- [           main] o.s.amqp.rabbit.core.RabbitAdmin         : Auto-declaring a non-durable, auto-delete, or exclusive Queue (im_queue_msg_to_web_10.1.0.138_9092) durable:false, auto-delete:false, exclusive:false. It will be redeclared if the broker stops and is restarted while the connection factory is alive, but all messages will be lost.
+2026-12-27 19:29:46.710  INFO 4535 --- [           main] o.s.amqp.rabbit.core.RabbitAdmin         : Auto-declaring a non-durable, auto-delete, or exclusive Queue (default_dead_letter_queue) durable:false, auto-delete:false, exclusive:false. It will be redeclared if the broker stops and is restarted while the connection factory is alive, but all messages will be lost.
+2026-12-27 19:29:46.710  INFO 4535 --- [           main] o.s.amqp.rabbit.core.RabbitAdmin         : Auto-declaring a non-durable, auto-delete, or exclusive Queue (im_queue_msg_retry_10.1.0.138_9092) durable:false, auto-delete:false, exclusive:false. It will be redeclared if the broker stops and is restarted while the connection factory is alive, but all messages will be lost.
+2026-12-27 19:29:46.710  INFO 4535 --- [           main] o.s.amqp.rabbit.core.RabbitAdmin         : Auto-declaring a non-durable, auto-delete, or exclusive Queue (im_queue_msg_retry_web_10.1.0.138_9092) durable:false, auto-delete:false, exclusive:false. It will be redeclared if the broker stops and is restarted while the connection factory is alive, but all messages will be lost.
+2026-12-27 19:29:46.710  INFO 4535 --- [           main] o.s.amqp.rabbit.core.RabbitAdmin         : Auto-declaring a non-durable, auto-delete, or exclusive Queue (im_queue_sync_msg_notify_mobile_10.1.0.138_9092) durable:false, auto-delete:false, exclusive:false. It will be redeclared if the broker stops and is restarted while the connection factory is alive, but all messages will be lost.
+2026-12-27 19:29:46.710  INFO 4535 --- [           main] o.s.amqp.rabbit.core.RabbitAdmin         : Auto-declaring a non-durable, auto-delete, or exclusive Queue (im_queue_sync_msg_notify_web_10.1.0.138_9092) durable:false, auto-delete:false, exclusive:false. It will be redeclared if the broker stops and is restarted while the connection factory is alive, but all messages will be lost.
+2026-12-27 19:29:46.711  INFO 4535 --- [           main] o.s.amqp.rabbit.core.RabbitAdmin         : Auto-declaring a non-durable, auto-delete, or exclusive Queue (im_queue_sync_msg_confirm_from_client) durable:false, auto-delete:false, exclusive:false. It will be redeclared if the broker stops and is restarted while the connection factory is alive, but all messages will be lost.
+2026-12-27 19:29:46.717 ERROR 4535 --- [ 127.0.0.1:5672] o.s.a.r.c.CachingConnectionFactory       : Channel shutdown: channel error; protocol method: #method<channel.close>(reply-code=406, reply-text=PRECONDITION_FAILED - unknown exchange type 'x-delayed-message', class-id=40, method-id=10)
+2026-12-27 19:29:50.718  INFO 4535 --- [           main] o.s.amqp.rabbit.core.RabbitAdmin         : Auto-declaring a non-durable or auto-delete Exchange (im_exchange_msg_to_client_10.1.0.138_9092) durable:false, auto-delete:false. It will be deleted by the broker if it shuts down, and can be redeclared by closing and reopening the connection.
+2026-12-27 19:29:50.718  INFO 4535 --- [           main] o.s.amqp.rabbit.core.RabbitAdmin         : Auto-declaring a non-durable or auto-delete Exchange (im_exchange_msg_to_web_10.1.0.138_9092) durable:false, auto-delete:false. It will be deleted by the broker if it shuts down, and can be redeclared by closing and reopening the connection.
+2026-12-27 19:29:50.718  INFO 4535 --- [           main] o.s.amqp.rabbit.core.RabbitAdmin         : Auto-declaring a non-durable or auto-delete Exchange (default_dead_letter_exchange) durable:false, auto-delete:false. It will be deleted by the broker if it shuts down, and can be redeclared by closing and reopening the connection.
+2026-12-27 19:29:50.718  INFO 4535 --- [           main] o.s.amqp.rabbit.core.RabbitAdmin         : Auto-declaring a non-durable or auto-delete Exchange (im_exchange_msg_retry_10.1.0.138_9092) durable:false, auto-delete:false. It will be deleted by the broker if it shuts down, and can be redeclared by closing and reopening the connection.
+2026-12-27 19:29:50.718  INFO 4535 --- [           main] o.s.amqp.rabbit.core.RabbitAdmin         : Auto-declaring a non-durable or auto-delete Exchange (im_exchange_msg_retry_web_10.1.0.138_9092) durable:false, auto-delete:false. It will be deleted by the broker if it shuts down, and can be redeclared by closing and reopening the connection.
+2026-12-27 19:29:50.718  INFO 4535 --- [           main] o.s.amqp.rabbit.core.RabbitAdmin         : Auto-declaring a non-durable or auto-delete Exchange (im_exchange_sync_msg_notify_mobile_10.1.0.138_9092) durable:false, auto-delete:false. It will be deleted by the broker if it shuts down, and can be redeclared by closing and reopening the connection.
+2026-12-27 19:29:50.718  INFO 4535 --- [           main] o.s.amqp.rabbit.core.RabbitAdmin         : Auto-declaring a non-durable or auto-delete Exchange (im_exchange_sync_msg_notify_web_10.1.0.138_9092) durable:false, auto-delete:false. It will be deleted by the broker if it shuts down, and can be redeclared by closing and reopening the connection.
+2026-12-27 19:29:50.718  INFO 4535 --- [           main] o.s.amqp.rabbit.core.RabbitAdmin         : Auto-declaring a non-durable or auto-delete Exchange (im_exchange_sync_msg_confirm_from_client) durable:false, auto-delete:false. It will be deleted by the broker if it shuts down, and can be redeclared by closing and reopening the connection.
+2026-12-27 19:29:50.718  INFO 4535 --- [           main] o.s.amqp.rabbit.core.RabbitAdmin         : Auto-declaring a non-durable, auto-delete, or exclusive Queue (im_queue_msg_to_client_10.1.0.138_9092) durable:false, auto-delete:false, exclusive:false. It will be redeclared if the broker stops and is restarted while the connection factory is alive, but all messages will be lost.
+2026-12-27 19:29:50.718  INFO 4535 --- [           main] o.s.amqp.rabbit.core.RabbitAdmin         : Auto-declaring a non-durable, auto-delete, or exclusive Queue (im_queue_msg_to_web_10.1.0.138_9092) durable:false, auto-delete:false, exclusive:false. It will be redeclared if the broker stops and is restarted while the connection factory is alive, but all messages will be lost.
+2026-12-27 19:29:50.718  INFO 4535 --- [           main] o.s.amqp.rabbit.core.RabbitAdmin         : Auto-declaring a non-durable, auto-delete, or exclusive Queue (default_dead_letter_queue) durable:false, auto-delete:false, exclusive:false. It will be redeclared if the broker stops and is restarted while the connection factory is alive, but all messages will be lost.
+2026-12-27 19:29:50.718  INFO 4535 --- [           main] o.s.amqp.rabbit.core.RabbitAdmin         : Auto-declaring a non-durable, auto-delete, or exclusive Queue (im_queue_msg_retry_10.1.0.138_9092) durable:false, auto-delete:false, exclusive:false. It will be redeclared if the broker stops and is restarted while the connection factory is alive, but all messages will be lost.
+2026-12-27 19:29:50.718  INFO 4535 --- [           main] o.s.amqp.rabbit.core.RabbitAdmin         : Auto-declaring a non-durable, auto-delete, or exclusive Queue (im_queue_msg_retry_web_10.1.0.138_9092) durable:false, auto-delete:false, exclusive:false. It will be redeclared if the broker stops and is restarted while the connection factory is alive, but all messages will be lost.
+2026-12-27 19:29:50.718  INFO 4535 --- [           main] o.s.amqp.rabbit.core.RabbitAdmin         : Auto-declaring a non-durable, auto-delete, or exclusive Queue (im_queue_sync_msg_notify_mobile_10.1.0.138_9092) durable:false, auto-delete:false, exclusive:false. It will be redeclared if the broker stops and is restarted while the connection factory is alive, but all messages will be lost.
+2026-12-27 19:29:50.719  INFO 4535 --- [           main] o.s.amqp.rabbit.core.RabbitAdmin         : Auto-declaring a non-durable, auto-delete, or exclusive Queue (im_queue_sync_msg_notify_web_10.1.0.138_9092) durable:false, auto-delete:false, exclusive:false. It will be redeclared if the broker stops and is restarted while the connection factory is alive, but all messages will be lost.
+2026-12-27 19:29:50.719  INFO 4535 --- [           main] o.s.amqp.rabbit.core.RabbitAdmin         : Auto-declaring a non-durable, auto-delete, or exclusive Queue (im_queue_sync_msg_confirm_from_client) durable:false, auto-delete:false, exclusive:false. It will be redeclared if the broker stops and is restarted while the connection factory is alive, but all messages will be lost.
+2026-12-27 19:29:50.724 ERROR 4535 --- [ 127.0.0.1:5672] o.s.a.r.c.CachingConnectionFactory       : Channel shutdown: channel error; protocol method: #method<channel.close>(reply-code=406, reply-text=PRECONDITION_FAILED - unknown exchange type 'x-delayed-message', class-id=40, method-id=10)
+2026-12-27 19:29:55.726  INFO 4535 --- [           main] o.s.amqp.rabbit.core.RabbitAdmin         : Auto-declaring a non-durable or auto-delete Exchange (im_exchange_msg_to_client_10.1.0.138_9092) durable:false, auto-delete:false. It will be deleted by the broker if it shuts down, and can be redeclared by closing and reopening the connection.
+2026-12-27 19:29:55.726  INFO 4535 --- [           main] o.s.amqp.rabbit.core.RabbitAdmin         : Auto-declaring a non-durable or auto-delete Exchange (im_exchange_msg_to_web_10.1.0.138_9092) durable:false, auto-delete:false. It will be deleted by the broker if it shuts down, and can be redeclared by closing and reopening the connection.
+2026-12-27 19:29:55.726  INFO 4535 --- [           main] o.s.amqp.rabbit.core.RabbitAdmin         : Auto-declaring a non-durable or auto-delete Exchange (default_dead_letter_exchange) durable:false, auto-delete:false. It will be deleted by the broker if it shuts down, and can be redeclared by closing and reopening the connection.
+2026-12-27 19:29:55.726  INFO 4535 --- [           main] o.s.amqp.rabbit.core.RabbitAdmin         : Auto-declaring a non-durable or auto-delete Exchange (im_exchange_msg_retry_10.1.0.138_9092) durable:false, auto-delete:false. It will be deleted by the broker if it shuts down, and can be redeclared by closing and reopening the connection.
+2026-12-27 19:29:55.726  INFO 4535 --- [           main] o.s.amqp.rabbit.core.RabbitAdmin         : Auto-declaring a non-durable or auto-delete Exchange (im_exchange_msg_retry_web_10.1.0.138_9092) durable:false, auto-delete:false. It will be deleted by the broker if it shuts down, and can be redeclared by closing and reopening the connection.
+2026-12-27 19:29:55.726  INFO 4535 --- [           main] o.s.amqp.rabbit.core.RabbitAdmin         : Auto-declaring a non-durable or auto-delete Exchange (im_exchange_sync_msg_notify_mobile_10.1.0.138_9092) durable:false, auto-delete:false. It will be deleted by the broker if it shuts down, and can be redeclared by closing and reopening the connection.
+2026-12-27 19:29:55.726  INFO 4535 --- [           main] o.s.amqp.rabbit.core.RabbitAdmin         : Auto-declaring a non-durable or auto-delete Exchange (im_exchange_sync_msg_notify_web_10.1.0.138_9092) durable:false, auto-delete:false. It will be deleted by the broker if it shuts down, and can be redeclared by closing and reopening the connection.
+2026-12-27 19:29:55.726  INFO 4535 --- [           main] o.s.amqp.rabbit.core.RabbitAdmin         : Auto-declaring a non-durable or auto-delete Exchange (im_exchange_sync_msg_confirm_from_client) durable:false, auto-delete:false. It will be deleted by the broker if it shuts down, and can be redeclared by closing and reopening the connection.
+2026-12-27 19:29:55.726  INFO 4535 --- [           main] o.s.amqp.rabbit.core.RabbitAdmin         : Auto-declaring a non-durable, auto-delete, or exclusive Queue (im_queue_msg_to_client_10.1.0.138_9092) durable:false, auto-delete:false, exclusive:false. It will be redeclared if the broker stops and is restarted while the connection factory is alive, but all messages will be lost.
+2026-12-27 19:29:55.726  INFO 4535 --- [           main] o.s.amqp.rabbit.core.RabbitAdmin         : Auto-declaring a non-durable, auto-delete, or exclusive Queue (im_queue_msg_to_web_10.1.0.138_9092) durable:false, auto-delete:false, exclusive:false. It will be redeclared if the broker stops and is restarted while the connection factory is alive, but all messages will be lost.
+2026-12-27 19:29:55.726  INFO 4535 --- [           main] o.s.amqp.rabbit.core.RabbitAdmin         : Auto-declaring a non-durable, auto-delete, or exclusive Queue (default_dead_letter_queue) durable:false, auto-delete:false, exclusive:false. It will be redeclared if the broker stops and is restarted while the connection factory is alive, but all messages will be lost.
+2026-12-27 19:29:55.726  INFO 4535 --- [           main] o.s.amqp.rabbit.core.RabbitAdmin         : Auto-declaring a non-durable, auto-delete, or exclusive Queue (im_queue_msg_retry_10.1.0.138_9092) durable:false, auto-delete:false, exclusive:false. It will be redeclared if the broker stops and is restarted while the connection factory is alive, but all messages will be lost.
+2026-12-27 19:29:55.726  INFO 4535 --- [           main] o.s.amqp.rabbit.core.RabbitAdmin         : Auto-declaring a non-durable, auto-delete, or exclusive Queue (im_queue_msg_retry_web_10.1.0.138_9092) durable:false, auto-delete:false, exclusive:false. It will be redeclared if the broker stops and is restarted while the connection factory is alive, but all messages will be lost.
+2026-12-27 19:29:55.726  INFO 4535 --- [           main] o.s.amqp.rabbit.core.RabbitAdmin         : Auto-declaring a non-durable, auto-delete, or exclusive Queue (im_queue_sync_msg_notify_mobile_10.1.0.138_9092) durable:false, auto-delete:false, exclusive:false. It will be redeclared if the broker stops and is restarted while the connection factory is alive, but all messages will be lost.
+2026-12-27 19:29:55.726  INFO 4535 --- [           main] o.s.amqp.rabbit.core.RabbitAdmin         : Auto-declaring a non-durable, auto-delete, or exclusive Queue (im_queue_sync_msg_notify_web_10.1.0.138_9092) durable:false, auto-delete:false, exclusive:false. It will be redeclared if the broker stops and is restarted while the connection factory is alive, but all messages will be lost.
+2026-12-27 19:29:55.726  INFO 4535 --- [           main] o.s.amqp.rabbit.core.RabbitAdmin         : Auto-declaring a non-durable, auto-delete, or exclusive Queue (im_queue_sync_msg_confirm_from_client) durable:false, auto-delete:false, exclusive:false. It will be redeclared if the broker stops and is restarted while the connection factory is alive, but all messages will be lost.
+2026-12-27 19:29:55.736 ERROR 4535 --- [ 127.0.0.1:5672] o.s.a.r.c.CachingConnectionFactory       : Channel shutdown: channel error; protocol method: #method<channel.close>(reply-code=406, reply-text=PRECONDITION_FAILED - unknown exchange type 'x-delayed-message', class-id=40, method-id=10)
+2026-12-27 19:29:55.740  INFO 4535 --- [           main] o.s.a.r.l.SimpleMessageListenerContainer : Broker not available; cannot force queue declarations during start: java.io.IOException
+2026-12-27 19:29:55.758  INFO 4535 --- [ntContainer#0-1] o.s.amqp.rabbit.core.RabbitAdmin         : Auto-declaring a non-durable or auto-delete Exchange (im_exchange_msg_to_client_10.1.0.138_9092) durable:false, auto-delete:false. It will be deleted by the broker if it shuts down, and can be redeclared by closing and reopening the connection.
+2026-12-27 19:29:55.758  INFO 4535 --- [ntContainer#0-1] o.s.amqp.rabbit.core.RabbitAdmin         : Auto-declaring a non-durable or auto-delete Exchange (im_exchange_msg_to_web_10.1.0.138_9092) durable:false, auto-delete:false. It will be deleted by the broker if it shuts down, and can be redeclared by closing and reopening the connection.
+2026-12-27 19:29:55.758  INFO 4535 --- [ntContainer#0-1] o.s.amqp.rabbit.core.RabbitAdmin         : Auto-declaring a non-durable or auto-delete Exchange (default_dead_letter_exchange) durable:false, auto-delete:false. It will be deleted by the broker if it shuts down, and can be redeclared by closing and reopening the connection.
+2026-12-27 19:29:55.758  INFO 4535 --- [ntContainer#0-1] o.s.amqp.rabbit.core.RabbitAdmin         : Auto-declaring a non-durable or auto-delete Exchange (im_exchange_msg_retry_10.1.0.138_9092) durable:false, auto-delete:false. It will be deleted by the broker if it shuts down, and can be redeclared by closing and reopening the connection.
+2026-12-27 19:29:55.758  INFO 4535 --- [ntContainer#0-1] o.s.amqp.rabbit.core.RabbitAdmin         : Auto-declaring a non-durable or auto-delete Exchange (im_exchange_msg_retry_web_10.1.0.138_9092) durable:false, auto-delete:false. It will be deleted by the broker if it shuts down, and can be redeclared by closing and reopening the connection.
+2026-12-27 19:29:55.758  INFO 4535 --- [ntContainer#0-1] o.s.amqp.rabbit.core.RabbitAdmin         : Auto-declaring a non-durable or auto-delete Exchange (im_exchange_sync_msg_notify_mobile_10.1.0.138_9092) durable:false, auto-delete:false. It will be deleted by the broker if it shuts down, and can be redeclared by closing and reopening the connection.
+2026-12-27 19:29:55.758  INFO 4535 --- [ntContainer#0-1] o.s.amqp.rabbit.core.RabbitAdmin         : Auto-declaring a non-durable or auto-delete Exchange (im_exchange_sync_msg_notify_web_10.1.0.138_9092) durable:false, auto-delete:false. It will be deleted by the broker if it shuts down, and can be redeclared by closing and reopening the connection.
+2026-12-27 19:29:55.758  INFO 4535 --- [ntContainer#0-1] o.s.amqp.rabbit.core.RabbitAdmin         : Auto-declaring a non-durable or auto-delete Exchange (im_exchange_sync_msg_confirm_from_client) durable:false, auto-delete:false. It will be deleted by the broker if it shuts down, and can be redeclared by closing and reopening the connection.
+2026-12-27 19:29:55.758  INFO 4535 --- [ntContainer#0-1] o.s.amqp.rabbit.core.RabbitAdmin         : Auto-declaring a non-durable, auto-delete, or exclusive Queue (im_queue_msg_to_client_10.1.0.138_9092) durable:false, auto-delete:false, exclusive:false. It will be redeclared if the broker stops and is restarted while the connection factory is alive, but all messages will be lost.
+2026-12-27 19:29:55.758  INFO 4535 --- [ntContainer#0-1] o.s.amqp.rabbit.core.RabbitAdmin         : Auto-declaring a non-durable, auto-delete, or exclusive Queue (im_queue_msg_to_web_10.1.0.138_9092) durable:false, auto-delete:false, exclusive:false. It will be redeclared if the broker stops and is restarted while the connection factory is alive, but all messages will be lost.
+2026-12-27 19:29:55.759  INFO 4535 --- [ntContainer#0-1] o.s.amqp.rabbit.core.RabbitAdmin         : Auto-declaring a non-durable, auto-delete, or exclusive Queue (default_dead_letter_queue) durable:false, auto-delete:false, exclusive:false. It will be redeclared if the broker stops and is restarted while the connection factory is alive, but all messages will be lost.
+2026-12-27 19:29:55.759  INFO 4535 --- [ntContainer#0-1] o.s.amqp.rabbit.core.RabbitAdmin         : Auto-declaring a non-durable, auto-delete, or exclusive Queue (im_queue_msg_retry_10.1.0.138_9092) durable:false, auto-delete:false, exclusive:false. It will be redeclared if the broker stops and is restarted while the connection factory is alive, but all messages will be lost.
+2026-12-27 19:29:55.759  INFO 4535 --- [ntContainer#0-1] o.s.amqp.rabbit.core.RabbitAdmin         : Auto-declaring a non-durable, auto-delete, or exclusive Queue (im_queue_msg_retry_web_10.1.0.138_9092) durable:false, auto-delete:false, exclusive:false. It will be redeclared if the broker stops and is restarted while the connection factory is alive, but all messages will be lost.
+2026-12-27 19:29:55.759  INFO 4535 --- [ntContainer#0-1] o.s.amqp.rabbit.core.RabbitAdmin         : Auto-declaring a non-durable, auto-delete, or exclusive Queue (im_queue_sync_msg_notify_mobile_10.1.0.138_9092) durable:false, auto-delete:false, exclusive:false. It will be redeclared if the broker stops and is restarted while the connection factory is alive, but all messages will be lost.
+2026-12-27 19:29:55.759  INFO 4535 --- [ntContainer#0-1] o.s.amqp.rabbit.core.RabbitAdmin         : Auto-declaring a non-durable, auto-delete, or exclusive Queue (im_queue_sync_msg_notify_web_10.1.0.138_9092) durable:false, auto-delete:false, exclusive:false. It will be redeclared if the broker stops and is restarted while the connection factory is alive, but all messages will be lost.
+2026-12-27 19:29:55.759  INFO 4535 --- [ntContainer#0-1] o.s.amqp.rabbit.core.RabbitAdmin         : Auto-declaring a non-durable, auto-delete, or exclusive Queue (im_queue_sync_msg_confirm_from_client) durable:false, auto-delete:false, exclusive:false. It will be redeclared if the broker stops and is restarted while the connection factory is alive, but all messages will be lost.
+2026-12-27 19:29:55.768 ERROR 4535 --- [ 127.0.0.1:5672] o.s.a.r.c.CachingConnectionFactory       : Channel shutdown: channel error; protocol method: #method<channel.close>(reply-code=406, reply-text=PRECONDITION_FAILED - unknown exchange type 'x-delayed-message', class-id=40, method-id=10)
+2026-12-27 19:29:55.778 ERROR 4535 --- [ntContainer#0-1] o.s.a.r.l.SimpleMessageListenerContainer : Failed to check/redeclare auto-delete queue(s).
+
+org.springframework.amqp.AmqpIOException: java.io.IOException
+	at org.springframework.amqp.rabbit.support.RabbitExceptionTranslator.convertRabbitAccessException(RabbitExceptionTranslator.java:70) ~[spring-rabbit-2.2.18.RELEASE.jar:2.2.18.RELEASE]
+	at org.springframework.amqp.rabbit.connection.RabbitAccessor.convertRabbitAccessException(RabbitAccessor.java:113) ~[spring-rabbit-2.2.18.RELEASE.jar:2.2.18.RELEASE]
+	at org.springframework.amqp.rabbit.core.RabbitTemplate.doExecute(RabbitTemplate.java:2116) ~[spring-rabbit-2.2.18.RELEASE.jar:2.2.18.RELEASE]
+	at org.springframework.amqp.rabbit.core.RabbitTemplate.execute(RabbitTemplate.java:2062) ~[spring-rabbit-2.2.18.RELEASE.jar:2.2.18.RELEASE]
+	at org.springframework.amqp.rabbit.core.RabbitTemplate.execute(RabbitTemplate.java:2042) ~[spring-rabbit-2.2.18.RELEASE.jar:2.2.18.RELEASE]
+	at org.springframework.amqp.rabbit.core.RabbitAdmin.initialize(RabbitAdmin.java:604) ~[spring-rabbit-2.2.18.RELEASE.jar:2.2.18.RELEASE]
+	at org.springframework.amqp.rabbit.listener.AbstractMessageListenerContainer.attemptDeclarations(AbstractMessageListenerContainer.java:1892) ~[spring-rabbit-2.2.18.RELEASE.jar:2.2.18.RELEASE]
+	at org.springframework.amqp.rabbit.listener.AbstractMessageListenerContainer.redeclareElementsIfNecessary(AbstractMessageListenerContainer.java:1869) ~[spring-rabbit-2.2.18.RELEASE.jar:2.2.18.RELEASE]
+	at org.springframework.amqp.rabbit.listener.SimpleMessageListenerContainer$AsyncMessageProcessingConsumer.initialize(SimpleMessageListenerContainer.java:1356) [spring-rabbit-2.2.18.RELEASE.jar:2.2.18.RELEASE]
+	at org.springframework.amqp.rabbit.listener.SimpleMessageListenerContainer$AsyncMessageProcessingConsumer.run(SimpleMessageListenerContainer.java:1202) [spring-rabbit-2.2.18.RELEASE.jar:2.2.18.RELEASE]
+	at java.lang.Thread.run(Thread.java:750) [na:1.8.0_514]
+Caused by: java.io.IOException: null
+	at com.rabbitmq.client.impl.AMQChannel.wrap(AMQChannel.java:129) ~[amqp-client-5.9.0.jar:5.9.0]
+	at com.rabbitmq.client.impl.AMQChannel.wrap(AMQChannel.java:125) ~[amqp-client-5.9.0.jar:5.9.0]
+	at com.rabbitmq.client.impl.AMQChannel.exnWrappingRpc(AMQChannel.java:147) ~[amqp-client-5.9.0.jar:5.9.0]
+	at com.rabbitmq.client.impl.ChannelN.exchangeDeclare(ChannelN.java:783) ~[amqp-client-5.9.0.jar:5.9.0]
+	at com.rabbitmq.client.impl.ChannelN.exchangeDeclare(ChannelN.java:46) ~[amqp-client-5.9.0.jar:5.9.0]
+	at org.springframework.amqp.rabbit.connection.PublisherCallbackChannelImpl.exchangeDeclare(PublisherCallbackChannelImpl.java:284) ~[spring-rabbit-2.2.18.RELEASE.jar:2.2.18.RELEASE]
+	at sun.reflect.GeneratedMethodAccessor96.invoke(Unknown Source) ~[na:na]
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[na:1.8.0_514]
+	at java.lang.reflect.Method.invoke(Method.java:498) ~[na:1.8.0_514]
+	at org.springframework.amqp.rabbit.connection.CachingConnectionFactory$CachedChannelInvocationHandler.invoke(CachingConnectionFactory.java:1184) ~[spring-rabbit-2.2.18.RELEASE.jar:2.2.18.RELEASE]
+	at com.sun.proxy.$Proxy186.exchangeDeclare(Unknown Source) ~[na:na]
+	at org.springframework.amqp.rabbit.core.RabbitAdmin.declareExchanges(RabbitAdmin.java:688) ~[spring-rabbit-2.2.18.RELEASE.jar:2.2.18.RELEASE]
+	at org.springframework.amqp.rabbit.core.RabbitAdmin.lambda$initialize$12(RabbitAdmin.java:605) ~[spring-rabbit-2.2.18.RELEASE.jar:2.2.18.RELEASE]
+	at org.springframework.amqp.rabbit.core.RabbitTemplate.invokeAction(RabbitTemplate.java:2151) ~[spring-rabbit-2.2.18.RELEASE.jar:2.2.18.RELEASE]
+	at org.springframework.amqp.rabbit.core.RabbitTemplate.doExecute(RabbitTemplate.java:2110) ~[spring-rabbit-2.2.18.RELEASE.jar:2.2.18.RELEASE]
+	... 8 common frames omitted
+Caused by: com.rabbitmq.client.ShutdownSignalException: channel error; protocol method: #method<channel.close>(reply-code=406, reply-text=PRECONDITION_FAILED - unknown exchange type 'x-delayed-message', class-id=40, method-id=10)
+	at com.rabbitmq.utility.ValueOrException.getValue(ValueOrException.java:66) ~[amqp-client-5.9.0.jar:5.9.0]
+	at com.rabbitmq.utility.BlockingValueOrException.uninterruptibleGetValue(BlockingValueOrException.java:36) ~[amqp-client-5.9.0.jar:5.9.0]
+	at com.rabbitmq.client.impl.AMQChannel$BlockingRpcContinuation.getReply(AMQChannel.java:502) ~[amqp-client-5.9.0.jar:5.9.0]
+	at com.rabbitmq.client.impl.AMQChannel.privateRpc(AMQChannel.java:293) ~[amqp-client-5.9.0.jar:5.9.0]
+	at com.rabbitmq.client.impl.AMQChannel.exnWrappingRpc(AMQChannel.java:141) ~[amqp-client-5.9.0.jar:5.9.0]
+	... 20 common frames omitted
+Caused by: com.rabbitmq.client.ShutdownSignalException: channel error; protocol method: #method<channel.close>(reply-code=406, reply-text=PRECONDITION_FAILED - unknown exchange type 'x-delayed-message', class-id=40, method-id=10)
+	at com.rabbitmq.client.impl.ChannelN.asyncShutdown(ChannelN.java:517) ~[amqp-client-5.9.0.jar:5.9.0]
+	at com.rabbitmq.client.impl.ChannelN.processAsync(ChannelN.java:341) ~[amqp-client-5.9.0.jar:5.9.0]
+	at com.rabbitmq.client.impl.AMQChannel.handleCompleteInboundCommand(AMQChannel.java:182) ~[amqp-client-5.9.0.jar:5.9.0]
+	at com.rabbitmq.client.impl.AMQChannel.handleFrame(AMQChannel.java:114) ~[amqp-client-5.9.0.jar:5.9.0]
+	at com.rabbitmq.client.impl.AMQConnection.readFrame(AMQConnection.java:739) ~[amqp-client-5.9.0.jar:5.9.0]
+	at com.rabbitmq.client.impl.AMQConnection.access$300(AMQConnection.java:47) ~[amqp-client-5.9.0.jar:5.9.0]
+	at com.rabbitmq.client.impl.AMQConnection$MainLoop.run(AMQConnection.java:666) ~[amqp-client-5.9.0.jar:5.9.0]
+	... 1 common frames omitted
+
+2026-12-27 19:29:55.800  WARN 4535 --- [ntContainer#0-1] o.s.a.r.listener.BlockingQueueConsumer   : Failed to declare queue: im_queue_msg_to_client_10.1.0.138_9092
+2026-12-27 19:29:55.801  WARN 4535 --- [ntContainer#0-1] o.s.a.r.listener.BlockingQueueConsumer   : Queue declaration failed; retries left=3
+
+org.springframework.amqp.rabbit.listener.BlockingQueueConsumer$DeclarationException: Failed to declare queue(s):[im_queue_msg_to_client_10.1.0.138_9092]
+	at org.springframework.amqp.rabbit.listener.BlockingQueueConsumer.attemptPassiveDeclarations(BlockingQueueConsumer.java:722) [spring-rabbit-2.2.18.RELEASE.jar:2.2.18.RELEASE]
+	at org.springframework.amqp.rabbit.listener.BlockingQueueConsumer.passiveDeclarations(BlockingQueueConsumer.java:607) [spring-rabbit-2.2.18.RELEASE.jar:2.2.18.RELEASE]
+	at org.springframework.amqp.rabbit.listener.BlockingQueueConsumer.start(BlockingQueueConsumer.java:594) [spring-rabbit-2.2.18.RELEASE.jar:2.2.18.RELEASE]
+	at org.springframework.amqp.rabbit.listener.SimpleMessageListenerContainer$AsyncMessageProcessingConsumer.initialize(SimpleMessageListenerContainer.java:1357) [spring-rabbit-2.2.18.RELEASE.jar:2.2.18.RELEASE]
+	at org.springframework.amqp.rabbit.listener.SimpleMessageListenerContainer$AsyncMessageProcessingConsumer.run(SimpleMessageListenerContainer.java:1202) [spring-rabbit-2.2.18.RELEASE.jar:2.2.18.RELEASE]
+	at java.lang.Thread.run(Thread.java:750) [na:1.8.0_514]
+Caused by: java.io.IOException: null
+	at com.rabbitmq.client.impl.AMQChannel.wrap(AMQChannel.java:129) ~[amqp-client-5.9.0.jar:5.9.0]
+	at com.rabbitmq.client.impl.AMQChannel.wrap(AMQChannel.java:125) ~[amqp-client-5.9.0.jar:5.9.0]
+	at com.rabbitmq.client.impl.AMQChannel.exnWrappingRpc(AMQChannel.java:147) ~[amqp-client-5.9.0.jar:5.9.0]
+	at com.rabbitmq.client.impl.ChannelN.queueDeclarePassive(ChannelN.java:1012) ~[amqp-client-5.9.0.jar:5.9.0]
+	at com.rabbitmq.client.impl.ChannelN.queueDeclarePassive(ChannelN.java:46) ~[amqp-client-5.9.0.jar:5.9.0]
+	at org.springframework.amqp.rabbit.connection.PublisherCallbackChannelImpl.queueDeclarePassive(PublisherCallbackChannelImpl.java:355) ~[spring-rabbit-2.2.18.RELEASE.jar:2.2.18.RELEASE]
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[na:1.8.0_514]
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62) ~[na:1.8.0_514]
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[na:1.8.0_514]
+	at java.lang.reflect.Method.invoke(Method.java:498) ~[na:1.8.0_514]
+	at org.springframework.amqp.rabbit.connection.CachingConnectionFactory$CachedChannelInvocationHandler.invoke(CachingConnectionFactory.java:1184) ~[spring-rabbit-2.2.18.RELEASE.jar:2.2.18.RELEASE]
+	at com.sun.proxy.$Proxy186.queueDeclarePassive(Unknown Source) ~[na:na]
+	at org.springframework.amqp.rabbit.listener.BlockingQueueConsumer.attemptPassiveDeclarations(BlockingQueueConsumer.java:700) [spring-rabbit-2.2.18.RELEASE.jar:2.2.18.RELEASE]
+	... 5 common frames omitted
+Caused by: com.rabbitmq.client.ShutdownSignalException: channel error; protocol method: #method<channel.close>(reply-code=404, reply-text=NOT_FOUND - no queue 'im_queue_msg_to_client_10.1.0.138_9092' in vhost '/', class-id=50, method-id=10)
+	at com.rabbitmq.utility.ValueOrException.getValue(ValueOrException.java:66) ~[amqp-client-5.9.0.jar:5.9.0]
+	at com.rabbitmq.utility.BlockingValueOrException.uninterruptibleGetValue(BlockingValueOrException.java:36) ~[amqp-client-5.9.0.jar:5.9.0]
+	at com.rabbitmq.client.impl.AMQChannel$BlockingRpcContinuation.getReply(AMQChannel.java:502) ~[amqp-client-5.9.0.jar:5.9.0]
+	at com.rabbitmq.client.impl.AMQChannel.privateRpc(AMQChannel.java:293) ~[amqp-client-5.9.0.jar:5.9.0]
+	at com.rabbitmq.client.impl.AMQChannel.exnWrappingRpc(AMQChannel.java:141) ~[amqp-client-5.9.0.jar:5.9.0]
+	... 15 common frames omitted
+Caused by: com.rabbitmq.client.ShutdownSignalException: channel error; protocol method: #method<channel.close>(reply-code=404, reply-text=NOT_FOUND - no queue 'im_queue_msg_to_client_10.1.0.138_9092' in vhost '/', class-id=50, method-id=10)
+	at com.rabbitmq.client.impl.ChannelN.asyncShutdown(ChannelN.java:517) ~[amqp-client-5.9.0.jar:5.9.0]
+	at com.rabbitmq.client.impl.ChannelN.processAsync(ChannelN.java:341) ~[amqp-client-5.9.0.jar:5.9.0]
+	at com.rabbitmq.client.impl.AMQChannel.handleCompleteInboundCommand(AMQChannel.java:182) ~[amqp-client-5.9.0.jar:5.9.0]
+	at com.rabbitmq.client.impl.AMQChannel.handleFrame(AMQChannel.java:114) ~[amqp-client-5.9.0.jar:5.9.0]
+	at com.rabbitmq.client.impl.AMQConnection.readFrame(AMQConnection.java:739) ~[amqp-client-5.9.0.jar:5.9.0]
+	at com.rabbitmq.client.impl.AMQConnection.access$300(AMQConnection.java:47) ~[amqp-client-5.9.0.jar:5.9.0]
+	at com.rabbitmq.client.impl.AMQConnection$MainLoop.run(AMQConnection.java:666) ~[amqp-client-5.9.0.jar:5.9.0]
+	... 1 common frames omitted
+
+2026-12-27 19:29:56.203  WARN 4535 --- [  XNIO-1 task-2] o.s.web.servlet.PageNotFound             : No mapping for GET /doc.html
+2026-12-27 19:29:56.205 ERROR 4535 --- [  XNIO-1 task-2] o.s.c.log.error.RestExceptionTranslator  : 404没找到请求:No handler found for GET /doc.html
