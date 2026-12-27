@@ -1,0 +1,41 @@
+# PGTalk run 矩陣（35 入口）
+
+Mock-first：真實 service containers（nacos/redis/mysql/rabbitmq/mongo）+ dummy 設定，Sentinel/Boot Admin/第三方 mock 或停用。run-verified = Started log + HTTP 回應 + Python smoke；業務正確性不宣稱。
+
+| 服務 | 批次 | 狀態 | 證據 |
+|---|---|---|---|
+| blade-auth | batch3-admin-biz | pending |  |
+| blade-gateway-admin | batch1-ops | pending |  |
+| blade-admin | batch1-ops | pending |  |
+| blade-develop | batch1-ops | pending |  |
+| blade-flow-design | batch1-ops | pending |  |
+| blade-flow | batch3-admin-biz | pending |  |
+| blade-log | batch1-ops | pending |  |
+| blade-report | batch1-ops | pending |  |
+| blade-resource | batch1-ops | pending |  |
+| blade-swagger | done | run-verified | health UP, doc.html 200, Nacos healthy（master 6abf0b8） |
+| blade-turbine | batch1-ops | pending |  |
+| blade-xxljob-admin | batch1-ops | pending |  |
+| blade-xxljob | batch1-ops | pending |  |
+| blade-desk | batch3-admin-biz | pending |  |
+| blade-system | batch3-admin-biz | pending |  |
+| blade-user | batch3-admin-biz | pending |  |
+| blade-gateway-app | batch1-ops | pending |  |
+| pgtalk-activity | batch4-app-biz | pending |  |
+| pgtalk-coupon | batch4-app-biz | pending |  |
+| pgtalk-feed | batch4-app-biz | pending |  |
+| pgtalk-friend | batch4-app-biz | pending |  |
+| pgtalk-group | batch4-app-biz | pending |  |
+| pgtalk-live | batch4-app-biz | pending |  |
+| pgtalk-movie | batch4-app-biz | pending |  |
+| pgtalk-operation | batch4-app-biz | pending |  |
+| pgtalk-user-auth | batch4-app-biz | pending |  |
+| pgtalk-user | batch4-app-biz | pending |  |
+| wdcx-im-admin | batch5-blocked | pending |  |
+| wdcx-im-dispatcher-group | batch2-im | pending |  |
+| wdcx-im-dispatcher-p2p | batch2-im | pending |  |
+| wdcx-im-dispatcher-sys | batch2-im | pending |  |
+| wdcx-im-dispatcher-voice | batch2-im | pending |  |
+| wdcx-im-connection | batch2-im | pending |  |
+| wdcx-im-push | batch2-im | pending |  |
+| wdcx-im-store | batch2-im | pending |  |

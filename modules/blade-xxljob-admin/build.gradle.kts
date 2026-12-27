@@ -47,3 +47,10 @@ dependencies {
     annotationProcessor("org.projectlombok:lombok:1.18.22")
     testAnnotationProcessor("org.projectlombok:lombok:1.18.22")
 }
+
+tasks.register<JavaExec>("runApp") {
+    group = "application"
+    description = "Run com.xxl.job.admin.JobAdminApplication (mock-first run stage)"
+    mainClass.set("com.xxl.job.admin.JobAdminApplication")
+    classpath = sourceSets.main.get().runtimeClasspath
+}

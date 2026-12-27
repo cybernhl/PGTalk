@@ -62,3 +62,10 @@ dependencies {
     annotationProcessor("org.projectlombok:lombok:1.18.22")
     testAnnotationProcessor("org.projectlombok:lombok:1.18.22")
 }
+
+tasks.register<JavaExec>("runApp") {
+    group = "application"
+    description = "Run org.springblade.im.push.PushApplication (mock-first run stage)"
+    mainClass.set("org.springblade.im.push.PushApplication")
+    classpath = sourceSets.main.get().runtimeClasspath
+}

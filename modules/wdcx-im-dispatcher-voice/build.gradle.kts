@@ -38,3 +38,10 @@ dependencies {
     annotationProcessor("org.projectlombok:lombok:1.18.22")
     testAnnotationProcessor("org.projectlombok:lombok:1.18.22")
 }
+
+tasks.register<JavaExec>("runApp") {
+    group = "application"
+    description = "Run org.springblade.im.dispatcher.DispatcherVoiceApplication (mock-first run stage)"
+    mainClass.set("org.springblade.im.dispatcher.DispatcherVoiceApplication")
+    classpath = sourceSets.main.get().runtimeClasspath
+}

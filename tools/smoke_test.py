@@ -44,14 +44,18 @@ def main():
     ap.add_argument("base_url", nargs="?", default="http://127.0.0.1:18000")
     ap.add_argument("--nacos", default=None, help="Nacos base URL to check registration")
     ap.add_argument("--service", default="blade-swagger")
+    ap.add_argument("--any", action="store_true", help="OK if any HTTP response (context up, health may be 503)")
     args = ap.parse_args()
 
     print("smoke target: %s" % args.base_url)
     health_ok = False
+    any_ok = False
     for method, path, desc in ENDPOINTS:
         status, ctype, body = probe(args.base_url, method, path)
         print("%-4s %-22s -> %s (%s) %s | %s" % (
             method, path, status if status else "DOWN", ctype, desc, body[:200]))
+        if status is not None:
+            any_ok = True
         if path == "/actuator/health" and status == 200:
             health_ok = True
 
@@ -61,8 +65,9 @@ def main():
         status, _, body = probe("", "GET", url)
         print("NACOS instances %-14s -> %s | %s" % (args.service, status, body[:300]))
 
-    print("SMOKE %s" % ("OK" if health_ok else "FAILED"))
-    return 0 if health_ok else 1
+    ok = any_ok if args.any else health_ok
+    print("SMOKE %s" % ("OK" if ok else "FAILED"))
+    return 0 if ok else 1
 
 
 if __name__ == "__main__":

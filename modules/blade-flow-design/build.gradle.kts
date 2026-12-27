@@ -58,3 +58,10 @@ dependencies {
     testAnnotationProcessor("org.projectlombok:lombok:1.18.22")
     annotationProcessor("org.springframework.boot:spring-boot-configuration-processor:2.3.12.RELEASE")
 }
+
+tasks.register<JavaExec>("runApp") {
+    group = "application"
+    description = "Run org.springblade.flow.FlowDesignApplication (mock-first run stage)"
+    mainClass.set("org.springblade.flow.FlowDesignApplication")
+    classpath = sourceSets.main.get().runtimeClasspath
+}

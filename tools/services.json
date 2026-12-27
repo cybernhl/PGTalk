@@ -1,0 +1,282 @@
+[
+ {
+  "module": "blade-auth",
+  "mainClass": "org.springblade.auth.AuthApplication",
+  "source": "source/pgtalk-admin-service/blade-auth",
+  "batch": "batch3-admin-biz",
+  "port": 18080,
+  "extraArgs": []
+ },
+ {
+  "module": "blade-gateway-admin",
+  "mainClass": "org.springblade.gateway.GateWayApplication",
+  "source": "source/pgtalk-admin-service/blade-gateway",
+  "batch": "batch1-ops",
+  "port": 18080,
+  "extraArgs": []
+ },
+ {
+  "module": "blade-admin",
+  "mainClass": "org.springblade.admin.AdminApplication",
+  "source": "source/pgtalk-admin-service/blade-ops/blade-admin",
+  "batch": "batch1-ops",
+  "port": 18080,
+  "extraArgs": []
+ },
+ {
+  "module": "blade-develop",
+  "mainClass": "org.springblade.develop.DevelopApplication",
+  "source": "source/pgtalk-admin-service/blade-ops/blade-develop",
+  "batch": "batch1-ops",
+  "port": 18080,
+  "extraArgs": []
+ },
+ {
+  "module": "blade-flow-design",
+  "mainClass": "org.springblade.flow.FlowDesignApplication",
+  "source": "source/pgtalk-admin-service/blade-ops/blade-flow-design",
+  "batch": "batch1-ops",
+  "port": 18080,
+  "extraArgs": []
+ },
+ {
+  "module": "blade-flow",
+  "mainClass": "org.springblade.flow.FlowApplication",
+  "source": "source/pgtalk-admin-service/blade-ops/blade-flow",
+  "batch": "batch3-admin-biz",
+  "port": 18080,
+  "extraArgs": []
+ },
+ {
+  "module": "blade-log",
+  "mainClass": "org.springblade.core.log.LogApplication",
+  "source": "source/pgtalk-admin-service/blade-ops/blade-log",
+  "batch": "batch1-ops",
+  "port": 18080,
+  "extraArgs": []
+ },
+ {
+  "module": "blade-report",
+  "mainClass": "org.springblade.report.ReportApplication",
+  "source": "source/pgtalk-admin-service/blade-ops/blade-report",
+  "batch": "batch1-ops",
+  "port": 18080,
+  "extraArgs": []
+ },
+ {
+  "module": "blade-resource",
+  "mainClass": "org.springblade.resource.ResourceApplication",
+  "source": "source/pgtalk-admin-service/blade-ops/blade-resource",
+  "batch": "batch1-ops",
+  "port": 18080,
+  "extraArgs": []
+ },
+ {
+  "module": "blade-swagger",
+  "mainClass": "org.springblade.swagger.SwaggerApplication",
+  "source": "source/pgtalk-admin-service/blade-ops/blade-swagger",
+  "batch": "done",
+  "port": 18080,
+  "extraArgs": []
+ },
+ {
+  "module": "blade-turbine",
+  "mainClass": "org.springblade.trubine.TurbineApplication",
+  "source": "source/pgtalk-admin-service/blade-ops/blade-turbine",
+  "batch": "batch1-ops",
+  "port": 18080,
+  "extraArgs": []
+ },
+ {
+  "module": "blade-xxljob-admin",
+  "mainClass": "com.xxl.job.admin.JobAdminApplication",
+  "source": "source/pgtalk-admin-service/blade-ops/blade-xxljob-admin",
+  "batch": "batch1-ops",
+  "port": 18080,
+  "extraArgs": []
+ },
+ {
+  "module": "blade-xxljob",
+  "mainClass": "org.springblade.job.executor.JobApplication",
+  "source": "source/pgtalk-admin-service/blade-ops/blade-xxljob",
+  "batch": "batch1-ops",
+  "port": 18080,
+  "extraArgs": []
+ },
+ {
+  "module": "blade-desk",
+  "mainClass": "org.springblade.desk.DeskApplication",
+  "source": "source/pgtalk-admin-service/blade-service/blade-desk",
+  "batch": "batch3-admin-biz",
+  "port": 18080,
+  "extraArgs": []
+ },
+ {
+  "module": "blade-system",
+  "mainClass": "org.springblade.system.SystemApplication",
+  "source": "source/pgtalk-admin-service/blade-service/blade-system",
+  "batch": "batch3-admin-biz",
+  "port": 18080,
+  "extraArgs": []
+ },
+ {
+  "module": "blade-user",
+  "mainClass": "org.springblade.system.user.UserApplication",
+  "source": "source/pgtalk-admin-service/blade-service/blade-user",
+  "batch": "batch3-admin-biz",
+  "port": 18080,
+  "extraArgs": []
+ },
+ {
+  "module": "blade-gateway-app",
+  "mainClass": "org.springblade.gateway.GateWayApplication",
+  "source": "source/pgtalk-app-service/blade-gateway",
+  "batch": "batch1-ops",
+  "port": 18080,
+  "extraArgs": []
+ },
+ {
+  "module": "pgtalk-activity",
+  "mainClass": "org.springblade.activity.ActivityApplication",
+  "source": "source/pgtalk-app-service/pgtalk-biz-service/pgtalk-app/pgtalk-activity",
+  "batch": "batch4-app-biz",
+  "port": 18080,
+  "extraArgs": []
+ },
+ {
+  "module": "pgtalk-coupon",
+  "mainClass": "org.springblade.coupon.CouponApplication",
+  "source": "source/pgtalk-app-service/pgtalk-biz-service/pgtalk-app/pgtalk-coupon",
+  "batch": "batch4-app-biz",
+  "port": 18080,
+  "extraArgs": []
+ },
+ {
+  "module": "pgtalk-feed",
+  "mainClass": "org.springblade.feed.FeedApplication",
+  "source": "source/pgtalk-app-service/pgtalk-biz-service/pgtalk-app/pgtalk-feed",
+  "batch": "batch4-app-biz",
+  "port": 18080,
+  "extraArgs": []
+ },
+ {
+  "module": "pgtalk-friend",
+  "mainClass": "org.springblade.friend.FriendApplication",
+  "source": "source/pgtalk-app-service/pgtalk-biz-service/pgtalk-app/pgtalk-friend",
+  "batch": "batch4-app-biz",
+  "port": 18080,
+  "extraArgs": []
+ },
+ {
+  "module": "pgtalk-group",
+  "mainClass": "org.springblade.group.GroupApplication",
+  "source": "source/pgtalk-app-service/pgtalk-biz-service/pgtalk-app/pgtalk-group",
+  "batch": "batch4-app-biz",
+  "port": 18080,
+  "extraArgs": []
+ },
+ {
+  "module": "pgtalk-live",
+  "mainClass": "org.springblade.live.LiveApplication",
+  "source": "source/pgtalk-app-service/pgtalk-biz-service/pgtalk-app/pgtalk-live",
+  "batch": "batch4-app-biz",
+  "port": 18080,
+  "extraArgs": []
+ },
+ {
+  "module": "pgtalk-movie",
+  "mainClass": "org.springblade.movie.MovieApplication",
+  "source": "source/pgtalk-app-service/pgtalk-biz-service/pgtalk-app/pgtalk-movie",
+  "batch": "batch4-app-biz",
+  "port": 18080,
+  "extraArgs": []
+ },
+ {
+  "module": "pgtalk-operation",
+  "mainClass": "org.springblade.operation.OperationApplication",
+  "source": "source/pgtalk-app-service/pgtalk-biz-service/pgtalk-app/pgtalk-operation",
+  "batch": "batch4-app-biz",
+  "port": 18080,
+  "extraArgs": []
+ },
+ {
+  "module": "pgtalk-user-auth",
+  "mainClass": "org.springblade.user.PGTalkUserAuthApplication",
+  "source": "source/pgtalk-app-service/pgtalk-biz-service/pgtalk-app/pgtalk-user-auth",
+  "batch": "batch4-app-biz",
+  "port": 18080,
+  "extraArgs": []
+ },
+ {
+  "module": "pgtalk-user",
+  "mainClass": "org.springblade.user.PGTalkUserApplication",
+  "source": "source/pgtalk-app-service/pgtalk-biz-service/pgtalk-app/pgtalk-user",
+  "batch": "batch4-app-biz",
+  "port": 18080,
+  "extraArgs": []
+ },
+ {
+  "module": "wdcx-im-admin",
+  "mainClass": "org.springblade.im.ImAdminApplication",
+  "source": "source/pgtalk-app-service/pgtalk-biz-service/wdcx-im-admin",
+  "batch": "batch5-blocked",
+  "port": 18080,
+  "extraArgs": []
+ },
+ {
+  "module": "wdcx-im-dispatcher-group",
+  "mainClass": "org.springblade.im.dispatcher.DispatcherGroupApplication",
+  "source": "source/pgtalk-im-service/pgtalk-dispatcher/wdcx-im-dispatcher-group",
+  "batch": "batch2-im",
+  "port": 18080,
+  "extraArgs": []
+ },
+ {
+  "module": "wdcx-im-dispatcher-p2p",
+  "mainClass": "org.springblade.im.dispatcher.DispatcherP2pApplication",
+  "source": "source/pgtalk-im-service/pgtalk-dispatcher/wdcx-im-dispatcher-p2p",
+  "batch": "batch2-im",
+  "port": 18080,
+  "extraArgs": []
+ },
+ {
+  "module": "wdcx-im-dispatcher-sys",
+  "mainClass": "org.springblade.im.dispatcher.DispatcherSysApplication",
+  "source": "source/pgtalk-im-service/pgtalk-dispatcher/wdcx-im-dispatcher-sys",
+  "batch": "batch2-im",
+  "port": 18080,
+  "extraArgs": []
+ },
+ {
+  "module": "wdcx-im-dispatcher-voice",
+  "mainClass": "org.springblade.im.dispatcher.DispatcherVoiceApplication",
+  "source": "source/pgtalk-im-service/pgtalk-dispatcher/wdcx-im-dispatcher-voice",
+  "batch": "batch2-im",
+  "port": 18080,
+  "extraArgs": []
+ },
+ {
+  "module": "wdcx-im-connection",
+  "mainClass": "org.springblade.im.connnection.ConnectApplication",
+  "source": "source/pgtalk-im-service/wdcx-im-connection",
+  "batch": "batch2-im",
+  "port": 18080,
+  "extraArgs": []
+ },
+ {
+  "module": "wdcx-im-push",
+  "mainClass": "org.springblade.im.push.PushApplication",
+  "source": "source/pgtalk-im-service/wdcx-im-push",
+  "batch": "batch2-im",
+  "port": 18080,
+  "extraArgs": []
+ },
+ {
+  "module": "wdcx-im-store",
+  "mainClass": "org.springblade.im.store.StoreApplication",
+  "source": "source/pgtalk-im-service/wdcx-im-store",
+  "batch": "batch2-im",
+  "port": 18080,
+  "extraArgs": []
+ }
+]

@@ -51,3 +51,10 @@ tasks.register<JavaExec>("runSwagger") {
     mainClass.set("org.springblade.swagger.SwaggerApplication")
     classpath = sourceSets.main.get().runtimeClasspath
 }
+
+tasks.register<JavaExec>("runApp") {
+    group = "application"
+    description = "Run org.springblade.swagger.SwaggerApplication (mock-first run stage)"
+    mainClass.set("org.springblade.swagger.SwaggerApplication")
+    classpath = sourceSets.main.get().runtimeClasspath
+}

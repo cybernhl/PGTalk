@@ -53,3 +53,10 @@ dependencies {
     annotationProcessor("org.projectlombok:lombok:1.18.22")
     testAnnotationProcessor("org.projectlombok:lombok:1.18.22")
 }
+
+tasks.register<JavaExec>("runApp") {
+    group = "application"
+    description = "Run org.springblade.auth.AuthApplication (mock-first run stage)"
+    mainClass.set("org.springblade.auth.AuthApplication")
+    classpath = sourceSets.main.get().runtimeClasspath
+}
