@@ -9,7 +9,7 @@ Mock-first：真實 service containers（nacos/redis/mysql/rabbitmq/mongo）+ du
 | blade-admin | batch1-ops | run-verified | Started+HTTP+smoke OK（ci-run-blade-admin） |
 | blade-develop | batch1-ops | run-verified | Started+HTTP+smoke OK（ci-run-blade-develop） |
 | blade-flow-design | batch1-ops | run-verified | Started+HTTP+smoke OK（ci-run-blade-flow-design） |
-| blade-flow | batch3-admin-biz | pending |  |
+| blade-flow | batch3-admin-biz | run-verified | Started+HTTP+smoke OK, MariaDB4j+Flowable schema（ci-run-blade-flow） |
 | blade-log | batch1-ops | run-verified | Started+HTTP+smoke OK（ci-run-blade-log） |
 | blade-report | batch1-ops | run-verified | Started+HTTP+smoke OK（ci-run-blade-report） |
 | blade-resource | batch1-ops | run-verified | Started+HTTP+smoke OK（ci-run-blade-resource） |

@@ -183,3 +183,11 @@ Sit 指示 MySQL 用 mariadb4j-intellij-plugin CLI 嵌入式 MariaDB 11.4.5：
 workflow 以 JDK17 建 CLI、load db/schema-bladex.sql（DDL only）--keep-running 3307，
 服務 JDBC mysql driver 連入；batch2 store 已在此 workflow 下綠。與真實 MySQL 差異：
 MariaDB 11.4 vs MySQL 5.7/8 語法相容但非同一引擎，seed 資料未匯入。
+
+## 2026-12-28 — A 段完成：35/35 入口 run-verified
+batch1-ops 11、batch2-im 7、batch3-admin-biz 5、batch4-app-biz 10、
+blade-swagger、wdcx-im-admin（bank mock stub）全 Started+HTTP+Python smoke。
+DB 批次用 MariaDB4j CLI 嵌入式 MariaDB 11.4.5（JDK17 建 CLI、load DDL、
+mysql driver 連入）；batch1/2 初期用 mysql service container，之後改 MariaDB4j。
+編譯 105/105 jar + bank-sdk-mock-stub 全綠（原 5 blocked 以 mock stub 解）。
+未證明：業務正確性、真實第三方整合（推播/簡訊/支付 mock）、seed 資料、真實銀行 SDK。
