@@ -144,3 +144,12 @@
   位址以命令列參數覆寫 LauncherConstant 的內網預設；Sentinel dashboard 指向
   dummy、Boot Admin client 停用。啟動後 curl /actuator/health 與 /doc.html，
   並查 Nacos instance list 證明註冊。
+- Mock 標記（Sit 2026-12-28：先 mock 跑起來看狀況）：Nacos 用真實 service
+  container；Sentinel dashboard 指向 dummy 位址（mock，真實環境換回 dashboard）；
+  Boot Admin client 停用（mock）；Knife4j 聚合 routes 仍指原內網 IP、聚合目標
+  不存在（mock 缺口，doc.html 本體可開、聚合清單抓不到下游）。
+  本服務無 DB/Redis/MQ，不需 mock bean。
+- Python smoke test：tools/smoke_test.py（stdlib、base URL 參數化，
+  本機可重跑 `python3 tools/smoke_test.py http://127.0.0.1:18000 --nacos http://127.0.0.1:8848`），
+  Actions 啟動後打 health/info/doc.html/swagger-resources/v2/api-docs/root
+  並查 Nacos 註冊，結果推 ci-run-evidence branch 存證。

@@ -57,22 +57,23 @@ jobs:
             sleep 5
           done
           echo "=== health.json ==="; cat health.json 2>/dev/null; echo
-          echo "=== doc.html status ==="; curl -s -o /dev/null -w "%{http_code}\n" http://127.0.0.1:18000/doc.html || true
-          echo "=== nacos instances blade-swagger ==="
-          curl -s "http://127.0.0.1:8848/nacos/v1/ns/instance/list?serviceName=blade-swagger" || true; echo
+          echo "=== python smoke test ==="
+          python3 tools/smoke_test.py http://127.0.0.1:18000 --nacos http://127.0.0.1:8848 --service blade-swagger | tee smoke.log || true
           echo "=== started lines ==="; grep -E "Started SwaggerApplication|Tomcat started|Netty started|register finished|nacos registry" run.log || true
           kill $(cat run.pid) 2>/dev/null || true
           sleep 3
+          grep -q "SMOKE OK" smoke.log || ok=""
           if [ -z "$ok" ]; then echo "HEALTH CHECK FAILED"; tail -120 run.log; exit 1; fi
           echo "RUN PROOF OK"
-      - name: Publish failure log to ci-diagnostics branch
-        if: failure()
+      - name: Publish run evidence to ci-run-evidence branch
+        if: always()
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git checkout --orphan ci-diagnostics
+          git checkout --orphan ci-run-evidence
           git rm -rf . >/dev/null 2>&1 || true
-          mv run.log ci-build.log 2>/dev/null || echo "no run.log" > ci-build.log
-          git add ci-build.log
-          git commit -m "ci run failure log ${{ github.sha }}"
-          git push -f origin ci-diagnostics
+          mv run.log run.log.txt 2>/dev/null || echo "no run.log" > run.log.txt
+          mv smoke.log smoke.log.txt 2>/dev/null || echo "no smoke.log" > smoke.log.txt
+          git add run.log.txt smoke.log.txt
+          git commit -m "ci run evidence ${{ github.sha }}"
+          git push -f origin ci-run-evidence
