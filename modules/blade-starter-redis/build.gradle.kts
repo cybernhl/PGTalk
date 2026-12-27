@@ -32,14 +32,19 @@ dependencies {
     api(platform("org.springframework.cloud:spring-cloud-dependencies:Hoxton.SR12"))
     api(platform("io.spring.platform:platform-bom:Cairo-SR8"))
     compileOnly("io.protostuff:protostuff-core:1.6.0")
+    testCompileOnly("io.protostuff:protostuff-core:1.6.0")
     compileOnly("io.protostuff:protostuff-runtime:1.6.0")
+    testCompileOnly("io.protostuff:protostuff-runtime:1.6.0")
     compileOnly("org.projectlombok:lombok:1.18.22")
+    testCompileOnly("org.projectlombok:lombok:1.18.22")
     api("org.redisson:redisson:3.11.6")
     compileOnly(project(":modules:blade-core-auto"))  // org.springblade:blade-core-auto
+    testCompileOnly(project(":modules:blade-core-auto"))
     annotationProcessor(project(":modules:blade-core-auto"))
     api(project(":modules:blade-core-tool"))  // org.springblade:blade-core-tool
     api(project(":modules:blade-starter-jwt"))  // org.springblade:blade-starter-jwt
     compileOnly("org.springframework.boot:spring-boot-configuration-processor:2.3.12.RELEASE")
+    testCompileOnly("org.springframework.boot:spring-boot-configuration-processor:2.3.12.RELEASE")
     api("org.springframework.boot:spring-boot-starter-aop:2.3.12.RELEASE")
     api("org.springframework.boot:spring-boot-starter-data-redis:2.3.12.RELEASE")
     testImplementation("org.springframework.boot:spring-boot-starter-test:2.3.12.RELEASE")

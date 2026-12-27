@@ -41,6 +41,7 @@ dependencies {
     api("com.alibaba.nacos:nacos-client:2.0.3")
     api("de.codecentric:spring-boot-admin-starter-client:2.3.1")
     compileOnly("org.projectlombok:lombok:1.18.22")
+    testCompileOnly("org.projectlombok:lombok:1.18.22")
     api(project(":modules:blade-common"))  // org.springblade:blade-common
     api(project(":modules:blade-core-launch"))  // org.springblade:blade-core-launch
     api(project(":modules:blade-starter-jwt"))  // org.springblade:blade-starter-jwt

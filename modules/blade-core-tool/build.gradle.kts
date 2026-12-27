@@ -41,10 +41,13 @@ dependencies {
     }
     api("io.swagger:swagger-models:1.6.2")
     compileOnly("org.projectlombok:lombok:1.18.22")
+    testCompileOnly("org.projectlombok:lombok:1.18.22")
     compileOnly(project(":modules:blade-core-auto"))  // org.springblade:blade-core-auto
+    testCompileOnly(project(":modules:blade-core-auto"))
     annotationProcessor(project(":modules:blade-core-auto"))
     api(project(":modules:blade-core-launch"))  // org.springblade:blade-core-launch
     compileOnly("org.springframework.boot:spring-boot-configuration-processor:2.3.12.RELEASE")
+    testCompileOnly("org.springframework.boot:spring-boot-configuration-processor:2.3.12.RELEASE")
     api("org.springframework.boot:spring-boot-starter-aop:2.3.12.RELEASE")
     testImplementation("org.springframework.boot:spring-boot-starter-test:2.3.12.RELEASE")
     api("org.springframework.boot:spring-boot-starter-validation:2.3.12.RELEASE")

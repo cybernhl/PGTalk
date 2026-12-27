@@ -39,9 +39,12 @@ dependencies {
     }
     api("com.alibaba.nacos:nacos-client:2.0.3")
     compileOnly("org.projectlombok:lombok:1.18.22")
+    testCompileOnly("org.projectlombok:lombok:1.18.22")
     compileOnly(project(":modules:blade-core-auto"))  // org.springblade:blade-core-auto
+    testCompileOnly(project(":modules:blade-core-auto"))
     annotationProcessor(project(":modules:blade-core-auto"))
     compileOnly("org.springframework.boot:spring-boot-configuration-processor:2.3.12.RELEASE")
+    testCompileOnly("org.springframework.boot:spring-boot-configuration-processor:2.3.12.RELEASE")
     api("org.springframework.boot:spring-boot-starter-aop:2.3.12.RELEASE")
     testImplementation("org.springframework.boot:spring-boot-starter-test:2.3.12.RELEASE")
     api("org.springframework.cloud:spring-cloud-starter-netflix-ribbon:2.2.9.RELEASE")

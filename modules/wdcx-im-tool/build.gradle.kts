@@ -35,6 +35,7 @@ dependencies {
     api("joda-time:joda-time:2.9.9")
     api("org.apache.commons:commons-lang3:3.8.1")
     compileOnly("org.projectlombok:lombok:1.18.22")
+    testCompileOnly("org.projectlombok:lombok:1.18.22")
     api(project(":modules:blade-core-tool"))  // org.springblade:blade-core-tool
     annotationProcessor("org.projectlombok:lombok:1.18.22")
     testAnnotationProcessor("org.projectlombok:lombok:1.18.22")

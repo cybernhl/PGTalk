@@ -32,7 +32,9 @@ dependencies {
     api(platform("org.springframework.cloud:spring-cloud-dependencies:Hoxton.SR12"))
     api(platform("io.spring.platform:platform-bom:Cairo-SR8"))
     compileOnly("org.projectlombok:lombok:1.18.22")
+    testCompileOnly("org.projectlombok:lombok:1.18.22")
     compileOnly(project(":modules:blade-core-auto"))  // org.springblade:blade-core-auto
+    testCompileOnly(project(":modules:blade-core-auto"))
     annotationProcessor(project(":modules:blade-core-auto"))
     api(project(":modules:blade-core-launch"))  // org.springblade:blade-core-launch
     api(project(":modules:blade-starter-ribbon"))  // org.springblade:blade-starter-ribbon

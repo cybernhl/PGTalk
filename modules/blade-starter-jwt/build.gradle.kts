@@ -34,9 +34,12 @@ dependencies {
     api("io.jsonwebtoken:jjwt-impl:0.11.2")
     api("io.jsonwebtoken:jjwt-jackson:0.11.2")
     compileOnly("org.projectlombok:lombok:1.18.22")
+    testCompileOnly("org.projectlombok:lombok:1.18.22")
     compileOnly(project(":modules:blade-core-auto"))  // org.springblade:blade-core-auto
+    testCompileOnly(project(":modules:blade-core-auto"))
     annotationProcessor(project(":modules:blade-core-auto"))
     compileOnly("org.springframework.boot:spring-boot-configuration-processor:2.3.12.RELEASE")
+    testCompileOnly("org.springframework.boot:spring-boot-configuration-processor:2.3.12.RELEASE")
     api("org.springframework.boot:spring-boot-starter-aop:2.3.12.RELEASE")
     api("org.springframework.boot:spring-boot-starter-data-redis:2.3.12.RELEASE")
     testImplementation("org.springframework.boot:spring-boot-starter-test:2.3.12.RELEASE")

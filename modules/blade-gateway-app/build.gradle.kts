@@ -44,6 +44,7 @@ dependencies {
     api("io.swagger:swagger-models:1.6.2")
     api("org.apache.commons:commons-pool2:2.8.1")
     compileOnly("org.projectlombok:lombok:1.18.22")
+    testCompileOnly("org.projectlombok:lombok:1.18.22")
     api(project(":modules:blade-biz-common"))  // org.springblade:blade-biz-common
     api(project(":modules:blade-core-launch"))  // org.springblade:blade-core-launch
     api(project(":modules:blade-starter-jwt"))  // org.springblade:blade-starter-jwt

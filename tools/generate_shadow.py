@@ -491,6 +491,9 @@ def gen_module(name, state):
             continue
         if internal and internal != name:
             lines.append(f'    {cfg}(project(":modules:{internal}"))  // {d["g"]}:{d["a"]}')
+            if cfg == "compileOnly":
+                # Maven provided/optional is also on the test compile classpath
+                lines.append(f'    testCompileOnly(project(":modules:{internal}"))')
             if internal == "blade-core-auto":
                 lines.append(f'    annotationProcessor(project(":modules:{internal}"))')
             continue
@@ -499,6 +502,8 @@ def gen_module(name, state):
             lines.append(f'    {cfg}("{d["g"]}:{d["a"]}")  // UNMANAGED version, platform must supply')
         else:
             lines.append(f'    {cfg}("{d["g"]}:{d["a"]}:{d["v"]}")')
+            if cfg == "compileOnly":
+                lines.append(f'    testCompileOnly("{d["g"]}:{d["a"]}:{d["v"]}")')
         if d["exclusions"]:
             # rewrite last line as block
             last = lines.pop()

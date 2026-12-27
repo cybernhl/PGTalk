@@ -42,6 +42,7 @@ dependencies {
     api("de.codecentric:spring-boot-admin-starter-server:2.3.1")
     api("org.apache.commons:commons-pool2:2.8.1")
     compileOnly("org.projectlombok:lombok:1.18.22")
+    testCompileOnly("org.projectlombok:lombok:1.18.22")
     api(project(":modules:blade-common"))  // org.springblade:blade-common
     api(project(":modules:blade-core-launch"))  // org.springblade:blade-core-launch
     api(project(":modules:blade-starter-metrics"))  // org.springblade:blade-starter-metrics

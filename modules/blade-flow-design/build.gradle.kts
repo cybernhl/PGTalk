@@ -48,9 +48,11 @@ dependencies {
     }
     api("org.postgresql:postgresql:42.2.22")
     compileOnly("org.projectlombok:lombok:1.18.22")
+    testCompileOnly("org.projectlombok:lombok:1.18.22")
     api(project(":modules:blade-core-launch"))  // org.springblade:blade-core-launch
     api(project(":modules:blade-starter-metrics"))  // org.springblade:blade-starter-metrics
     compileOnly("org.springframework.boot:spring-boot-configuration-processor:2.3.12.RELEASE")
+    testCompileOnly("org.springframework.boot:spring-boot-configuration-processor:2.3.12.RELEASE")
     api("org.springframework.boot:spring-boot-starter-thymeleaf:2.3.12.RELEASE")
     annotationProcessor("org.projectlombok:lombok:1.18.22")
     testAnnotationProcessor("org.projectlombok:lombok:1.18.22")

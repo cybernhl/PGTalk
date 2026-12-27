@@ -40,8 +40,10 @@ dependencies {
     api("com.squareup.okhttp3:okhttp:3.14.5")
     api("org.jsoup:jsoup:1.12.1")
     compileOnly("org.projectlombok:lombok:1.18.22")
+    testCompileOnly("org.projectlombok:lombok:1.18.22")
     api(project(":modules:blade-core-tool"))  // org.springblade:blade-core-tool
     compileOnly("org.springframework.boot:spring-boot-configuration-processor:2.3.12.RELEASE")
+    testCompileOnly("org.springframework.boot:spring-boot-configuration-processor:2.3.12.RELEASE")
     api("org.springframework.boot:spring-boot-starter-aop:2.3.12.RELEASE")
     testImplementation("org.springframework.boot:spring-boot-starter-test:2.3.12.RELEASE")
     api("org.springframework.retry:spring-retry:1.2.5.RELEASE")

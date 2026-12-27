@@ -38,10 +38,13 @@ dependencies {
     api("mysql:mysql-connector-java:8.0.22")
     api("org.postgresql:postgresql:42.2.22")
     compileOnly("org.projectlombok:lombok:1.18.22")
+    testCompileOnly("org.projectlombok:lombok:1.18.22")
     compileOnly(project(":modules:blade-core-auto"))  // org.springblade:blade-core-auto
+    testCompileOnly(project(":modules:blade-core-auto"))
     annotationProcessor(project(":modules:blade-core-auto"))
     api(project(":modules:blade-core-tool"))  // org.springblade:blade-core-tool
     compileOnly("org.springframework.boot:spring-boot-configuration-processor:2.3.12.RELEASE")
+    testCompileOnly("org.springframework.boot:spring-boot-configuration-processor:2.3.12.RELEASE")
     api("org.springframework.boot:spring-boot-starter-aop:2.3.12.RELEASE")
     api("org.springframework.boot:spring-boot-starter-jdbc:2.3.12.RELEASE") {
         exclude(group = "org.apache.tomcat", module = "tomcat-jdbc")
