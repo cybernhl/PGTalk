@@ -80,3 +80,12 @@
   protostuff-core/runtime 原為 optional=true，譯為 compileOnly 1.6.0（blade-bom 版本），
   保持不傳遞的語意；lombok 繼承自 BladeX-Biz root。
 - Actions 一次綠燈（master d5822f0），無需修版號。
+
+## 2026-12-27 — 第三拆 blade-starter-ehcache 綠（3/122）；Sit 改自主推進
+
+- ehcache starter 一次綠燈（master 5ad84de）。
+- Sit 指示：自己排進度，做完一個接下一個、通過就繼續，不用一直問；
+  目標先整個編譯起來、甚至 run 起來，之後再抽進真正的 subproject。
+  每個 shadow folder 寫 README 說明這一層做什麼。
+- 後續改批次流水線：依拓撲層級逐批投影＋Actions 驗證，紅燈原地修，
+  里程碑回報，不再逐 module 請示。

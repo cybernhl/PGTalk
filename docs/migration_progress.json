@@ -1,18 +1,14 @@
 {
  "phase": 0,
  "current_focus": {
-  "stage": "module-2-done",
-  "target": "wdcx-im-mq",
-  "status": "compile-verified-actions-green",
-  "next_candidates": [
-   "blade-starter-ehcache",
-   "blade-core-launch"
-  ]
+  "stage": "autonomous-pipeline",
+  "status": "ehcache-green-3-of-122",
+  "note": "Sit 2026-12-27: self-schedule, finish one continue next, no asking each time; whole compile, then run, then extract into real subprojects; README in each shadow folder"
  },
  "stats": {
   "modules_total": 122,
-  "modules_projected": 2,
-  "modules_compile_verified": 2
+  "modules_projected": 3,
+  "modules_compile_verified": 3
  },
  "rules": [
   "1 Maven module = 1 Gradle subproject",
@@ -38,6 +34,14 @@
    "status": "compile-verified",
    "logs": [
     "2026-12-27 shadow projected; protostuff optional=true translated to compileOnly 1.6.0 (blade-bom); Actions green first try, master d5822f0"
+   ]
+  },
+  {
+   "id": "blade-starter-ehcache",
+   "path": "pgtalk-tool-service/blade-starter-ehcache",
+   "status": "compile-verified",
+   "logs": [
+    "2026-12-27 Actions green first try, master 5ad84de"
    ]
   }
  ]
