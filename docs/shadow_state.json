@@ -28,7 +28,14 @@
   "blade-starter-mongo",
   "blade-starter-redis",
   "blade-starter-trace",
-  "wdcx-im-tool"
+  "wdcx-im-tool",
+  "blade-core-cloud",
+  "blade-starter-cache",
+  "blade-starter-mybatis",
+  "blade-starter-sms",
+  "blade-starter-social",
+  "blade-starter-swagger",
+  "pgtalk-im-cache"
  ],
  "blocked": {},
  "excluded_files": {
