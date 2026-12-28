@@ -1,0 +1,55 @@
+spring:
+  profiles:
+    active: dev
+    #db
+  datasource:
+    url: ${blade.datasource.sim.url}
+    username: ${blade.datasource.sim.username}
+    password: ${PGTALK_PASSWORD:dummy}
+  rabbitmq:
+    listener:
+      simple:
+        acknowledge-mode: manual
+        prefetch: 5000
+        retry:
+          enabled: true
+          max-attempts: 5
+          multiplier: 2
+          initial-interval: 3000
+          max-interval: 36000
+        #重试次数超过上面的设置之后是否丢弃（false不丢弃时需要写相应代码将该消息加入死信队列）
+        default-requeue-rejected: false
+        # 消费者开启的线程数量
+        concurrency: 10
+        # 消费者开启的最大线程数量
+        max-concurrency: 100
+
+jpush:
+  appKey: ${PGTALK_APPKEY:dummy}
+  masterSecret: ${PGTALK_MASTERSECRET:dummy}
+  isProd: 'true'
+
+airship:
+  enable: 'false'
+  appKey: ${PGTALK_APPKEY:dummy}
+  masterSecret: ${PGTALK_MASTERSECRET:dummy}
+
+apns:
+  credential: ${PGTALK_CREDENTIAL:dummy}
+  password: ${PGTALK_PASSWORD:dummy}
+  topic: 'com.FBS.NewsPGTalk.IM.voip'
+  production: 'true'
+
+aliyun:
+  enable: 'false'
+  push:
+    appId: 'ALIHK64EBB40160955'
+    accessKeyId: ${PGTALK_ACCESSKEYID:dummy}
+    secretKey: ${PGTALK_SECRETKEY:dummy}
+    workspaceId: 'default'
+
+pushserver:
+  enable: 'false'
+  appKey: ${PGTALK_APPKEY:dummy}
+  requestUrl: 'https://push.gweb888.com'
+

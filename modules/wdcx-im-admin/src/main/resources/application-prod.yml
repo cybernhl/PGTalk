@@ -1,0 +1,102 @@
+#服务器端口
+server:
+  port: 8200
+
+#数据源配置
+spring:
+  datasource:
+    url: ${blade.datasource.prod.url}
+    username: ${blade.datasource.prod.username}
+    password: ${PGTALK_PASSWORD:dummy}
+
+mohist:
+  requestUrl: https://www.mohist.com.tw/CardMohist/API/CardMemberAPI.php
+  storeSernum: PGK
+  uid: admin
+  pid: '0105'
+  platForm: mohist
+  workId: PGKadmin
+  secretKey: ${PGTALK_SECRETKEY:dummy}
+  secretIV: ${PGTALK_SECRETIV:dummy}
+  merchantCode: 54271660
+  moduleName: GiftCard
+
+agora:
+  appId: 9b012a6c59b342d1a1bf9ae2cac97839
+  appCertificate: 3076ccea4f6440428edf400358b79cc4
+  requestUrl: https://api.agora.io
+  customerId: 6c0e945585854be9992cf097f4268738
+  customerSecret: ${PGTALK_CUSTOMERSECRET:dummy}
+  liveVideoWide: 1920
+  liveVideoHigh: 1080
+
+taxi:
+  requestUrl: https://itc.to-life.com.tw/taxi-itc/api/InsertTransaction
+  filePath: /home/taxi/
+  #ftpAddress: 122.146.119.94
+  ftpAddress: 127.0.0.1
+  ftpPort: 22
+  userName: PGTalk
+  #password: dummy
+  password: ${PGTALK_PASSWORD:dummy}
+
+creditcard:
+  type: sinopac
+  webCallbackUrl: https://meta.pgtalk.com/webPurchase/middleCreditCardCallback
+  ctbc:
+    requestUrl: https://testepos.ctbcbank.com/mauth/SSLAuthUI.jsp
+    merchantID: 8220276807713
+    terminalID: 90009562
+    merID: 13731
+    signKey: hl1Z61hJ3B5Cl91KkrQlPPZ9
+    authResUrl: https://meta.pgtalk.com/creditCard/callback/ctcb/%s
+  sinopac:
+    requestUrl: epos.sinopac.com
+    merchantID: 8075427166080K1
+    terminalID: 80015743
+    securityId: 1cc9e34743f846fcbea8c6e0bed89955
+    frontendUrl: https://meta.pgtalk.com/pgTalk-finance/creditCard/callback/sinopac/%s
+    sftp:
+      filePath: /home/sinopac/
+      ftpAddress: 127.0.0.1
+      ftpPort: 22
+      userName: sinopac
+      password: ${PGTALK_PASSWORD:dummy}
+      merchantID: 8075427166080K1
+      terminalID: 80015743
+
+qrcode:
+  host: https://meta.pgtalk.com/
+
+aliyun:
+  sts:
+    accessKeyID: ${PGTALK_ACCESSKEYID:dummy}
+    accessKeySecret: ${PGTALK_ACCESSKEYSECRET:dummy}
+    roleArn: acs:ram::1075858293886847:role/aliyunosstokengeneratorrole
+    roleSessionName: external-username
+    tokenExpireTime: 3600
+  oss:
+    bucketName: fubishi
+    movieBucketName: pgtalk-oss
+    cdnUrl: https://cdn.pgtalk.com
+    domain: https://fubishi.oss-accelerate.aliyuncs.com
+    endPoint: https://oss-accelerate.aliyuncs.com
+    prefix: pgtalk
+    accessKeyID: ${PGTALK_ACCESSKEYID:dummy}
+    accessKeySecret: ${PGTALK_ACCESSKEYSECRET:dummy}
+
+google:
+  cloud:
+    storage:
+      domain: https://storage.googleapis.com
+      storageBucket: pgtalk-tw
+      apiKey: ${PGTALK_APIKEY:dummy}
+      authDomain: pgtalk-ccc78.firebaseapp.com
+      databaseURL: https://pgtalk-ccc78.firebaseio.com
+
+cloudflare:
+  stream:
+    requestUrl: https://api.cloudflare.com/client/v4/accounts
+    authKey: ${PGTALK_AUTHKEY:dummy}
+    accountId: 99dbcec0ed1e4ed0b00da2a00b80ae0d
+    email: support@pgtalk.com

@@ -107,94 +107,16 @@
   "wdcx-im-admin"
  ],
  "blocked": {},
- "excluded_files": {
-  "blade-flow-design": [
-   "src/main/resources/application-dev.yml",
-   "src/main/resources/application-prod.yml",
-   "src/main/resources/application-test.yml",
-   "src/main/resources/application.yml"
-  ],
-  "blade-admin": [
-   "src/main/resources/bootstrap.yml"
-  ],
-  "blade-core-db": [
-   "src/main/resources/blade-db.yml"
-  ],
-  "blade-starter-develop": [
-   "src/main/resources/templates/code.properties"
-  ],
-  "blade-xxljob-admin": [
-   "doc/nacos/blade-xxljob-admin-dev.yaml"
-  ],
-  "blade-auth": [
-   "src/main/resources/application.yml"
-  ],
-  "blade-develop": [
-   "src/main/resources/templates/code.properties",
-   "src/test/resources/templates/code.properties"
-  ],
-  "blade-flow": [
-   "doc/nacos/blade-flow-dev.yaml"
-  ],
-  "blade-resource": [
-   "src/main/resources/application.yml"
-  ],
-  "wdcx-im-push": [
-   "src/main/resources/ApnsPush_dev.p12",
-   "src/main/resources/VoipPush.p12",
-   "src/main/resources/application-dev.yml",
-   "src/main/resources/application-prod.yml",
-   "src/main/resources/application-sim.yml",
-   "src/main/resources/application-test.yml"
-  ],
-  "wdcx-im-store": [
-   "src/main/resources/application-dev.yml"
-  ],
-  "pgtalk-common-starter": [
-   "src/main/resources/messages_en_JP.properties",
-   "src/main/resources/messages_en_TH.properties",
-   "src/main/resources/messages_en_US.properties",
-   "src/main/resources/messages_zh_CN.properties",
-   "src/main/resources/messages_zh_TW.properties"
-  ],
-  "pgtalk-user-auth": [
-   "src/main/resources/private.key",
-   "src/main/resources/publicKey.pem"
-  ],
-  "pgtalk-group": [
-   "src/test/resources/application-dev.yml"
-  ],
-  "pgtalk-live": [
-   "src/main/resources/application-dev.yml",
-   "src/main/resources/application-prod.yml",
-   "src/main/resources/application-sim.yml",
-   "src/main/resources/application-test.yml"
-  ],
-  "pgtalk-user": [
-   "src/main/resources/application-dev.yml",
-   "src/main/resources/application-prod.yml",
-   "src/main/resources/application-sim.yml",
-   "src/main/resources/application-test.yml",
-   "src/main/resources/private.key",
-   "src/main/resources/publicKey.pem"
-  ],
-  "wdcx-im-admin": [
-   "src/main/resources/application-dev.yml",
-   "src/main/resources/application-prod.yml",
-   "src/main/resources/application-sim.yml",
-   "src/main/resources/application-test.yml"
-  ],
-  "pgtalk-finance": [
-   "src/main/resources/application-dev.yml",
-   "src/main/resources/application-prod.yml",
-   "src/main/resources/application-sim.yml",
-   "src/main/resources/application-test.yml"
-  ],
-  "pgtalk-third": [
-   "src/main/resources/application-dev.yml",
-   "src/main/resources/application-prod.yml",
-   "src/main/resources/application-sim.yml",
-   "src/main/resources/application-test.yml"
+ "excluded_files": {},
+ "restored_2026_12_28": {
+  "excluded_files_restored": "50 dummy versions (keys complete, secret values placeholder; real values via Actions secrets)",
+  "redacted_literals_restored": "none - placeholders kept, real values not in repo",
+  "bank_jars": "libs/bank (real, stub removed)",
+  "provenance": "docs/dependency_provenance.json",
+  "seed_sql": [
+   "db/seed-bladex-saber-mysql.sql",
+   "db/seed-bladex-sword-mysql.sql",
+   "db/seed-bladex-flowable-mysql.sql"
   ]
  }
 }

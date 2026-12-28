@@ -1,0 +1,40 @@
+#数据源配置
+spring:
+  datasource:
+    url: ${blade.datasource.sim.url}
+    username: ${blade.datasource.sim.username}
+    password: ${PGTALK_PASSWORD:dummy}
+  zipkin:
+    enabled: false
+
+taxi:
+  qrCodeUrl: https://www.taiwantaxi.com.tw/
+  requestUrl: https://itctest.to-life.com.tw:44380/taxi-itc/api
+
+mohist:
+  requestUrl: https://www.mohist.com.tw/CardMohist/API/CardMemberAPI.php
+  storeSernum: BBB
+  uid: admin
+  pid: 6666
+  platForm: mohistMG
+  workId: BBBadmin
+  secretKey: ${PGTALK_SECRETKEY:dummy}
+  secretIV: ${PGTALK_SECRETIV:dummy}
+  merchantCode: 11111111
+  moduleName: GiftCard
+
+linepay:
+  requestUrl: https://sandbox-api-pay.line.me
+  channelId: 1656195671
+  channelSecret: ${PGTALK_CHANNELSECRET:dummy}
+  remittanceAppCallbackUrl: pgtalk://linepay/callback
+  remittanceWebCallbackUrl: https://sim.pgtalk.com/webPurchase/middleLinePayCallback?ispgp=1
+  diamondWebCallbackUrl: https://sim.pgtalk.com/webPurchase/middleLinePayCallback?ispgp=0
+
+pipay:
+    requestUrl: https://sandbox-api.pchomepay.com.tw
+    appId: A5FFB4626137227352A5CCBC2148
+    secretCode: ${PGTALK_SECRETCODE:dummy}
+    callbackUrl: https://sim.pgtalk.com/pgTalk-finance/piPayCallback/notify
+    successReturnUrl: https://sim.pgtalk.com/webPurchase/middlePCHomePaySuccessCallback
+    failReturnUrl: https://sim.pgtalk.com/webPurchase/middlePCHomePayErrorCallback

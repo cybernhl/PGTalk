@@ -1,0 +1,47 @@
+#数据源配置
+spring:
+  datasource:
+    url: ${blade.datasource.test.url}
+    username: ${blade.datasource.test.username}
+    password: ${PGTALK_PASSWORD:dummy}
+  zipkin:
+    enabled: false
+
+jz_appId: 37F184D9C9C9432FF9
+jz_dataKey: DB570AAFD3C6292BFB02F0B810C619B3
+jz_secretKey: ${PGTALK_JZ_SECRETKEY:dummy}
+jz_url: http://127.0.0.1:7085/jz
+fbs_RequestToken: ${PGTALK_FBS_REQUESTTOKEN:dummy}
+fbs_exchangeRateUrl: http://api.gweb888.com/API/App/AppAPI.asmx/GetExchangeRateByAppToken
+
+duoduowallet:
+  requestUrl: https://adm.doudoulove.com/SSO/{action}/{platform}/
+  platform: PGT
+  currencyId: DC
+  secretKey: ${PGTALK_SECRETKEY:dummy}
+  secretIv: ${PGTALK_SECRETIV:dummy}
+
+cqhaircut:
+  rechargeUrl: http://test.jmcut.com/frmGetPOSTPGtalk/pgIndex1Test.aspx
+  userInfoUrl: http://test.jmcut.com/frmGetPOSTPGtalk/pgIndex2Test.aspx
+  secretKey: ${PGTALK_SECRETKEY:dummy}
+  secretIv: ${PGTALK_SECRETIV:dummy}
+
+lalamove:
+  requestUrl: https://rest.sandbox.lalamove.com
+  apiKey: ${PGTALK_APIKEY:dummy}
+  secret: ${PGTALK_SECRET:dummy}
+
+taxi:
+  call:
+    requestUrl: https://app-apitest.taiwantaxi.com.tw
+    serviceToken: ${PGTALK_SERVICETOKEN:dummy}
+    companyId: 59
+    companySecret: ${PGTALK_COMPANYSECRET:dummy}
+    ocsType: PGT
+
+pgstore:
+  requestUrl: https://www.pghype.com
+  appId: XIHWWHQVIVX243CNB1
+  dataKey: 6MUHZD4NGP5W1DOGXLM7PTHNVI2XPTKV
+  secretKey: ${PGTALK_SECRETKEY:dummy}

@@ -1,0 +1,26 @@
+#服务器端口
+server:
+  port: 8010
+
+#默认对象存储配置
+oss:
+  enable: true
+  name: ali
+  tenant-mode: false
+  endpoint: https://oss-accelerate.aliyuncs.com
+  access-key: ${PGTALK_ACCESS_KEY:dummy}
+  secret-key: ${PGTALK_SECRET_KEY:dummy}
+  bucket-name: fubishi
+  args:
+    cdnDomain: https://cdn.pgtalk.com
+
+spring:
+  servlet:
+    multipart:
+      # 文件最大限制
+      max-file-size: 1024MB
+      # 请求最大限制
+      max-request-size: 1024MB
+      enabled: true
+      # 设置文件缓存的临界点,超过则先保存到临时目录,默认为0,所有文件都会进行缓存
+      file-size-threshold: 0

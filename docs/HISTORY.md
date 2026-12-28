@@ -197,3 +197,29 @@ mysql driver 連入）；batch1/2 初期用 mysql service container，之後改 
 移除自訂 sourceSets 改用 Gradle 預設，source/ 投影樹與 pom 副本移除
 （原路徑對照保留在各 module README 與 docs/topology_map.json）。
 被排除的 secret 設定檔維持排除、placeholder 保留標記。
+
+## 2026-12-28 — provenance/銀行 jar/seed 放 repo；secret 真值改 Actions secrets
+
+- 授權與理由（Sit 原話大意）：前公司約 2024 已倒閉；銀行 jar 是 2023
+  舊版、已過時效。Sit 先說全部都放，隨即改決定：secret 真值不進 repo，
+  改用 GitHub Actions secrets（真值從未 commit/push，只在本機 working
+  tree 出現過即改回 dummy）。
+- docs/dependency_provenance.json 原檔放入（含私有 Nexus 位址，公司已倒閉）。
+- 銀行真 jar 三件放入 libs/bank/（ctbc posapi_mac_j_npg/newposapi_j_npg、
+  dxc ApiClient），pgtalk-creditcard-starter 與 pgtalk-activity 改用真 jar，
+  bank-sdk-mock-stub 移除退場。ojdbc7/taobao-sdk 壓縮檔內無 jar，
+  維持記錄式 deviation（零 import）。
+- 先前排除的 50 個檔案照原路徑放回各 module，但 secret 值改 dummy
+  placeholder（`${PGTALK_...:dummy}`，鍵名完整）；.p12/private.key/
+  publicKey.pem 為 placeholder 文字檔，真檔以 base64 Actions secret 注入。
+  Java REDACTED placeholder 維持不還原。清單與新增步驟見
+  docs/actions-secrets.md；workflow run-services 已接 env/file secrets，
+  未設定 fallback dummy。
+- seed SQL 放入 db/：seed-bladex-saber-mysql.sql、seed-bladex-sword-mysql.sql
+  （DDL+INSERT 初始資料，來源 pgtalk-admin-service/doc/sql/mysql/）、
+  seed-bladex-flowable-mysql.sql。run workflow 暫不匯入 seed：現行
+  schema-bladex.sql DDL 已證明啟動，seed 匯入與登入證明留待下一步專門驗證，
+  避免 seed 資料干擾 35 台 run 矩陣的既有證據。
+- Actions 試跑不連真實外部服務：run-services 以 command-line 參數
+  （datasource/redis/rabbitmq/mongo/nacos/sentinel dummy 位址）蓋過
+  放回的真設定，優先序高於 application*.yml。

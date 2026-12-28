@@ -23,8 +23,8 @@ dependencies {
     api(platform("org.springframework.boot:spring-boot-dependencies:2.3.12.RELEASE"))
     api(platform("org.springframework.cloud:spring-cloud-dependencies:Hoxton.SR12"))
     api(platform("io.spring.platform:platform-bom:Cairo-SR8"))
-    // DROPPED com.ctbc.bank:newposapi_j_npg:1.0 -- bank install-file jar, not public; no imports in code
-    // DROPPED com.ctbc.bank:posapi_mac_j_npg:1.0 -- bank install-file jar, not public; no imports in code
+    // Real bank SDK jars restored (Sit authorized 2026-12-28): com.ctbc.bank:posapi_mac_j_npg:1.0, com.ctbc.bank:newposapi_j_npg:1.0
+    api(files("../../libs/bank/posapi_mac_j_npg.jar", "../../libs/bank/newposapi_j_npg.jar"))
     api("io.github.lyh200:dynamic-tp-spring-cloud-starter-nacos:1.0.5")
     api("net.sf.barcode4j:barcode4j-light:2.0")
     compileOnly("org.projectlombok:lombok:1.18.22")

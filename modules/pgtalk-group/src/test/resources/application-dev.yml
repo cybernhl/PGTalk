@@ -1,0 +1,23 @@
+
+
+#数据源配置
+spring:
+  datasource:
+    url: ${blade.datasource.dev.url}
+    username: ${blade.datasource.dev.username}
+    password: ${PGTALK_PASSWORD:dummy}
+  zipkin:
+    enabled: false
+
+
+oss_accessKeyId: ${PGTALK_OSS_ACCESSKEYID:dummy}
+oss_accessKeySecret: ${PGTALK_OSS_ACCESSKEYSECRET:dummy}
+oss_bucketName: fubishi
+oss_cdnUrl: http://cdn.pgtalk.com
+oss_domain: http://fubishi.oss-accelerate.aliyuncs.com
+oss_endPoint: http://oss-accelerate.aliyuncs.com
+oss_localSave: false
+oss_pictureType: .png,.jpg,.jpeg
+oss_prefix: pgtalkcs
+oss_status: true
+realPath: D:\image\

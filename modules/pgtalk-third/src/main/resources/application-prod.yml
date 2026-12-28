@@ -1,0 +1,47 @@
+#数据源配置
+spring:
+  datasource:
+    url: ${blade.datasource.prod.url}
+    username: ${blade.datasource.prod.username}
+    password: ${PGTALK_PASSWORD:dummy}
+  zipkin:
+    enabled: false
+
+jz_appId: CE6E16218304FBEC6F
+jz_dataKey: 2D701BEA191B8B0C8181F87B837FE1BC
+jz_secretKey: ${PGTALK_JZ_SECRETKEY:dummy}
+jz_url: http://127.0.0.1:8085/jz
+fbs_exchangeRateUrl: http://api.gweb888.com/API/App/AppAPI.asmx/GetExchangeRateByAppToken
+fbs_RequestToken: ${PGTALK_FBS_REQUESTTOKEN:dummy}
+
+duoduowallet:
+  requestUrl: https://adm.doudoulove.com/SSO/{action}/{platform}/
+  platform: PGT
+  currencyId: DC
+  secretKey: ${PGTALK_SECRETKEY:dummy}
+  secretIv: ${PGTALK_SECRETIV:dummy}
+
+cqhaircut:
+  rechargeUrl: http://webhai.jbj.idv.tw:3010/frmGetPOSTPGtalk/pgIndex1.aspx
+  userInfoUrl: http://webhai.jbj.idv.tw:3010/frmGetPOSTPGtalk/pgIndex2.aspx
+  secretKey: ${PGTALK_SECRETKEY:dummy}
+  secretIv: ${PGTALK_SECRETIV:dummy}
+
+lalamove:
+  requestUrl: https://rest.lalamove.com
+  apiKey: ${PGTALK_APIKEY:dummy}
+  secret: ${PGTALK_SECRET:dummy}
+
+taxi:
+    call:
+        requestUrl: https://app-api.taiwantaxi.com.tw
+        serviceToken: ${PGTALK_SERVICETOKEN:dummy}
+        companyId: 59
+        companySecret: ${PGTALK_COMPANYSECRET:dummy}
+        ocsType: PGT
+
+pgstore:
+  requestUrl: https://www.pghype.com
+  appId: XIHWWHQVIVX243CNB1
+  dataKey: 6MUHZD4NGP5W1DOGXLM7PTHNVI2XPTKV
+  secretKey: ${PGTALK_SECRETKEY:dummy}

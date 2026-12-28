@@ -1,0 +1,69 @@
+
+
+#数据源配置
+spring:
+  datasource:
+    url: ${blade.datasource.sim.url}
+    username: ${blade.datasource.sim.username}
+    password: ${PGTALK_PASSWORD:dummy}
+  zipkin:
+    enabled: false
+
+agora:
+  appId: a9fec2d61099411e954798500c16e736
+  appCertificate: 3ea5cfad8edf491891f7e2052ac24a88
+  requestUrl: https://api.agora.io
+  customerId: 6c0e945585854be9992cf097f4268738
+  customerSecret: ${PGTALK_CUSTOMERSECRET:dummy}
+  callbackUrl: https://sim.pgtalk.com/pgTalk-live/live/identifyYellow/callback
+  callbackSecret: ${PGTALK_CALLBACKSECRET:dummy}
+  enableRecording: true
+  liveVideoWide: 1080
+  liveVideoHigh: 1920
+  liveScreencastCallbackSecret: ${PGTALK_LIVESCREENCASTCALLBACKSECRET:dummy}
+
+aliyun:
+  oss:
+    bucketName: fubishi
+    cdnUrl: https://cdn.pgtalk.com
+    domain: https://fubishi.oss-accelerate.aliyuncs.com
+    endPoint: https://oss-accelerate.aliyuncs.com
+    prefix: pgtalkfz
+    accessKeyID: ${PGTALK_ACCESSKEYID:dummy}
+    accessKeySecret: ${PGTALK_ACCESSKEYSECRET:dummy}
+
+live:
+  share:
+    defaultLiveSharePage: https://sim.pgtalk.com/pgTalk-operation/version/download/index
+  achievement:
+    # 初始成就值
+    initValue: 0
+    # 昨日成就值
+    yesterdayValue: 100
+    # 连续成就值
+    threeDayValue: 600
+    # 观众進入成就值
+    joinViewerValue: 50
+    # 观众退出成就值
+    quitViewerValue: 5
+    # 连续天数
+    continueDays: 3
+    # 最少开播时间
+    minMinutes: 60
+    # 礼物比例
+    giftProportion: 1
+    # 开播随机数最小边界
+    minBound: 500
+    # 开播随机数最大边界
+    maxBound: 1
+    # 打赏边界
+    rewardBound: 1
+
+
+
+shorturl:
+  type: local
+  ttl: 365D
+  host: https://sim.pgtalk.com
+  defalutUrl: https://sim.pgtalk.com/pgTalk-operation/version/download/index
+  matchPath: /PGLive/

@@ -1,0 +1,25 @@
+spring:
+  datasource:
+    url: ${blade.datasource.dev.url}
+    username: ${blade.datasource.dev.username}
+    password: ${PGTALK_PASSWORD:dummy}
+  rabbitmq:
+    addresses: 127.0.0.1:5672
+    username: admin
+    password: ${PGTALK_PASSWORD:dummy}
+    virtual-host: /
+    publisher-returns: true
+    publisher-confirm-type: CORRELATED
+    listener:
+        simple:
+            acknowledge-mode: manual
+            prefetch: 250
+            default-requeue-rejected: false
+            concurrency: 10
+            max-concurrency: 100
+            retry:
+                enabled: true
+                max-attempts: 5
+                multiplier: 2
+                initial-interval: 3000
+                max-interval: 3600000

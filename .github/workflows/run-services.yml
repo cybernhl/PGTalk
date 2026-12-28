@@ -80,16 +80,66 @@ jobs:
             sleep 3
           done
           echo "nacos did not come up"; exit 1
+      - name: Inject file secrets (base64, optional)
+        env:
+          PGTALK_APNS_DEV_P12_BASE64: ${{ secrets.PGTALK_APNS_DEV_P12_BASE64 }}
+          PGTALK_APNS_VOIP_P12_BASE64: ${{ secrets.PGTALK_APNS_VOIP_P12_BASE64 }}
+          PGTALK_USER_AUTH_PRIVATE_KEY_BASE64: ${{ secrets.PGTALK_USER_AUTH_PRIVATE_KEY_BASE64 }}
+          PGTALK_USER_AUTH_PUBLIC_KEY_BASE64: ${{ secrets.PGTALK_USER_AUTH_PUBLIC_KEY_BASE64 }}
+          PGTALK_USER_PRIVATE_KEY_BASE64: ${{ secrets.PGTALK_USER_PRIVATE_KEY_BASE64 }}
+          PGTALK_USER_PUBLIC_KEY_BASE64: ${{ secrets.PGTALK_USER_PUBLIC_KEY_BASE64 }}
+        run: |
+          if [ -n "$PGTALK_APNS_DEV_P12_BASE64" ]; then echo "$PGTALK_APNS_DEV_P12_BASE64" | base64 -d > modules/wdcx-im-push/src/main/resources/ApnsPush_dev.p12; echo "injected modules/wdcx-im-push/src/main/resources/ApnsPush_dev.p12"; fi
+          if [ -n "$PGTALK_APNS_VOIP_P12_BASE64" ]; then echo "$PGTALK_APNS_VOIP_P12_BASE64" | base64 -d > modules/wdcx-im-push/src/main/resources/VoipPush.p12; echo "injected modules/wdcx-im-push/src/main/resources/VoipPush.p12"; fi
+          if [ -n "$PGTALK_USER_AUTH_PRIVATE_KEY_BASE64" ]; then echo "$PGTALK_USER_AUTH_PRIVATE_KEY_BASE64" | base64 -d > modules/pgtalk-user-auth/src/main/resources/private.key; echo "injected modules/pgtalk-user-auth/src/main/resources/private.key"; fi
+          if [ -n "$PGTALK_USER_AUTH_PUBLIC_KEY_BASE64" ]; then echo "$PGTALK_USER_AUTH_PUBLIC_KEY_BASE64" | base64 -d > modules/pgtalk-user-auth/src/main/resources/publicKey.pem; echo "injected modules/pgtalk-user-auth/src/main/resources/publicKey.pem"; fi
+          if [ -n "$PGTALK_USER_PRIVATE_KEY_BASE64" ]; then echo "$PGTALK_USER_PRIVATE_KEY_BASE64" | base64 -d > modules/pgtalk-user/src/main/resources/private.key; echo "injected modules/pgtalk-user/src/main/resources/private.key"; fi
+          if [ -n "$PGTALK_USER_PUBLIC_KEY_BASE64" ]; then echo "$PGTALK_USER_PUBLIC_KEY_BASE64" | base64 -d > modules/pgtalk-user/src/main/resources/publicKey.pem; echo "injected modules/pgtalk-user/src/main/resources/publicKey.pem"; fi
       - name: Run ${{ matrix.module }} and smoke
+        env:
+          PGTALK_ACCESSKEYID: ${{ secrets.PGTALK_ACCESSKEYID }}
+          PGTALK_ACCESSKEYSECRET: ${{ secrets.PGTALK_ACCESSKEYSECRET }}
+          PGTALK_ACCESS_KEY: ${{ secrets.PGTALK_ACCESS_KEY }}
+          PGTALK_ACCESS_TOKEN: ${{ secrets.PGTALK_ACCESS_TOKEN }}
+          PGTALK_APIKEY: ${{ secrets.PGTALK_APIKEY }}
+          PGTALK_APPKEY: ${{ secrets.PGTALK_APPKEY }}
+          PGTALK_APPSECRET: ${{ secrets.PGTALK_APPSECRET }}
+          PGTALK_AUTHKEY: ${{ secrets.PGTALK_AUTHKEY }}
+          PGTALK_CALLBACKSECRET: ${{ secrets.PGTALK_CALLBACKSECRET }}
+          PGTALK_CHANNELSECRET: ${{ secrets.PGTALK_CHANNELSECRET }}
+          PGTALK_CLIENT_SECRET: ${{ secrets.PGTALK_CLIENT_SECRET }}
+          PGTALK_COMPANYSECRET: ${{ secrets.PGTALK_COMPANYSECRET }}
+          PGTALK_CREDENTIAL: ${{ secrets.PGTALK_CREDENTIAL }}
+          PGTALK_CUSTOMERSECRET: ${{ secrets.PGTALK_CUSTOMERSECRET }}
+          PGTALK_DB_PASSWORD: ${{ secrets.PGTALK_DB_PASSWORD }}
+          PGTALK_FBS_REQUESTTOKEN: ${{ secrets.PGTALK_FBS_REQUESTTOKEN }}
+          PGTALK_JWT_SECRET: ${{ secrets.PGTALK_JWT_SECRET }}
+          PGTALK_JZ_SECRETKEY: ${{ secrets.PGTALK_JZ_SECRETKEY }}
+          PGTALK_LIVESCREENCASTCALLBACKSECRET: ${{ secrets.PGTALK_LIVESCREENCASTCALLBACKSECRET }}
+          PGTALK_LOGIN_PASSWORD: ${{ secrets.PGTALK_LOGIN_PASSWORD }}
+          PGTALK_MASTERSECRET: ${{ secrets.PGTALK_MASTERSECRET }}
+          PGTALK_MONGODB_PASSWORD: ${{ secrets.PGTALK_MONGODB_PASSWORD }}
+          PGTALK_NACOS_PASSWORD: ${{ secrets.PGTALK_NACOS_PASSWORD }}
+          PGTALK_OSS_ACCESSKEYID: ${{ secrets.PGTALK_OSS_ACCESSKEYID }}
+          PGTALK_OSS_ACCESSKEYSECRET: ${{ secrets.PGTALK_OSS_ACCESSKEYSECRET }}
+          PGTALK_PASSWORD: ${{ secrets.PGTALK_PASSWORD }}
+          PGTALK_RABBITMQ_PASSWORD: ${{ secrets.PGTALK_RABBITMQ_PASSWORD }}
+          PGTALK_REDIS_PASSWORD: ${{ secrets.PGTALK_REDIS_PASSWORD }}
+          PGTALK_SECRET: ${{ secrets.PGTALK_SECRET }}
+          PGTALK_SECRETCODE: ${{ secrets.PGTALK_SECRETCODE }}
+          PGTALK_SECRETIV: ${{ secrets.PGTALK_SECRETIV }}
+          PGTALK_SECRETKEY: ${{ secrets.PGTALK_SECRETKEY }}
+          PGTALK_SECRET_KEY: ${{ secrets.PGTALK_SECRET_KEY }}
+          PGTALK_SERVICETOKEN: ${{ secrets.PGTALK_SERVICETOKEN }}
         run: |
           ARGS="--server.port=${{ matrix.port }}"
           ARGS="$ARGS --spring.cloud.nacos.config.server-addr=127.0.0.1:8848 --spring.cloud.nacos.discovery.server-addr=127.0.0.1:8848"
           ARGS="$ARGS --spring.cloud.sentinel.transport.dashboard=127.0.0.1:8719 --spring.boot.admin.client.enabled=false"
           ARGS="$ARGS --management.endpoints.web.exposure.include=health,info --management.endpoint.health.show-details=always"
           ARGS="$ARGS --spring.datasource.url=jdbc:mysql://127.0.0.1:3307/pgtalk?useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true&characterEncoding=utf8"
-          ARGS="$ARGS --spring.datasource.username=root --spring.datasource.password="
-          ARGS="$ARGS --spring.redis.host=127.0.0.1 --spring.redis.port=6379 --spring.redis.password="
-          ARGS="$ARGS --spring.rabbitmq.host=127.0.0.1 --spring.rabbitmq.port=5672 --spring.rabbitmq.username=guest --spring.rabbitmq.password=guest"
+          ARGS="$ARGS --spring.datasource.username=root --spring.datasource.password=${PGTALK_DB_PASSWORD:-}"
+          ARGS="$ARGS --spring.redis.host=127.0.0.1 --spring.redis.port=6379 --spring.redis.password=${PGTALK_REDIS_PASSWORD:-}"
+          ARGS="$ARGS --spring.rabbitmq.host=127.0.0.1 --spring.rabbitmq.port=5672 --spring.rabbitmq.username=guest --spring.rabbitmq.password=${PGTALK_RABBITMQ_PASSWORD:-guest}"
           ARGS="$ARGS --spring.data.mongodb.uri=mongodb://127.0.0.1:27017/pgtalk"
           ARGS="$ARGS --spring.dynamic.tp.enabled=true --spring.dynamic.tp.executors[0].thread-pool-name=asyncTaskExecutor --spring.dynamic.tp.executors[0].core-pool-size=2 --spring.dynamic.tp.executors[0].maximum-pool-size=4 --spring.dynamic.tp.executors[0].queue-capacity=100"
           ARGS="$ARGS --blade.lock.enabled=true --blade.lock.address=redis://127.0.0.1:6379"

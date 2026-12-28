@@ -20,8 +20,9 @@ tasks.withType<JavaCompile> {
 }
 
 dependencies {
-    // MOCK: proprietary bank jars replaced by signature stub (see modules/bank-sdk-mock-stub)
-    api(project(":modules:bank-sdk-mock-stub"))
+    // Real bank SDK jars (2023, expired; Sit authorized inclusion 2026-12-28).
+    // Original coords: com.ctbc.bank:posapi_mac_j_npg:1.0, com.ctbc.bank:newposapi_j_npg:1.0, com.dxc.epos:client:1.0
+    api(files("../../libs/bank/posapi_mac_j_npg.jar", "../../libs/bank/newposapi_j_npg.jar", "../../libs/bank/ApiClient.jar"))
     api(platform("org.springframework.boot:spring-boot-dependencies:2.3.12.RELEASE"))
     api(platform("org.springframework.cloud:spring-cloud-dependencies:Hoxton.SR12"))
     api(platform("io.spring.platform:platform-bom:Cairo-SR8"))

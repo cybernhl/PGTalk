@@ -1,0 +1,939 @@
+[
+ {
+  "artifact": "org.apache.commons:commons-pool2",
+  "used_by": 8,
+  "versions_declared": [
+   "2.8.1"
+  ],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "org.springframework.boot:spring-boot-starter-freemarker",
+  "used_by": 7,
+  "versions_declared": [],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "com.alibaba.cloud:spring-cloud-starter-alibaba-nacos-discovery",
+  "used_by": 6,
+  "versions_declared": [],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "org.projectlombok:lombok",
+  "used_by": 6,
+  "versions_declared": [],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "org.springframework.cloud:spring-cloud-starter-netflix-hystrix",
+  "used_by": 5,
+  "versions_declared": [],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "com.alibaba.cloud:spring-cloud-starter-alibaba-nacos-config",
+  "used_by": 5,
+  "versions_declared": [],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "com.alibaba.nacos:nacos-client",
+  "used_by": 5,
+  "versions_declared": [],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "com.aliyun:aliyun-java-sdk-core",
+  "used_by": 5,
+  "versions_declared": [
+   "4.5.10",
+   "4.5.18"
+  ],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "org.springframework.cloud:spring-cloud-starter-openfeign",
+  "used_by": 4,
+  "versions_declared": [],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "com.qiniu:qiniu-java-sdk",
+  "used_by": 4,
+  "versions_declared": [],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "io.springfox:springfox-swagger2",
+  "used_by": 4,
+  "versions_declared": [],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "io.swagger:swagger-models",
+  "used_by": 4,
+  "versions_declared": [],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "org.springframework.boot:spring-boot-starter-data-redis",
+  "used_by": 3,
+  "versions_declared": [
+   "2.2.0.RELEASE"
+  ],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "com.alibaba:fastjson",
+  "used_by": 3,
+  "versions_declared": [
+   "1.2.83"
+  ],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "de.codecentric:spring-boot-admin-starter-client",
+  "used_by": 3,
+  "versions_declared": [],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "mysql:mysql-connector-java",
+  "used_by": 3,
+  "versions_declared": [],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "com.alibaba:druid-spring-boot-starter",
+  "used_by": 3,
+  "versions_declared": [],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "io.minio:minio",
+  "used_by": 3,
+  "versions_declared": [],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "com.aliyun.oss:aliyun-sdk-oss",
+  "used_by": 3,
+  "versions_declared": [
+   "3.8.0"
+  ],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "org.springframework.cloud:spring-cloud-commons",
+  "used_by": 3,
+  "versions_declared": [],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "com.konghq:unirest-java",
+  "used_by": 3,
+  "versions_declared": [
+   "3.11.09"
+  ],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "com.google.code.gson:gson",
+  "used_by": 3,
+  "versions_declared": [],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "io.github.lyh200:dynamic-tp-spring-cloud-starter-nacos",
+  "used_by": 3,
+  "versions_declared": [
+   "1.0.5"
+  ],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "io.protostuff:protostuff-core",
+  "used_by": 3,
+  "versions_declared": [],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "io.protostuff:protostuff-runtime",
+  "used_by": 3,
+  "versions_declared": [],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "org.springframework.boot:spring-boot-starter-jdbc",
+  "used_by": 3,
+  "versions_declared": [],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "org.springframework.cloud:spring-cloud-starter-security",
+  "used_by": 2,
+  "versions_declared": [],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "org.springframework.cloud:spring-cloud-starter-gateway",
+  "used_by": 2,
+  "versions_declared": [],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "org.springframework.boot:spring-boot-starter-data-redis-reactive",
+  "used_by": 2,
+  "versions_declared": [],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "org.springframework.boot:spring-boot-configuration-processor",
+  "used_by": 2,
+  "versions_declared": [],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "org.flowable:flowable-spring-boot-starter",
+  "used_by": 2,
+  "versions_declared": [
+   "${flowable.version}"
+  ],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "com.oracle:ojdbc7",
+  "used_by": 2,
+  "versions_declared": [],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "org.postgresql:postgresql",
+  "used_by": 2,
+  "versions_declared": [],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "com.qcloud:cos_api",
+  "used_by": 2,
+  "versions_declared": [],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "com.github.qcloudsms:qcloudsms",
+  "used_by": 2,
+  "versions_declared": [],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "com.yunpian.sdk:yunpian-java-sdk",
+  "used_by": 2,
+  "versions_declared": [],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "org.springframework.cloud:spring-cloud-starter-netflix-turbine",
+  "used_by": 2,
+  "versions_declared": [],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "org.springframework.boot:spring-boot-starter-mail",
+  "used_by": 2,
+  "versions_declared": [],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "org.springframework.boot:spring-boot-starter-actuator",
+  "used_by": 2,
+  "versions_declared": [],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "com.xuxueli:xxl-job-core",
+  "used_by": 2,
+  "versions_declared": [],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "com.ctbc.bank:posapi_mac_j_npg",
+  "used_by": 2,
+  "versions_declared": [
+   "1.0"
+  ],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "com.ctbc.bank:newposapi_j_npg",
+  "used_by": 2,
+  "versions_declared": [
+   "1.0"
+  ],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "net.sf.barcode4j:barcode4j-light",
+  "used_by": 2,
+  "versions_declared": [
+   "2.0"
+  ],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "org.im4java:im4java",
+  "used_by": 2,
+  "versions_declared": [
+   "1.4.0"
+  ],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "com.thoughtworks.xstream:xstream",
+  "used_by": 2,
+  "versions_declared": [
+   "1.4.10",
+   "1.4.12"
+  ],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "com.aliyun:aliyun-java-sdk-sts",
+  "used_by": 2,
+  "versions_declared": [
+   "3.0.0"
+  ],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "com.google.zxing:core",
+  "used_by": 2,
+  "versions_declared": [
+   "2.2"
+  ],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "com.google.zxing:javase",
+  "used_by": 2,
+  "versions_declared": [
+   "2.2"
+  ],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "com.baomidou:dynamic-datasource-spring-boot-starter",
+  "used_by": 2,
+  "versions_declared": [
+   "2.5.6"
+  ],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "joda-time:joda-time",
+  "used_by": 2,
+  "versions_declared": [
+   "${joda.time.version}",
+   "2.9.9"
+  ],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "org.apache.commons:commons-lang3",
+  "used_by": 2,
+  "versions_declared": [
+   "${commons.lang3.version}"
+  ],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "com.google.guava:guava",
+  "used_by": 2,
+  "versions_declared": [
+   "18.0"
+  ],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "org.springframework.boot:spring-boot-starter-test",
+  "used_by": 2,
+  "versions_declared": [],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "org.springframework.boot:spring-boot-starter-cache",
+  "used_by": 2,
+  "versions_declared": [],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "com.baomidou:mybatis-plus",
+  "used_by": 2,
+  "versions_declared": [],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "com.alibaba:druid",
+  "used_by": 2,
+  "versions_declared": [],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "org.springframework.security.oauth:spring-security-oauth2",
+  "used_by": 1,
+  "versions_declared": [
+   "2.3.5.RELEASE"
+  ],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "org.springframework.security:spring-security-jwt",
+  "used_by": 1,
+  "versions_declared": [],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "com.github.whvcse:easy-captcha",
+  "used_by": 1,
+  "versions_declared": [],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "de.codecentric:spring-boot-admin-starter-server",
+  "used_by": 1,
+  "versions_declared": [],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "com.taobao:taobao-sdk",
+  "used_by": 1,
+  "versions_declared": [
+   "20201116"
+  ],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "org.springframework.boot:spring-boot-starter-thymeleaf",
+  "used_by": 1,
+  "versions_declared": [],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "net.sourceforge.nekohtml:nekohtml",
+  "used_by": 1,
+  "versions_declared": [],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "org.liquibase:liquibase-core",
+  "used_by": 1,
+  "versions_declared": [],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "org.flowable:flowable-ui-modeler-rest",
+  "used_by": 1,
+  "versions_declared": [
+   "${flowable.version}"
+  ],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "org.flowable:flowable-json-converter",
+  "used_by": 1,
+  "versions_declared": [
+   "${flowable.version}"
+  ],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "com.github.xiaoymin:knife4j-aggregation-spring-boot-starter",
+  "used_by": 1,
+  "versions_declared": [],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "org.springframework.cloud:spring-cloud-starter-netflix-hystrix-dashboard",
+  "used_by": 1,
+  "versions_declared": [],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "org.mybatis.spring.boot:mybatis-spring-boot-starter",
+  "used_by": 1,
+  "versions_declared": [
+   "${mybatis-spring-boot-starter.version}"
+  ],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "org.springframework:spring-web",
+  "used_by": 1,
+  "versions_declared": [
+   "5.2.16.RELEASE"
+  ],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "com.github.xiaoymin:knife4j-spring-ui",
+  "used_by": 1,
+  "versions_declared": [],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "com.dxc.epos:client",
+  "used_by": 1,
+  "versions_declared": [
+   "1.0"
+  ],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "org.springframework:spring-test",
+  "used_by": 1,
+  "versions_declared": [],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "com.tencentcloudapi:tencentcloud-sdk-java",
+  "used_by": 1,
+  "versions_declared": [
+   "3.0.95"
+  ],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "com.googlecode.libphonenumber:libphonenumber",
+  "used_by": 1,
+  "versions_declared": [
+   "8.12.46"
+  ],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "bouncycastle:bcprov-jdk15",
+  "used_by": 1,
+  "versions_declared": [
+   "140"
+  ],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "org.springframework.boot:spring-boot-starter-websocket",
+  "used_by": 1,
+  "versions_declared": [],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "org.apache.axis:axis",
+  "used_by": 1,
+  "versions_declared": [
+   "1.4"
+  ],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "javax.xml.rpc:javax.xml.rpc-api",
+  "used_by": 1,
+  "versions_declared": [
+   "1.1.2"
+  ],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "commons-discovery:commons-discovery",
+  "used_by": 1,
+  "versions_declared": [
+   "0.2"
+  ],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "wsdl4j:wsdl4j",
+  "used_by": 1,
+  "versions_declared": [
+   "1.4"
+  ],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "com.jcraft:jsch",
+  "used_by": 1,
+  "versions_declared": [
+   "0.1.55"
+  ],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "org.apache.commons:commons-csv",
+  "used_by": 1,
+  "versions_declared": [
+   "1.4"
+  ],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "org.springframework.boot:spring-boot-starter-amqp",
+  "used_by": 1,
+  "versions_declared": [],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "com.corundumstudio.socketio:netty-socketio",
+  "used_by": 1,
+  "versions_declared": [
+   "1.7.19"
+  ],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "io.socket:socket.io-client",
+  "used_by": 1,
+  "versions_declared": [
+   "2.0.1"
+  ],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "cn.jpush.api:jpush-client",
+  "used_by": 1,
+  "versions_declared": [
+   "3.4.8"
+  ],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "com.google.firebase:firebase-admin",
+  "used_by": 1,
+  "versions_declared": [
+   "6.14.0"
+  ],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "commons-configuration:commons-configuration",
+  "used_by": 1,
+  "versions_declared": [
+   "1.9"
+  ],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "com.urbanairship:java-client",
+  "used_by": 1,
+  "versions_declared": [
+   "6.1.0"
+  ],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "com.eatthepath:pushy",
+  "used_by": 1,
+  "versions_declared": [
+   "0.14.2"
+  ],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "com.aliyun:aliyun-java-sdk-mpaas",
+  "used_by": 1,
+  "versions_declared": [
+   "1.0.0.0"
+  ],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "io.github.openfeign:feign-okhttp",
+  "used_by": 1,
+  "versions_declared": [],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "com.alibaba.cloud:spring-cloud-starter-alibaba-sentinel",
+  "used_by": 1,
+  "versions_declared": [],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "com.baomidou:mybatis-plus-boot-starter",
+  "used_by": 1,
+  "versions_declared": [],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "com.microsoft.sqlserver:mssql-jdbc",
+  "used_by": 1,
+  "versions_declared": [],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "org.springframework.boot:spring-boot-starter-web",
+  "used_by": 1,
+  "versions_declared": [],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "org.springframework.boot:spring-boot-starter-undertow",
+  "used_by": 1,
+  "versions_declared": [],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "org.springframework.boot:spring-boot-starter-log4j2",
+  "used_by": 1,
+  "versions_declared": [],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "com.lmax:disruptor",
+  "used_by": 1,
+  "versions_declared": [],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "com.fasterxml.jackson.datatype:jackson-datatype-jsr310",
+  "used_by": 1,
+  "versions_declared": [],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "com.fasterxml.jackson.module:jackson-module-jaxb-annotations",
+  "used_by": 1,
+  "versions_declared": [],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "org.springframework.boot:spring-boot-starter-validation",
+  "used_by": 1,
+  "versions_declared": [],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "org.springframework.cloud:spring-cloud-context",
+  "used_by": 1,
+  "versions_declared": [],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "com.baomidou:mybatis-plus-generator",
+  "used_by": 1,
+  "versions_declared": [],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "com.baomidou:mybatis-plus-extension",
+  "used_by": 1,
+  "versions_declared": [],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "org.apache.velocity:velocity",
+  "used_by": 1,
+  "versions_declared": [
+   "1.7"
+  ],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "net.sf.ehcache:ehcache",
+  "used_by": 1,
+  "versions_declared": [
+   "2.10.5"
+  ],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "com.alibaba:easyexcel",
+  "used_by": 1,
+  "versions_declared": [],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "com.squareup.okhttp3:okhttp",
+  "used_by": 1,
+  "versions_declared": [],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "com.squareup.okhttp3:logging-interceptor",
+  "used_by": 1,
+  "versions_declared": [],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "org.jsoup:jsoup",
+  "used_by": 1,
+  "versions_declared": [],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "com.google.code.findbugs:jsr305",
+  "used_by": 1,
+  "versions_declared": [],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "io.jsonwebtoken:jjwt-impl",
+  "used_by": 1,
+  "versions_declared": [],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "io.jsonwebtoken:jjwt-jackson",
+  "used_by": 1,
+  "versions_declared": [],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "net.logstash.logback:logstash-logback-encoder",
+  "used_by": 1,
+  "versions_declared": [],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "org.codehaus.janino:janino",
+  "used_by": 1,
+  "versions_declared": [],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "org.hibernate.validator:hibernate-validator",
+  "used_by": 1,
+  "versions_declared": [],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "io.micrometer:micrometer-core",
+  "used_by": 1,
+  "versions_declared": [],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "io.micrometer:micrometer-registry-prometheus",
+  "used_by": 1,
+  "versions_declared": [],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "com.alibaba.csp:sentinel-core",
+  "used_by": 1,
+  "versions_declared": [],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "org.springframework.boot:spring-boot-starter-data-mongodb",
+  "used_by": 1,
+  "versions_declared": [],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "org.springframework.boot:spring-boot-starter-json",
+  "used_by": 1,
+  "versions_declared": [],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "org.mybatis:mybatis-spring",
+  "used_by": 1,
+  "versions_declared": [],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "org.mybatis:mybatis",
+  "used_by": 1,
+  "versions_declared": [],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "org.mybatis:mybatis-typehandlers-jsr310",
+  "used_by": 1,
+  "versions_declared": [],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "com.huaweicloud:esdk-obs-java",
+  "used_by": 1,
+  "versions_declared": [],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "org.springframework.boot:spring-boot-starter-webflux",
+  "used_by": 1,
+  "versions_declared": [],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "org.redisson:redisson",
+  "used_by": 1,
+  "versions_declared": [],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "com.bstek.ureport:ureport2-console",
+  "used_by": 1,
+  "versions_declared": [
+   "2.2.9"
+  ],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "org.springframework.cloud:spring-cloud-starter-netflix-ribbon",
+  "used_by": 1,
+  "versions_declared": [],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "com.fasterxml.jackson.core:jackson-databind",
+  "used_by": 1,
+  "versions_declared": [],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "me.zhyd.oauth:JustAuth",
+  "used_by": 1,
+  "versions_declared": [],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "org.apache.httpcomponents:httpclient",
+  "used_by": 1,
+  "versions_declared": [],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "com.github.xiaoymin:knife4j-micro-spring-boot-starter",
+  "used_by": 1,
+  "versions_declared": [],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "org.springframework.cloud:spring-cloud-starter-zipkin",
+  "used_by": 1,
+  "versions_declared": [],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "com.alibaba.cloud:spring-cloud-starter-alibaba-seata",
+  "used_by": 1,
+  "versions_declared": [],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "io.seata:seata-spring-boot-starter",
+  "used_by": 1,
+  "versions_declared": [],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "org.springframework.boot:spring-boot-starter-aop",
+  "used_by": 1,
+  "versions_declared": [],
+  "origin": "unknown"
+ },
+ {
+  "artifact": "org.springframework.retry:spring-retry",
+  "used_by": 1,
+  "versions_declared": [],
+  "origin": "unknown"
+ }
+]

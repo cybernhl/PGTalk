@@ -1,0 +1,53 @@
+#数据源配置
+spring:
+  datasource:
+    url: ${blade.datasource.prod.url}
+    username: ${blade.datasource.prod.username}
+    password: ${PGTALK_PASSWORD:dummy}
+  zipkin:
+    enabled: false
+
+sliderVerification:
+  appId: 2084444769
+  appSecret: ${PGTALK_APPSECRET:dummy}
+
+sms:
+  expireTime: 5
+  length: 6
+  countLimit: 50
+
+aliyun:
+  sts:
+    accessKeyID: ${PGTALK_ACCESSKEYID:dummy}
+    accessKeySecret: ${PGTALK_ACCESSKEYSECRET:dummy}
+    roleArn: acs:ram::1075858293886847:role/aliyunosstokengeneratorrole
+    roleSessionName: external-username
+    tokenExpireTime: 3600
+  oss:
+    bucketName: fubishi
+    cdnUrl: https://cdn.pgtalk.com
+    domain: https://fubishi.oss-accelerate.aliyuncs.com
+    endPoint: https://oss-accelerate.aliyuncs.com
+    prefix: pgtalk
+
+google:
+  cloud:
+    storage:
+      cdnUrl: https://gcdn.pgtalk.com
+      domain: https://storage.googleapis.com
+      storageBucket: pgtalk-tw
+      apiKey: ${PGTALK_APIKEY:dummy}
+      authDomain: pgtalk-ccc78.firebaseapp.com
+      databaseURL: https://pgtalk-ccc78.firebaseio.com
+
+live:
+  robot:
+    currentNum: 10000
+    filePath: live-avatar
+    prefix: pgtalk_head_icon_
+    digits: 7
+    length: 3
+    suffix: jpeg
+
+im:
+  imServiceUrl: meta.pgtalk.com:9092
