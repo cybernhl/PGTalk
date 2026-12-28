@@ -1,0 +1,2 @@
+module=blade-flow http_probe_ok=1
+SMOKE OK
