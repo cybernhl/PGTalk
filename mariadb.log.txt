@@ -1,0 +1,81 @@
+[05:58:34] State: DOWNLOADING
+[05:58:34] Checking MariaDB 11.4.5 binaries...
+[DependencyChecker] Checking dependencies. Local lib dir: /home/runner/.mariadb4j/bin/11.4.5/linux-x64/libs
+[DependencyChecker] Found library libncurses.so.5 in local lib dir: /home/runner/.mariadb4j/bin/11.4.5/linux-x64/libs/libncurses.so.5
+[DependencyChecker] Found library libssl.so.1.1 in local lib dir: /home/runner/.mariadb4j/bin/11.4.5/linux-x64/libs/libssl.so.1.1
+[DependencyChecker] All OS dependencies satisfied.
+[05:58:34] State: STARTING
+[DependencyChecker] Checking dependencies. Local lib dir: /home/runner/.mariadb4j/bin/11.4.5/linux-x64/libs
+[DependencyChecker] Found library libncurses.so.5 in local lib dir: /home/runner/.mariadb4j/bin/11.4.5/linux-x64/libs/libncurses.so.5
+[DependencyChecker] Found library libssl.so.1.1 in local lib dir: /home/runner/.mariadb4j/bin/11.4.5/linux-x64/libs/libssl.so.1.1
+[DependencyChecker] All OS dependencies satisfied.
+[05:58:34] Starting 'CLI' MariaDB 11.4.5 on port 3307 (charset utf8mb4, preset NORMAL, buffer pool 256M, max connections 100), data dir /home/runner/work/PGTalk/PGTalk/.mariadb4j/data
+SLF4J(W): No SLF4J providers were found.
+SLF4J(W): Defaulting to no-operation (NOP) logger implementation
+SLF4J(W): See https://www.slf4j.org/codes.html#noProviders for further details.
+[05:58:34] [mariadbd] Installing MariaDB/MySQL system tables in '/home/runner/work/PGTalk/PGTalk/.mariadb4j/data' ...
+[05:58:34] [mariadbd] OK
+[05:58:34] [mariadbd] 
+[05:58:34] [mariadbd] To start mariadbd at boot time you have to copy
+[05:58:34] [mariadbd] support-files/mariadb.service to the right place for your system
+[05:58:34] [mariadbd] 
+[05:58:34] [mariadbd] 
+[05:58:34] [mariadbd] Two all-privilege accounts were created.
+[05:58:34] [mariadbd] One is root@localhost, it has no password, but you need to
+[05:58:34] [mariadbd] be system 'root' user to connect. Use, for example, sudo mysql
+[05:58:34] [mariadbd] The second is runner@localhost, it has no password either, but
+[05:58:34] [mariadbd] you need to be the system 'runner' user to connect.
+[05:58:34] [mariadbd] After connecting you can set the password, if you would need to be
+[05:58:34] [mariadbd] able to connect as any of these users with a password and without sudo
+[05:58:34] [mariadbd] 
+[05:58:34] [mariadbd] See the MariaDB Knowledgebase at https://mariadb.com/kb
+[05:58:34] [mariadbd] 
+[05:58:34] [mariadbd] You can start the MariaDB daemon with:
+[05:58:34] [mariadbd] cd '/home/runner/.mariadb4j/bin/11.4.5/linux-x64/ch/vorburger/mariadb4j/mariadb-11.4.5/linux' ; /home/runner/.mariadb4j/bin/11.4.5/linux-x64/ch/vorburger/mariadb4j/mariadb-11.4.5/linux/bin/mariadbd-safe --datadir='/home/runner/work/PGTalk/PGTalk/.mariadb4j/data'
+[05:58:34] [mariadbd] 
+[05:58:34] [mariadbd] You can test the MariaDB daemon with mariadb-test-run.pl
+[05:58:34] [mariadbd] cd '/home/runner/.mariadb4j/bin/11.4.5/linux-x64/ch/vorburger/mariadb4j/mariadb-11.4.5/linux/mariadb-test' ; perl mariadb-test-run.pl
+[05:58:34] [mariadbd] 
+[05:58:34] [mariadbd] Please report any problems at https://mariadb.org/jira
+[05:58:34] [mariadbd] 
+[05:58:34] [mariadbd] The latest information about MariaDB is available at https://mariadb.org/.
+[05:58:34] [mariadbd] 
+[05:58:34] [mariadbd] Consider joining MariaDB's strong and vibrant community:
+[05:58:34] [mariadbd] https://mariadb.org/get-involved/
+[05:58:34] [mariadbd] 
+[05:58:35] [mariadbd] 2026-12-28  5:58:35 0 [Note] Starting MariaDB 11.4.5-MariaDB source revision 0771110266ff5c04216af4bf1243c65f8c67ccf4 server_uid ep0hMezgO1G4WdjUBZMqPMx9NV0= as process 3901
+[05:58:35] [mariadbd] 2026-12-28  5:58:35 0 [Note] InnoDB: Compressed tables use zlib 1.3.1
+[05:58:35] [mariadbd] 2026-12-28  5:58:35 0 [Note] InnoDB: Number of transaction pools: 1
+[05:58:35] [mariadbd] 2026-12-28  5:58:35 0 [Note] InnoDB: Using crc32 + pclmulqdq instructions
+[05:58:35] [mariadbd] 2026-12-28  5:58:35 0 [Note] InnoDB: Using Linux native AIO
+[05:58:35] [mariadbd] 2026-12-28  5:58:35 0 [Note] InnoDB: Initializing buffer pool, total size = 256.000MiB, chunk size = 4.000MiB
+[05:58:35] [mariadbd] 2026-12-28  5:58:35 0 [Note] InnoDB: Initialized memory pressure event listener
+[05:58:35] [mariadbd] 2026-12-28  5:58:35 0 [Note] InnoDB: Completed initialization of buffer pool
+[05:58:35] [mariadbd] 2026-12-28  5:58:35 0 [Note] InnoDB: File system buffers for log disabled (block size=4096 bytes)
+[05:58:35] [mariadbd] 2026-12-28  5:58:35 0 [Note] InnoDB: End of log at LSN=46316
+[05:58:35] [mariadbd] 2026-12-28  5:58:35 0 [Note] InnoDB: Opened 3 undo tablespaces
+[05:58:35] [mariadbd] 2026-12-28  5:58:35 0 [Note] InnoDB: 128 rollback segments in 3 undo tablespaces are active.
+[05:58:35] [mariadbd] 2026-12-28  5:58:35 0 [Note] InnoDB: Setting file './ibtmp1' size to 12.000MiB. Physically writing the file full; Please wait ...
+[05:58:35] [mariadbd] 2026-12-28  5:58:35 0 [Note] InnoDB: File './ibtmp1' size is now 12.000MiB.
+[05:58:35] [mariadbd] 2026-12-28  5:58:35 0 [Note] InnoDB: log sequence number 46316; transaction id 14
+[05:58:35] [mariadbd] 2026-12-28  5:58:35 0 [Note] InnoDB: Loading buffer pool(s) from /home/runner/work/PGTalk/PGTalk/.mariadb4j/data/ib_buffer_pool
+[05:58:35] [mariadbd] 2026-12-28  5:58:35 0 [Note] Plugin 'FEEDBACK' is disabled.
+[05:58:35] [mariadbd] 2026-12-28  5:58:35 0 [Note] Plugin 'wsrep-provider' is disabled.
+[05:58:35] [mariadbd] 2026-12-28  5:58:35 0 [Note] InnoDB: Buffer pool(s) load completed at 261228  5:58:35
+[05:58:36] [mariadbd] 2026-12-28  5:58:36 0 [Note] Server socket created on IP: '0.0.0.0'.
+[05:58:36] [mariadbd] 2026-12-28  5:58:36 0 [Note] Server socket created on IP: '::'.
+[05:58:36] [mariadbd] 2026-12-28  5:58:36 0 [Note] /home/runner/.mariadb4j/bin/11.4.5/linux-x64/ch/vorburger/mariadb4j/mariadb-11.4.5/linux/bin/mariadbd: ready for connections.
+[05:58:36] [mariadbd] Version: '11.4.5-MariaDB'  socket: '/tmp/MariaDB4j.3307.sock'  port: 3307  MariaDB Server
+[05:58:36] State: RUNNING
+[INFO] Instance 'CLI' started at port 3307
+[05:58:36] Ensured database exists: pgtalk
+Load (1/1): schema-bladex.sql
+[05:58:36] Load SQL (1/1): /home/runner/work/PGTalk/PGTalk/db/schema-bladex.sql
+[05:58:36] Server version: 11.4.5-MariaDB, tables in 'pgtalk': 0
+[05:58:36] Load SQL OK: schema-bladex.sql
+[05:58:36] Load SQL finished: 1 file(s) into 'pgtalk'.
+Loaded 1 SQL file(s) into 'pgtalk'.
+MariaDB 11.4.5 running: jdbc:mariadb://localhost:3307/pgtalk (user root, empty password)
+Press Ctrl+C to stop.
+[05:58:37] [mariadbd] 2026-12-28  5:58:37 9 [Warning] Aborted connection 9 to db: 'unconnected' user: 'unauthenticated' host: 'localhost' (This connection closed normally without authentication)
+[05:58:37] Server version: 11.4.5-MariaDB, tables in 'pgtalk': 67
