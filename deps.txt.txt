@@ -1,0 +1,1322 @@
+
+Welcome to Gradle 7.6.4!
+
+Here are the highlights of this release:
+ - Added support for Java 19.
+ - Introduced `--rerun` flag for individual task rerun.
+ - Improved dependency block for test suites to be strongly typed.
+ - Added a pluggable system for Java toolchains provisioning.
+
+For more details see https://docs.gradle.org/7.6.4/release-notes.html
+
+Starting a Gradle Daemon (subsequent builds will be faster)
+
+> Task :modules:blade-swagger:dependencyInsight
+org.springframework.boot:spring-boot:2.3.12.RELEASE
+  Variant runtimeElements:
+    | Attribute Name                      | Provided     | Requested    |
+    |-------------------------------------|--------------|--------------|
+    | org.gradle.status                   | release      |              |
+    | org.jetbrains.kotlin.localToProject | public       |              |
+    | org.jetbrains.kotlin.platform.type  | jvm          |              |
+    | org.gradle.category                 | library      | library      |
+    | org.gradle.dependency.bundling      | external     | external     |
+    | org.gradle.jvm.version              | 8            | 8            |
+    | org.gradle.libraryelements          | jar          | jar          |
+    | org.gradle.usage                    | java-runtime | java-runtime |
+    | org.gradle.jvm.environment          |              | standard-jvm |
+   Selection reasons:
+      - Selected by rule: original Maven dependencyManagement spring.boot.version
+      - By constraint
+
+org.springframework.boot:spring-boot:2.3.12.RELEASE
++--- org.springframework.boot:spring-boot-actuator:2.3.12.RELEASE
+|    +--- org.springframework.boot:spring-boot-dependencies:2.3.12.RELEASE
+|    |    +--- runtimeClasspath
+|    |    +--- project :modules:blade-common
+|    |    |    \--- runtimeClasspath
+|    |    +--- project :modules:blade-core-cloud
+|    |    |    \--- runtimeClasspath
+|    |    +--- project :modules:blade-starter-metrics
+|    |    |    \--- runtimeClasspath
+|    |    +--- project :modules:blade-core-context
+|    |    |    \--- project :modules:blade-core-cloud (*)
+|    |    +--- project :modules:blade-starter-auth
+|    |    |    \--- project :modules:blade-core-cloud (*)
+|    |    +--- project :modules:blade-core-tool
+|    |    |    +--- project :modules:blade-core-context (*)
+|    |    |    \--- project :modules:blade-starter-auth (*)
+|    |    +--- project :modules:blade-core-launch
+|    |    |    +--- project :modules:blade-common (*)
+|    |    |    \--- project :modules:blade-core-tool (*)
+|    |    +--- project :modules:blade-starter-ribbon
+|    |    |    \--- project :modules:blade-common (*)
+|    |    \--- project :modules:blade-starter-jwt
+|    |         \--- project :modules:blade-starter-auth (*)
+|    +--- io.spring.platform:platform-bom:Cairo-SR8 (requested org.springframework.boot:spring-boot-actuator:2.0.9.RELEASE)
+|    |    +--- runtimeClasspath
+|    |    +--- project :modules:blade-common (*)
+|    |    +--- project :modules:blade-core-cloud (*)
+|    |    +--- project :modules:blade-starter-metrics (*)
+|    |    +--- project :modules:blade-core-context (*)
+|    |    +--- project :modules:blade-starter-auth (*)
+|    |    +--- project :modules:blade-core-tool (*)
+|    |    +--- project :modules:blade-core-launch (*)
+|    |    +--- project :modules:blade-starter-ribbon (*)
+|    |    \--- project :modules:blade-starter-jwt (*)
+|    \--- org.springframework.boot:spring-boot-actuator-autoconfigure:2.3.12.RELEASE
+|         +--- org.springframework.boot:spring-boot-dependencies:2.3.12.RELEASE (*)
+|         +--- io.spring.platform:platform-bom:Cairo-SR8 (requested org.springframework.boot:spring-boot-actuator-autoconfigure:2.0.9.RELEASE) (*)
+|         \--- org.springframework.boot:spring-boot-starter-actuator:2.3.12.RELEASE
+|              +--- project :modules:blade-core-cloud (*)
+|              +--- org.springframework.boot:spring-boot-dependencies:2.3.12.RELEASE (*)
+|              +--- io.spring.platform:platform-bom:Cairo-SR8 (requested org.springframework.boot:spring-boot-starter-actuator:2.0.9.RELEASE) (*)
+|              \--- de.codecentric:spring-boot-admin-client:2.3.1 (requested org.springframework.boot:spring-boot-starter-actuator:2.3.4.RELEASE)
+|                   \--- de.codecentric:spring-boot-admin-starter-client:2.3.1
+|                        \--- project :modules:blade-core-cloud (*)
++--- org.springframework.boot:spring-boot-actuator-autoconfigure:2.3.12.RELEASE (*)
++--- org.springframework.boot:spring-boot-autoconfigure:2.3.12.RELEASE
+|    +--- org.springframework.boot:spring-boot-dependencies:2.3.12.RELEASE (*)
+|    +--- io.spring.platform:platform-bom:Cairo-SR8 (requested org.springframework.boot:spring-boot-autoconfigure:2.0.9.RELEASE) (*)
+|    +--- org.springframework.boot:spring-boot-actuator-autoconfigure:2.3.12.RELEASE (*)
+|    +--- org.springframework.boot:spring-boot-starter:2.3.12.RELEASE
+|    |    +--- org.springframework.boot:spring-boot-dependencies:2.3.12.RELEASE (*)
+|    |    +--- io.spring.platform:platform-bom:Cairo-SR8 (requested org.springframework.boot:spring-boot-starter:2.0.9.RELEASE) (*)
+|    |    +--- de.codecentric:spring-boot-admin-client:2.3.1 (requested org.springframework.boot:spring-boot-starter:2.3.4.RELEASE) (*)
+|    |    +--- org.springframework.boot:spring-boot-starter-actuator:2.3.12.RELEASE (*)
+|    |    +--- org.springframework.boot:spring-boot-starter-web:2.3.12.RELEASE
+|    |    |    +--- project :modules:blade-core-launch (*)
+|    |    |    +--- org.springframework.boot:spring-boot-dependencies:2.3.12.RELEASE (*)
+|    |    |    \--- io.spring.platform:platform-bom:Cairo-SR8 (requested org.springframework.boot:spring-boot-starter-web:2.0.9.RELEASE) (*)
+|    |    +--- org.springframework.boot:spring-boot-starter-json:2.3.12.RELEASE
+|    |    |    +--- org.springframework.boot:spring-boot-dependencies:2.3.12.RELEASE (*)
+|    |    |    +--- io.spring.platform:platform-bom:Cairo-SR8 (requested org.springframework.boot:spring-boot-starter-json:2.0.9.RELEASE) (*)
+|    |    |    \--- org.springframework.boot:spring-boot-starter-web:2.3.12.RELEASE (*)
+|    |    +--- org.springframework.cloud:spring-cloud-starter:2.2.9.RELEASE
+|    |    |    +--- org.springframework.cloud:spring-cloud-dependencies:Hoxton.SR12
+|    |    |    |    +--- runtimeClasspath
+|    |    |    |    +--- project :modules:blade-common (*)
+|    |    |    |    +--- project :modules:blade-core-cloud (*)
+|    |    |    |    +--- project :modules:blade-starter-metrics (*)
+|    |    |    |    +--- project :modules:blade-core-context (*)
+|    |    |    |    +--- project :modules:blade-starter-auth (*)
+|    |    |    |    +--- project :modules:blade-core-tool (*)
+|    |    |    |    +--- project :modules:blade-core-launch (*)
+|    |    |    |    +--- project :modules:blade-starter-ribbon (*)
+|    |    |    |    \--- project :modules:blade-starter-jwt (*)
+|    |    |    +--- org.springframework.cloud:spring-cloud-starter-netflix-hystrix:2.2.9.RELEASE
+|    |    |    |    +--- project :modules:blade-core-cloud (*)
+|    |    |    |    \--- org.springframework.cloud:spring-cloud-dependencies:Hoxton.SR12 (*)
+|    |    |    +--- org.springframework.cloud:spring-cloud-starter-openfeign:2.2.9.RELEASE
+|    |    |    |    +--- project :modules:blade-core-cloud (*)
+|    |    |    |    \--- org.springframework.cloud:spring-cloud-dependencies:Hoxton.SR12 (*)
+|    |    |    +--- org.springframework.cloud:spring-cloud-starter-netflix-ribbon:2.2.9.RELEASE
+|    |    |    |    +--- project :modules:blade-starter-ribbon (*)
+|    |    |    |    +--- org.springframework.cloud:spring-cloud-dependencies:Hoxton.SR12 (*)
+|    |    |    |    \--- com.alibaba.cloud:spring-cloud-starter-alibaba-nacos-discovery:2.2.7.RELEASE
+|    |    |    |         +--- project :modules:blade-core-cloud (*)
+|    |    |    |         \--- project :modules:blade-starter-ribbon (*)
+|    |    |    \--- org.springframework.cloud:spring-cloud-starter-netflix-archaius:2.2.9.RELEASE
+|    |    |         +--- org.springframework.cloud:spring-cloud-dependencies:Hoxton.SR12 (*)
+|    |    |         +--- org.springframework.cloud:spring-cloud-starter-netflix-hystrix:2.2.9.RELEASE (*)
+|    |    |         \--- org.springframework.cloud:spring-cloud-starter-netflix-ribbon:2.2.9.RELEASE (*)
+|    |    +--- org.springframework.boot:spring-boot-starter-validation:2.3.12.RELEASE
+|    |    |    +--- project :modules:blade-core-tool (*)
+|    |    |    +--- org.springframework.boot:spring-boot-dependencies:2.3.12.RELEASE (*)
+|    |    |    \--- io.spring.platform:platform-bom:Cairo-SR8 (requested org.springframework.boot:spring-boot-starter-validation:2.0.9.RELEASE) (*)
+|    |    +--- org.springframework.boot:spring-boot-starter-data-redis:2.3.12.RELEASE
+|    |    |    +--- project :modules:blade-starter-jwt (*)
+|    |    |    +--- org.springframework.boot:spring-boot-dependencies:2.3.12.RELEASE (*)
+|    |    |    \--- io.spring.platform:platform-bom:Cairo-SR8 (requested org.springframework.boot:spring-boot-starter-data-redis:2.0.9.RELEASE) (*)
+|    |    \--- org.springframework.boot:spring-boot-starter-aop:2.3.12.RELEASE
+|    |         +--- project :modules:blade-core-cloud (*)
+|    |         +--- project :modules:blade-starter-metrics (*)
+|    |         +--- project :modules:blade-core-context (*)
+|    |         +--- project :modules:blade-starter-auth (*)
+|    |         +--- project :modules:blade-core-tool (*)
+|    |         +--- project :modules:blade-core-launch (*)
+|    |         +--- project :modules:blade-starter-ribbon (*)
+|    |         +--- project :modules:blade-starter-jwt (*)
+|    |         +--- org.springframework.boot:spring-boot-dependencies:2.3.12.RELEASE (*)
+|    |         +--- io.spring.platform:platform-bom:Cairo-SR8 (requested org.springframework.boot:spring-boot-starter-aop:2.0.9.RELEASE) (*)
+|    |         +--- org.springframework.cloud:spring-cloud-netflix-hystrix:2.2.9.RELEASE
+|    |         |    +--- org.springframework.cloud:spring-cloud-dependencies:Hoxton.SR12 (*)
+|    |         |    \--- org.springframework.cloud:spring-cloud-starter-netflix-hystrix:2.2.9.RELEASE (*)
+|    |         \--- org.springframework.cloud:spring-cloud-openfeign-core:2.2.9.RELEASE
+|    |              +--- org.springframework.cloud:spring-cloud-dependencies:Hoxton.SR12 (*)
+|    |              \--- org.springframework.cloud:spring-cloud-starter-openfeign:2.2.9.RELEASE (*)
+|    +--- org.springframework.cloud:spring-cloud-netflix-hystrix:2.2.9.RELEASE (*)
+|    \--- org.springframework.cloud:spring-cloud-openfeign-core:2.2.9.RELEASE (*)
++--- org.springframework.boot:spring-boot-dependencies:2.3.12.RELEASE (*)
+\--- org.springframework.boot:spring-boot-starter:2.3.12.RELEASE (*)
+
+org.springframework.boot:spring-boot:2.0.9.RELEASE -> 2.3.12.RELEASE
+\--- io.spring.platform:platform-bom:Cairo-SR8
+     +--- runtimeClasspath
+     +--- project :modules:blade-common
+     |    \--- runtimeClasspath
+     +--- project :modules:blade-core-cloud
+     |    \--- runtimeClasspath
+     +--- project :modules:blade-starter-metrics
+     |    \--- runtimeClasspath
+     +--- project :modules:blade-core-context
+     |    \--- project :modules:blade-core-cloud (*)
+     +--- project :modules:blade-starter-auth
+     |    \--- project :modules:blade-core-cloud (*)
+     +--- project :modules:blade-core-tool
+     |    +--- project :modules:blade-core-context (*)
+     |    \--- project :modules:blade-starter-auth (*)
+     +--- project :modules:blade-core-launch
+     |    +--- project :modules:blade-common (*)
+     |    \--- project :modules:blade-core-tool (*)
+     +--- project :modules:blade-starter-ribbon
+     |    \--- project :modules:blade-common (*)
+     \--- project :modules:blade-starter-jwt
+          \--- project :modules:blade-starter-auth (*)
+
+org.springframework.boot:spring-boot-actuator:2.3.12.RELEASE
+  Variant runtimeElements:
+    | Attribute Name                 | Provided     | Requested    |
+    |--------------------------------|--------------|--------------|
+    | org.gradle.status              | release      |              |
+    | org.gradle.category            | library      | library      |
+    | org.gradle.dependency.bundling | external     | external     |
+    | org.gradle.jvm.version         | 8            | 8            |
+    | org.gradle.libraryelements     | jar          | jar          |
+    | org.gradle.usage               | java-runtime | java-runtime |
+    | org.gradle.jvm.environment     |              | standard-jvm |
+   Selection reasons:
+      - Selected by rule: original Maven dependencyManagement spring.boot.version
+      - By constraint
+
+org.springframework.boot:spring-boot-actuator:2.3.12.RELEASE
++--- org.springframework.boot:spring-boot-actuator-autoconfigure:2.3.12.RELEASE
+|    +--- org.springframework.boot:spring-boot-dependencies:2.3.12.RELEASE
+|    |    +--- runtimeClasspath
+|    |    +--- project :modules:blade-common
+|    |    |    \--- runtimeClasspath
+|    |    +--- project :modules:blade-core-cloud
+|    |    |    \--- runtimeClasspath
+|    |    +--- project :modules:blade-starter-metrics
+|    |    |    \--- runtimeClasspath
+|    |    +--- project :modules:blade-core-context
+|    |    |    \--- project :modules:blade-core-cloud (*)
+|    |    +--- project :modules:blade-starter-auth
+|    |    |    \--- project :modules:blade-core-cloud (*)
+|    |    +--- project :modules:blade-core-tool
+|    |    |    +--- project :modules:blade-core-context (*)
+|    |    |    \--- project :modules:blade-starter-auth (*)
+|    |    +--- project :modules:blade-core-launch
+|    |    |    +--- project :modules:blade-common (*)
+|    |    |    \--- project :modules:blade-core-tool (*)
+|    |    +--- project :modules:blade-starter-ribbon
+|    |    |    \--- project :modules:blade-common (*)
+|    |    \--- project :modules:blade-starter-jwt
+|    |         \--- project :modules:blade-starter-auth (*)
+|    +--- io.spring.platform:platform-bom:Cairo-SR8 (requested org.springframework.boot:spring-boot-actuator-autoconfigure:2.0.9.RELEASE)
+|    |    +--- runtimeClasspath
+|    |    +--- project :modules:blade-common (*)
+|    |    +--- project :modules:blade-core-cloud (*)
+|    |    +--- project :modules:blade-starter-metrics (*)
+|    |    +--- project :modules:blade-core-context (*)
+|    |    +--- project :modules:blade-starter-auth (*)
+|    |    +--- project :modules:blade-core-tool (*)
+|    |    +--- project :modules:blade-core-launch (*)
+|    |    +--- project :modules:blade-starter-ribbon (*)
+|    |    \--- project :modules:blade-starter-jwt (*)
+|    \--- org.springframework.boot:spring-boot-starter-actuator:2.3.12.RELEASE
+|         +--- project :modules:blade-core-cloud (*)
+|         +--- org.springframework.boot:spring-boot-dependencies:2.3.12.RELEASE (*)
+|         +--- io.spring.platform:platform-bom:Cairo-SR8 (requested org.springframework.boot:spring-boot-starter-actuator:2.0.9.RELEASE) (*)
+|         \--- de.codecentric:spring-boot-admin-client:2.3.1 (requested org.springframework.boot:spring-boot-starter-actuator:2.3.4.RELEASE)
+|              \--- de.codecentric:spring-boot-admin-starter-client:2.3.1
+|                   \--- project :modules:blade-core-cloud (*)
+\--- org.springframework.boot:spring-boot-dependencies:2.3.12.RELEASE (*)
+
+org.springframework.boot:spring-boot-actuator:2.0.9.RELEASE -> 2.3.12.RELEASE
+\--- io.spring.platform:platform-bom:Cairo-SR8
+     +--- runtimeClasspath
+     +--- project :modules:blade-common
+     |    \--- runtimeClasspath
+     +--- project :modules:blade-core-cloud
+     |    \--- runtimeClasspath
+     +--- project :modules:blade-starter-metrics
+     |    \--- runtimeClasspath
+     +--- project :modules:blade-core-context
+     |    \--- project :modules:blade-core-cloud (*)
+     +--- project :modules:blade-starter-auth
+     |    \--- project :modules:blade-core-cloud (*)
+     +--- project :modules:blade-core-tool
+     |    +--- project :modules:blade-core-context (*)
+     |    \--- project :modules:blade-starter-auth (*)
+     +--- project :modules:blade-core-launch
+     |    +--- project :modules:blade-common (*)
+     |    \--- project :modules:blade-core-tool (*)
+     +--- project :modules:blade-starter-ribbon
+     |    \--- project :modules:blade-common (*)
+     \--- project :modules:blade-starter-jwt
+          \--- project :modules:blade-starter-auth (*)
+
+org.springframework.boot:spring-boot-actuator-autoconfigure:2.3.12.RELEASE
+  Variant runtimeElements:
+    | Attribute Name                 | Provided     | Requested    |
+    |--------------------------------|--------------|--------------|
+    | org.gradle.status              | release      |              |
+    | org.gradle.category            | library      | library      |
+    | org.gradle.dependency.bundling | external     | external     |
+    | org.gradle.jvm.version         | 8            | 8            |
+    | org.gradle.libraryelements     | jar          | jar          |
+    | org.gradle.usage               | java-runtime | java-runtime |
+    | org.gradle.jvm.environment     |              | standard-jvm |
+   Selection reasons:
+      - Selected by rule: original Maven dependencyManagement spring.boot.version
+      - By constraint
+
+org.springframework.boot:spring-boot-actuator-autoconfigure:2.3.12.RELEASE
++--- org.springframework.boot:spring-boot-dependencies:2.3.12.RELEASE
+|    +--- runtimeClasspath
+|    +--- project :modules:blade-common
+|    |    \--- runtimeClasspath
+|    +--- project :modules:blade-core-cloud
+|    |    \--- runtimeClasspath
+|    +--- project :modules:blade-starter-metrics
+|    |    \--- runtimeClasspath
+|    +--- project :modules:blade-core-context
+|    |    \--- project :modules:blade-core-cloud (*)
+|    +--- project :modules:blade-starter-auth
+|    |    \--- project :modules:blade-core-cloud (*)
+|    +--- project :modules:blade-core-tool
+|    |    +--- project :modules:blade-core-context (*)
+|    |    \--- project :modules:blade-starter-auth (*)
+|    +--- project :modules:blade-core-launch
+|    |    +--- project :modules:blade-common (*)
+|    |    \--- project :modules:blade-core-tool (*)
+|    +--- project :modules:blade-starter-ribbon
+|    |    \--- project :modules:blade-common (*)
+|    \--- project :modules:blade-starter-jwt
+|         \--- project :modules:blade-starter-auth (*)
+\--- org.springframework.boot:spring-boot-starter-actuator:2.3.12.RELEASE
+     +--- project :modules:blade-core-cloud (*)
+     +--- org.springframework.boot:spring-boot-dependencies:2.3.12.RELEASE (*)
+     +--- io.spring.platform:platform-bom:Cairo-SR8 (requested org.springframework.boot:spring-boot-starter-actuator:2.0.9.RELEASE)
+     |    +--- runtimeClasspath
+     |    +--- project :modules:blade-common (*)
+     |    +--- project :modules:blade-core-cloud (*)
+     |    +--- project :modules:blade-starter-metrics (*)
+     |    +--- project :modules:blade-core-context (*)
+     |    +--- project :modules:blade-starter-auth (*)
+     |    +--- project :modules:blade-core-tool (*)
+     |    +--- project :modules:blade-core-launch (*)
+     |    +--- project :modules:blade-starter-ribbon (*)
+     |    \--- project :modules:blade-starter-jwt (*)
+     \--- de.codecentric:spring-boot-admin-client:2.3.1 (requested org.springframework.boot:spring-boot-starter-actuator:2.3.4.RELEASE)
+          \--- de.codecentric:spring-boot-admin-starter-client:2.3.1
+               \--- project :modules:blade-core-cloud (*)
+
+org.springframework.boot:spring-boot-actuator-autoconfigure:2.0.9.RELEASE -> 2.3.12.RELEASE
+\--- io.spring.platform:platform-bom:Cairo-SR8
+     +--- runtimeClasspath
+     +--- project :modules:blade-common
+     |    \--- runtimeClasspath
+     +--- project :modules:blade-core-cloud
+     |    \--- runtimeClasspath
+     +--- project :modules:blade-starter-metrics
+     |    \--- runtimeClasspath
+     +--- project :modules:blade-core-context
+     |    \--- project :modules:blade-core-cloud (*)
+     +--- project :modules:blade-starter-auth
+     |    \--- project :modules:blade-core-cloud (*)
+     +--- project :modules:blade-core-tool
+     |    +--- project :modules:blade-core-context (*)
+     |    \--- project :modules:blade-starter-auth (*)
+     +--- project :modules:blade-core-launch
+     |    +--- project :modules:blade-common (*)
+     |    \--- project :modules:blade-core-tool (*)
+     +--- project :modules:blade-starter-ribbon
+     |    \--- project :modules:blade-common (*)
+     \--- project :modules:blade-starter-jwt
+          \--- project :modules:blade-starter-auth (*)
+
+org.springframework.boot:spring-boot-autoconfigure:2.3.12.RELEASE
+  Variant runtimeElements:
+    | Attribute Name                      | Provided     | Requested    |
+    |-------------------------------------|--------------|--------------|
+    | org.gradle.status                   | release      |              |
+    | org.jetbrains.kotlin.localToProject | public       |              |
+    | org.jetbrains.kotlin.platform.type  | jvm          |              |
+    | org.gradle.category                 | library      | library      |
+    | org.gradle.dependency.bundling      | external     | external     |
+    | org.gradle.jvm.version              | 8            | 8            |
+    | org.gradle.libraryelements          | jar          | jar          |
+    | org.gradle.usage                    | java-runtime | java-runtime |
+    | org.gradle.jvm.environment          |              | standard-jvm |
+   Selection reasons:
+      - Selected by rule: original Maven dependencyManagement spring.boot.version
+      - By constraint
+
+org.springframework.boot:spring-boot-autoconfigure:2.3.12.RELEASE
++--- org.springframework.boot:spring-boot-actuator-autoconfigure:2.3.12.RELEASE
+|    +--- org.springframework.boot:spring-boot-dependencies:2.3.12.RELEASE
+|    |    +--- runtimeClasspath
+|    |    +--- project :modules:blade-common
+|    |    |    \--- runtimeClasspath
+|    |    +--- project :modules:blade-core-cloud
+|    |    |    \--- runtimeClasspath
+|    |    +--- project :modules:blade-starter-metrics
+|    |    |    \--- runtimeClasspath
+|    |    +--- project :modules:blade-core-context
+|    |    |    \--- project :modules:blade-core-cloud (*)
+|    |    +--- project :modules:blade-starter-auth
+|    |    |    \--- project :modules:blade-core-cloud (*)
+|    |    +--- project :modules:blade-core-tool
+|    |    |    +--- project :modules:blade-core-context (*)
+|    |    |    \--- project :modules:blade-starter-auth (*)
+|    |    +--- project :modules:blade-core-launch
+|    |    |    +--- project :modules:blade-common (*)
+|    |    |    \--- project :modules:blade-core-tool (*)
+|    |    +--- project :modules:blade-starter-ribbon
+|    |    |    \--- project :modules:blade-common (*)
+|    |    \--- project :modules:blade-starter-jwt
+|    |         \--- project :modules:blade-starter-auth (*)
+|    +--- io.spring.platform:platform-bom:Cairo-SR8 (requested org.springframework.boot:spring-boot-actuator-autoconfigure:2.0.9.RELEASE)
+|    |    +--- runtimeClasspath
+|    |    +--- project :modules:blade-common (*)
+|    |    +--- project :modules:blade-core-cloud (*)
+|    |    +--- project :modules:blade-starter-metrics (*)
+|    |    +--- project :modules:blade-core-context (*)
+|    |    +--- project :modules:blade-starter-auth (*)
+|    |    +--- project :modules:blade-core-tool (*)
+|    |    +--- project :modules:blade-core-launch (*)
+|    |    +--- project :modules:blade-starter-ribbon (*)
+|    |    \--- project :modules:blade-starter-jwt (*)
+|    \--- org.springframework.boot:spring-boot-starter-actuator:2.3.12.RELEASE
+|         +--- project :modules:blade-core-cloud (*)
+|         +--- org.springframework.boot:spring-boot-dependencies:2.3.12.RELEASE (*)
+|         +--- io.spring.platform:platform-bom:Cairo-SR8 (requested org.springframework.boot:spring-boot-starter-actuator:2.0.9.RELEASE) (*)
+|         \--- de.codecentric:spring-boot-admin-client:2.3.1 (requested org.springframework.boot:spring-boot-starter-actuator:2.3.4.RELEASE)
+|              \--- de.codecentric:spring-boot-admin-starter-client:2.3.1
+|                   \--- project :modules:blade-core-cloud (*)
++--- org.springframework.boot:spring-boot-dependencies:2.3.12.RELEASE (*)
++--- org.springframework.boot:spring-boot-starter:2.3.12.RELEASE
+|    +--- org.springframework.boot:spring-boot-dependencies:2.3.12.RELEASE (*)
+|    +--- io.spring.platform:platform-bom:Cairo-SR8 (requested org.springframework.boot:spring-boot-starter:2.0.9.RELEASE) (*)
+|    +--- de.codecentric:spring-boot-admin-client:2.3.1 (requested org.springframework.boot:spring-boot-starter:2.3.4.RELEASE) (*)
+|    +--- org.springframework.boot:spring-boot-starter-actuator:2.3.12.RELEASE (*)
+|    +--- org.springframework.boot:spring-boot-starter-web:2.3.12.RELEASE
+|    |    +--- project :modules:blade-core-launch (*)
+|    |    +--- org.springframework.boot:spring-boot-dependencies:2.3.12.RELEASE (*)
+|    |    \--- io.spring.platform:platform-bom:Cairo-SR8 (requested org.springframework.boot:spring-boot-starter-web:2.0.9.RELEASE) (*)
+|    +--- org.springframework.boot:spring-boot-starter-json:2.3.12.RELEASE
+|    |    +--- org.springframework.boot:spring-boot-dependencies:2.3.12.RELEASE (*)
+|    |    +--- io.spring.platform:platform-bom:Cairo-SR8 (requested org.springframework.boot:spring-boot-starter-json:2.0.9.RELEASE) (*)
+|    |    \--- org.springframework.boot:spring-boot-starter-web:2.3.12.RELEASE (*)
+|    +--- org.springframework.cloud:spring-cloud-starter:2.2.9.RELEASE
+|    |    +--- org.springframework.cloud:spring-cloud-dependencies:Hoxton.SR12
+|    |    |    +--- runtimeClasspath
+|    |    |    +--- project :modules:blade-common (*)
+|    |    |    +--- project :modules:blade-core-cloud (*)
+|    |    |    +--- project :modules:blade-starter-metrics (*)
+|    |    |    +--- project :modules:blade-core-context (*)
+|    |    |    +--- project :modules:blade-starter-auth (*)
+|    |    |    +--- project :modules:blade-core-tool (*)
+|    |    |    +--- project :modules:blade-core-launch (*)
+|    |    |    +--- project :modules:blade-starter-ribbon (*)
+|    |    |    \--- project :modules:blade-starter-jwt (*)
+|    |    +--- org.springframework.cloud:spring-cloud-starter-netflix-hystrix:2.2.9.RELEASE
+|    |    |    +--- project :modules:blade-core-cloud (*)
+|    |    |    \--- org.springframework.cloud:spring-cloud-dependencies:Hoxton.SR12 (*)
+|    |    +--- org.springframework.cloud:spring-cloud-starter-openfeign:2.2.9.RELEASE
+|    |    |    +--- project :modules:blade-core-cloud (*)
+|    |    |    \--- org.springframework.cloud:spring-cloud-dependencies:Hoxton.SR12 (*)
+|    |    +--- org.springframework.cloud:spring-cloud-starter-netflix-ribbon:2.2.9.RELEASE
+|    |    |    +--- project :modules:blade-starter-ribbon (*)
+|    |    |    +--- org.springframework.cloud:spring-cloud-dependencies:Hoxton.SR12 (*)
+|    |    |    \--- com.alibaba.cloud:spring-cloud-starter-alibaba-nacos-discovery:2.2.7.RELEASE
+|    |    |         +--- project :modules:blade-core-cloud (*)
+|    |    |         \--- project :modules:blade-starter-ribbon (*)
+|    |    \--- org.springframework.cloud:spring-cloud-starter-netflix-archaius:2.2.9.RELEASE
+|    |         +--- org.springframework.cloud:spring-cloud-dependencies:Hoxton.SR12 (*)
+|    |         +--- org.springframework.cloud:spring-cloud-starter-netflix-hystrix:2.2.9.RELEASE (*)
+|    |         \--- org.springframework.cloud:spring-cloud-starter-netflix-ribbon:2.2.9.RELEASE (*)
+|    +--- org.springframework.boot:spring-boot-starter-validation:2.3.12.RELEASE
+|    |    +--- project :modules:blade-core-tool (*)
+|    |    +--- org.springframework.boot:spring-boot-dependencies:2.3.12.RELEASE (*)
+|    |    \--- io.spring.platform:platform-bom:Cairo-SR8 (requested org.springframework.boot:spring-boot-starter-validation:2.0.9.RELEASE) (*)
+|    +--- org.springframework.boot:spring-boot-starter-data-redis:2.3.12.RELEASE
+|    |    +--- project :modules:blade-starter-jwt (*)
+|    |    +--- org.springframework.boot:spring-boot-dependencies:2.3.12.RELEASE (*)
+|    |    \--- io.spring.platform:platform-bom:Cairo-SR8 (requested org.springframework.boot:spring-boot-starter-data-redis:2.0.9.RELEASE) (*)
+|    \--- org.springframework.boot:spring-boot-starter-aop:2.3.12.RELEASE
+|         +--- project :modules:blade-core-cloud (*)
+|         +--- project :modules:blade-starter-metrics (*)
+|         +--- project :modules:blade-core-context (*)
+|         +--- project :modules:blade-starter-auth (*)
+|         +--- project :modules:blade-core-tool (*)
+|         +--- project :modules:blade-core-launch (*)
+|         +--- project :modules:blade-starter-ribbon (*)
+|         +--- project :modules:blade-starter-jwt (*)
+|         +--- org.springframework.boot:spring-boot-dependencies:2.3.12.RELEASE (*)
+|         +--- io.spring.platform:platform-bom:Cairo-SR8 (requested org.springframework.boot:spring-boot-starter-aop:2.0.9.RELEASE) (*)
+|         +--- org.springframework.cloud:spring-cloud-netflix-hystrix:2.2.9.RELEASE
+|         |    +--- org.springframework.cloud:spring-cloud-dependencies:Hoxton.SR12 (*)
+|         |    \--- org.springframework.cloud:spring-cloud-starter-netflix-hystrix:2.2.9.RELEASE (*)
+|         \--- org.springframework.cloud:spring-cloud-openfeign-core:2.2.9.RELEASE
+|              +--- org.springframework.cloud:spring-cloud-dependencies:Hoxton.SR12 (*)
+|              \--- org.springframework.cloud:spring-cloud-starter-openfeign:2.2.9.RELEASE (*)
++--- org.springframework.cloud:spring-cloud-netflix-hystrix:2.2.9.RELEASE (*)
+\--- org.springframework.cloud:spring-cloud-openfeign-core:2.2.9.RELEASE (*)
+
+org.springframework.boot:spring-boot-autoconfigure:2.0.9.RELEASE -> 2.3.12.RELEASE
+\--- io.spring.platform:platform-bom:Cairo-SR8
+     +--- runtimeClasspath
+     +--- project :modules:blade-common
+     |    \--- runtimeClasspath
+     +--- project :modules:blade-core-cloud
+     |    \--- runtimeClasspath
+     +--- project :modules:blade-starter-metrics
+     |    \--- runtimeClasspath
+     +--- project :modules:blade-core-context
+     |    \--- project :modules:blade-core-cloud (*)
+     +--- project :modules:blade-starter-auth
+     |    \--- project :modules:blade-core-cloud (*)
+     +--- project :modules:blade-core-tool
+     |    +--- project :modules:blade-core-context (*)
+     |    \--- project :modules:blade-starter-auth (*)
+     +--- project :modules:blade-core-launch
+     |    +--- project :modules:blade-common (*)
+     |    \--- project :modules:blade-core-tool (*)
+     +--- project :modules:blade-starter-ribbon
+     |    \--- project :modules:blade-common (*)
+     \--- project :modules:blade-starter-jwt
+          \--- project :modules:blade-starter-auth (*)
+
+org.springframework.boot:spring-boot-dependencies:2.3.12.RELEASE
+  Variant platform-runtime:
+    | Attribute Name                 | Provided     | Requested    |
+    |--------------------------------|--------------|--------------|
+    | org.gradle.status              | release      |              |
+    | org.gradle.category            | platform     | platform     |
+    | org.gradle.usage               | java-runtime | java-runtime |
+    | org.gradle.dependency.bundling |              | external     |
+    | org.gradle.jvm.environment     |              | standard-jvm |
+    | org.gradle.jvm.version         |              | 8            |
+    | org.gradle.libraryelements     |              | jar          |
+   Selection reasons:
+      - Selected by rule: original Maven dependencyManagement spring.boot.version
+
+org.springframework.boot:spring-boot-dependencies:2.3.12.RELEASE
++--- project :modules:blade-common
+|    \--- runtimeClasspath
++--- project :modules:blade-core-cloud
+|    \--- runtimeClasspath
++--- project :modules:blade-core-context
+|    \--- project :modules:blade-core-cloud (*)
++--- project :modules:blade-core-launch
+|    +--- project :modules:blade-common (*)
+|    \--- project :modules:blade-core-tool
+|         +--- project :modules:blade-core-context (*)
+|         \--- project :modules:blade-starter-auth
+|              \--- project :modules:blade-core-cloud (*)
++--- project :modules:blade-core-tool (*)
++--- project :modules:blade-starter-auth (*)
++--- project :modules:blade-starter-jwt
+|    \--- project :modules:blade-starter-auth (*)
++--- project :modules:blade-starter-metrics
+|    \--- runtimeClasspath
++--- project :modules:blade-starter-ribbon
+|    \--- project :modules:blade-common (*)
+\--- runtimeClasspath
+
+org.springframework.boot:spring-boot-starter:2.3.12.RELEASE
+  Variant runtimeElements:
+    | Attribute Name                 | Provided     | Requested    |
+    |--------------------------------|--------------|--------------|
+    | org.gradle.status              | release      |              |
+    | org.gradle.category            | library      | library      |
+    | org.gradle.dependency.bundling | external     | external     |
+    | org.gradle.jvm.version         | 8            | 8            |
+    | org.gradle.libraryelements     | jar          | jar          |
+    | org.gradle.usage               | java-runtime | java-runtime |
+    | org.gradle.jvm.environment     |              | standard-jvm |
+   Selection reasons:
+      - Selected by rule: original Maven dependencyManagement spring.boot.version
+      - By constraint
+
+org.springframework.boot:spring-boot-starter:2.3.12.RELEASE
++--- org.springframework.boot:spring-boot-dependencies:2.3.12.RELEASE
+|    +--- runtimeClasspath
+|    +--- project :modules:blade-common
+|    |    \--- runtimeClasspath
+|    +--- project :modules:blade-core-cloud
+|    |    \--- runtimeClasspath
+|    +--- project :modules:blade-starter-metrics
+|    |    \--- runtimeClasspath
+|    +--- project :modules:blade-core-context
+|    |    \--- project :modules:blade-core-cloud (*)
+|    +--- project :modules:blade-starter-auth
+|    |    \--- project :modules:blade-core-cloud (*)
+|    +--- project :modules:blade-core-tool
+|    |    +--- project :modules:blade-core-context (*)
+|    |    \--- project :modules:blade-starter-auth (*)
+|    +--- project :modules:blade-core-launch
+|    |    +--- project :modules:blade-common (*)
+|    |    \--- project :modules:blade-core-tool (*)
+|    +--- project :modules:blade-starter-ribbon
+|    |    \--- project :modules:blade-common (*)
+|    \--- project :modules:blade-starter-jwt
+|         \--- project :modules:blade-starter-auth (*)
++--- org.springframework.boot:spring-boot-starter-actuator:2.3.12.RELEASE
+|    +--- project :modules:blade-core-cloud (*)
+|    +--- org.springframework.boot:spring-boot-dependencies:2.3.12.RELEASE (*)
+|    +--- io.spring.platform:platform-bom:Cairo-SR8 (requested org.springframework.boot:spring-boot-starter-actuator:2.0.9.RELEASE)
+|    |    +--- runtimeClasspath
+|    |    +--- project :modules:blade-common (*)
+|    |    +--- project :modules:blade-core-cloud (*)
+|    |    +--- project :modules:blade-starter-metrics (*)
+|    |    +--- project :modules:blade-core-context (*)
+|    |    +--- project :modules:blade-starter-auth (*)
+|    |    +--- project :modules:blade-core-tool (*)
+|    |    +--- project :modules:blade-core-launch (*)
+|    |    +--- project :modules:blade-starter-ribbon (*)
+|    |    \--- project :modules:blade-starter-jwt (*)
+|    \--- de.codecentric:spring-boot-admin-client:2.3.1 (requested org.springframework.boot:spring-boot-starter-actuator:2.3.4.RELEASE)
+|         \--- de.codecentric:spring-boot-admin-starter-client:2.3.1
+|              \--- project :modules:blade-core-cloud (*)
++--- org.springframework.boot:spring-boot-starter-aop:2.3.12.RELEASE
+|    +--- project :modules:blade-core-cloud (*)
+|    +--- project :modules:blade-starter-metrics (*)
+|    +--- project :modules:blade-core-context (*)
+|    +--- project :modules:blade-starter-auth (*)
+|    +--- project :modules:blade-core-tool (*)
+|    +--- project :modules:blade-core-launch (*)
+|    +--- project :modules:blade-starter-ribbon (*)
+|    +--- project :modules:blade-starter-jwt (*)
+|    +--- org.springframework.boot:spring-boot-dependencies:2.3.12.RELEASE (*)
+|    +--- io.spring.platform:platform-bom:Cairo-SR8 (requested org.springframework.boot:spring-boot-starter-aop:2.0.9.RELEASE) (*)
+|    +--- org.springframework.cloud:spring-cloud-netflix-hystrix:2.2.9.RELEASE
+|    |    +--- org.springframework.cloud:spring-cloud-dependencies:Hoxton.SR12
+|    |    |    +--- runtimeClasspath
+|    |    |    +--- project :modules:blade-common (*)
+|    |    |    +--- project :modules:blade-core-cloud (*)
+|    |    |    +--- project :modules:blade-starter-metrics (*)
+|    |    |    +--- project :modules:blade-core-context (*)
+|    |    |    +--- project :modules:blade-starter-auth (*)
+|    |    |    +--- project :modules:blade-core-tool (*)
+|    |    |    +--- project :modules:blade-core-launch (*)
+|    |    |    +--- project :modules:blade-starter-ribbon (*)
+|    |    |    \--- project :modules:blade-starter-jwt (*)
+|    |    \--- org.springframework.cloud:spring-cloud-starter-netflix-hystrix:2.2.9.RELEASE
+|    |         +--- project :modules:blade-core-cloud (*)
+|    |         \--- org.springframework.cloud:spring-cloud-dependencies:Hoxton.SR12 (*)
+|    \--- org.springframework.cloud:spring-cloud-openfeign-core:2.2.9.RELEASE
+|         +--- org.springframework.cloud:spring-cloud-dependencies:Hoxton.SR12 (*)
+|         \--- org.springframework.cloud:spring-cloud-starter-openfeign:2.2.9.RELEASE
+|              +--- project :modules:blade-core-cloud (*)
+|              \--- org.springframework.cloud:spring-cloud-dependencies:Hoxton.SR12 (*)
++--- org.springframework.boot:spring-boot-starter-data-redis:2.3.12.RELEASE
+|    +--- project :modules:blade-starter-jwt (*)
+|    +--- org.springframework.boot:spring-boot-dependencies:2.3.12.RELEASE (*)
+|    \--- io.spring.platform:platform-bom:Cairo-SR8 (requested org.springframework.boot:spring-boot-starter-data-redis:2.0.9.RELEASE) (*)
++--- org.springframework.boot:spring-boot-starter-json:2.3.12.RELEASE
+|    +--- org.springframework.boot:spring-boot-dependencies:2.3.12.RELEASE (*)
+|    +--- io.spring.platform:platform-bom:Cairo-SR8 (requested org.springframework.boot:spring-boot-starter-json:2.0.9.RELEASE) (*)
+|    \--- org.springframework.boot:spring-boot-starter-web:2.3.12.RELEASE
+|         +--- project :modules:blade-core-launch (*)
+|         +--- org.springframework.boot:spring-boot-dependencies:2.3.12.RELEASE (*)
+|         \--- io.spring.platform:platform-bom:Cairo-SR8 (requested org.springframework.boot:spring-boot-starter-web:2.0.9.RELEASE) (*)
++--- org.springframework.boot:spring-boot-starter-validation:2.3.12.RELEASE
+|    +--- project :modules:blade-core-tool (*)
+|    +--- org.springframework.boot:spring-boot-dependencies:2.3.12.RELEASE (*)
+|    \--- io.spring.platform:platform-bom:Cairo-SR8 (requested org.springframework.boot:spring-boot-starter-validation:2.0.9.RELEASE) (*)
++--- org.springframework.boot:spring-boot-starter-web:2.3.12.RELEASE (*)
+\--- org.springframework.cloud:spring-cloud-starter:2.2.9.RELEASE
+     +--- org.springframework.cloud:spring-cloud-dependencies:Hoxton.SR12 (*)
+     +--- org.springframework.cloud:spring-cloud-starter-netflix-hystrix:2.2.9.RELEASE (*)
+     +--- org.springframework.cloud:spring-cloud-starter-openfeign:2.2.9.RELEASE (*)
+     +--- org.springframework.cloud:spring-cloud-starter-netflix-ribbon:2.2.9.RELEASE
+     |    +--- project :modules:blade-starter-ribbon (*)
+     |    +--- org.springframework.cloud:spring-cloud-dependencies:Hoxton.SR12 (*)
+     |    \--- com.alibaba.cloud:spring-cloud-starter-alibaba-nacos-discovery:2.2.7.RELEASE
+     |         +--- project :modules:blade-core-cloud (*)
+     |         \--- project :modules:blade-starter-ribbon (*)
+     \--- org.springframework.cloud:spring-cloud-starter-netflix-archaius:2.2.9.RELEASE
+          +--- org.springframework.cloud:spring-cloud-dependencies:Hoxton.SR12 (*)
+          +--- org.springframework.cloud:spring-cloud-starter-netflix-hystrix:2.2.9.RELEASE (*)
+          \--- org.springframework.cloud:spring-cloud-starter-netflix-ribbon:2.2.9.RELEASE (*)
+
+org.springframework.boot:spring-boot-starter:2.0.9.RELEASE -> 2.3.12.RELEASE
+\--- io.spring.platform:platform-bom:Cairo-SR8
+     +--- runtimeClasspath
+     +--- project :modules:blade-common
+     |    \--- runtimeClasspath
+     +--- project :modules:blade-core-cloud
+     |    \--- runtimeClasspath
+     +--- project :modules:blade-starter-metrics
+     |    \--- runtimeClasspath
+     +--- project :modules:blade-core-context
+     |    \--- project :modules:blade-core-cloud (*)
+     +--- project :modules:blade-starter-auth
+     |    \--- project :modules:blade-core-cloud (*)
+     +--- project :modules:blade-core-tool
+     |    +--- project :modules:blade-core-context (*)
+     |    \--- project :modules:blade-starter-auth (*)
+     +--- project :modules:blade-core-launch
+     |    +--- project :modules:blade-common (*)
+     |    \--- project :modules:blade-core-tool (*)
+     +--- project :modules:blade-starter-ribbon
+     |    \--- project :modules:blade-common (*)
+     \--- project :modules:blade-starter-jwt
+          \--- project :modules:blade-starter-auth (*)
+
+org.springframework.boot:spring-boot-starter:2.3.4.RELEASE -> 2.3.12.RELEASE
+\--- de.codecentric:spring-boot-admin-client:2.3.1
+     \--- de.codecentric:spring-boot-admin-starter-client:2.3.1
+          \--- project :modules:blade-core-cloud
+               \--- runtimeClasspath
+
+org.springframework.boot:spring-boot-starter-actuator:2.3.12.RELEASE
+  Variant runtimeElements:
+    | Attribute Name                 | Provided     | Requested    |
+    |--------------------------------|--------------|--------------|
+    | org.gradle.status              | release      |              |
+    | org.gradle.category            | library      | library      |
+    | org.gradle.dependency.bundling | external     | external     |
+    | org.gradle.jvm.version         | 8            | 8            |
+    | org.gradle.libraryelements     | jar          | jar          |
+    | org.gradle.usage               | java-runtime | java-runtime |
+    | org.gradle.jvm.environment     |              | standard-jvm |
+   Selection reasons:
+      - Selected by rule: original Maven dependencyManagement spring.boot.version
+      - By constraint
+
+org.springframework.boot:spring-boot-starter-actuator:2.3.12.RELEASE
++--- project :modules:blade-core-cloud
+|    \--- runtimeClasspath
+\--- org.springframework.boot:spring-boot-dependencies:2.3.12.RELEASE
+     +--- runtimeClasspath
+     +--- project :modules:blade-common
+     |    \--- runtimeClasspath
+     +--- project :modules:blade-core-cloud (*)
+     +--- project :modules:blade-starter-metrics
+     |    \--- runtimeClasspath
+     +--- project :modules:blade-core-context
+     |    \--- project :modules:blade-core-cloud (*)
+     +--- project :modules:blade-starter-auth
+     |    \--- project :modules:blade-core-cloud (*)
+     +--- project :modules:blade-core-tool
+     |    +--- project :modules:blade-core-context (*)
+     |    \--- project :modules:blade-starter-auth (*)
+     +--- project :modules:blade-core-launch
+     |    +--- project :modules:blade-common (*)
+     |    \--- project :modules:blade-core-tool (*)
+     +--- project :modules:blade-starter-ribbon
+     |    \--- project :modules:blade-common (*)
+     \--- project :modules:blade-starter-jwt
+          \--- project :modules:blade-starter-auth (*)
+
+org.springframework.boot:spring-boot-starter-actuator:2.0.9.RELEASE -> 2.3.12.RELEASE
+\--- io.spring.platform:platform-bom:Cairo-SR8
+     +--- runtimeClasspath
+     +--- project :modules:blade-common
+     |    \--- runtimeClasspath
+     +--- project :modules:blade-core-cloud
+     |    \--- runtimeClasspath
+     +--- project :modules:blade-starter-metrics
+     |    \--- runtimeClasspath
+     +--- project :modules:blade-core-context
+     |    \--- project :modules:blade-core-cloud (*)
+     +--- project :modules:blade-starter-auth
+     |    \--- project :modules:blade-core-cloud (*)
+     +--- project :modules:blade-core-tool
+     |    +--- project :modules:blade-core-context (*)
+     |    \--- project :modules:blade-starter-auth (*)
+     +--- project :modules:blade-core-launch
+     |    +--- project :modules:blade-common (*)
+     |    \--- project :modules:blade-core-tool (*)
+     +--- project :modules:blade-starter-ribbon
+     |    \--- project :modules:blade-common (*)
+     \--- project :modules:blade-starter-jwt
+          \--- project :modules:blade-starter-auth (*)
+
+org.springframework.boot:spring-boot-starter-actuator:2.3.4.RELEASE -> 2.3.12.RELEASE
+\--- de.codecentric:spring-boot-admin-client:2.3.1
+     \--- de.codecentric:spring-boot-admin-starter-client:2.3.1
+          \--- project :modules:blade-core-cloud
+               \--- runtimeClasspath
+
+org.springframework.boot:spring-boot-starter-aop:2.3.12.RELEASE
+  Variant runtimeElements:
+    | Attribute Name                 | Provided     | Requested    |
+    |--------------------------------|--------------|--------------|
+    | org.gradle.status              | release      |              |
+    | org.gradle.category            | library      | library      |
+    | org.gradle.dependency.bundling | external     | external     |
+    | org.gradle.jvm.version         | 8            | 8            |
+    | org.gradle.libraryelements     | jar          | jar          |
+    | org.gradle.usage               | java-runtime | java-runtime |
+    | org.gradle.jvm.environment     |              | standard-jvm |
+   Selection reasons:
+      - Selected by rule: original Maven dependencyManagement spring.boot.version
+      - By constraint
+
+org.springframework.boot:spring-boot-starter-aop:2.3.12.RELEASE
++--- project :modules:blade-core-cloud
+|    \--- runtimeClasspath
++--- project :modules:blade-core-context
+|    \--- project :modules:blade-core-cloud (*)
++--- project :modules:blade-core-launch
+|    +--- project :modules:blade-common
+|    |    \--- runtimeClasspath
+|    \--- project :modules:blade-core-tool
+|         +--- project :modules:blade-core-context (*)
+|         \--- project :modules:blade-starter-auth
+|              \--- project :modules:blade-core-cloud (*)
++--- project :modules:blade-core-tool (*)
++--- project :modules:blade-starter-auth (*)
++--- project :modules:blade-starter-jwt
+|    \--- project :modules:blade-starter-auth (*)
++--- project :modules:blade-starter-metrics
+|    \--- runtimeClasspath
++--- project :modules:blade-starter-ribbon
+|    \--- project :modules:blade-common (*)
++--- org.springframework.boot:spring-boot-dependencies:2.3.12.RELEASE
+|    +--- runtimeClasspath
+|    +--- project :modules:blade-common (*)
+|    +--- project :modules:blade-core-cloud (*)
+|    +--- project :modules:blade-starter-metrics (*)
+|    +--- project :modules:blade-core-context (*)
+|    +--- project :modules:blade-starter-auth (*)
+|    +--- project :modules:blade-core-tool (*)
+|    +--- project :modules:blade-core-launch (*)
+|    +--- project :modules:blade-starter-ribbon (*)
+|    \--- project :modules:blade-starter-jwt (*)
++--- org.springframework.cloud:spring-cloud-netflix-hystrix:2.2.9.RELEASE
+|    +--- org.springframework.cloud:spring-cloud-dependencies:Hoxton.SR12
+|    |    +--- runtimeClasspath
+|    |    +--- project :modules:blade-common (*)
+|    |    +--- project :modules:blade-core-cloud (*)
+|    |    +--- project :modules:blade-starter-metrics (*)
+|    |    +--- project :modules:blade-core-context (*)
+|    |    +--- project :modules:blade-starter-auth (*)
+|    |    +--- project :modules:blade-core-tool (*)
+|    |    +--- project :modules:blade-core-launch (*)
+|    |    +--- project :modules:blade-starter-ribbon (*)
+|    |    \--- project :modules:blade-starter-jwt (*)
+|    \--- org.springframework.cloud:spring-cloud-starter-netflix-hystrix:2.2.9.RELEASE
+|         +--- project :modules:blade-core-cloud (*)
+|         \--- org.springframework.cloud:spring-cloud-dependencies:Hoxton.SR12 (*)
+\--- org.springframework.cloud:spring-cloud-openfeign-core:2.2.9.RELEASE
+     +--- org.springframework.cloud:spring-cloud-dependencies:Hoxton.SR12 (*)
+     \--- org.springframework.cloud:spring-cloud-starter-openfeign:2.2.9.RELEASE
+          +--- project :modules:blade-core-cloud (*)
+          \--- org.springframework.cloud:spring-cloud-dependencies:Hoxton.SR12 (*)
+
+org.springframework.boot:spring-boot-starter-aop:2.0.9.RELEASE -> 2.3.12.RELEASE
+\--- io.spring.platform:platform-bom:Cairo-SR8
+     +--- runtimeClasspath
+     +--- project :modules:blade-common
+     |    \--- runtimeClasspath
+     +--- project :modules:blade-core-cloud
+     |    \--- runtimeClasspath
+     +--- project :modules:blade-starter-metrics
+     |    \--- runtimeClasspath
+     +--- project :modules:blade-core-context
+     |    \--- project :modules:blade-core-cloud (*)
+     +--- project :modules:blade-starter-auth
+     |    \--- project :modules:blade-core-cloud (*)
+     +--- project :modules:blade-core-tool
+     |    +--- project :modules:blade-core-context (*)
+     |    \--- project :modules:blade-starter-auth (*)
+     +--- project :modules:blade-core-launch
+     |    +--- project :modules:blade-common (*)
+     |    \--- project :modules:blade-core-tool (*)
+     +--- project :modules:blade-starter-ribbon
+     |    \--- project :modules:blade-common (*)
+     \--- project :modules:blade-starter-jwt
+          \--- project :modules:blade-starter-auth (*)
+
+org.springframework.boot:spring-boot-starter-data-redis:2.3.12.RELEASE
+  Variant runtimeElements:
+    | Attribute Name                 | Provided     | Requested    |
+    |--------------------------------|--------------|--------------|
+    | org.gradle.status              | release      |              |
+    | org.gradle.category            | library      | library      |
+    | org.gradle.dependency.bundling | external     | external     |
+    | org.gradle.jvm.version         | 8            | 8            |
+    | org.gradle.libraryelements     | jar          | jar          |
+    | org.gradle.usage               | java-runtime | java-runtime |
+    | org.gradle.jvm.environment     |              | standard-jvm |
+   Selection reasons:
+      - Selected by rule: original Maven dependencyManagement spring.boot.version
+      - By constraint
+
+org.springframework.boot:spring-boot-starter-data-redis:2.3.12.RELEASE
++--- project :modules:blade-starter-jwt
+|    \--- project :modules:blade-starter-auth
+|         \--- project :modules:blade-core-cloud
+|              \--- runtimeClasspath
+\--- org.springframework.boot:spring-boot-dependencies:2.3.12.RELEASE
+     +--- runtimeClasspath
+     +--- project :modules:blade-common
+     |    \--- runtimeClasspath
+     +--- project :modules:blade-core-cloud (*)
+     +--- project :modules:blade-starter-metrics
+     |    \--- runtimeClasspath
+     +--- project :modules:blade-core-context
+     |    \--- project :modules:blade-core-cloud (*)
+     +--- project :modules:blade-starter-auth (*)
+     +--- project :modules:blade-core-tool
+     |    +--- project :modules:blade-core-context (*)
+     |    \--- project :modules:blade-starter-auth (*)
+     +--- project :modules:blade-core-launch
+     |    +--- project :modules:blade-common (*)
+     |    \--- project :modules:blade-core-tool (*)
+     +--- project :modules:blade-starter-ribbon
+     |    \--- project :modules:blade-common (*)
+     \--- project :modules:blade-starter-jwt (*)
+
+org.springframework.boot:spring-boot-starter-data-redis:2.0.9.RELEASE -> 2.3.12.RELEASE
+\--- io.spring.platform:platform-bom:Cairo-SR8
+     +--- runtimeClasspath
+     +--- project :modules:blade-common
+     |    \--- runtimeClasspath
+     +--- project :modules:blade-core-cloud
+     |    \--- runtimeClasspath
+     +--- project :modules:blade-starter-metrics
+     |    \--- runtimeClasspath
+     +--- project :modules:blade-core-context
+     |    \--- project :modules:blade-core-cloud (*)
+     +--- project :modules:blade-starter-auth
+     |    \--- project :modules:blade-core-cloud (*)
+     +--- project :modules:blade-core-tool
+     |    +--- project :modules:blade-core-context (*)
+     |    \--- project :modules:blade-starter-auth (*)
+     +--- project :modules:blade-core-launch
+     |    +--- project :modules:blade-common (*)
+     |    \--- project :modules:blade-core-tool (*)
+     +--- project :modules:blade-starter-ribbon
+     |    \--- project :modules:blade-common (*)
+     \--- project :modules:blade-starter-jwt
+          \--- project :modules:blade-starter-auth (*)
+
+org.springframework.boot:spring-boot-starter-json:2.3.12.RELEASE
+  Variant runtimeElements:
+    | Attribute Name                 | Provided     | Requested    |
+    |--------------------------------|--------------|--------------|
+    | org.gradle.status              | release      |              |
+    | org.gradle.category            | library      | library      |
+    | org.gradle.dependency.bundling | external     | external     |
+    | org.gradle.jvm.version         | 8            | 8            |
+    | org.gradle.libraryelements     | jar          | jar          |
+    | org.gradle.usage               | java-runtime | java-runtime |
+    | org.gradle.jvm.environment     |              | standard-jvm |
+   Selection reasons:
+      - Selected by rule: original Maven dependencyManagement spring.boot.version
+      - By constraint
+
+org.springframework.boot:spring-boot-starter-json:2.3.12.RELEASE
++--- org.springframework.boot:spring-boot-dependencies:2.3.12.RELEASE
+|    +--- runtimeClasspath
+|    +--- project :modules:blade-common
+|    |    \--- runtimeClasspath
+|    +--- project :modules:blade-core-cloud
+|    |    \--- runtimeClasspath
+|    +--- project :modules:blade-starter-metrics
+|    |    \--- runtimeClasspath
+|    +--- project :modules:blade-core-context
+|    |    \--- project :modules:blade-core-cloud (*)
+|    +--- project :modules:blade-starter-auth
+|    |    \--- project :modules:blade-core-cloud (*)
+|    +--- project :modules:blade-core-tool
+|    |    +--- project :modules:blade-core-context (*)
+|    |    \--- project :modules:blade-starter-auth (*)
+|    +--- project :modules:blade-core-launch
+|    |    +--- project :modules:blade-common (*)
+|    |    \--- project :modules:blade-core-tool (*)
+|    +--- project :modules:blade-starter-ribbon
+|    |    \--- project :modules:blade-common (*)
+|    \--- project :modules:blade-starter-jwt
+|         \--- project :modules:blade-starter-auth (*)
+\--- org.springframework.boot:spring-boot-starter-web:2.3.12.RELEASE
+     +--- project :modules:blade-core-launch (*)
+     +--- org.springframework.boot:spring-boot-dependencies:2.3.12.RELEASE (*)
+     \--- io.spring.platform:platform-bom:Cairo-SR8 (requested org.springframework.boot:spring-boot-starter-web:2.0.9.RELEASE)
+          +--- runtimeClasspath
+          +--- project :modules:blade-common (*)
+          +--- project :modules:blade-core-cloud (*)
+          +--- project :modules:blade-starter-metrics (*)
+          +--- project :modules:blade-core-context (*)
+          +--- project :modules:blade-starter-auth (*)
+          +--- project :modules:blade-core-tool (*)
+          +--- project :modules:blade-core-launch (*)
+          +--- project :modules:blade-starter-ribbon (*)
+          \--- project :modules:blade-starter-jwt (*)
+
+org.springframework.boot:spring-boot-starter-json:2.0.9.RELEASE -> 2.3.12.RELEASE
+\--- io.spring.platform:platform-bom:Cairo-SR8
+     +--- runtimeClasspath
+     +--- project :modules:blade-common
+     |    \--- runtimeClasspath
+     +--- project :modules:blade-core-cloud
+     |    \--- runtimeClasspath
+     +--- project :modules:blade-starter-metrics
+     |    \--- runtimeClasspath
+     +--- project :modules:blade-core-context
+     |    \--- project :modules:blade-core-cloud (*)
+     +--- project :modules:blade-starter-auth
+     |    \--- project :modules:blade-core-cloud (*)
+     +--- project :modules:blade-core-tool
+     |    +--- project :modules:blade-core-context (*)
+     |    \--- project :modules:blade-starter-auth (*)
+     +--- project :modules:blade-core-launch
+     |    +--- project :modules:blade-common (*)
+     |    \--- project :modules:blade-core-tool (*)
+     +--- project :modules:blade-starter-ribbon
+     |    \--- project :modules:blade-common (*)
+     \--- project :modules:blade-starter-jwt
+          \--- project :modules:blade-starter-auth (*)
+
+org.springframework.boot:spring-boot-starter-logging:2.3.12.RELEASE
+  Variant runtimeElements:
+    | Attribute Name                 | Provided     | Requested    |
+    |--------------------------------|--------------|--------------|
+    | org.gradle.status              | release      |              |
+    | org.gradle.category            | library      | library      |
+    | org.gradle.dependency.bundling | external     | external     |
+    | org.gradle.jvm.version         | 8            | 8            |
+    | org.gradle.libraryelements     | jar          | jar          |
+    | org.gradle.usage               | java-runtime | java-runtime |
+    | org.gradle.jvm.environment     |              | standard-jvm |
+   Selection reasons:
+      - Selected by rule: original Maven dependencyManagement spring.boot.version
+      - By constraint
+
+org.springframework.boot:spring-boot-starter-logging:2.3.12.RELEASE
++--- org.springframework.boot:spring-boot-dependencies:2.3.12.RELEASE
+|    +--- runtimeClasspath
+|    +--- project :modules:blade-common
+|    |    \--- runtimeClasspath
+|    +--- project :modules:blade-core-cloud
+|    |    \--- runtimeClasspath
+|    +--- project :modules:blade-starter-metrics
+|    |    \--- runtimeClasspath
+|    +--- project :modules:blade-core-context
+|    |    \--- project :modules:blade-core-cloud (*)
+|    +--- project :modules:blade-starter-auth
+|    |    \--- project :modules:blade-core-cloud (*)
+|    +--- project :modules:blade-core-tool
+|    |    +--- project :modules:blade-core-context (*)
+|    |    \--- project :modules:blade-starter-auth (*)
+|    +--- project :modules:blade-core-launch
+|    |    +--- project :modules:blade-common (*)
+|    |    \--- project :modules:blade-core-tool (*)
+|    +--- project :modules:blade-starter-ribbon
+|    |    \--- project :modules:blade-common (*)
+|    \--- project :modules:blade-starter-jwt
+|         \--- project :modules:blade-starter-auth (*)
+\--- org.springframework.boot:spring-boot-starter:2.3.12.RELEASE
+     +--- org.springframework.boot:spring-boot-dependencies:2.3.12.RELEASE (*)
+     +--- io.spring.platform:platform-bom:Cairo-SR8 (requested org.springframework.boot:spring-boot-starter:2.0.9.RELEASE)
+     |    +--- runtimeClasspath
+     |    +--- project :modules:blade-common (*)
+     |    +--- project :modules:blade-core-cloud (*)
+     |    +--- project :modules:blade-starter-metrics (*)
+     |    +--- project :modules:blade-core-context (*)
+     |    +--- project :modules:blade-starter-auth (*)
+     |    +--- project :modules:blade-core-tool (*)
+     |    +--- project :modules:blade-core-launch (*)
+     |    +--- project :modules:blade-starter-ribbon (*)
+     |    \--- project :modules:blade-starter-jwt (*)
+     +--- de.codecentric:spring-boot-admin-client:2.3.1 (requested org.springframework.boot:spring-boot-starter:2.3.4.RELEASE)
+     |    \--- de.codecentric:spring-boot-admin-starter-client:2.3.1
+     |         \--- project :modules:blade-core-cloud (*)
+     +--- org.springframework.boot:spring-boot-starter-actuator:2.3.12.RELEASE
+     |    +--- project :modules:blade-core-cloud (*)
+     |    +--- org.springframework.boot:spring-boot-dependencies:2.3.12.RELEASE (*)
+     |    +--- io.spring.platform:platform-bom:Cairo-SR8 (requested org.springframework.boot:spring-boot-starter-actuator:2.0.9.RELEASE) (*)
+     |    \--- de.codecentric:spring-boot-admin-client:2.3.1 (requested org.springframework.boot:spring-boot-starter-actuator:2.3.4.RELEASE) (*)
+     +--- org.springframework.boot:spring-boot-starter-web:2.3.12.RELEASE
+     |    +--- project :modules:blade-core-launch (*)
+     |    +--- org.springframework.boot:spring-boot-dependencies:2.3.12.RELEASE (*)
+     |    \--- io.spring.platform:platform-bom:Cairo-SR8 (requested org.springframework.boot:spring-boot-starter-web:2.0.9.RELEASE) (*)
+     +--- org.springframework.boot:spring-boot-starter-json:2.3.12.RELEASE
+     |    +--- org.springframework.boot:spring-boot-dependencies:2.3.12.RELEASE (*)
+     |    +--- io.spring.platform:platform-bom:Cairo-SR8 (requested org.springframework.boot:spring-boot-starter-json:2.0.9.RELEASE) (*)
+     |    \--- org.springframework.boot:spring-boot-starter-web:2.3.12.RELEASE (*)
+     +--- org.springframework.cloud:spring-cloud-starter:2.2.9.RELEASE
+     |    +--- org.springframework.cloud:spring-cloud-dependencies:Hoxton.SR12
+     |    |    +--- runtimeClasspath
+     |    |    +--- project :modules:blade-common (*)
+     |    |    +--- project :modules:blade-core-cloud (*)
+     |    |    +--- project :modules:blade-starter-metrics (*)
+     |    |    +--- project :modules:blade-core-context (*)
+     |    |    +--- project :modules:blade-starter-auth (*)
+     |    |    +--- project :modules:blade-core-tool (*)
+     |    |    +--- project :modules:blade-core-launch (*)
+     |    |    +--- project :modules:blade-starter-ribbon (*)
+     |    |    \--- project :modules:blade-starter-jwt (*)
+     |    +--- org.springframework.cloud:spring-cloud-starter-netflix-hystrix:2.2.9.RELEASE
+     |    |    +--- project :modules:blade-core-cloud (*)
+     |    |    \--- org.springframework.cloud:spring-cloud-dependencies:Hoxton.SR12 (*)
+     |    +--- org.springframework.cloud:spring-cloud-starter-openfeign:2.2.9.RELEASE
+     |    |    +--- project :modules:blade-core-cloud (*)
+     |    |    \--- org.springframework.cloud:spring-cloud-dependencies:Hoxton.SR12 (*)
+     |    +--- org.springframework.cloud:spring-cloud-starter-netflix-ribbon:2.2.9.RELEASE
+     |    |    +--- project :modules:blade-starter-ribbon (*)
+     |    |    +--- org.springframework.cloud:spring-cloud-dependencies:Hoxton.SR12 (*)
+     |    |    \--- com.alibaba.cloud:spring-cloud-starter-alibaba-nacos-discovery:2.2.7.RELEASE
+     |    |         +--- project :modules:blade-core-cloud (*)
+     |    |         \--- project :modules:blade-starter-ribbon (*)
+     |    \--- org.springframework.cloud:spring-cloud-starter-netflix-archaius:2.2.9.RELEASE
+     |         +--- org.springframework.cloud:spring-cloud-dependencies:Hoxton.SR12 (*)
+     |         +--- org.springframework.cloud:spring-cloud-starter-netflix-hystrix:2.2.9.RELEASE (*)
+     |         \--- org.springframework.cloud:spring-cloud-starter-netflix-ribbon:2.2.9.RELEASE (*)
+     +--- org.springframework.boot:spring-boot-starter-validation:2.3.12.RELEASE
+     |    +--- project :modules:blade-core-tool (*)
+     |    +--- org.springframework.boot:spring-boot-dependencies:2.3.12.RELEASE (*)
+     |    \--- io.spring.platform:platform-bom:Cairo-SR8 (requested org.springframework.boot:spring-boot-starter-validation:2.0.9.RELEASE) (*)
+     +--- org.springframework.boot:spring-boot-starter-data-redis:2.3.12.RELEASE
+     |    +--- project :modules:blade-starter-jwt (*)
+     |    +--- org.springframework.boot:spring-boot-dependencies:2.3.12.RELEASE (*)
+     |    \--- io.spring.platform:platform-bom:Cairo-SR8 (requested org.springframework.boot:spring-boot-starter-data-redis:2.0.9.RELEASE) (*)
+     \--- org.springframework.boot:spring-boot-starter-aop:2.3.12.RELEASE
+          +--- project :modules:blade-core-cloud (*)
+          +--- project :modules:blade-starter-metrics (*)
+          +--- project :modules:blade-core-context (*)
+          +--- project :modules:blade-starter-auth (*)
+          +--- project :modules:blade-core-tool (*)
+          +--- project :modules:blade-core-launch (*)
+          +--- project :modules:blade-starter-ribbon (*)
+          +--- project :modules:blade-starter-jwt (*)
+          +--- org.springframework.boot:spring-boot-dependencies:2.3.12.RELEASE (*)
+          +--- io.spring.platform:platform-bom:Cairo-SR8 (requested org.springframework.boot:spring-boot-starter-aop:2.0.9.RELEASE) (*)
+          +--- org.springframework.cloud:spring-cloud-netflix-hystrix:2.2.9.RELEASE
+          |    +--- org.springframework.cloud:spring-cloud-dependencies:Hoxton.SR12 (*)
+          |    \--- org.springframework.cloud:spring-cloud-starter-netflix-hystrix:2.2.9.RELEASE (*)
+          \--- org.springframework.cloud:spring-cloud-openfeign-core:2.2.9.RELEASE
+               +--- org.springframework.cloud:spring-cloud-dependencies:Hoxton.SR12 (*)
+               \--- org.springframework.cloud:spring-cloud-starter-openfeign:2.2.9.RELEASE (*)
+
+org.springframework.boot:spring-boot-starter-logging:2.0.9.RELEASE -> 2.3.12.RELEASE
+\--- io.spring.platform:platform-bom:Cairo-SR8
+     +--- runtimeClasspath
+     +--- project :modules:blade-common
+     |    \--- runtimeClasspath
+     +--- project :modules:blade-core-cloud
+     |    \--- runtimeClasspath
+     +--- project :modules:blade-starter-metrics
+     |    \--- runtimeClasspath
+     +--- project :modules:blade-core-context
+     |    \--- project :modules:blade-core-cloud (*)
+     +--- project :modules:blade-starter-auth
+     |    \--- project :modules:blade-core-cloud (*)
+     +--- project :modules:blade-core-tool
+     |    +--- project :modules:blade-core-context (*)
+     |    \--- project :modules:blade-starter-auth (*)
+     +--- project :modules:blade-core-launch
+     |    +--- project :modules:blade-common (*)
+     |    \--- project :modules:blade-core-tool (*)
+     +--- project :modules:blade-starter-ribbon
+     |    \--- project :modules:blade-common (*)
+     \--- project :modules:blade-starter-jwt
+          \--- project :modules:blade-starter-auth (*)
+
+org.springframework.boot:spring-boot-starter-undertow:2.3.12.RELEASE
+  Variant runtimeElements:
+    | Attribute Name                 | Provided     | Requested    |
+    |--------------------------------|--------------|--------------|
+    | org.gradle.status              | release      |              |
+    | org.gradle.category            | library      | library      |
+    | org.gradle.dependency.bundling | external     | external     |
+    | org.gradle.jvm.version         | 8            | 8            |
+    | org.gradle.libraryelements     | jar          | jar          |
+    | org.gradle.usage               | java-runtime | java-runtime |
+    | org.gradle.jvm.environment     |              | standard-jvm |
+   Selection reasons:
+      - Selected by rule: original Maven dependencyManagement spring.boot.version
+      - By constraint
+
+org.springframework.boot:spring-boot-starter-undertow:2.3.12.RELEASE
++--- project :modules:blade-core-launch
+|    +--- project :modules:blade-common
+|    |    \--- runtimeClasspath
+|    \--- project :modules:blade-core-tool
+|         +--- project :modules:blade-core-context
+|         |    \--- project :modules:blade-core-cloud
+|         |         \--- runtimeClasspath
+|         \--- project :modules:blade-starter-auth
+|              \--- project :modules:blade-core-cloud (*)
+\--- org.springframework.boot:spring-boot-dependencies:2.3.12.RELEASE
+     +--- runtimeClasspath
+     +--- project :modules:blade-common (*)
+     +--- project :modules:blade-core-cloud (*)
+     +--- project :modules:blade-starter-metrics
+     |    \--- runtimeClasspath
+     +--- project :modules:blade-core-context (*)
+     +--- project :modules:blade-starter-auth (*)
+     +--- project :modules:blade-core-tool (*)
+     +--- project :modules:blade-core-launch (*)
+     +--- project :modules:blade-starter-ribbon
+     |    \--- project :modules:blade-common (*)
+     \--- project :modules:blade-starter-jwt
+          \--- project :modules:blade-starter-auth (*)
+
+org.springframework.boot:spring-boot-starter-undertow:2.0.9.RELEASE -> 2.3.12.RELEASE
+\--- io.spring.platform:platform-bom:Cairo-SR8
+     +--- runtimeClasspath
+     +--- project :modules:blade-common
+     |    \--- runtimeClasspath
+     +--- project :modules:blade-core-cloud
+     |    \--- runtimeClasspath
+     +--- project :modules:blade-starter-metrics
+     |    \--- runtimeClasspath
+     +--- project :modules:blade-core-context
+     |    \--- project :modules:blade-core-cloud (*)
+     +--- project :modules:blade-starter-auth
+     |    \--- project :modules:blade-core-cloud (*)
+     +--- project :modules:blade-core-tool
+     |    +--- project :modules:blade-core-context (*)
+     |    \--- project :modules:blade-starter-auth (*)
+     +--- project :modules:blade-core-launch
+     |    +--- project :modules:blade-common (*)
+     |    \--- project :modules:blade-core-tool (*)
+     +--- project :modules:blade-starter-ribbon
+     |    \--- project :modules:blade-common (*)
+     \--- project :modules:blade-starter-jwt
+          \--- project :modules:blade-starter-auth (*)
+
+org.springframework.boot:spring-boot-starter-validation:2.3.12.RELEASE
+  Variant runtimeElements:
+    | Attribute Name                 | Provided     | Requested    |
+    |--------------------------------|--------------|--------------|
+    | org.gradle.status              | release      |              |
+    | org.gradle.category            | library      | library      |
+    | org.gradle.dependency.bundling | external     | external     |
+    | org.gradle.jvm.version         | 8            | 8            |
+    | org.gradle.libraryelements     | jar          | jar          |
+    | org.gradle.usage               | java-runtime | java-runtime |
+    | org.gradle.jvm.environment     |              | standard-jvm |
+   Selection reasons:
+      - Selected by rule: original Maven dependencyManagement spring.boot.version
+      - By constraint
+
+org.springframework.boot:spring-boot-starter-validation:2.3.12.RELEASE
++--- project :modules:blade-core-tool
+|    +--- project :modules:blade-core-context
+|    |    \--- project :modules:blade-core-cloud
+|    |         \--- runtimeClasspath
+|    \--- project :modules:blade-starter-auth
+|         \--- project :modules:blade-core-cloud (*)
+\--- org.springframework.boot:spring-boot-dependencies:2.3.12.RELEASE
+     +--- runtimeClasspath
+     +--- project :modules:blade-common
+     |    \--- runtimeClasspath
+     +--- project :modules:blade-core-cloud (*)
+     +--- project :modules:blade-starter-metrics
+     |    \--- runtimeClasspath
+     +--- project :modules:blade-core-context (*)
+     +--- project :modules:blade-starter-auth (*)
+     +--- project :modules:blade-core-tool (*)
+     +--- project :modules:blade-core-launch
+     |    +--- project :modules:blade-common (*)
+     |    \--- project :modules:blade-core-tool (*)
+     +--- project :modules:blade-starter-ribbon
+     |    \--- project :modules:blade-common (*)
+     \--- project :modules:blade-starter-jwt
+          \--- project :modules:blade-starter-auth (*)
+
+org.springframework.boot:spring-boot-starter-validation:2.0.9.RELEASE -> 2.3.12.RELEASE
+\--- io.spring.platform:platform-bom:Cairo-SR8
+     +--- runtimeClasspath
+     +--- project :modules:blade-common
+     |    \--- runtimeClasspath
+     +--- project :modules:blade-core-cloud
+     |    \--- runtimeClasspath
+     +--- project :modules:blade-starter-metrics
+     |    \--- runtimeClasspath
+     +--- project :modules:blade-core-context
+     |    \--- project :modules:blade-core-cloud (*)
+     +--- project :modules:blade-starter-auth
+     |    \--- project :modules:blade-core-cloud (*)
+     +--- project :modules:blade-core-tool
+     |    +--- project :modules:blade-core-context (*)
+     |    \--- project :modules:blade-starter-auth (*)
+     +--- project :modules:blade-core-launch
+     |    +--- project :modules:blade-common (*)
+     |    \--- project :modules:blade-core-tool (*)
+     +--- project :modules:blade-starter-ribbon
+     |    \--- project :modules:blade-common (*)
+     \--- project :modules:blade-starter-jwt
+          \--- project :modules:blade-starter-auth (*)
+
+org.springframework.boot:spring-boot-starter-web:2.3.12.RELEASE
+  Variant runtimeElements:
+    | Attribute Name                 | Provided     | Requested    |
+    |--------------------------------|--------------|--------------|
+    | org.gradle.status              | release      |              |
+    | org.gradle.category            | library      | library      |
+    | org.gradle.dependency.bundling | external     | external     |
+    | org.gradle.jvm.version         | 8            | 8            |
+    | org.gradle.libraryelements     | jar          | jar          |
+    | org.gradle.usage               | java-runtime | java-runtime |
+    | org.gradle.jvm.environment     |              | standard-jvm |
+   Selection reasons:
+      - Selected by rule: original Maven dependencyManagement spring.boot.version
+      - By constraint
+
+org.springframework.boot:spring-boot-starter-web:2.3.12.RELEASE
++--- project :modules:blade-core-launch
+|    +--- project :modules:blade-common
+|    |    \--- runtimeClasspath
+|    \--- project :modules:blade-core-tool
+|         +--- project :modules:blade-core-context
+|         |    \--- project :modules:blade-core-cloud
+|         |         \--- runtimeClasspath
+|         \--- project :modules:blade-starter-auth
+|              \--- project :modules:blade-core-cloud (*)
+\--- org.springframework.boot:spring-boot-dependencies:2.3.12.RELEASE
+     +--- runtimeClasspath
+     +--- project :modules:blade-common (*)
+     +--- project :modules:blade-core-cloud (*)
+     +--- project :modules:blade-starter-metrics
+     |    \--- runtimeClasspath
+     +--- project :modules:blade-core-context (*)
+     +--- project :modules:blade-starter-auth (*)
+     +--- project :modules:blade-core-tool (*)
+     +--- project :modules:blade-core-launch (*)
+     +--- project :modules:blade-starter-ribbon
+     |    \--- project :modules:blade-common (*)
+     \--- project :modules:blade-starter-jwt
+          \--- project :modules:blade-starter-auth (*)
+
+org.springframework.boot:spring-boot-starter-web:2.0.9.RELEASE -> 2.3.12.RELEASE
+\--- io.spring.platform:platform-bom:Cairo-SR8
+     +--- runtimeClasspath
+     +--- project :modules:blade-common
+     |    \--- runtimeClasspath
+     +--- project :modules:blade-core-cloud
+     |    \--- runtimeClasspath
+     +--- project :modules:blade-starter-metrics
+     |    \--- runtimeClasspath
+     +--- project :modules:blade-core-context
+     |    \--- project :modules:blade-core-cloud (*)
+     +--- project :modules:blade-starter-auth
+     |    \--- project :modules:blade-core-cloud (*)
+     +--- project :modules:blade-core-tool
+     |    +--- project :modules:blade-core-context (*)
+     |    \--- project :modules:blade-starter-auth (*)
+     +--- project :modules:blade-core-launch
+     |    +--- project :modules:blade-common (*)
+     |    \--- project :modules:blade-core-tool (*)
+     +--- project :modules:blade-starter-ribbon
+     |    \--- project :modules:blade-common (*)
+     \--- project :modules:blade-starter-jwt
+          \--- project :modules:blade-starter-auth (*)
+
+(*) - dependencies omitted (listed previously)
+
+A web-based, searchable dependency report is available by adding the --scan option.
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_4-1798437529735.json
+
+BUILD SUCCESSFUL in 29s
+1 actionable task: 1 executed
